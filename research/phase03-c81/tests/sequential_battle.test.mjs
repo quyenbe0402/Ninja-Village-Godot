@@ -326,6 +326,31 @@ test('SEQ-19 reserve units do not take ordinary reactions or collisions', () => 
   assert.equal(firstCollision.defenderInstanceId, 'e1');
 });
 
+test('SEQ-21 G19: pre-contact side order is randomized, no fixed allies-first bias', () => {
+  // Mirrored 1v1 with type 1 (self BP += y% of enemy current BP). Before G19 the fixed
+  // allies-first order made the enemy always end stronger. Script layout: draws 1-2 are
+  // XORed to pick side order (0 = allies first, 1 = enemies first); draws 3-4 are skill rolls.
+  const scenario = {
+    allies: [{ instanceId: 'a1', power: 1000, skills: [21013] }],
+    enemies: [{ instanceId: 'e1', power: 1000, skills: [21013] }],
+  };
+  const alliesFirst = run(scenario, { script: [0, 0, 0, 0] }).result;
+  assert.equal(alliesFirst.outcome, 'enemies_win');
+  assert.equal(alliesFirst.events.find(e => e.kind === 'skill.action.attempted').side, 'allies');
+  const enemiesFirst = run(scenario, { script: [0, 1, 0, 0] }).result;
+  assert.equal(enemiesFirst.outcome, 'allies_win');
+  assert.equal(enemiesFirst.events.find(e => e.kind === 'skill.action.attempted').side, 'enemies');
+  // With the real seeded RNG both side orders occur across seeds and neither is fixed.
+  let aFirst = 0, eFirst = 0;
+  for (let seed = 1; seed <= 100; seed++) {
+    const { result } = run(scenario, { seed });
+    const first = result.events.find(e => e.kind === 'skill.action.attempted');
+    if (first.side === 'allies') aFirst++; else eFirst++;
+  }
+  assert.ok(aFirst > 0 && eFirst > 0, `alliesFirst=${aFirst}, enemiesFirst=${eFirst}`);
+  assert.ok(Math.abs(aFirst - eFirst) <= 10, `alliesFirst=${aFirst}, enemiesFirst=${eFirst}`);
+});
+
 test('SEQ-20 invalid scenarios are rejected before RNG or log mutation', () => {
   const bad = [
     { allies: [], enemies: [{ instanceId: 'e1', power: 1, skills: [] }] },

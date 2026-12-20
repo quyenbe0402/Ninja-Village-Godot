@@ -263,10 +263,21 @@ export class SequentialBattleSimulator extends BattleSimulator {
       pairA = this._activeUnit(state, 'allies');
       pairB = this._activeUnit(state, 'enemies');
       engine.log.record({ kind: 'active_pair', round, confrontation: round, phase: 'pre_contact', allies: pairA ? unitRef(pairA) : null, enemies: pairB ? unitRef(pairB) : null });
-      for (const side of ['allies', 'enemies']) {
+      const duringA = pairA && isAlive(pairA) ? this._duringSkillsOf(pairA) : [];
+      const duringB = pairB && isAlive(pairB) ? this._duringSkillsOf(pairB) : [];
+      // EXPERIMENTAL policy (G19): when both active units can act before contact,
+      // draw which side acts first from the seeded RNG so neither side has a fixed
+      // first-mover advantage. When only one side can act, no extra RNG draw is made.
+      const bothAct = duringA.length > 0 && duringB.length > 0;
+      // The deterministic LCG first draw is biased toward the low half for common
+      // seed ranges, so combine two 1-bit draws for a balanced 50/50 choice.
+      const sideDraw = bothAct ? (engine.rng.draw(2) ^ engine.rng.draw(2)) : 0;
+      const firstSide = sideDraw === 0 ? 'allies' : 'enemies';
+      const sideOrder = firstSide === 'allies' ? ['allies', 'enemies'] : ['enemies', 'allies'];
+      for (const side of sideOrder) {
         const actor = side === 'allies' ? pairA : pairB;
         if (!actor || !isAlive(actor)) continue;
-        const during = this._duringSkillsOf(actor);
+        const during = side === 'allies' ? duringA : duringB;
         if (during.length === 0) continue;
         const idx = Number(actor.autoSkillIndex || 0) % during.length;
         const skillId = during[idx];
@@ -418,7 +429,7 @@ export class SequentialBattleSimulator extends BattleSimulator {
         'EXPERIMENTAL_ONLY: sequential confrontation policy, not recovered original gameplay',
         'collision arithmetic: damage=min(attackerBP,defenderBP); both results from the same pre-collision state; atomic update; no rounding rule beyond exact numeric min/subtraction',
         'only the active (first living) unit of each ordered roster collides; reserves keep state unless an explicit skill affects them',
-        'pre-contact during-battle skills act for the selected active pair only, order allies then enemies (ordering UNKNOWN in original)',
+        'pre-contact during-battle skills act for the selected active pair only; when both active units have a during-battle skill the side order is drawn from the seeded RNG (G19 experimental policy; original order UNKNOWN)',
         'death processing (on_death, type 42 passive) runs before revival processing; post-collision revival is allowed once per living non-acting unit per confrontation and capped by maxRevivesPerUnit',
         'equal-BP simultaneous elimination is an experimental tie policy; revival effects run before the final winner is determined',
         'replacement picks the next first living unit in roster order; stable instanceIds are preserved',

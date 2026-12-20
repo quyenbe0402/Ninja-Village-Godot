@@ -45,6 +45,7 @@ func _initialize() -> void:
 	_test_poison_and_death_skill()
 	_test_deferred_and_safety()
 	_test_invalid()
+	_test_side_order_bias()
 	print("sequential_battle_tests: %d checks, %d failures" % [checks, failures.size()])
 	for f in failures.slice(0, 40):
 		print("  FAIL: " + f)
@@ -264,6 +265,40 @@ func _test_deferred_and_safety() -> void:
 	}, {"script": _zeros(400)})
 	check(capped["outcome"] != "safety_limit", "revive cap prevents infinite loop")
 	check(int(capped["summary"]["revivalEvents"]) <= 2, "revive cap limits revivals")
+
+func _test_side_order_bias() -> void:
+	# G19: mirrored type-1 skill; fixed allies-first order always gave enemies_win.
+	# Script layout: draws 1-2 are XORed to pick side order (0 = allies first,
+	# 1 = enemies first); draws 3-4 are the two skill rolls.
+	var scenario := {
+		"allies": [{"instanceId": "a1", "power": 1000, "skills": [21013]}],
+		"enemies": [{"instanceId": "e1", "power": 1000, "skills": [21013]}]
+	}
+	var allies_first_result := _run(scenario, {"script": _zeros(10)})
+	check_eq(allies_first_result["outcome"], "enemies_win", "G19 allies-first order outcome")
+	var enemies_first_script := _zeros(10)
+	enemies_first_script[1] = 1
+	var enemies_first_result := _run(scenario, {"script": enemies_first_script})
+	check_eq(enemies_first_result["outcome"], "allies_win", "G19 enemies-first order outcome")
+	var first_side := ""
+	for e in enemies_first_result["events"]:
+		if e["kind"] == "skill.action.attempted":
+			first_side = e["side"]
+			break
+	check_eq(first_side, "enemies", "G19 enemies act first when order draw is 1")
+	var a_first := 0
+	var e_first := 0
+	for seed_value in range(1, 101):
+		var r := _run(scenario, {"seed": seed_value})
+		for e in r["events"]:
+			if e["kind"] == "skill.action.attempted":
+				if e["side"] == "allies":
+					a_first += 1
+				else:
+					e_first += 1
+				break
+	check(a_first > 0 and e_first > 0, "G19 both pre-contact side orders occur")
+	check(abs(a_first - e_first) <= 10, "G19 seeded side orders are balanced (%d/%d)" % [a_first, e_first])
 
 func _test_invalid() -> void:
 	var bad := [
