@@ -35,12 +35,16 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
-def snapshot(base: Path, recursive: bool = False) -> dict[str, str]:
+def snapshot(base: Path, recursive: bool = False, *, player_profile: bool = False) -> dict[str, str]:
     out: dict[str, str] = {}
     if not base.exists():
         return out
     paths = base.rglob("*") if recursive else base.iterdir()
     for p in sorted(paths):
+        # A parallel Godot launch may create or remove this empty editor lock.
+        # Do not ignore it in the sentinel, or skip backups and pending saves.
+        if player_profile and p == base / ".recovery_mode_lock":
+            continue
         if p.is_file():
             out[p.relative_to(base).as_posix()] = sha256_file(p)
     return out
@@ -92,6 +96,8 @@ def validate_termination(returncode: int, log_text: str, spec: dict, system_name
     signal (strict SIGKILL check on Linux) and print the pre-termination checkpoint
     marker. Clean exits, unexpected crashes and missing checkpoints all fail.
     """
+    if "SCRIPT ERROR:" in log_text or "Parse Error:" in log_text:
+        return {"ok": False, "reason": "Godot reported a script error"}
     system_name = system_name or platform.system()
     if spec.get("expectZero", True):
         if returncode == 0:
@@ -145,7 +151,7 @@ def main() -> int:
     log_dir = REVIEW_DIR / "logs"
     log_dir.mkdir(parents=True, exist_ok=True)
     real_dir = real_user_dir()
-    real_before = snapshot(real_dir)
+    real_before = snapshot(real_dir, player_profile=True)
     sentinel = make_sentinel()
     sentinel_before = snapshot(sentinel, recursive=True)
     env = os.environ.copy()
@@ -179,7 +185,7 @@ def main() -> int:
                 pass
     finally:
         sentinel_after = snapshot(sentinel, recursive=True)
-        real_after = snapshot(real_dir)
+        real_after = snapshot(real_dir, player_profile=True)
         sentinel_preserved = sentinel_before == sentinel_after
         real_preserved = real_before == real_after
         summary = {
