@@ -1,6 +1,6 @@
 {
   "schema": "ninja-village/phase03-2/save-data-isolation-check/v1",
-  "sentinelDir": "/tmp/ninja-village-sentinel-phbithad",
+  "sentinelDir": "/tmp/ninja-village-sentinel-h6mfk4wt",
   "sentinelFiles": {
     "formations.json": "db4ed4122cf7698188fc52a1ed11ac23584211c510edd61b47bd7d321017e275",
     "history.json": "658575ef6b335a3f90a29531f20ab29528844649929646e7a96a8def7aebb281",
@@ -24,6 +24,10 @@
       "name": "js_tests",
       "exitCode": 0,
       "expectedZero": true,
+      "expectedSignal": null,
+      "checkpointMarker": null,
+      "checkpointReached": true,
+      "terminationReason": "expected clean exit 0",
       "ok": true,
       "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/js_tests.log"
     },
@@ -31,6 +35,10 @@
       "name": "gd_engine_tests",
       "exitCode": 0,
       "expectedZero": true,
+      "expectedSignal": null,
+      "checkpointMarker": null,
+      "checkpointReached": true,
+      "terminationReason": "expected clean exit 0",
       "ok": true,
       "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/gd_engine_tests.log"
     },
@@ -38,6 +46,10 @@
       "name": "app_state_tests",
       "exitCode": 0,
       "expectedZero": true,
+      "expectedSignal": null,
+      "checkpointMarker": null,
+      "checkpointReached": true,
+      "terminationReason": "expected clean exit 0",
       "ok": true,
       "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/app_state_tests.log"
     },
@@ -45,6 +57,10 @@
       "name": "ui_smoke",
       "exitCode": 0,
       "expectedZero": true,
+      "expectedSignal": null,
+      "checkpointMarker": null,
+      "checkpointReached": true,
+      "terminationReason": "expected clean exit 0",
       "ok": true,
       "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/ui_smoke.log"
     },
@@ -52,6 +68,10 @@
       "name": "runtime_probe",
       "exitCode": 0,
       "expectedZero": true,
+      "expectedSignal": null,
+      "checkpointMarker": null,
+      "checkpointReached": true,
+      "terminationReason": "expected clean exit 0",
       "ok": true,
       "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/runtime_probe.log"
     },
@@ -59,13 +79,32 @@
       "name": "equipment_effect_validation",
       "exitCode": 0,
       "expectedZero": true,
+      "expectedSignal": null,
+      "checkpointMarker": null,
+      "checkpointReached": true,
+      "terminationReason": "expected clean exit 0",
       "ok": true,
       "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/equipment_effect_validation.log"
+    },
+    {
+      "name": "abort_validator_regression",
+      "exitCode": 0,
+      "expectedZero": true,
+      "expectedSignal": null,
+      "checkpointMarker": null,
+      "checkpointReached": true,
+      "terminationReason": "expected clean exit 0",
+      "ok": true,
+      "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/abort_validator_regression.log"
     },
     {
       "name": "storage_abort_test",
       "exitCode": -9,
       "expectedZero": false,
+      "expectedSignal": 9,
+      "checkpointMarker": "STORAGE_ABORT_CHECKPOINT_REACHED",
+      "checkpointReached": true,
+      "terminationReason": "expected abnormal termination and checkpoint marker observed",
       "ok": true,
       "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/storage_abort_test.log"
     },
@@ -73,6 +112,10 @@
       "name": "differential_godot",
       "exitCode": 0,
       "expectedZero": true,
+      "expectedSignal": null,
+      "checkpointMarker": null,
+      "checkpointReached": true,
+      "terminationReason": "expected clean exit 0",
       "ok": true,
       "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/differential_godot.log"
     },
@@ -80,6 +123,10 @@
       "name": "differential_compare",
       "exitCode": 0,
       "expectedZero": true,
+      "expectedSignal": null,
+      "checkpointMarker": null,
+      "checkpointReached": true,
+      "terminationReason": "expected clean exit 0",
       "ok": true,
       "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/differential_compare.log"
     }

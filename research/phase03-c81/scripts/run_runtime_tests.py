@@ -24,6 +24,7 @@ PROJECT = SCRIPT.parents[3]
 GODOT_DIR = PHASE / "godot"
 REVIEW_DIR = PROJECT / "review" / "phase03-2-runtime-corrections"
 DEFAULT_GODOT = "/home/hieu/tools/Godot_v4.8-stable_linux.x86_64"
+ABORT_CHECKPOINT_MARKER = "STORAGE_ABORT_CHECKPOINT_REACHED"
 
 
 def sha256_file(path: Path) -> str:
@@ -84,13 +85,52 @@ def make_sentinel() -> Path:
     return d
 
 
-def run_step(name: str, cmd, cwd: Path, env: dict, log_dir: Path, expect_zero: bool = True) -> dict:
+def validate_termination(returncode: int, log_text: str, spec: dict, system_name: str | None = None) -> dict:
+    """Validate a step's actual termination against an explicit expectation (G13).
+
+    A normal step must exit 0. An abnormal-termination step must match the expected
+    signal (strict SIGKILL check on Linux) and print the pre-termination checkpoint
+    marker. Clean exits, unexpected crashes and missing checkpoints all fail.
+    """
+    system_name = system_name or platform.system()
+    if spec.get("expectZero", True):
+        if returncode == 0:
+            return {"ok": True, "reason": "expected clean exit 0"}
+        return {"ok": False, "reason": f"expected exit 0, got {returncode}"}
+    if returncode == 0:
+        return {"ok": False, "reason": "expected abnormal termination, got clean exit 0"}
+    expected_signal = spec.get("expectedSignal")
+    if expected_signal is not None:
+        if system_name == "Linux":
+            wanted = -int(expected_signal)
+            if returncode != wanted:
+                return {"ok": False, "reason": f"expected signal {wanted} (signal {int(expected_signal)}), got exit {returncode}"}
+        elif returncode <= 0:
+            return {"ok": False, "reason": f"expected abnormal crash exit, got exit {returncode} on {system_name}"}
+    marker = spec.get("checkpointMarker")
+    if marker and marker not in (log_text or ""):
+        return {"ok": False, "reason": f"pre-termination checkpoint marker missing: {marker}"}
+    return {"ok": True, "reason": "expected abnormal termination and checkpoint marker observed"}
+
+
+def run_step(name: str, cmd, cwd: Path, env: dict, log_dir: Path, expect: dict | None = None) -> dict:
+    spec = expect if expect is not None else {"expectZero": True}
     log_path = log_dir / f"{name}.log"
     with log_path.open("w", encoding="utf-8") as log:
         proc = subprocess.run(cmd, cwd=str(cwd), env=env, stdout=log, stderr=subprocess.STDOUT, timeout=600)
-    ok = (proc.returncode == 0) if expect_zero else True
+    log_text = log_path.read_text(encoding="utf-8", errors="replace")
+    verdict = validate_termination(proc.returncode, log_text, spec)
+    ok = verdict["ok"]
+    marker = spec.get("checkpointMarker")
     print(f"[{'PASS' if ok else 'FAIL'}] {name} (exit={proc.returncode}) -> {log_path}")
-    return {"name": name, "exitCode": proc.returncode, "expectedZero": expect_zero, "ok": ok, "log": str(log_path)}
+    if not ok:
+        print(f"       termination check failed: {verdict['reason']}")
+    return {
+        "name": name, "exitCode": proc.returncode, "expectedZero": bool(spec.get("expectZero", True)),
+        "expectedSignal": spec.get("expectedSignal"), "checkpointMarker": marker,
+        "checkpointReached": True if not marker else (marker in log_text),
+        "terminationReason": verdict["reason"], "ok": ok, "log": str(log_path),
+    }
 
 
 def main() -> int:
@@ -121,7 +161,9 @@ def main() -> int:
         steps.append(run_step("runtime_probe", [godot, "--headless", "--path", str(GODOT_DIR), "res://tests/runtime_probe.tscn"], PROJECT, env, log_dir))
         equip_out = log_dir / "EQUIPMENT_EFFECT_RESULTS.json"
         steps.append(run_step("equipment_effect_validation", [godot, "--headless", "--path", str(GODOT_DIR), "--script", "tests/equipment_effect_validation.gd", "--", f"--out={equip_out}"], PROJECT, env, log_dir))
-        steps.append(run_step("storage_abort_test", [godot, "--headless", "--path", str(GODOT_DIR), "res://tests/storage_abort_test.tscn"], PROJECT, env, log_dir, expect_zero=False))
+        steps.append(run_step("abort_validator_regression", [sys.executable, str(SCRIPT.parent / "test_abort_validation.py")], PHASE, env, log_dir))
+        steps.append(run_step("storage_abort_test", [godot, "--headless", "--path", str(GODOT_DIR), "res://tests/storage_abort_test.tscn"], PROJECT, env, log_dir,
+                              expect={"expectZero": False, "expectedSignal": 9, "checkpointMarker": ABORT_CHECKPOINT_MARKER}))
         if not args.skip_differential:
             diff_out = Path(tempfile.mkstemp(prefix="nv-godot-diff-", suffix=".jsonl")[1])
             steps.append(run_step("differential_godot", [godot, "--headless", "--path", str(GODOT_DIR), "--script", "tools/diff_runner.gd", "--", "--in", "res://fixtures/scenarios.json", "--out", str(diff_out)], PROJECT, env, log_dir))

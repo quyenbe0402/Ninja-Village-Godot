@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 2026-12-20 — Phase 03.3 Stage A: Review Corrections G12–G13
+
+- G12: sửa định danh nguồn trận mẫu 14 vòng thành **APK A — Ninja Coming 1.0.6** (không phải C 8.1); tách riêng bằng chứng APK A / APK B / APK C 8.1 / video liên phiên bản; thêm `COMBAT_EVIDENCE_PROVENANCE.md`; cập nhật `ORIGINAL_COMBAT_INVESTIGATION.md`, `COMBAT_HYPOTHESES.json`, `VIDEO_BATTLE_OBSERVATIONS.json`, `README.md`.
+- G13: harness `run_runtime_tests.py` kiểm tra rõ điều kiện kết thúc mong đợi — trên Linux bắt buộc exit `-9` (SIGKILL) **và** marker checkpoint `STORAGE_ABORT_CHECKPOINT_REACHED`; exit thường, crash khác hoặc thiếu marker đều FAIL. `storage_abort_test.gd` xác nhận 3 file đã ghi trước khi tự kill.
+- Thêm `scripts/test_abort_validation.py` (7 test hồi quy âm: clean exit, crash exit 1, sai signal, thiếu checkpoint, lỗi parse script).
+
 ## 2026-12-20 — Phase 03.2 Runtime Corrections and Combat Research
 
 - G9: cô lập storage test (`/tmp/ninja-village-test-storage/<pid>-<ticks>/`); `AppState` dùng đường dẫn động; sửa `ui_smoke.gd`, `runtime_probe.gd`, `engine_tests.gd`, `diff_runner.gd`; thêm harness sentinel `scripts/run_runtime_tests.py` kiểm tra byte-for-byte file người chơi thật + test kill bất thường.

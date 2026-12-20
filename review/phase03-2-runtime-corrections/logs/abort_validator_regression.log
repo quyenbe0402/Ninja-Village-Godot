@@ -1,0 +1,12 @@
+test_accepts_sigkill_with_checkpoint (__main__.AbortTerminationValidationTests.test_accepts_sigkill_with_checkpoint) ... ok
+test_normal_step_requires_exit_zero (__main__.AbortTerminationValidationTests.test_normal_step_requires_exit_zero) ... ok
+test_rejects_clean_exit_zero (__main__.AbortTerminationValidationTests.test_rejects_clean_exit_zero) ... ok
+test_rejects_compile_error_crash (__main__.AbortTerminationValidationTests.test_rejects_compile_error_crash) ... ok
+test_rejects_other_signal (__main__.AbortTerminationValidationTests.test_rejects_other_signal) ... ok
+test_rejects_sigkill_without_checkpoint (__main__.AbortTerminationValidationTests.test_rejects_sigkill_without_checkpoint) ... ok
+test_rejects_unexpected_crash_exit_one (__main__.AbortTerminationValidationTests.test_rejects_unexpected_crash_exit_one) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK

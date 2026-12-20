@@ -1,12 +1,17 @@
 {
   "schema": "ninja-village/phase03-2/video-battle-observations/v1",
   "generatedAt": "2026-12-20",
+  "provenance": {
+    "evidenceClass": "cross-version OBSERVED_LOW",
+    "directC81Evidence": false,
+    "note": "G12: the 8 videos come from Windows Phone, Android and UWP builds; none is verifiably the reviewed APK C 8.1. These observations support the min-subtraction pattern in general but are not direct verification of C 8.1 mechanics. The 14-round log sample is APK A (Ninja Coming 1.0.6), not C 8.1. See COMBAT_EVIDENCE_PROVENANCE.md."
+  },
   "sourceTable": "research/phase01/VIDEO_EVIDENCE.tsv",
   "sourceVideoMetadata": "research/phase01/evidence/video/sources.tsv",
   "method": "Human transcription of displayed BP values on sampled frames from 8 local original gameplay videos (00-nguon/). Contact pairs require readable values before and after the confrontation. Character identities and skill opcodes cannot be identified from the frame pair alone.",
   "limitations": [
     "Manual selection bias toward frames with readable numbers.",
-    "Videos span several platforms/builds (Windows Phone, Android, UWP); not all are the reviewed C 8.1 APK.",
+    "Videos span several platforms/builds (Windows Phone, Android, UWP); none is verifiably the reviewed C 8.1 APK. Video evidence is cross-version, not direct C 8.1 evidence.",
     "No battle log or opcode is available for video records; the min-subtraction prediction is compared to displayed numbers only.",
     "Frames are sampled at 0.2-1 Hz; intermediate skill activations and BP values between samples are not observed.",
     "Character names are not recorded in the source table and are left UNKNOWN.",

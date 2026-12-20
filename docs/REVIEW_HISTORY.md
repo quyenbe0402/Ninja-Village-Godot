@@ -31,3 +31,14 @@ Nguồn phát hiện: review độc lập của GPT trên commit `b689c917c650d5
 | G1 | 100/100 trận 3v3 mặc định chạm `max_rounds` | P1 | `ORIGINAL_COMBAT_INVESTIGATION.md`, `COMBAT_HYPOTHESES.json`, `VIDEO_BATTLE_OBSERVATIONS.json` (14/14 log contacts + 84/84 video pairs khớp `min`) | INVESTIGATED — giữ nguyên engine; không thêm công thức suy đoán; bằng chứng còn thiếu được liệt kê |
 
 Kiểm thử Phase 03.2: JS 88/88; GDScript engine 200 check; AppState 194 check; UI smoke 30 check PASSED; runtime probe PASS; equipment 71/71; differential 1200/1200 (26/26 type, 498/498 skill); sentinel + file người chơi byte-for-byte preserved. Logs: `review/phase03-2-runtime-corrections/logs/`.
+
+## Phase 03.3 — Stage A: Review Corrections G12–G13 (2026-12-20)
+
+Nguồn phát hiện: review của GPT trên PR #1 (`09b558e`).
+
+| # | Phát hiện | Mức độ | Bằng chứng tái hiện/kiểm tra | Trạng thái |
+|---|---|---|---|---|
+| G12 | Báo cáo ghi sai trận mẫu 14 vòng là của C 8.1; thực tế là APK A Ninja Coming 1.0.6 | P1 | `research/phase01/evidence/sources.tsv` (A `evidence/A/battleSample.json`), `MASTER_GAME_SPEC.md`, `BATTLE_REPLAY_REPORT.md`; `COMBAT_EVIDENCE_PROVENANCE.md` | RESOLVED — sửa mọi báo cáo; tách A/B/C/video; video chỉ là bằng chứng liên phiên bản, không xác minh trực tiếp C 8.1 |
+| G13 | `run_runtime_tests.py` coi mọi exit khác 0 của abort test là đạt (`if expect_zero else True`) | P1 | `test_abort_validation.py` 7 test hồi quy âm; `storage_abort_test.gd` in checkpoint `STORAGE_ABORT_CHECKPOINT_REACHED`; `SAVE_DATA_ISOLATION_CHECK.json` ghi `expectedSignal: 9`, `checkpointReached: true` | RESOLVED — Linux bắt buộc exit `-9` + checkpoint; clean exit/crash/thiếu marker đều FAIL |
+
+Sau Stage A, nhánh `feature/sequential-bp-combat` được tạo từ nhánh sửa lỗi đã cập nhật để làm Stage B–J.

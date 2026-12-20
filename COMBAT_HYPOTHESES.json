@@ -1,36 +1,62 @@
 {
   "schema": "ninja-village/phase03-2/combat-hypotheses/v1",
   "generatedAt": "2026-12-20",
-  "scope": "Original combat mechanics investigation for G1. No engine rule is changed in Phase 03.2.",
+  "scope": "Original combat mechanics investigation for G1. No engine rule is changed in Phase 03.2. G12 provenance corrected: the 14-round sample is from APK A (Ninja Coming 1.0.6), not APK C 8.1. See COMBAT_EVIDENCE_PROVENANCE.md.",
+  "provenance": {
+    "correctedBy": "G12 (Phase 03.3)",
+    "battleSample": {
+      "apk": "A",
+      "build": "Ninja Coming 1.0.6 (Egret/JS)",
+      "verifiedBy": ["research/phase01/evidence/sources.tsv (row A evidence/A/battleSample.json)", "research/phase01/MASTER_GAME_SPEC.md", "research/phase01/BATTLE_REPLAY_REPORT.md", "research/phase01/PHASE_01_REPORT.md"],
+      "notFrom": ["APK B (com.dygame.hzyz.apk): cross-check only", "APK C 8.1 (com.pn.web-8.1.apk): skill data source, no battle sample/log in repo"]
+    },
+    "video": {
+      "scope": "cross-version (Windows Phone / Android / UWP builds)",
+      "directC81Evidence": false,
+      "note": "Video pairs are OBSERVED_LOW cross-version support, not direct verification of C 8.1 mechanics."
+    },
+    "skillData": {
+      "apk": "C",
+      "build": "com.pn.web-8.1.apk (native libgame.so ARM64)",
+      "note": "Skill/equipment descriptions only; the C 8.1 client has no battle simulation formula and receives server replay data."
+    }
+  },
   "sources": [
     {
       "file": "research/phase01/evidence/A/battleSample.json",
-      "label": "VERIFIED_DATA — original C 8.1 client battle sample log (14 rounds, 39 actions, 7 vs 8 units)",
+      "apk": "A",
+      "label": "VERIFIED_DATA — APK A (Ninja Coming 1.0.6) client battle sample log (14 rounds, 39 actions, 7 vs 8 units); NOT C 8.1",
       "shaNote": "sample kept unchanged"
     },
     {
       "file": "research/phase01/evidence/contacts.tsv",
-      "label": "14/14 contact records matched min subtraction"
+      "apk": "A",
+      "label": "14/14 contact records from APK A sample matched min subtraction"
     },
     {
       "file": "research/phase01/COMBAT_FORMULA_VERIFICATION.md",
-      "label": "Phase 01 verification"
+      "apk": "A",
+      "label": "Phase 01 verification (APK A 1.0.6)"
     },
     {
       "file": "research/phase01/VIDEO_EVIDENCE.tsv",
-      "label": "OBSERVED — 105 manual video observations, 84 usable contact pairs"
+      "apk": null,
+      "label": "OBSERVED cross-version (not direct C 8.1) — 105 manual video observations, 84 usable contact pairs"
     },
     {
       "file": "research/phase02/evidence/trace.json",
-      "label": "Parsed trace of the battle sample"
+      "apk": "A",
+      "label": "Parsed trace of the APK A battle sample"
     },
     {
       "file": "research/phase02/evidence/sandbox.json",
-      "label": "INFERRED_VALIDATED + REMAKE_DECISION contact sandbox"
+      "apk": "A",
+      "label": "INFERRED_VALIDATED + REMAKE_DECISION contact sandbox (APK A sample)"
     },
     {
       "file": "research/phase01/MASTER_GAME_SPEC.md",
-      "label": "Prior specification and evidence labels"
+      "apk": "A",
+      "label": "Prior specification and evidence labels (APK A Ninja Coming 1.0.6)"
     }
   ],
   "questions": {
@@ -42,7 +68,7 @@
     "opposing_bp_directly_collide": {
       "answer": "Yes. At each opcode-4 contact both front units lose the same amount m = min(attacker current BP, defender current BP).",
       "evidence": "14/14 contacts in contacts.tsv match (ATK−m, DEF−m) with zero difference.",
-      "confidence": "INFERRED_VALIDATED (Phase 01/02) on 14 sample contacts; 84 video pairs OBSERVED consistent"
+      "confidence": "INFERRED_VALIDATED (Phase 01/02) on 14 APK A 1.0.6 sample contacts; 84 cross-version video pairs OBSERVED consistent; NOT direct C 8.1 verification"
     },
     "stronger_retains_remaining_bp": {
       "answer": "Yes. The stronger unit keeps current BP minus the weaker unit BP; the weaker unit reaches 0 and is removed.",
@@ -123,7 +149,7 @@
         "84 readable video contact pairs match symmetric min subtraction.",
         "Replacement and BP carry-over follow the queue in all 14 rounds."
       ],
-      "confidence": "INFERRED_VALIDATED (sample) + OBSERVED (video)"
+      "confidence": "INFERRED_VALIDATED (APK A 1.0.6 sample) + OBSERVED (cross-version video); not direct C 8.1 verification"
     },
     {
       "id": "H3",
@@ -443,6 +469,7 @@
     "roundsWithOpcodeAfterClash": 1
   },
   "missingEvidence": [
+    "Any battle sample/log from APK C 8.1 itself (repo only has C 8.1 skill/equipment data; the 14-round sample is APK A 1.0.6).",
     "Original server/client battle generation algorithm (skill order, chance rolls, targeting, round cap).",
     "Whether every game mode uses the same opcode-4 confrontation rule and whether a hard round limit exists.",
     "Original tie resolution and draw winner code.",

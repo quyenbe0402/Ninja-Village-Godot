@@ -18,7 +18,7 @@ ok: skill-less Genin card has no fabricated fallback skill
 ok: equipment selection populates runtime gearPower
 ok: gearPower matches equipment table
 ok: battle shown
-ok: battle frames built (273)
+ok: battle frames built (272)
 ok: UI battle uses selected evolution stage
 ok: replay final frame matches battle finalState
 ok: battle record pending

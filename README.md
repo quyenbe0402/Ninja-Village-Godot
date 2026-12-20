@@ -1,7 +1,7 @@
 # Ninja Village Godot — BattleLab offline + nghiên cứu C 8.1
 
-Dự án dựng lại cơ chế chiến đấu của **Ninja Coming 1.0.6 / C 8.1 (Egret/JS)** thành game offline native bằng **Godot 4.8**.
-Không nhúng web, không gọi server. Toàn bộ dữ liệu chiến đấu là dữ liệu giải mã từ APK C 8.1; mọi công thức chiến đấu hiện vẫn ở mức **mô phỏng EXPERIMENTAL**, chưa xác minh công thức gốc.
+Dự án dựng lại cơ chế chiến đấu thành game offline native bằng **Godot 4.8**.
+Không nhúng web, không gọi server. Dữ liệu kỹ năng/trang bị là dữ liệu giải mã từ **APK C 8.1** (`com.pn.web-8.1.apk`, native). Trận mẫu 14 vòng và mã JS tham chiếu là của **APK A — Ninja Coming 1.0.6** (Egret/JS), **không phải C 8.1**; APK B chỉ đối chiếu. Video quan sát là liên phiên bản. Xem `COMBAT_EVIDENCE_PROVENANCE.md`. Mọi công thức chiến đấu hiện vẫn ở mức **mô phỏng EXPERIMENTAL**, chưa xác minh công thức gốc.
 
 > Tài liệu kiểm toán đầy đủ của toàn bộ dự án nằm trong `review/full-project-audit/`.
 > Trạng thái hiện tại: `docs/PROJECT_STATUS.md`.
