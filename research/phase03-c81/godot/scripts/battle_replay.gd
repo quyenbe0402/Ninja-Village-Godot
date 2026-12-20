@@ -113,6 +113,8 @@ static func build_frames(result: Dictionary, scenario: Dictionary) -> Array:
 	var last_collision: Dictionary = {}
 	var dead_ids: Dictionary = {}
 	var replaced_ids: Dictionary = {}
+	# eliminated instance id -> incoming instance id, so the active pair follows the replacement
+	var replacement_of: Dictionary = {}
 	var replaced_count := 0
 	var safety_limit := false
 	for ev in result.get("events", []):
@@ -135,10 +137,14 @@ static func build_frames(result: Dictionary, scenario: Dictionary) -> Array:
 				if float(view["power"]) <= 0.0:
 					view["alive"] = false
 		elif kind == "active_pair":
+			# Some engine events still name the eliminated ninja after a replacement.
+			# Follow the incoming ninja instead, so the old card never comes back.
 			if str(ev.get("allies", "")) != "":
-				active_allies = str(ev.get("allies", ""))
+				var ally_id := str(ev.get("allies", ""))
+				active_allies = str(replacement_of.get(ally_id, ally_id))
 			if str(ev.get("enemies", "")) != "":
-				active_enemies = str(ev.get("enemies", ""))
+				var enemy_id := str(ev.get("enemies", ""))
+				active_enemies = str(replacement_of.get(enemy_id, enemy_id))
 		elif kind == "bp.collision":
 			collision_count += 1
 			last_collision = ev.duplicate(true)
@@ -175,6 +181,26 @@ static func build_frames(result: Dictionary, scenario: Dictionary) -> Array:
 			var eliminated_id := str(ev.get("eliminatedInstanceId", ev.get("eliminated", "")))
 			if eliminated_id != "":
 				replaced_ids[eliminated_id] = true
+			var replacement = ev.get("replacementInstanceId")
+			if replacement == null:
+				replacement = ev.get("replacement")
+			if replacement != null and str(replacement) != "":
+				var incoming_id := str(replacement)
+				replacement_of[eliminated_id] = incoming_id
+				var side := str(ev.get("side", ""))
+				if side == "":
+					for view in allies:
+						if str(view["instanceId"]) == eliminated_id:
+							side = "allies"
+					for view in enemies:
+						if str(view["instanceId"]) == eliminated_id:
+							side = "enemies"
+				# The incoming ninja takes the stage from this frame on, so later frames
+				# (round.end, round.start) do not fall back to the eliminated card.
+				if side == "allies":
+					active_allies = incoming_id
+				elif side == "enemies":
+					active_enemies = incoming_id
 		elif kind == "battle.safety_limit":
 			safety_limit = true
 		elif kind == "buff.apply":
