@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 2026-12-20 — Phase 03.3 G19 rework: SEQUENTIAL_BP_V2 versioning
+
+- Tách sửa lỗi G19 thành luật version mới: `SEQUENTIAL_BP_V2` (`combatModelVersion: "2"`) dùng thứ tự bên pre-contact ngẫu nhiên có seed khi cả hai bên cùng có kỹ năng during-battle; `SEQUENTIAL_BP_V1` (`"1"`) giữ nguyên thứ tự allies-first cũ để bản ghi cũ chạy lại đúng kết quả cũ.
+- Replay dispatch theo trường `combatModelVersion` đã lưu (JS `createBattleSimulatorFromRecord`, Godot `EngineRoot.make_replay_simulator`, `AppState.run_battle` nhận thêm version override); chiến đấu mới mặc định dùng `SEQUENTIAL_BP_V2`.
+- Thêm test hồi quy lịch sử (JS SEQ-22, Godot `_test_versioned_replay`) kiểm tra kết quả replay seeds 1..100 cho V1/V2, và test một bên không tốn thêm RNG (SEQ-23, `_test_one_sided_rng`).
+- Cập nhật `G19_SIDE_BIAS_REPORT.md` (dịch chuỗi RNG dùng chung và ảnh hưởng replay cũ), `SEQUENTIAL_BP_COMBAT_SPEC.md`, `REPLAY_COMPATIBILITY_REPORT.md`.
+
 ## 2026-12-20 — Phase 03.3 Stage B–J: SEQUENTIAL_BP_V1 experimental combat model
 
 - Thêm mô hình chiến đấu tuần tự `SEQUENTIAL_BP_V1` (version `1`, `EXPERIMENTAL_ONLY`) ở cả JS (`engine/sequential_combat.mjs`) và GDScript (`godot/scripts/engine/sequential_combat.gd`); giữ nguyên `LEGACY_SKILL_SIM`, `STRICT` vẫn từ chối mô phỏng.

@@ -46,14 +46,28 @@ func make_simulator(max_rounds: int = 10, max_trigger_depth: int = 4) -> BattleS
 	return BattleSimulator.new(engine, max_rounds, max_trigger_depth)
 
 # Explicit combat model selection. LEGACY_SKILL_SIM preserves the existing model.
-# SEQUENTIAL_BP_V1 is EXPERIMENTAL_ONLY.
-func make_battle_simulator(max_rounds: int = 10, max_trigger_depth: int = 4, combat_model: String = "LEGACY_SKILL_SIM", max_confrontations: int = 100, max_revives_per_unit: int = 1):
-	if combat_model == "SEQUENTIAL_BP_V1":
-		return SequentialBattleSimulator.new(engine, max_rounds, max_trigger_depth, max_confrontations, max_revives_per_unit)
+# SEQUENTIAL_BP_V1 (rules version 1) and SEQUENTIAL_BP_V2 (rules version 2, current
+# sequential default) are EXPERIMENTAL_ONLY. combat_model_version selects the rules:
+# "1" keeps the historical allies-first pre-contact order, "2" draws the side order.
+func make_battle_simulator(max_rounds: int = 10, max_trigger_depth: int = 4, combat_model: String = "LEGACY_SKILL_SIM", max_confrontations: int = 100, max_revives_per_unit: int = 1, combat_model_version: String = ""):
+	if combat_model == "SEQUENTIAL_BP_V1" or combat_model == "SEQUENTIAL_BP_V2":
+		return SequentialBattleSimulator.new(engine, max_rounds, max_trigger_depth, max_confrontations, max_revives_per_unit, combat_model, combat_model_version)
 	if combat_model == "LEGACY_SKILL_SIM" or combat_model == "":
 		return BattleSimulator.new(engine, max_rounds, max_trigger_depth)
 	push_error("unknown combatModel: " + combat_model)
 	return BattleSimulator.new(engine, max_rounds, max_trigger_depth)
+
+# Replay dispatch: a saved record selects its rules version from its saved
+# combatModelVersion field (falling back to combatModel / current default).
+func make_replay_simulator(record: Dictionary, max_rounds: int = 10, max_trigger_depth: int = 4):
+	var scenario: Dictionary = record.get("scenario", {}) if record.get("scenario") is Dictionary else {}
+	return make_battle_simulator(
+		max_rounds, max_trigger_depth,
+		str(record.get("combatModel", "LEGACY_SKILL_SIM")),
+		int(scenario.get("maxConfrontations", 100)),
+		int(scenario.get("maxRevivesPerUnit", 1)),
+		str(record.get("combatModelVersion", ""))
+	)
 
 # Re-bind a fresh RNG, log and status manager without reloading the 2.7 MB data file.
 # Used for many sequential battles (differential runs, replay, rematch).

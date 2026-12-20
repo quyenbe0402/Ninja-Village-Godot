@@ -1,7 +1,9 @@
-// SEQUENTIAL_BP_V1 — experimental sequential confrontation model.
+// SEQUENTIAL_BP_V1 / SEQUENTIAL_BP_V2 — experimental sequential confrontation model.
 // EXPERIMENTAL_ONLY. Not a recovered original battle formula and not verified against C 8.1.
 // Evidence for the collision rule is APK A (Ninja Coming 1.0.6) sample 14/14 and
 // cross-version video observations 84/84 (see COMBAT_EVIDENCE_PROVENANCE.md).
+// Rules versions: version 1 = SEQUENTIAL_BP_V1 (historical fixed allies-first pre-contact
+// order); version 2 = SEQUENTIAL_BP_V2 (seeded pre-contact side order, G19 fix).
 import {
   BattleSimulator,
   MAX_POWER,
@@ -18,8 +20,14 @@ import {
 export const COMBAT_MODELS = Object.freeze({
   LEGACY_SKILL_SIM: 'LEGACY_SKILL_SIM',
   SEQUENTIAL_BP_V1: 'SEQUENTIAL_BP_V1',
+  SEQUENTIAL_BP_V2: 'SEQUENTIAL_BP_V2',
 });
-export const COMBAT_MODEL_VERSION = '1';
+export const SEQUENTIAL_MODEL_VERSIONS = Object.freeze({
+  SEQUENTIAL_BP_V1: '1',
+  SEQUENTIAL_BP_V2: '2',
+});
+// Current rules version for new sequential battles.
+export const COMBAT_MODEL_VERSION = '2';
 export const DEFAULT_MAX_CONFRONTATIONS = 100;
 export const MAX_CONFRONTATIONS = 10000;
 export const DEFAULT_MAX_REVIVES_PER_UNIT = 1;
@@ -27,11 +35,15 @@ export const MAX_REVIVES_PER_UNIT = 10;
 const REVIVAL_SKILL_TYPES = new Set([19, 20]);
 
 export class SequentialBattleSimulator extends BattleSimulator {
-  constructor(engine, { maxRounds = 10, maxTriggerDepth = 4, maxConfrontations = DEFAULT_MAX_CONFRONTATIONS, maxRevivesPerUnit = DEFAULT_MAX_REVIVES_PER_UNIT } = {}) {
+  constructor(engine, { maxRounds = 10, maxTriggerDepth = 4, maxConfrontations = DEFAULT_MAX_CONFRONTATIONS, maxRevivesPerUnit = DEFAULT_MAX_REVIVES_PER_UNIT, combatModel = COMBAT_MODELS.SEQUENTIAL_BP_V2, combatModelVersion = null } = {}) {
     super(engine, { maxRounds, maxTriggerDepth });
     this.maxConfrontations = validateNumberField(maxConfrontations, 'maxConfrontations', { min: 1, max: MAX_CONFRONTATIONS, integer: true });
     this.maxRevivesPerUnit = validateNumberField(maxRevivesPerUnit, 'maxRevivesPerUnit', { min: 0, max: MAX_REVIVES_PER_UNIT, integer: true });
-    this.combatModel = COMBAT_MODELS.SEQUENTIAL_BP_V1;
+    const requestedVersion = combatModelVersion != null && String(combatModelVersion) !== '' ? String(combatModelVersion) : null;
+    const version = requestedVersion ?? (combatModel === COMBAT_MODELS.SEQUENTIAL_BP_V1 ? '1' : COMBAT_MODEL_VERSION);
+    if (version !== '1' && version !== '2') throw new Error('unknown combatModelVersion: ' + String(version));
+    this.combatModelVersion = version;
+    this.combatModel = version === '1' ? COMBAT_MODELS.SEQUENTIAL_BP_V1 : COMBAT_MODELS.SEQUENTIAL_BP_V2;
   }
 
   _activeUnit(state, side) {
@@ -176,48 +188,48 @@ export class SequentialBattleSimulator extends BattleSimulator {
 
   run(scenario = {}) {
     const engine = this.engine;
-    if (!isPlainObject(scenario)) return { status: 'INVALID_SCENARIO', combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1, reason: 'invalid scenario: must be an object' };
-    if (scenario.allies != null && !Array.isArray(scenario.allies)) return { status: 'INVALID_SCENARIO', combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1, reason: 'invalid scenario: allies must be an array' };
-    if (scenario.enemies != null && !Array.isArray(scenario.enemies)) return { status: 'INVALID_SCENARIO', combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1, reason: 'invalid scenario: enemies must be an array' };
+    if (!isPlainObject(scenario)) return { status: 'INVALID_SCENARIO', combatModel: this.combatModel, reason: 'invalid scenario: must be an object' };
+    if (scenario.allies != null && !Array.isArray(scenario.allies)) return { status: 'INVALID_SCENARIO', combatModel: this.combatModel, reason: 'invalid scenario: allies must be an array' };
+    if (scenario.enemies != null && !Array.isArray(scenario.enemies)) return { status: 'INVALID_SCENARIO', combatModel: this.combatModel, reason: 'invalid scenario: enemies must be an array' };
     let maxConfrontations = this.maxConfrontations;
     if (scenario.maxConfrontations != null) {
       try { maxConfrontations = validateNumberField(scenario.maxConfrontations, 'maxConfrontations', { min: 1, max: MAX_CONFRONTATIONS, integer: true }); }
-      catch (e) { return { status: 'INVALID_SCENARIO', combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1, reason: e.message }; }
+      catch (e) { return { status: 'INVALID_SCENARIO', combatModel: this.combatModel, reason: e.message }; }
     }
     let maxRevivesPerUnit = this.maxRevivesPerUnit;
     if (scenario.maxRevivesPerUnit != null) {
       try { maxRevivesPerUnit = validateNumberField(scenario.maxRevivesPerUnit, 'maxRevivesPerUnit', { min: 0, max: MAX_REVIVES_PER_UNIT, integer: true }); }
-      catch (e) { return { status: 'INVALID_SCENARIO', combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1, reason: e.message }; }
+      catch (e) { return { status: 'INVALID_SCENARIO', combatModel: this.combatModel, reason: e.message }; }
     }
     if (scenario.maxRounds != null) {
       try { validateNumberField(scenario.maxRounds, 'maxRounds', { min: 1, max: 100, integer: true }); }
-      catch (e) { return { status: 'INVALID_SCENARIO', combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1, reason: e.message }; }
+      catch (e) { return { status: 'INVALID_SCENARIO', combatModel: this.combatModel, reason: e.message }; }
     }
     if (scenario.schedule != null) {
-      return { status: 'INVALID_SCENARIO', combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1, reason: 'SEQUENTIAL_BP_V1 does not use an action schedule' };
+      return { status: 'INVALID_SCENARIO', combatModel: this.combatModel, reason: `${this.combatModel} does not use an action schedule` };
     }
     const rawAllies = scenario.allies || [];
     const rawEnemies = scenario.enemies || [];
-    if (rawAllies.length > MAX_UNITS_PER_SIDE) return { status: 'INVALID_SCENARIO', combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1, reason: `invalid scenario: more than ${MAX_UNITS_PER_SIDE} allies` };
-    if (rawEnemies.length > MAX_UNITS_PER_SIDE) return { status: 'INVALID_SCENARIO', combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1, reason: `invalid scenario: more than ${MAX_UNITS_PER_SIDE} enemies` };
+    if (rawAllies.length > MAX_UNITS_PER_SIDE) return { status: 'INVALID_SCENARIO', combatModel: this.combatModel, reason: `invalid scenario: more than ${MAX_UNITS_PER_SIDE} allies` };
+    if (rawEnemies.length > MAX_UNITS_PER_SIDE) return { status: 'INVALID_SCENARIO', combatModel: this.combatModel, reason: `invalid scenario: more than ${MAX_UNITS_PER_SIDE} enemies` };
     const explicitIds = new Set();
     const usedIds = new Set();
     try {
       reserveExplicitIds(rawAllies, 'allies', explicitIds, usedIds);
       reserveExplicitIds(rawEnemies, 'enemies', explicitIds, usedIds);
     } catch (e) {
-      return { status: 'INVALID_SCENARIO', combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1, reason: e.message };
+      return { status: 'INVALID_SCENARIO', combatModel: this.combatModel, reason: e.message };
     }
     const allies = prepareUnits(rawAllies, 'allies', explicitIds, usedIds);
     const enemies = prepareUnits(rawEnemies, 'enemies', explicitIds, usedIds);
-    if (allies.length === 0 || enemies.length === 0) return { status: 'INVALID_SCENARIO', combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1, reason: 'both sides need at least one unit' };
+    if (allies.length === 0 || enemies.length === 0) return { status: 'INVALID_SCENARIO', combatModel: this.combatModel, reason: 'both sides need at least one unit' };
     const units = [...allies, ...enemies];
     const startLog = engine.log.events.length;
     const startRng = engine.rng.log.length;
     if (engine.mode === 'STRICT') {
-      const ev = engine.log.record({ kind: 'battle.sim.unsupported', mode: 'STRICT', combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1, reason: 'SEQUENTIAL_BP_V1 simulation is EXPERIMENTAL_ONLY' });
+      const ev = engine.log.record({ kind: 'battle.sim.unsupported', mode: 'STRICT', combatModel: this.combatModel, reason: `${this.combatModel} simulation is EXPERIMENTAL_ONLY` });
       return {
-        status: 'UNSUPPORTED', mode: 'STRICT', combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1, combatModelVersion: COMBAT_MODEL_VERSION,
+        status: 'UNSUPPORTED', mode: 'STRICT', combatModel: this.combatModel, combatModelVersion: this.combatModelVersion,
         outcome: 'unsupported', reason: 'STRICT forbids experimental battle simulation', events: [ev], rngLog: [], rounds: [],
         finalState: { allies: structuredClone(scenario.allies || []), enemies: structuredClone(scenario.enemies || []) }, mutated: false,
       };
@@ -233,7 +245,7 @@ export class SequentialBattleSimulator extends BattleSimulator {
       collisionCount: 0, deathCount: 0, lastCollision: null, safetyLimitReached: false,
     };
     engine.log.record({
-      kind: 'battle.init', round: 0, combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1, combatModelVersion: COMBAT_MODEL_VERSION,
+      kind: 'battle.init', round: 0, combatModel: this.combatModel, combatModelVersion: this.combatModelVersion,
       allies: allies.map(unitRef), enemies: enemies.map(unitRef), maxConfrontations, maxRevivesPerUnit,
     });
 
@@ -241,7 +253,7 @@ export class SequentialBattleSimulator extends BattleSimulator {
       state.round = round;
       state.lastCollision = null;
       const startSeq = engine.log.events.length + 1;
-      engine.log.record({ kind: 'round.start', round, confrontation: round, combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1 });
+      engine.log.record({ kind: 'round.start', round, confrontation: round, combatModel: this.combatModel });
 
       // 1) Active pair selection (before deferred effects) and 2) pending deferred effects.
       let pairA = this._activeUnit(state, 'allies');
@@ -269,9 +281,13 @@ export class SequentialBattleSimulator extends BattleSimulator {
       // draw which side acts first from the seeded RNG so neither side has a fixed
       // first-mover advantage. When only one side can act, no extra RNG draw is made.
       const bothAct = duringA.length > 0 && duringB.length > 0;
-      // The deterministic LCG first draw is biased toward the low half for common
-      // seed ranges, so combine two 1-bit draws for a balanced 50/50 choice.
-      const sideDraw = bothAct ? (engine.rng.draw(2) ^ engine.rng.draw(2)) : 0;
+      // Rules version 1 (SEQUENTIAL_BP_V1) keeps its historical fixed allies-first
+      // order so saved battles replay unchanged. Version 2 (SEQUENTIAL_BP_V2)
+      // draws the side order from the seeded RNG; combine two 1-bit draws because
+      // the deterministic LCG first draw is biased toward the low half for common
+      // seed ranges. One-sided battles never draw an order value.
+      const randomizeSideOrder = this.combatModelVersion === '2';
+      const sideDraw = bothAct && randomizeSideOrder ? (engine.rng.draw(2) ^ engine.rng.draw(2)) : 0;
       const firstSide = sideDraw === 0 ? 'allies' : 'enemies';
       const sideOrder = firstSide === 'allies' ? ['allies', 'enemies'] : ['enemies', 'allies'];
       for (const side of sideOrder) {
@@ -376,7 +392,7 @@ export class SequentialBattleSimulator extends BattleSimulator {
     // Victory-related effects once after battle termination (same policy as legacy).
     if (state.outcome === 'allies_win' || state.outcome === 'enemies_win') {
       const winnerSide = state.outcome === 'allies_win' ? 'allies' : 'enemies';
-      const winEv = engine.log.record({ kind: 'battle.end', round: state.round, outcome: state.outcome, winnerSide, combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1 });
+      const winEv = engine.log.record({ kind: 'battle.end', round: state.round, outcome: state.outcome, winnerSide, combatModel: this.combatModel });
       state.victoryEvent = winEv;
       for (const unit of (winnerSide === 'allies' ? allies : enemies)) {
         for (const skillId of this._skillIdsOf(unit)) {
@@ -398,16 +414,16 @@ export class SequentialBattleSimulator extends BattleSimulator {
       }
       this._drainTriggerQueue(state);
     } else if (state.outcome === 'draw') {
-      engine.log.record({ kind: 'battle.end', round: state.round, outcome: 'draw', winnerSide: null, combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1 });
+      engine.log.record({ kind: 'battle.end', round: state.round, outcome: 'draw', winnerSide: null, combatModel: this.combatModel });
     } else if (state.outcome === 'safety_limit') {
-      engine.log.record({ kind: 'battle.end', round: state.round, outcome: 'safety_limit', winnerSide: null, safetyLimitReached: true, combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1 });
+      engine.log.record({ kind: 'battle.end', round: state.round, outcome: 'safety_limit', winnerSide: null, safetyLimitReached: true, combatModel: this.combatModel });
     }
 
     const events = engine.log.events.slice(startLog);
     const rngLog = engine.rng.log.slice(startRng);
     return {
-      status: 'EXPERIMENTAL_ONLY', mode: engine.mode, combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1,
-      combatModelVersion: COMBAT_MODEL_VERSION, seed: engine.rng.seed,
+      status: 'EXPERIMENTAL_ONLY', mode: engine.mode, combatModel: this.combatModel,
+      combatModelVersion: this.combatModelVersion, seed: engine.rng.seed,
       outcome: state.outcome || 'ended', maxConfrontations, maxRevivesPerUnit,
       rounds: state.rounds, confrontations: state.rounds,
       finalState: { allies: cloneStateUnits(allies), enemies: cloneStateUnits(enemies) },
@@ -429,7 +445,7 @@ export class SequentialBattleSimulator extends BattleSimulator {
         'EXPERIMENTAL_ONLY: sequential confrontation policy, not recovered original gameplay',
         'collision arithmetic: damage=min(attackerBP,defenderBP); both results from the same pre-collision state; atomic update; no rounding rule beyond exact numeric min/subtraction',
         'only the active (first living) unit of each ordered roster collides; reserves keep state unless an explicit skill affects them',
-        'pre-contact during-battle skills act for the selected active pair only; when both active units have a during-battle skill the side order is drawn from the seeded RNG (G19 experimental policy; original order UNKNOWN)',
+        `pre-contact during-battle skills act for the selected active pair only; ${this.combatModelVersion === '2' ? 'when both active units have a during-battle skill the side order is drawn from the seeded RNG (SEQUENTIAL_BP_V2 G19 experimental policy)' : 'SEQUENTIAL_BP_V1 keeps the historical fixed allies-first order (allies then enemies)'}; original order UNKNOWN`,
         'death processing (on_death, type 42 passive) runs before revival processing; post-collision revival is allowed once per living non-acting unit per confrontation and capped by maxRevivesPerUnit',
         'equal-BP simultaneous elimination is an experimental tie policy; revival effects run before the final winner is determined',
         'replacement picks the next first living unit in roster order; stable instanceIds are preserved',

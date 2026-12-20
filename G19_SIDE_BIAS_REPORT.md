@@ -3,7 +3,10 @@
 Note: no G19 review note exists in the repository, the git history, the PR comments or the
 download folders at the time of this task. This report records the direct investigation requested
 for Part C. All measurements use the JavaScript reference engine
-(`research/phase03-c81/engine`) with `SEQUENTIAL_BP_V1`, `EXPERIMENTAL`, version 1.
+(`research/phase03-c81/engine`) with `EXPERIMENTAL`. The pre-fix measurements use
+`SEQUENTIAL_BP_V1` (rules version 1, commit `4395fbc`); the fix is isolated in
+`SEQUENTIAL_BP_V2` (rules version 2). Rules version 1 is preserved so saved battles replay
+under the rules they were saved with.
 
 ## What was checked
 
@@ -30,25 +33,53 @@ for Part C. All measurements use the JavaScript reference engine
    already near-balanced (allies 125 / enemies 151 / other 24) because the fixtures use different
    skill sets per side and the order effects partly cancel. The bias is visible on mirrored teams.
 
-## Fix
+## Fix (rules version 2, SEQUENTIAL_BP_V2)
 
-When both active units have a during-battle skill at pre-contact, the acting side order is drawn
-from the seeded RNG instead of fixed allies-first. Because the deterministic LCG's first draw is
-biased toward the low half for common seed ranges, two 1-bit draws are combined (`xor`) for a
-balanced choice; both draws are logged in `rngLog`. When only one side can act, no order draw is
-made, so existing skill-less and single-sided battles keep the same RNG sequence and results.
+The fix is a new rules version, not a silent change to version 1:
+
+- `SEQUENTIAL_BP_V1` (`combatModelVersion: "1"`) keeps the old rules, including the fixed
+  allies-first pre-contact order, so an old saved record replays to the same outcome.
+- `SEQUENTIAL_BP_V2` (`combatModelVersion: "2"`) is the new version and the default for new
+  sequential battles. When both active units have a during-battle skill at pre-contact, the
+  acting side order is drawn from the seeded RNG instead of fixed allies-first. Because the
+  deterministic LCG's first draw is biased toward the low half for common seed ranges, two
+  1-bit draws are combined (`xor`) for a balanced choice; both draws are logged in `rngLog`.
+  When only one side can act, no order draw is made, so skill-less and single-sided battles keep
+  the same RNG sequence and results as version 1.
+
 Both JS and GDScript implement the identical rule and assumption text. The policy is labelled
 EXPERIMENTAL, not recovered original mechanics (original pre-contact ordering is UNKNOWN).
 
-## Measured result after the fix
+## Versioning and replay impact
+
+- Saved records store `combatModel` and `combatModelVersion`. Replay dispatch reads the saved
+  `combatModelVersion` field: `"1"` selects rules version 1 (old allies-first order), `"2"`
+  selects rules version 2 (seeded side order). In BattleLab this field goes through
+  `AppState.run_battle(..., combat_model, combat_model_version)`; JS exposes
+  `createBattleSimulatorFromRecord(engine, record)`; Godot exposes
+  `EngineRoot.make_replay_simulator(record)`.
+- The shared RNG sequence shifts for two-sided skill contacts in version 2: the two extra 1-bit
+  order draws are consumed before the first skill roll, so all later skill rolls in that battle
+  read from a later position in the same RNG stream. With the same seed, a two-sided
+  during-battle battle can therefore give different skill outcomes than under version 1.
+  This is expected for a new rules version, not a replay bug: old records stay on version 1 and
+  replay the old sequence; new records save version 2 and replay the new sequence.
+- One-sided battles (only one active unit has a during-battle skill, or neither does) take no
+  order draw in either version, so their RNG log and outcome stay identical across versions.
+
+## Measured result after the fix (SEQUENTIAL_BP_V2)
 
 - Mirrored type-1 skill `21013`, seeds 1..100: **allies_win 27, enemies_win 22, draw 51**;
-  side order split **allies-first 48, enemies-first 52**.
+  side order split **allies-first 48, enemies-first 52**. Version 1 on the same seeds still gives
+  **allies_win 71, enemies_win 29, draw 0** and allies-first 100/100.
+- Historical replay regression: JS `SEQ-22` and Godot `_test_versioned_replay` replay mirrored
+  records by their saved version field and check the version 1 and version 2 outcomes.
 - Mixed fixture sample (300, swap-side): allies 129 / enemies 148 / other 23 (near 50/50, same
   order as before within sampling noise).
-- Focused regression tests: JS `tests/sequential_battle.test.mjs` SEQ-21; Godot
-  `godot/tests/sequential_battle_tests.gd` `_test_side_order_bias` (both side orders, scripted
-  order control, mirrored outcome balance).
+- Focused regression tests: JS `tests/sequential_battle.test.mjs` SEQ-21, SEQ-22, SEQ-23;
+  Godot `godot/tests/sequential_battle_tests.gd` `_test_side_order_bias`,
+  `_test_versioned_replay`, `_test_one_sided_rng` (both side orders, scripted order control,
+  historical version replay, one-sided RNG parity, mirrored outcome balance).
 
 ## Remaining limits
 

@@ -122,7 +122,11 @@ func _start(same_seed: bool) -> void:
 	playing = false
 	accumulator = 0.0
 	AppState.engine_root.reset(seed_value)
-	result = AppState.run_battle(scenario, seed_value, battle_mode, model, combat_model)
+	result = AppState.run_battle(scenario, seed_value, battle_mode, model, combat_model, combat_model_version)
+	if result.has("combatModel"):
+		combat_model = str(result["combatModel"])
+	if result.has("combatModelVersion"):
+		combat_model_version = str(result["combatModelVersion"])
 	if result.get("status") == "UNSUPPORTED":
 		battle_box.visible = false
 		round_label.text = "STRICT"
@@ -195,14 +199,14 @@ func _apply_frame(index: int) -> void:
 			var alive: bool = view.get("alive", true) == true
 			var alive_text := "" if alive else "  (gục)"
 			var role_text := ""
-			if combat_model == "SEQUENTIAL_BP_V1" and alive:
+			if combat_model.begins_with("SEQUENTIAL_BP_") and alive:
 				role_text = "  [đang đấu]" if str(active_ids[side]) == id else "  [dự bị]"
 			var name := str(view.get("name", ""))
 			if name == "":
 				name = id
 			unit_labels[id].text = "%s%s  %d/%d BP (%d%%)%s%s" % [name, role_text, int(round(power)), int(round(initial)), pct, status_text, alive_text]
 			unit_labels[id].add_theme_color_override("font_color", UiKit.TEXT if alive else UiKit.MUTED)
-	if combat_model == "SEQUENTIAL_BP_V1":
+	if combat_model.begins_with("SEQUENTIAL_BP_"):
 		var reserve_a: Array = combat.get("reservesAllies", [])
 		var reserve_e: Array = combat.get("reservesEnemies", [])
 		var collision_text := "chưa có"

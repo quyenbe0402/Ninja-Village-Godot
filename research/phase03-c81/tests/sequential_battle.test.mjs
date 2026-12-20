@@ -1,14 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createEngine, createBattleSimulator, BattleSimulator, SequentialBattleSimulator, loadDatabase, COMBAT_MODELS } from '../engine/index.mjs';
+import { createEngine, createBattleSimulator, createBattleSimulatorFromRecord, BattleSimulator, SequentialBattleSimulator, loadDatabase, COMBAT_MODELS } from '../engine/index.mjs';
 
 const { db, paramMap } = loadDatabase();
 const zeros = (n = 400) => Array(n).fill(0);
 const SKILL = { dmg: 21000, reviveOne: 21006, reviveAll: 21165, death: 21203, teamAllies: 21409, killPre: 21408 };
 
-function run(scenario, { mode = 'EXPERIMENTAL', seed = 1, script = null, maxConfrontations = 100, maxRevivesPerUnit = 1 } = {}) {
+function run(scenario, { mode = 'EXPERIMENTAL', seed = 1, script = null, maxConfrontations = 100, maxRevivesPerUnit = 1, combatModel = COMBAT_MODELS.SEQUENTIAL_BP_V2, combatModelVersion = undefined } = {}) {
   const { engine, rng, log } = createEngine({ db, paramMap, mode, seed, script });
-  const sim = createBattleSimulator(engine, { combatModel: COMBAT_MODELS.SEQUENTIAL_BP_V1, maxConfrontations, maxRevivesPerUnit });
+  const sim = createBattleSimulator(engine, { combatModel, combatModelVersion, maxConfrontations, maxRevivesPerUnit });
   return { sim, rng, log, result: sim.run(scenario) };
 }
 
@@ -19,6 +19,12 @@ test('SEQ-01 model selection preserves LEGACY and exposes SEQUENTIAL explicitly'
   assert.equal(legacy.constructor, BattleSimulator);
   const seq = createBattleSimulator(engine, { combatModel: 'SEQUENTIAL_BP_V1' });
   assert.ok(seq instanceof SequentialBattleSimulator);
+  assert.equal(seq.combatModel, 'SEQUENTIAL_BP_V1');
+  assert.equal(seq.combatModelVersion, '1');
+  const seqV2 = createBattleSimulator(engine, { combatModel: 'SEQUENTIAL_BP_V2' });
+  assert.ok(seqV2 instanceof SequentialBattleSimulator);
+  assert.equal(seqV2.combatModel, 'SEQUENTIAL_BP_V2');
+  assert.equal(seqV2.combatModelVersion, '2');
   assert.throws(() => createBattleSimulator(engine, { combatModel: 'BAD' }), /unknown combatModel/);
   const legacyResult = new BattleSimulator(engine).run({
     allies: [{ instanceId: 'a1', power: 1000, skills: [] }],
@@ -29,15 +35,17 @@ test('SEQ-01 model selection preserves LEGACY and exposes SEQUENTIAL explicitly'
   assert.equal(legacyResult.combatModel, undefined);
 });
 
-test('SEQ-02 STRICT refuses SEQUENTIAL_BP_V1 without RNG or mutation', () => {
-  const { result, rng } = run({
-    allies: [{ instanceId: 'a1', power: 1000, skills: [SKILL.dmg] }],
-    enemies: [{ instanceId: 'e1', power: 500, skills: [] }],
-  }, { mode: 'STRICT' });
-  assert.equal(result.status, 'UNSUPPORTED');
-  assert.equal(result.outcome, 'unsupported');
-  assert.equal(rng.log.length, 0);
-  assert.equal(result.combatModel, 'SEQUENTIAL_BP_V1');
+test('SEQ-02 STRICT refuses sequential models without RNG or mutation', () => {
+  for (const combatModel of ['SEQUENTIAL_BP_V1', 'SEQUENTIAL_BP_V2']) {
+    const { result, rng } = run({
+      allies: [{ instanceId: 'a1', power: 1000, skills: [SKILL.dmg] }],
+      enemies: [{ instanceId: 'e1', power: 500, skills: [] }],
+    }, { mode: 'STRICT', combatModel });
+    assert.equal(result.status, 'UNSUPPORTED');
+    assert.equal(result.outcome, 'unsupported');
+    assert.equal(rng.log.length, 0);
+    assert.equal(result.combatModel, combatModel);
+  }
 });
 
 test('SEQ-03 CASE 1: A=[1500], B=[1000] -> A survives with 500 BP', () => {
@@ -326,29 +334,99 @@ test('SEQ-19 reserve units do not take ordinary reactions or collisions', () => 
   assert.equal(firstCollision.defenderInstanceId, 'e1');
 });
 
-test('SEQ-21 G19: pre-contact side order is randomized, no fixed allies-first bias', () => {
-  // Mirrored 1v1 with type 1 (self BP += y% of enemy current BP). Before G19 the fixed
-  // allies-first order made the enemy always end stronger. Script layout: draws 1-2 are
-  // XORed to pick side order (0 = allies first, 1 = enemies first); draws 3-4 are skill rolls.
+test('SEQ-21 G19: SEQUENTIAL_BP_V2 randomizes pre-contact side order; V1 keeps fixed allies-first', () => {
+  // Mirrored 1v1 with type 1 (self BP += y% of enemy current BP). Script layout for V2:
+  // draws 1-2 are XORed to pick side order (0 = allies first, 1 = enemies first);
+  // draws 3-4 are skill rolls. V1 makes no side-order draw, so allies always act first.
   const scenario = {
     allies: [{ instanceId: 'a1', power: 1000, skills: [21013] }],
     enemies: [{ instanceId: 'e1', power: 1000, skills: [21013] }],
   };
-  const alliesFirst = run(scenario, { script: [0, 0, 0, 0] }).result;
-  assert.equal(alliesFirst.outcome, 'enemies_win');
-  assert.equal(alliesFirst.events.find(e => e.kind === 'skill.action.attempted').side, 'allies');
-  const enemiesFirst = run(scenario, { script: [0, 1, 0, 0] }).result;
-  assert.equal(enemiesFirst.outcome, 'allies_win');
-  assert.equal(enemiesFirst.events.find(e => e.kind === 'skill.action.attempted').side, 'enemies');
-  // With the real seeded RNG both side orders occur across seeds and neither is fixed.
-  let aFirst = 0, eFirst = 0;
+  const v2AlliesFirst = run(scenario, { script: [0, 0, 0, 0] }).result;
+  assert.equal(v2AlliesFirst.combatModel, 'SEQUENTIAL_BP_V2');
+  assert.equal(v2AlliesFirst.combatModelVersion, '2');
+  assert.equal(v2AlliesFirst.outcome, 'enemies_win');
+  assert.equal(v2AlliesFirst.events.find(e => e.kind === 'skill.action.attempted').side, 'allies');
+  const v2EnemiesFirst = run(scenario, { script: [0, 1, 0, 0] }).result;
+  assert.equal(v2EnemiesFirst.outcome, 'allies_win');
+  assert.equal(v2EnemiesFirst.events.find(e => e.kind === 'skill.action.attempted').side, 'enemies');
+  const v1 = run(scenario, { combatModel: 'SEQUENTIAL_BP_V1', script: [0, 0, 0, 0] }).result;
+  assert.equal(v1.combatModel, 'SEQUENTIAL_BP_V1');
+  assert.equal(v1.combatModelVersion, '1');
+  assert.equal(v1.outcome, 'enemies_win');
+  assert.equal(v1.events.find(e => e.kind === 'skill.action.attempted').side, 'allies');
+  // With the real seeded RNG V1 stays fixed allies-first; V2 splits both orders.
+  let v1Allies = 0, v1Enemies = 0, v2Allies = 0, v2Enemies = 0;
   for (let seed = 1; seed <= 100; seed++) {
-    const { result } = run(scenario, { seed });
-    const first = result.events.find(e => e.kind === 'skill.action.attempted');
-    if (first.side === 'allies') aFirst++; else eFirst++;
+    const oldR = run(scenario, { seed, combatModel: 'SEQUENTIAL_BP_V1' }).result;
+    const newR = run(scenario, { seed, combatModel: 'SEQUENTIAL_BP_V2' }).result;
+    const oldFirst = oldR.events.find(e => e.kind === 'skill.action.attempted');
+    const newFirst = newR.events.find(e => e.kind === 'skill.action.attempted');
+    if (oldFirst && oldFirst.side === 'allies') v1Allies++; else v1Enemies++;
+    if (newFirst && newFirst.side === 'allies') v2Allies++; else v2Enemies++;
   }
-  assert.ok(aFirst > 0 && eFirst > 0, `alliesFirst=${aFirst}, enemiesFirst=${eFirst}`);
-  assert.ok(Math.abs(aFirst - eFirst) <= 10, `alliesFirst=${aFirst}, enemiesFirst=${eFirst}`);
+  assert.equal(v1Allies, 100);
+  assert.equal(v1Enemies, 0);
+  assert.ok(v2Allies > 0 && v2Enemies > 0, `alliesFirst=${v2Allies}, enemiesFirst=${v2Enemies}`);
+  assert.ok(Math.abs(v2Allies - v2Enemies) <= 10, `alliesFirst=${v2Allies}, enemiesFirst=${v2Enemies}`);
+});
+
+// Outcomes measured on the pre-G19 engine (commit 4395fbc) for the mirrored type-1
+// scenario below, seeds 1..100. A=allies_win, E=enemies_win, D=draw.
+const V1_REPLAY_OUTCOMES = 'AAAAAAAEEEEAAAAAAAEEEEAAAAAAAAEEEAAAAAAAAEEEAAAAAAAAEEEAAAAAAAAEEEAAAAAAAAEEEAAAAAAAAEEEAAAAAAAAEEEA';
+const V2_REPLAY_OUTCOMES = 'DADDEDDDEEEEEAAADEDDADDADDDDDDADDADAAAAAAEEDDDEDDEDDADDADDEDDEDEEEEEAADEDDADDADDEDDDEDDADDAAAAAAEDDD';
+
+test('SEQ-22 historical replay: saved version field selects old V1 or new V2 rules', () => {
+  const scenario = {
+    allies: [{ instanceId: 'a1', power: 1000, skills: [21013] }],
+    enemies: [{ instanceId: 'e1', power: 1000, skills: [21013] }],
+  };
+  const oldRecord = {
+    schema: 'ninja-village/phase03/replay-record/v1', seed: 1,
+    combatModel: 'SEQUENTIAL_BP_V1', combatModelVersion: '1', outcome: 'enemies_win', scenario,
+  };
+  const newRecord = {
+    schema: 'ninja-village/phase03/replay-record/v1', seed: 1,
+    combatModel: 'SEQUENTIAL_BP_V2', combatModelVersion: '2', outcome: 'draw', scenario,
+  };
+  const replay = (record, seed) => {
+    const { engine } = createEngine({ db, paramMap, mode: 'EXPERIMENTAL', seed });
+    return createBattleSimulatorFromRecord(engine, record).run(record.scenario);
+  };
+  const firstOld = replay(oldRecord, 1);
+  assert.equal(firstOld.combatModel, 'SEQUENTIAL_BP_V1');
+  assert.equal(firstOld.combatModelVersion, '1');
+  const firstNew = replay(newRecord, 1);
+  assert.equal(firstNew.combatModel, 'SEQUENTIAL_BP_V2');
+  assert.equal(firstNew.combatModelVersion, '2');
+  let oldOutcomes = '', newOutcomes = '';
+  for (let seed = 1; seed <= 100; seed++) {
+    const o = replay(oldRecord, seed).outcome;
+    const n = replay(newRecord, seed).outcome;
+    oldOutcomes += o === 'allies_win' ? 'A' : o === 'enemies_win' ? 'E' : 'D';
+    newOutcomes += n === 'allies_win' ? 'A' : n === 'enemies_win' ? 'E' : 'D';
+  }
+  assert.equal(oldOutcomes, V1_REPLAY_OUTCOMES);
+  assert.equal(newOutcomes, V2_REPLAY_OUTCOMES);
+  const count = (s, c) => [...s].filter(x => x === c).length;
+  assert.deepEqual([count(oldOutcomes, 'A'), count(oldOutcomes, 'E')], [71, 29]);
+  assert.deepEqual([count(newOutcomes, 'A'), count(newOutcomes, 'E'), count(newOutcomes, 'D')], [27, 22, 51]);
+});
+
+test('SEQ-23 one-sided pre-contact battles consume no extra RNG draws and keep V1 outcomes', () => {
+  const scenarios = [
+    { allies: [{ instanceId: 'a1', power: 1000, skills: [21013] }], enemies: [{ instanceId: 'e1', power: 900, skills: [] }] },
+    { allies: [{ instanceId: 'a1', power: 1000, skills: [] }], enemies: [{ instanceId: 'e1', power: 900, skills: [21013] }] },
+    { allies: [{ instanceId: 'a1', power: 1000, skills: [] }], enemies: [{ instanceId: 'e1', power: 900, skills: [] }] },
+  ];
+  for (const scenario of scenarios) {
+    for (let seed = 1; seed <= 30; seed++) {
+      const oldR = run(scenario, { seed, combatModel: 'SEQUENTIAL_BP_V1' }).result;
+      const newR = run(scenario, { seed, combatModel: 'SEQUENTIAL_BP_V2' }).result;
+      assert.equal(newR.outcome, oldR.outcome, `seed ${seed}`);
+      assert.deepEqual(newR.rngLog, oldR.rngLog, `seed ${seed}`);
+    }
+  }
 });
 
 test('SEQ-20 invalid scenarios are rejected before RNG or log mutation', () => {
@@ -361,7 +439,7 @@ test('SEQ-20 invalid scenarios are rejected before RNG or log mutation', () => {
   ];
   for (const scenario of bad) {
     const { engine, rng, log } = createEngine({ db, paramMap, mode: 'EXPERIMENTAL', seed: 5 });
-    const r = createBattleSimulator(engine, { combatModel: 'SEQUENTIAL_BP_V1' }).run(scenario);
+    const r = createBattleSimulator(engine, { combatModel: 'SEQUENTIAL_BP_V2' }).run(scenario);
     assert.equal(r.status, 'INVALID_SCENARIO');
     assert.equal(rng.log.length, 0);
     assert.equal(log.events.length, 0);

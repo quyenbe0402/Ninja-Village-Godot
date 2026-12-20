@@ -148,23 +148,23 @@ func _ready() -> void:
 	_check(battle.result.get("status") == "UNSUPPORTED", "STRICT battle refused")
 	await get_tree().process_frame
 
-	# SEQUENTIAL_BP_V1 through the real UI: selector, replay frames, record and history persistence.
+	# SEQUENTIAL_BP_V2 through the real UI: selector, replay frames, record and history persistence.
 	main.show_screen("formation")
 	await get_tree().process_frame
 	formation = main.current_screen
 	AppState.set_mode("EXPERIMENTAL")
 	formation.combat_selector.select(1)
 	formation.combat_selector.item_selected.emit(1)
-	_check(AppState.combat_model == "SEQUENTIAL_BP_V1", "formation selector sets SEQUENTIAL_BP_V1")
+	_check(AppState.combat_model == "SEQUENTIAL_BP_V2", "formation selector sets SEQUENTIAL_BP_V2")
 	var saved_settings = JSON.parse_string(FileAccess.get_file_as_string(AppState.settings_path()))
-	_check(saved_settings is Dictionary and str(saved_settings.get("combatModel", "")) == "SEQUENTIAL_BP_V1", "combatModel saved in settings")
-	_check(saved_settings is Dictionary and str(saved_settings.get("combatModelVersion", "")) == "1", "combatModelVersion saved in settings")
+	_check(saved_settings is Dictionary and str(saved_settings.get("combatModel", "")) == "SEQUENTIAL_BP_V2", "combatModel saved in settings")
+	_check(saved_settings is Dictionary and str(saved_settings.get("combatModelVersion", "")) == "2", "combatModelVersion saved in settings")
 	formation._start_battle()
 	await get_tree().process_frame
 	battle = main.current_screen
 	_check(battle.get_script().resource_path.ends_with("battle_screen.gd"), "sequential battle shown")
-	_check(battle.combat_model == "SEQUENTIAL_BP_V1", "battle screen uses selected combat model")
-	_check(str(battle.result.get("combatModel", "")) == "SEQUENTIAL_BP_V1" and str(battle.result.get("combatModelVersion", "")) == "1", "sequential battle result carries model and version")
+	_check(battle.combat_model == "SEQUENTIAL_BP_V2", "battle screen uses selected combat model")
+	_check(str(battle.result.get("combatModel", "")) == "SEQUENTIAL_BP_V2" and str(battle.result.get("combatModelVersion", "")) == "2", "sequential battle result carries model and version")
 	_check(not battle.frames.is_empty(), "sequential frames built (%d)" % battle.frames.size())
 	var saw_combat_frame := false
 	var saw_active_label := false
@@ -175,7 +175,7 @@ func _ready() -> void:
 		if frame.get("combat") is Dictionary and (frame["combat"] as Dictionary).has("reservesAllies") and (frame["combat"] as Dictionary).has("replacementCount"):
 			saw_combat_frame = true
 	_check(saw_combat_frame and saw_active_label, "replay frames carry active pair, reserves, collision, death and replacement state")
-	_check(battle.combat_label.text.contains("SEQUENTIAL_BP_V1") and battle.combat_label.text.contains("va chạm") and battle.combat_label.text.contains("thay thế"), "battle screen displays sequential state label")
+	_check(battle.combat_label.text.contains("SEQUENTIAL_BP_V2") and battle.combat_label.text.contains("va chạm") and battle.combat_label.text.contains("thay thế"), "battle screen displays sequential state label")
 	var saw_collision_event := false
 	var saw_replaced_event := false
 	var collision_text := ""
@@ -194,12 +194,12 @@ func _ready() -> void:
 	battle._finish()
 	_check(not AppState.pending.is_empty(), "sequential record pending")
 	var pending_record: Dictionary = AppState.pending.get("record", {})
-	_check(str(pending_record.get("combatModel", "")) == "SEQUENTIAL_BP_V1" and str(pending_record.get("combatModelVersion", "")) == "1", "history record stores combatModel and version")
-	_check(str(AppState.history[0].get("combatModel", "")) == "SEQUENTIAL_BP_V1" and str(AppState.history[0].get("combatModelVersion", "")) == "1", "saved history record stores combatModel and version")
+	_check(str(pending_record.get("combatModel", "")) == "SEQUENTIAL_BP_V2" and str(pending_record.get("combatModelVersion", "")) == "2", "history record stores combatModel and version")
+	_check(str(AppState.history[0].get("combatModel", "")) == "SEQUENTIAL_BP_V2" and str(AppState.history[0].get("combatModelVersion", "")) == "2", "saved history record stores combatModel and version")
 	battle._open_results()
 	await get_tree().process_frame
 	var seq_results = main.current_screen
-	_check(seq_results.combat_model == "SEQUENTIAL_BP_V1", "results screen shows sequential combat model")
+	_check(seq_results.combat_model == "SEQUENTIAL_BP_V2", "results screen shows sequential combat model")
 
 	# Legacy replay compatibility: records saved before combatModel existed replay as legacy.
 	var legacy_record: Dictionary = {}
@@ -219,7 +219,7 @@ func _ready() -> void:
 	var history_screen = main.current_screen
 	history_screen._show_detail(AppState.history[0])
 	await get_tree().process_frame
-	_check(str(AppState.history[0].get("combatModel", "")) == "SEQUENTIAL_BP_V1", "history detail shows sequential record")
+	_check(str(AppState.history[0].get("combatModel", "")) == "SEQUENTIAL_BP_V2", "history detail shows sequential record")
 	history_screen._replay(legacy_record, int(legacy_record.get("seed", 1)))
 	await get_tree().process_frame
 	var legacy_battle = main.current_screen

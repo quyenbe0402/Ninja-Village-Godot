@@ -1,4 +1,4 @@
-# Native GDScript tests for the experimental SEQUENTIAL_BP_V1 model.
+# Native GDScript tests for the experimental SEQUENTIAL_BP_V1/V2 models.
 # Run: godot --headless --path godot --script tests/sequential_battle_tests.gd
 extends SceneTree
 
@@ -34,7 +34,7 @@ func _run(scenario: Dictionary, opts: Dictionary = {}) -> Dictionary:
 	var seed_value := int(opts.get("seed", 1))
 	var scripted = opts.get("script", null)
 	engine_root = EngineRoot.create(str(opts.get("mode", "EXPERIMENTAL")), seed_value, scripted)
-	var sim = engine_root.make_battle_simulator(10, 4, str(opts.get("combatModel", "SEQUENTIAL_BP_V1")), int(opts.get("maxConfrontations", 100)), int(opts.get("maxRevivesPerUnit", 1)))
+	var sim = engine_root.make_battle_simulator(10, 4, str(opts.get("combatModel", "SEQUENTIAL_BP_V2")), int(opts.get("maxConfrontations", 100)), int(opts.get("maxRevivesPerUnit", 1)), str(opts.get("combatModelVersion", "")))
 	return sim.run(scenario)
 
 func _initialize() -> void:
@@ -46,6 +46,8 @@ func _initialize() -> void:
 	_test_deferred_and_safety()
 	_test_invalid()
 	_test_side_order_bias()
+	_test_versioned_replay()
+	_test_one_sided_rng()
 	print("sequential_battle_tests: %d checks, %d failures" % [checks, failures.size()])
 	for f in failures.slice(0, 40):
 		print("  FAIL: " + f)
@@ -55,8 +57,12 @@ func _test_model_selection() -> void:
 	engine_root = EngineRoot.create("EXPERIMENTAL", 1)
 	var legacy = engine_root.make_battle_simulator(10, 4)
 	var seq = engine_root.make_battle_simulator(10, 4, "SEQUENTIAL_BP_V1")
+	var seq_v2 = engine_root.make_battle_simulator(10, 4, "SEQUENTIAL_BP_V2")
 	check(legacy.get_script().resource_path.ends_with("battle_sim.gd"), "LEGACY_SKILL_SIM selects BattleSimulator")
 	check(seq.get_script().resource_path.ends_with("sequential_combat.gd"), "SEQUENTIAL_BP_V1 selects SequentialBattleSimulator")
+	check(seq_v2.get_script().resource_path.ends_with("sequential_combat.gd"), "SEQUENTIAL_BP_V2 selects SequentialBattleSimulator")
+	check_eq(seq.combat_model_version, "1", "SEQUENTIAL_BP_V1 selects rules version 1")
+	check_eq(seq_v2.combat_model_version, "2", "SEQUENTIAL_BP_V2 selects rules version 2")
 	check(legacy != seq, "model objects differ")
 	var legacy_result: Dictionary = engine_root.make_simulator(3, 4).run({
 		"allies": [{"instanceId": "a1", "power": 1000, "skills": []}],
@@ -72,7 +78,7 @@ func _test_strict() -> void:
 	check_eq(r["status"], "UNSUPPORTED", "STRICT refuses sequential simulation")
 	check_eq(r["outcome"], "unsupported", "STRICT outcome")
 	check_eq(engine_root.rng.draws.size(), 0, "STRICT consumes no RNG")
-	check_eq(r.get("combatModel"), "SEQUENTIAL_BP_V1", "STRICT keeps model name")
+	check_eq(r.get("combatModel"), "SEQUENTIAL_BP_V2", "STRICT keeps model name")
 
 func _test_cases_1_to_8() -> void:
 	var r1 := _run({
@@ -286,8 +292,13 @@ func _test_side_order_bias() -> void:
 			first_side = e["side"]
 			break
 	check_eq(first_side, "enemies", "G19 enemies act first when order draw is 1")
+	var v1_result := _run(scenario, {"script": _zeros(10), "combatModel": "SEQUENTIAL_BP_V1"})
+	check_eq(v1_result["combatModel"], "SEQUENTIAL_BP_V1", "V1 keeps model name")
+	check_eq(v1_result["combatModelVersion"], "1", "V1 keeps model version")
+	check_eq(v1_result["outcome"], "enemies_win", "V1 keeps fixed allies-first outcome")
 	var a_first := 0
 	var e_first := 0
+	var v1_a_first := 0
 	for seed_value in range(1, 101):
 		var r := _run(scenario, {"seed": seed_value})
 		for e in r["events"]:
@@ -297,8 +308,69 @@ func _test_side_order_bias() -> void:
 				else:
 					e_first += 1
 				break
+		var r_old := _run(scenario, {"seed": seed_value, "combatModel": "SEQUENTIAL_BP_V1"})
+		for e in r_old["events"]:
+			if e["kind"] == "skill.action.attempted":
+				if e["side"] == "allies":
+					v1_a_first += 1
+				break
 	check(a_first > 0 and e_first > 0, "G19 both pre-contact side orders occur")
 	check(abs(a_first - e_first) <= 10, "G19 seeded side orders are balanced (%d/%d)" % [a_first, e_first])
+	check_eq(v1_a_first, 100, "V1 always acts allies-first (100/100 seeds)")
+
+func _test_versioned_replay() -> void:
+	# Historical replay regression: the saved combatModelVersion field selects the rules.
+	# Expected outcome strings were measured on commit 4395fbc (V1) and with V2, seeds 1..20.
+	var scenario := {
+		"allies": [{"instanceId": "a1", "power": 1000, "skills": [21013]}],
+		"enemies": [{"instanceId": "e1", "power": 1000, "skills": [21013]}]
+	}
+	var old_record := {
+		"schema": "ninja-village/phase03/replay-record/v1", "seed": 1,
+		"combatModel": "SEQUENTIAL_BP_V1", "combatModelVersion": "1",
+		"outcome": "enemies_win", "scenario": scenario
+	}
+	var new_record := {
+		"schema": "ninja-village/phase03/replay-record/v1", "seed": 1,
+		"combatModel": "SEQUENTIAL_BP_V2", "combatModelVersion": "2",
+		"outcome": "draw", "scenario": scenario
+	}
+	var old_outcomes := ""
+	var new_outcomes := ""
+	var first_old: Dictionary = {}
+	var first_new: Dictionary = {}
+	for seed_value in range(1, 21):
+		engine_root = EngineRoot.create("EXPERIMENTAL", seed_value)
+		var old_result: Dictionary = engine_root.make_replay_simulator(old_record).run(scenario)
+		var o := str(old_result["outcome"])
+		old_outcomes += "A" if o == "allies_win" else ("E" if o == "enemies_win" else "D")
+		engine_root = EngineRoot.create("EXPERIMENTAL", seed_value)
+		var new_result: Dictionary = engine_root.make_replay_simulator(new_record).run(scenario)
+		var n := str(new_result["outcome"])
+		new_outcomes += "A" if n == "allies_win" else ("E" if n == "enemies_win" else "D")
+		if seed_value == 1:
+			first_old = old_result
+			first_new = new_result
+	check_eq(first_old["combatModel"], "SEQUENTIAL_BP_V1", "old record replays as V1 model")
+	check_eq(first_old["combatModelVersion"], "1", "old record replays with version 1")
+	check_eq(first_new["combatModel"], "SEQUENTIAL_BP_V2", "new record replays as V2 model")
+	check_eq(first_new["combatModelVersion"], "2", "new record replays with version 2")
+	check_eq(old_outcomes, "AAAAAAAEEEEAAAAAAAEE", "V1 historical replay outcomes seeds 1..20 unchanged")
+	check_eq(new_outcomes, "DADDEDDDEEEEEAAADEDD", "V2 replay outcomes seeds 1..20")
+	check(old_outcomes != new_outcomes, "V1 and V2 replay outcomes differ")
+
+func _test_one_sided_rng() -> void:
+	# One-sided battles must not consume extra order draws and must keep V1 outcomes.
+	var scenarios := [
+		{"allies": [{"instanceId": "a1", "power": 1000, "skills": [21013]}], "enemies": [{"instanceId": "e1", "power": 900, "skills": []}]},
+		{"allies": [{"instanceId": "a1", "power": 1000, "skills": []}], "enemies": [{"instanceId": "e1", "power": 900, "skills": [21013]}]}
+	]
+	for si in scenarios.size():
+		for seed_value in range(1, 21):
+			var old_r := _run(scenarios[si], {"seed": seed_value, "combatModel": "SEQUENTIAL_BP_V1"})
+			var new_r := _run(scenarios[si], {"seed": seed_value, "combatModel": "SEQUENTIAL_BP_V2"})
+			check_eq(new_r["outcome"], old_r["outcome"], "one-sided outcome unchanged seed %d scenario %d" % [seed_value, si])
+			check_eq(str(new_r["rngLog"]), str(old_r["rngLog"]), "one-sided no extra RNG draws seed %d scenario %d" % [seed_value, si])
 
 func _test_invalid() -> void:
 	var bad := [
@@ -310,7 +382,7 @@ func _test_invalid() -> void:
 	]
 	for i in bad.size():
 		engine_root = EngineRoot.create("EXPERIMENTAL", 5)
-		var sim = engine_root.make_battle_simulator(10, 4, "SEQUENTIAL_BP_V1")
+		var sim = engine_root.make_battle_simulator(10, 4, "SEQUENTIAL_BP_V2")
 		var r: Dictionary = sim.run(bad[i])
 		check_eq(r["status"], "INVALID_SCENARIO", "invalid sequential scenario %d rejected" % i)
 		check_eq(engine_root.rng.draws.size(), 0, "invalid scenario %d uses no RNG" % i)

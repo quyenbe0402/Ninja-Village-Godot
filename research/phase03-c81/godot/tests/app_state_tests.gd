@@ -224,7 +224,9 @@ func _test_combat_model_selection() -> void:
 	_check(parsed is Dictionary and str(parsed.get("combatModelVersion", "")) == "1", "settings persist combatModelVersion")
 	AppState.combat_model = "LEGACY_SKILL_SIM"
 	AppState.load_settings()
-	_check(AppState.combat_model == "SEQUENTIAL_BP_V1" and AppState.combat_model_version == "1", "settings reload restores combat model and version")
+	_check(AppState.combat_model == "SEQUENTIAL_BP_V2" and AppState.combat_model_version == "2", "old V1 settings load as new-battle V2 while history keeps saved version")
+	AppState.set_combat_model("SEQUENTIAL_BP_V2")
+	_check(AppState.combat_model == "SEQUENTIAL_BP_V2" and AppState.combat_model_version == "2", "combat model selector accepts SEQUENTIAL_BP_V2 with version 2")
 	AppState.set_combat_model("NOT_A_MODEL")
 	_check(AppState.combat_model == "LEGACY_SKILL_SIM", "unknown combat model falls back to LEGACY_SKILL_SIM")
 	AppState.set_combat_model("SEQUENTIAL_BP_V1")

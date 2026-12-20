@@ -11,8 +11,8 @@ const MAX_LEVEL := 99
 const MAX_ROUNDS := 100
 const MAX_UNITS_PER_SIDE := 32
 const PROTECTED_FILES := ["formations.json", "history.json", "settings.json"]
-const COMBAT_MODELS := ["LEGACY_SKILL_SIM", "SEQUENTIAL_BP_V1"]
-const COMBAT_MODEL_VERSION := "1"
+const COMBAT_MODELS := ["LEGACY_SKILL_SIM", "SEQUENTIAL_BP_V1", "SEQUENTIAL_BP_V2"]
+const COMBAT_MODEL_VERSION := "2"
 const DEFAULT_COMBAT_MODEL := "LEGACY_SKILL_SIM"
 
 var engine_root: EngineRoot
@@ -149,9 +149,12 @@ func set_type13(model: String) -> void:
 	engine_root.set_type13_model(model)
 	save_settings()
 
+func combat_model_default_version(model: String) -> String:
+	return "2" if model == "SEQUENTIAL_BP_V2" else "1"
+
 func set_combat_model(new_model: String) -> void:
 	combat_model = new_model if COMBAT_MODELS.has(new_model) else DEFAULT_COMBAT_MODEL
-	combat_model_version = COMBAT_MODEL_VERSION
+	combat_model_version = combat_model_default_version(combat_model)
 	save_settings()
 
 func save_settings() -> void:
@@ -175,8 +178,15 @@ func load_settings() -> void:
 		mode = "STRICT"
 	type13_model = str(parsed.get("type13Model", "B"))
 	var parsed_combat_model := str(parsed.get("combatModel", DEFAULT_COMBAT_MODEL))
-	combat_model = parsed_combat_model if COMBAT_MODELS.has(parsed_combat_model) else DEFAULT_COMBAT_MODEL
-	combat_model_version = str(parsed.get("combatModelVersion", COMBAT_MODEL_VERSION))
+	# Old settings saved the previous sequential selection as SEQUENTIAL_BP_V1; new
+	# battles use the current rules version. Saved history records keep their own
+	# combatModelVersion and replay under that saved version.
+	if parsed_combat_model == "SEQUENTIAL_BP_V1":
+		combat_model = "SEQUENTIAL_BP_V2"
+		combat_model_version = "2"
+	else:
+		combat_model = parsed_combat_model if COMBAT_MODELS.has(parsed_combat_model) else DEFAULT_COMBAT_MODEL
+		combat_model_version = str(parsed.get("combatModelVersion", combat_model_default_version(combat_model)))
 	playback_speed = int(parsed.get("playbackSpeed", 1))
 	engine_root.engine.set_mode(mode)
 	engine_root.set_type13_model(type13_model)
@@ -484,7 +494,7 @@ func _unit_from_entry(entry: Dictionary, side: String) -> Dictionary:
 		unit["isCommemSusanooSasuke"] = bool(entry["isCommemSusanooSasuke"])
 	return unit
 
-func run_battle(scenario: Dictionary, seed_value: int, battle_mode: String, model: String, combat_model_override: String = "") -> Dictionary:
+func run_battle(scenario: Dictionary, seed_value: int, battle_mode: String, model: String, combat_model_override: String = "", combat_model_version_override: String = "") -> Dictionary:
 	# Validate before touching RNG, event log or battle state (G11).
 	var validation := validate_scenario(scenario)
 	if not validation["ok"]:
@@ -492,10 +502,18 @@ func run_battle(scenario: Dictionary, seed_value: int, battle_mode: String, mode
 	var effective_model := combat_model_override if combat_model_override != "" else combat_model
 	if not COMBAT_MODELS.has(effective_model):
 		effective_model = DEFAULT_COMBAT_MODEL
+	# Replay dispatch: an explicit saved combatModelVersion selects the rules version.
+	var effective_version := ""
+	if combat_model_version_override != "":
+		effective_version = combat_model_version_override
+	elif combat_model_override != "":
+		effective_version = combat_model_default_version(effective_model)
+	else:
+		effective_version = combat_model_version
 	engine_root.reset(seed_value)
 	engine_root.set_type13_model(model)
 	engine_root.engine.set_mode(battle_mode)
-	var sim = engine_root.make_battle_simulator(int(scenario.get("maxRounds", 10)), 4, effective_model, int(scenario.get("maxConfrontations", 100)), int(scenario.get("maxRevivesPerUnit", 1)))
+	var sim = engine_root.make_battle_simulator(int(scenario.get("maxRounds", 10)), 4, effective_model, int(scenario.get("maxConfrontations", 100)), int(scenario.get("maxRevivesPerUnit", 1)), effective_version)
 	return sim.run(scenario)
 
 # ---------- saved formations / history ----------

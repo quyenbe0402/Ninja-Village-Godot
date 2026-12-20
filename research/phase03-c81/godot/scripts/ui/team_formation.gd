@@ -65,10 +65,10 @@ func _ready() -> void:
 	combat_selector.custom_minimum_size = Vector2(0, 44)
 	combat_selector.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	combat_selector.add_item("Chiến đấu: LEGACY_SKILL_SIM")
-	combat_selector.add_item("Chiến đấu: SEQUENTIAL_BP_V1 (thử nghiệm)")
+	combat_selector.add_item("Chiến đấu: SEQUENTIAL_BP_V2 (thử nghiệm)")
 	combat_selector.select(0 if AppState.combat_model == "LEGACY_SKILL_SIM" else 1)
 	combat_selector.item_selected.connect(func(i):
-		AppState.set_combat_model("LEGACY_SKILL_SIM" if i == 0 else "SEQUENTIAL_BP_V1")
+		AppState.set_combat_model("LEGACY_SKILL_SIM" if i == 0 else "SEQUENTIAL_BP_V2")
 		_update_status())
 	options.add_child(combat_selector)
 

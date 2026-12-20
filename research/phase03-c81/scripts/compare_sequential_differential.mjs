@@ -8,6 +8,7 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const REPO = path.resolve(ROOT, '..', '..');
 const GODOT_RESULTS = process.argv[2] || '/tmp/godot_sequential_results.jsonl';
 const OUT_PATH = process.argv[3] || path.join(REPO, 'SEQUENTIAL_DIFFERENTIAL_RESULTS.json');
+const COMBAT_MODEL = process.argv[4] || 'SEQUENTIAL_BP_V1';
 const fixtures = JSON.parse(fs.readFileSync(path.join(ROOT, 'godot', 'fixtures', 'sequential_scenarios.json'), 'utf8'));
 const coverage = JSON.parse(fs.readFileSync(path.join(ROOT, 'godot', 'fixtures', 'sequential_coverage.json'), 'utf8'));
 const { db, paramMap } = loadDatabase();
@@ -57,7 +58,7 @@ function diff(a, b, pathName = '', out = []) {
 const results = {
   schema: 'ninja-village/phase03-3/sequential-differential-results/v1',
   generatedAt: new Date().toISOString(),
-  combatModel: 'SEQUENTIAL_BP_V1',
+  combatModel: COMBAT_MODEL,
   reference: 'research/phase03-c81/engine (JavaScript)',
   candidate: 'research/phase03-c81/godot/scripts/engine (GDScript)',
   comparedFields: ['outcome', 'rounds', 'finalState', 'events', 'rngLog', 'summary', 'actionCounters', 'triggerLog'],
@@ -75,7 +76,7 @@ const results = {
 for (const fixture of fixtures) {
   const { engine } = createEngine({ db, paramMap, mode: 'EXPERIMENTAL', seed: fixture.seed, type13Model: fixture.type13Model });
   const sim = createBattleSimulator(engine, {
-    combatModel: 'SEQUENTIAL_BP_V1',
+    combatModel: COMBAT_MODEL,
     maxConfrontations: fixture.scenario.maxConfrontations ?? 100,
     maxRevivesPerUnit: fixture.scenario.maxRevivesPerUnit ?? 1,
   });
@@ -130,7 +131,7 @@ results.coverageSummary = {
   matchedSkills: Object.values(results.perSkill).filter(v => v.compared > 0 && v.matched === v.compared).length,
 };
 results.conclusion = results.results.mismatched === 0
-  ? 'Every compared field matches exactly between JavaScript and Godot for SEQUENTIAL_BP_V1.'
+  ? `Every compared field matches exactly between JavaScript and Godot for ${COMBAT_MODEL}.`
   : `${results.results.mismatched} fixtures differ. See mismatches.`;
 fs.writeFileSync(OUT_PATH, JSON.stringify(results, null, 2) + '\n');
 console.log(JSON.stringify({

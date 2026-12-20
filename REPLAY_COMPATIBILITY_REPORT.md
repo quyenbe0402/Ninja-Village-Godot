@@ -13,8 +13,9 @@ Date: 2026-12-20 · Scope: BattleLab replay, history records and settings for `S
 - Every replay frame includes a `combat` dictionary: active ally/enemy IDs, reserve IDs per side, collision count, last collision, dead unit IDs, replacement count and replaced unit IDs, safety-limit flag, winner side and outcome. These values are derived only from the event log, so playback cannot change the battle.
 - The legacy frame fields (`allies`, `enemies`, `power`, `alive`, `statuses`, `outcome`, `text`, `event`) keep their previous shape and behavior for `LEGACY_SKILL_SIM`.
 - `BattleReplay.to_record(result, scenario, seed, mode, model, combat_model = "LEGACY_SKILL_SIM", combat_model_version = "1")` adds two additive fields:
-  - `combatModel`: `"LEGACY_SKILL_SIM"` or `"SEQUENTIAL_BP_V1"` (taken from `result.combatModel` when present, otherwise the explicit argument/default).
-  - `combatModelVersion`: `"1"`.
+  - `combatModel`: `"LEGACY_SKILL_SIM"`, `"SEQUENTIAL_BP_V1"` or `"SEQUENTIAL_BP_V2"` (taken from `result.combatModel` when present, otherwise the explicit argument/default).
+  - `combatModelVersion`: `"1"` for legacy and `SEQUENTIAL_BP_V1`, `"2"` for `SEQUENTIAL_BP_V2`.
+  Replay dispatch reads `combatModelVersion`: `"1"` replays old rules (including the fixed allies-first pre-contact order), `"2"` replays the G19 seeded side-order rules. Old history records without these fields still replay as `LEGACY_SKILL_SIM` version `"1"`.
   The record schema string stays `ninja-village/phase03/replay-record/v1`; no existing field was removed or renamed.
 - History records created before these fields existed have no `combatModel`/`combatModelVersion`. History list/detail and replay treat a missing `combatModel` as `LEGACY_SKILL_SIM` and a missing version as `"1"`.
 - Battle screen passes `combatModel`/`combatModelVersion` from the formation selector through `AppState.run_battle` and stores them in the pending payload and history record. Results, history replay and rematch pass the record's model back explicitly, so replaying an old record uses `LEGACY_SKILL_SIM` even when the current app setting is `SEQUENTIAL_BP_V1`.

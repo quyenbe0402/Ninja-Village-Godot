@@ -1,12 +1,15 @@
-# SEQUENTIAL_BP_V1 - experimental sequential confrontation model (EXPERIMENTAL_ONLY).
+# SEQUENTIAL_BP_V1 / SEQUENTIAL_BP_V2 - experimental sequential confrontation model (EXPERIMENTAL_ONLY).
 # Ported 1:1 from engine/sequential_combat.mjs. Not a recovered original battle formula.
 # Evidence for the collision rule is APK A (Ninja Coming 1.0.6) sample 14/14 and
 # cross-version video observations 84/84; no direct C 8.1 battle evidence exists.
+# Rules version 1 = SEQUENTIAL_BP_V1 (historical fixed allies-first pre-contact order);
+# rules version 2 = SEQUENTIAL_BP_V2 (seeded pre-contact side order, G19 fix).
 class_name SequentialBattleSimulator
 extends BattleSimulator
 
-const COMBAT_MODEL := "SEQUENTIAL_BP_V1"
-const COMBAT_MODEL_VERSION := "1"
+const COMBAT_MODEL_V1 := "SEQUENTIAL_BP_V1"
+const COMBAT_MODEL_V2 := "SEQUENTIAL_BP_V2"
+const COMBAT_MODEL_VERSION := "2"
 const DEFAULT_MAX_CONFRONTATIONS := 100
 const MAX_CONFRONTATIONS := 10000
 const DEFAULT_MAX_REVIVES_PER_UNIT := 1
@@ -15,10 +18,19 @@ const REVIVAL_SKILL_TYPES := [19, 20]
 
 var max_confrontations: int = DEFAULT_MAX_CONFRONTATIONS
 var max_revives_per_unit: int = DEFAULT_MAX_REVIVES_PER_UNIT
-var combat_model: String = COMBAT_MODEL
+var combat_model: String = COMBAT_MODEL_V2
+var combat_model_version: String = COMBAT_MODEL_VERSION
 
-func _init(p_engine: BattleEngine, p_max_rounds: int = 10, p_max_trigger_depth: int = 4, p_max_confrontations: int = DEFAULT_MAX_CONFRONTATIONS, p_max_revives: int = DEFAULT_MAX_REVIVES_PER_UNIT) -> void:
+func _init(p_engine: BattleEngine, p_max_rounds: int = 10, p_max_trigger_depth: int = 4, p_max_confrontations: int = DEFAULT_MAX_CONFRONTATIONS, p_max_revives: int = DEFAULT_MAX_REVIVES_PER_UNIT, p_combat_model: String = COMBAT_MODEL_V2, p_combat_model_version: String = "") -> void:
 	super._init(p_engine, p_max_rounds, p_max_trigger_depth)
+	var requested_version := p_combat_model_version
+	if requested_version == "":
+		requested_version = "1" if p_combat_model == COMBAT_MODEL_V1 else COMBAT_MODEL_VERSION
+	if requested_version != "1" and requested_version != "2":
+		push_error("unknown combatModelVersion: " + requested_version)
+		requested_version = COMBAT_MODEL_VERSION
+	combat_model_version = requested_version
+	combat_model = COMBAT_MODEL_V1 if combat_model_version == "1" else COMBAT_MODEL_V2
 	var e1 := _validate_number(p_max_confrontations, "maxConfrontations", 1.0, float(MAX_CONFRONTATIONS), true)
 	if e1 != "":
 		push_error(e1)
@@ -199,54 +211,54 @@ func _during_skills_of(unit: Dictionary) -> Array:
 
 func run(scenario: Dictionary = {}) -> Dictionary:
 	if scenario.get("allies") != null and not (scenario["allies"] is Array):
-		return {"status": "INVALID_SCENARIO", "combatModel": COMBAT_MODEL, "reason": "invalid scenario: allies must be an array"}
+		return {"status": "INVALID_SCENARIO", "combatModel": combat_model, "reason": "invalid scenario: allies must be an array"}
 	if scenario.get("enemies") != null and not (scenario["enemies"] is Array):
-		return {"status": "INVALID_SCENARIO", "combatModel": COMBAT_MODEL, "reason": "invalid scenario: enemies must be an array"}
+		return {"status": "INVALID_SCENARIO", "combatModel": combat_model, "reason": "invalid scenario: enemies must be an array"}
 	var local_max_confrontations := max_confrontations
 	if scenario.get("maxConfrontations") != null:
 		var ec := _validate_number(scenario["maxConfrontations"], "maxConfrontations", 1.0, float(MAX_CONFRONTATIONS), true)
 		if ec != "":
-			return {"status": "INVALID_SCENARIO", "combatModel": COMBAT_MODEL, "reason": ec}
+			return {"status": "INVALID_SCENARIO", "combatModel": combat_model, "reason": ec}
 		local_max_confrontations = int(scenario["maxConfrontations"])
 	var local_max_revives := max_revives_per_unit
 	if scenario.get("maxRevivesPerUnit") != null:
 		var er := _validate_number(scenario["maxRevivesPerUnit"], "maxRevivesPerUnit", 0.0, float(MAX_REVIVES_PER_UNIT), true)
 		if er != "":
-			return {"status": "INVALID_SCENARIO", "combatModel": COMBAT_MODEL, "reason": er}
+			return {"status": "INVALID_SCENARIO", "combatModel": combat_model, "reason": er}
 		local_max_revives = int(scenario["maxRevivesPerUnit"])
 	if scenario.get("maxRounds") != null:
 		var em := _validate_number(scenario["maxRounds"], "maxRounds", 1.0, 100.0, true)
 		if em != "":
-			return {"status": "INVALID_SCENARIO", "combatModel": COMBAT_MODEL, "reason": em}
+			return {"status": "INVALID_SCENARIO", "combatModel": combat_model, "reason": em}
 	if scenario.get("schedule") != null:
-		return {"status": "INVALID_SCENARIO", "combatModel": COMBAT_MODEL, "reason": "SEQUENTIAL_BP_V1 does not use an action schedule"}
+		return {"status": "INVALID_SCENARIO", "combatModel": combat_model, "reason": "%s does not use an action schedule" % combat_model}
 	var raw_allies: Array = scenario.get("allies", [])
 	var raw_enemies: Array = scenario.get("enemies", [])
 	if raw_allies.size() > MAX_UNITS_PER_SIDE:
-		return {"status": "INVALID_SCENARIO", "combatModel": COMBAT_MODEL, "reason": "invalid scenario: more than %d allies" % MAX_UNITS_PER_SIDE}
+		return {"status": "INVALID_SCENARIO", "combatModel": combat_model, "reason": "invalid scenario: more than %d allies" % MAX_UNITS_PER_SIDE}
 	if raw_enemies.size() > MAX_UNITS_PER_SIDE:
-		return {"status": "INVALID_SCENARIO", "combatModel": COMBAT_MODEL, "reason": "invalid scenario: more than %d enemies" % MAX_UNITS_PER_SIDE}
+		return {"status": "INVALID_SCENARIO", "combatModel": combat_model, "reason": "invalid scenario: more than %d enemies" % MAX_UNITS_PER_SIDE}
 	var explicit_ids: Dictionary = {}
 	var used_ids: Dictionary = {}
 	var e1 := _reserve_explicit_ids(raw_allies, "allies", explicit_ids, used_ids)
 	if e1 != "":
-		return {"status": "INVALID_SCENARIO", "combatModel": COMBAT_MODEL, "reason": e1}
+		return {"status": "INVALID_SCENARIO", "combatModel": combat_model, "reason": e1}
 	var e2 := _reserve_explicit_ids(raw_enemies, "enemies", explicit_ids, used_ids)
 	if e2 != "":
-		return {"status": "INVALID_SCENARIO", "combatModel": COMBAT_MODEL, "reason": e2}
+		return {"status": "INVALID_SCENARIO", "combatModel": combat_model, "reason": e2}
 	var allies := _prepare_units(raw_allies, "allies", used_ids)
 	var enemies := _prepare_units(raw_enemies, "enemies", used_ids)
 	if allies.is_empty() or enemies.is_empty():
-		return {"status": "INVALID_SCENARIO", "combatModel": COMBAT_MODEL, "reason": "both sides need at least one unit"}
+		return {"status": "INVALID_SCENARIO", "combatModel": combat_model, "reason": "both sides need at least one unit"}
 	var units: Array = []
 	units.append_array(allies)
 	units.append_array(enemies)
 	var start_log: int = engine.log_ref.events.size()
 	var start_rng: int = engine.rng.draws.size()
 	if engine.mode == "STRICT":
-		var ev := engine.log_ref.record({"kind": "battle.sim.unsupported", "mode": "STRICT", "combatModel": COMBAT_MODEL, "reason": "SEQUENTIAL_BP_V1 simulation is EXPERIMENTAL_ONLY"})
+		var ev := engine.log_ref.record({"kind": "battle.sim.unsupported", "mode": "STRICT", "combatModel": combat_model, "reason": "%s simulation is EXPERIMENTAL_ONLY" % combat_model})
 		return {
-			"status": "UNSUPPORTED", "mode": "STRICT", "combatModel": COMBAT_MODEL, "combatModelVersion": COMBAT_MODEL_VERSION,
+			"status": "UNSUPPORTED", "mode": "STRICT", "combatModel": combat_model, "combatModelVersion": combat_model_version,
 			"outcome": "unsupported", "reason": "STRICT forbids experimental battle simulation", "events": [ev], "rngLog": [], "rounds": [],
 			"finalState": {"allies": (scenario.get("allies", []) as Array).duplicate(true), "enemies": (scenario.get("enemies", []) as Array).duplicate(true)},
 			"mutated": false
@@ -269,7 +281,7 @@ func run(scenario: Dictionary = {}) -> Dictionary:
 	for u in enemies:
 		enemy_ids.append(_unit_ref(u))
 	engine.log_ref.record({
-		"kind": "battle.init", "round": 0, "combatModel": COMBAT_MODEL, "combatModelVersion": COMBAT_MODEL_VERSION,
+		"kind": "battle.init", "round": 0, "combatModel": combat_model, "combatModelVersion": combat_model_version,
 		"allies": ally_ids, "enemies": enemy_ids, "maxConfrontations": local_max_confrontations, "maxRevivesPerUnit": local_max_revives
 	})
 
@@ -279,7 +291,7 @@ func run(scenario: Dictionary = {}) -> Dictionary:
 		state["round"] = round_index
 		state["lastCollision"] = null
 		var start_seq: int = engine.log_ref.events.size() + 1
-		engine.log_ref.record({"kind": "round.start", "round": round_index, "confrontation": round_index, "combatModel": COMBAT_MODEL})
+		engine.log_ref.record({"kind": "round.start", "round": round_index, "confrontation": round_index, "combatModel": combat_model})
 		# 1) Active pair selection and 2) pending deferred effects.
 		var pair_a = _active_unit(state, "allies")
 		var pair_b = _active_unit(state, "enemies")
@@ -307,10 +319,13 @@ func run(scenario: Dictionary = {}) -> Dictionary:
 		# draw which side acts first from the seeded RNG so neither side has a fixed
 		# first-mover advantage. When only one side can act, no extra RNG draw is made.
 		var both_act: bool = not during_a.is_empty() and not during_b.is_empty()
-		# The deterministic LCG first draw is biased toward the low half for common
-		# seed ranges, so combine two 1-bit draws for a balanced 50/50 choice.
+		# Rules version 1 (SEQUENTIAL_BP_V1) keeps its historical fixed allies-first
+		# order so saved battles replay unchanged. Version 2 (SEQUENTIAL_BP_V2)
+		# draws the side order from the seeded RNG; combine two 1-bit draws because
+		# the deterministic LCG first draw is biased toward the low half for common
+		# seed ranges. One-sided battles never draw an order value.
 		var side_draw := 0
-		if both_act:
+		if both_act and combat_model_version == "2":
 			side_draw = engine.rng.draw(2) ^ engine.rng.draw(2)
 		var first_side := "allies" if side_draw == 0 else "enemies"
 		var side_order: Array = ["allies", "enemies"] if first_side == "allies" else ["enemies", "allies"]
@@ -419,7 +434,7 @@ func run(scenario: Dictionary = {}) -> Dictionary:
 	# Victory-related effects once after battle termination (same policy as legacy).
 	if state["outcome"] == "allies_win" or state["outcome"] == "enemies_win":
 		var winner_side: String = "allies" if state["outcome"] == "allies_win" else "enemies"
-		var win_ev := engine.log_ref.record({"kind": "battle.end", "round": int(state["round"]), "outcome": state["outcome"], "winnerSide": winner_side, "combatModel": COMBAT_MODEL})
+		var win_ev := engine.log_ref.record({"kind": "battle.end", "round": int(state["round"]), "outcome": state["outcome"], "winnerSide": winner_side, "combatModel": combat_model})
 		state["victoryEvent"] = win_ev
 		for unit in (allies if winner_side == "allies" else enemies):
 			for skill_id in _skill_ids_of(unit):
@@ -436,9 +451,9 @@ func run(scenario: Dictionary = {}) -> Dictionary:
 					_enqueue_trigger(state, {"phase": "after_battle", "owner": unit, "side": "allies" if allies.has(unit) else "enemies", "skillId": skill_id, "sourceSeq": win_ev["seq"], "depth": 0, "event": null, "reason": "battle_ended"})
 		_drain_trigger_queue(state)
 	elif state["outcome"] == "draw":
-		engine.log_ref.record({"kind": "battle.end", "round": int(state["round"]), "outcome": "draw", "winnerSide": null, "combatModel": COMBAT_MODEL})
+		engine.log_ref.record({"kind": "battle.end", "round": int(state["round"]), "outcome": "draw", "winnerSide": null, "combatModel": combat_model})
 	elif state["outcome"] == "safety_limit":
-		engine.log_ref.record({"kind": "battle.end", "round": int(state["round"]), "outcome": "safety_limit", "winnerSide": null, "safetyLimitReached": true, "combatModel": COMBAT_MODEL})
+		engine.log_ref.record({"kind": "battle.end", "round": int(state["round"]), "outcome": "safety_limit", "winnerSide": null, "safetyLimitReached": true, "combatModel": combat_model})
 
 	var events: Array = engine.log_ref.events.slice(start_log)
 	var rng_log: Array = engine.rng.draws.slice(start_rng)
@@ -451,8 +466,8 @@ func run(scenario: Dictionary = {}) -> Dictionary:
 	if outcome_out == null:
 		outcome_out = "ended"
 	return {
-		"status": "EXPERIMENTAL_ONLY", "mode": engine.mode, "combatModel": COMBAT_MODEL,
-		"combatModelVersion": COMBAT_MODEL_VERSION, "seed": engine.rng.seed_value,
+		"status": "EXPERIMENTAL_ONLY", "mode": engine.mode, "combatModel": combat_model,
+		"combatModelVersion": combat_model_version, "seed": engine.rng.seed_value,
 		"outcome": outcome_out, "maxConfrontations": local_max_confrontations, "maxRevivesPerUnit": local_max_revives,
 		"rounds": state["rounds"], "confrontations": state["rounds"],
 		"finalState": {"allies": (allies as Array).duplicate(true), "enemies": (enemies as Array).duplicate(true)},
@@ -474,7 +489,7 @@ func run(scenario: Dictionary = {}) -> Dictionary:
 			"EXPERIMENTAL_ONLY: sequential confrontation policy, not recovered original gameplay",
 			"collision arithmetic: damage=min(attackerBP,defenderBP); both results from the same pre-collision state; atomic update; no rounding rule beyond exact numeric min/subtraction",
 			"only the active (first living) unit of each ordered roster collides; reserves keep state unless an explicit skill affects them",
-			"pre-contact during-battle skills act for the selected active pair only; when both active units have a during-battle skill the side order is drawn from the seeded RNG (G19 experimental policy; original order UNKNOWN)",
+			"pre-contact during-battle skills act for the selected active pair only; " + ("when both active units have a during-battle skill the side order is drawn from the seeded RNG (SEQUENTIAL_BP_V2 G19 experimental policy)" if combat_model_version == "2" else "SEQUENTIAL_BP_V1 keeps the historical fixed allies-first order (allies then enemies)") + "; original order UNKNOWN",
 			"death processing (on_death, type 42 passive) runs before revival processing; post-collision revival is allowed once per living non-acting unit per confrontation and capped by maxRevivesPerUnit",
 			"equal-BP simultaneous elimination is an experimental tie policy; revival effects run before the final winner is determined",
 			"replacement picks the next first living unit in roster order; stable instanceIds are preserved",
