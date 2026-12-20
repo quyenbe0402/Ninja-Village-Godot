@@ -10,7 +10,11 @@ var formation: Dictionary = {}
 var seed_value := 1
 var battle_mode := "STRICT"
 var model := "B"
+var combat_model := "LEGACY_SKILL_SIM"
+var combat_model_version := "1"
 var result: Dictionary = {}
+var combat_label: Label
+var active_ids := {"allies": "", "enemies": ""}
 var frames: Array = []
 var frame_index := 0
 var playing := false
@@ -34,6 +38,8 @@ func _ready() -> void:
 	seed_value = int(params.get("seed", 1))
 	battle_mode = str(params.get("mode", AppState.mode))
 	model = str(params.get("model", AppState.type13_model))
+	combat_model = str(params.get("combatModel", AppState.combat_model))
+	combat_model_version = str(params.get("combatModelVersion", AppState.combat_model_version))
 	speed = AppState.playback_speed
 
 	var root := VBoxContainer.new()
@@ -60,6 +66,9 @@ func _ready() -> void:
 	battle_box.add_theme_constant_override("separation", 8)
 	battle_box.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	root.add_child(battle_box)
+
+	combat_label = UiKit.label("", 13, UiKit.ACCENT)
+	battle_box.add_child(combat_label)
 
 	var teams := HBoxContainer.new()
 	teams.add_theme_constant_override("separation", 8)
@@ -113,7 +122,7 @@ func _start(same_seed: bool) -> void:
 	playing = false
 	accumulator = 0.0
 	AppState.engine_root.reset(seed_value)
-	result = AppState.run_battle(scenario, seed_value, battle_mode, model)
+	result = AppState.run_battle(scenario, seed_value, battle_mode, model, combat_model)
 	if result.get("status") == "UNSUPPORTED":
 		battle_box.visible = false
 		round_label.text = "STRICT"
@@ -143,7 +152,9 @@ func _start(same_seed: bool) -> void:
 		pass
 	frames = BattleReplay.build_frames(result, scenario)
 	log_label.clear()
-	round_label.text = "Seed %d · %s · loại 13 model %s" % [seed_value, battle_mode, model]
+	active_ids = {"allies": "", "enemies": ""}
+	combat_label.text = ""
+	round_label.text = "Seed %d · %s · loại 13 model %s · mô hình chiến đấu %s" % [seed_value, battle_mode, model, combat_model]
 	outcome_label.text = ""
 	_apply_frame(0)
 	frame_index = 0
@@ -168,7 +179,9 @@ func _apply_frame(index: int) -> void:
 	if frames.is_empty():
 		return
 	var frame: Dictionary = frames[index]
-	round_label.text = "Seed %d · vòng %d · %s · model %s" % [seed_value, int(frame.get("round", 0)), battle_mode, model]
+	var combat: Dictionary = frame.get("combat", {})
+	active_ids = {"allies": str(combat.get("activeAllies", "")), "enemies": str(combat.get("activeEnemies", ""))}
+	round_label.text = "Seed %d · vòng %d · %s · model %s · %s" % [seed_value, int(frame.get("round", 0)), battle_mode, model, combat_model]
 	for side in ["allies", "enemies"]:
 		for view in frame.get(side, []):
 			var id := str(view.get("instanceId", ""))
@@ -179,12 +192,34 @@ func _apply_frame(index: int) -> void:
 			var pct := int(round(100.0 * power / initial))
 			var statuses: Array = view.get("statuses", [])
 			var status_text := "" if statuses.is_empty() else " · " + ", ".join(statuses)
-			var alive_text := "" if view.get("alive", true) else "  (gục)"
+			var alive: bool = view.get("alive", true) == true
+			var alive_text := "" if alive else "  (gục)"
+			var role_text := ""
+			if combat_model == "SEQUENTIAL_BP_V1" and alive:
+				role_text = "  [đang đấu]" if str(active_ids[side]) == id else "  [dự bị]"
 			var name := str(view.get("name", ""))
 			if name == "":
 				name = id
-			unit_labels[id].text = "%s  %d/%d BP (%d%%)%s%s" % [name, int(round(power)), int(round(initial)), pct, status_text, alive_text]
-			unit_labels[id].add_theme_color_override("font_color", UiKit.TEXT if view.get("alive", true) else UiKit.MUTED)
+			unit_labels[id].text = "%s%s  %d/%d BP (%d%%)%s%s" % [name, role_text, int(round(power)), int(round(initial)), pct, status_text, alive_text]
+			unit_labels[id].add_theme_color_override("font_color", UiKit.TEXT if alive else UiKit.MUTED)
+	if combat_model == "SEQUENTIAL_BP_V1":
+		var reserve_a: Array = combat.get("reservesAllies", [])
+		var reserve_e: Array = combat.get("reservesEnemies", [])
+		var collision_text := "chưa có"
+		if combat.get("lastCollision") is Dictionary and not (combat["lastCollision"] as Dictionary).is_empty():
+			var c: Dictionary = combat["lastCollision"]
+			collision_text = "%s (%d) vs %s (%d), còn %d/%d" % [
+				str(c.get("attackerInstanceId", "")), int(round(float(c.get("attackerBefore", 0)))),
+				str(c.get("defenderInstanceId", "")), int(round(float(c.get("defenderBefore", 0)))),
+				int(round(float(c.get("attackerAfter", 0)))), int(round(float(c.get("defenderAfter", 0))))]
+		var winner := str(combat.get("winnerSide", "")) if combat.get("winnerSide") != null else ""
+		combat_label.text = "%s v%s · đang đấu: %s vs %s · dự bị: %d/%d · va chạm: %d (%s) · gục: %d · thay thế: %d · thắng: %s%s" % [
+			combat_model, combat_model_version,
+			str(combat.get("activeAllies", "")) if str(combat.get("activeAllies", "")) != "" else "-",
+			str(combat.get("activeEnemies", "")) if str(combat.get("activeEnemies", "")) != "" else "-",
+			reserve_a.size(), reserve_e.size(), int(combat.get("collisionCount", 0)), collision_text,
+			(combat.get("deadUnits", []) as Array).size(), int(combat.get("replacementCount", 0)),
+			winner if winner != "" else "chưa", " · giới hạn an toàn" if combat.get("safetyLimitReached", false) == true else ""]
 	var text := str(frame.get("text", ""))
 	if text != "":
 		log_label.append_text("V%d  %s\n" % [int(frame.get("round", 0)), text])
@@ -197,9 +232,9 @@ func _finish() -> void:
 	results_button.disabled = false
 	if not saved:
 		saved = true
-		var record := BattleReplay.to_record(result, scenario, seed_value, battle_mode, model)
+		var record := BattleReplay.to_record(result, scenario, seed_value, battle_mode, model, combat_model, combat_model_version)
 		record["formationName"] = str(formation.get("name", ""))
-		AppState.pending = {"record": record, "result": result, "scenario": scenario, "formation": formation, "seed": seed_value, "mode": battle_mode, "model": model}
+		AppState.pending = {"record": record, "result": result, "scenario": scenario, "formation": formation, "seed": seed_value, "mode": battle_mode, "model": model, "combatModel": combat_model, "combatModelVersion": combat_model_version}
 		AppState.add_history(record)
 
 func _toggle_play() -> void:

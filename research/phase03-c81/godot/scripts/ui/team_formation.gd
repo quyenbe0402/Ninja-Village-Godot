@@ -6,6 +6,7 @@ var params: Dictionary = {}
 var size_selector: OptionButton
 var mode_selector: OptionButton
 var model_selector: OptionButton
+var combat_selector: OptionButton
 var saved_selector: OptionButton
 var allies_box: VBoxContainer
 var enemies_box: VBoxContainer
@@ -60,6 +61,17 @@ func _ready() -> void:
 	model_selector.item_selected.connect(func(i): AppState.set_type13("B" if i == 0 else "A"))
 	options.add_child(model_selector)
 
+	combat_selector = OptionButton.new()
+	combat_selector.custom_minimum_size = Vector2(0, 44)
+	combat_selector.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	combat_selector.add_item("Chiến đấu: LEGACY_SKILL_SIM")
+	combat_selector.add_item("Chiến đấu: SEQUENTIAL_BP_V1 (thử nghiệm)")
+	combat_selector.select(0 if AppState.combat_model == "LEGACY_SKILL_SIM" else 1)
+	combat_selector.item_selected.connect(func(i):
+		AppState.set_combat_model("LEGACY_SKILL_SIM" if i == 0 else "SEQUENTIAL_BP_V1")
+		_update_status())
+	options.add_child(combat_selector)
+
 	var saved_row := HBoxContainer.new()
 	saved_row.add_theme_constant_override("separation", 8)
 	root.add_child(saved_row)
@@ -106,7 +118,7 @@ func _update_status() -> void:
 		status_label.text = "STRICT: mô phỏng chiến đấu bị từ chối. Chọn EXPERIMENTAL để chạy thử nghiệm."
 		status_label.add_theme_color_override("font_color", UiKit.WARN)
 	else:
-		status_label.text = "EXPERIMENTAL: luật mô phỏng thử nghiệm, không phải công thức gốc."
+		status_label.text = "EXPERIMENTAL: luật mô phỏng thử nghiệm, không phải công thức gốc · mô hình chiến đấu %s v%s." % [AppState.combat_model, AppState.combat_model_version]
 		status_label.add_theme_color_override("font_color", UiKit.OK)
 
 func _build_slots() -> void:
@@ -301,4 +313,4 @@ func _start_battle() -> void:
 		status_label.add_theme_color_override("font_color", UiKit.ENEMY)
 		return
 	var seed_value := 1 + (Time.get_ticks_msec() % 100000)
-	app.show_screen("battle", {"scenario": scenario, "formation": formation, "seed": seed_value, "mode": AppState.mode, "model": AppState.type13_model})
+	app.show_screen("battle", {"scenario": scenario, "formation": formation, "seed": seed_value, "mode": AppState.mode, "model": AppState.type13_model, "combatModel": AppState.combat_model, "combatModelVersion": AppState.combat_model_version})

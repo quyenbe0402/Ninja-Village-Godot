@@ -60,9 +60,10 @@ func _build_list() -> void:
 		row.alignment = HORIZONTAL_ALIGNMENT_LEFT
 		list_box.add_child(row)
 		list_box.add_child(UiKit.label(
-			"  %s · seed %s · %s · model %s · %s vòng · %s sự kiện" % [
+			"  %s · seed %s · %s · model %s · %s v%s · %s vòng · %s sự kiện" % [
 				str(rec.get("createdAt", "")), str(rec.get("seed", "")), str(rec.get("mode", "")),
-				str(rec.get("type13Model", "")), str(rec.get("rounds", 0)),
+				str(rec.get("type13Model", "")), str(rec.get("combatModel", "LEGACY_SKILL_SIM")),
+				str(rec.get("combatModelVersion", "1")), str(rec.get("rounds", 0)),
 				str(rec.get("eventCount", 0))], 12, outcome_color if outcome == "allies_win" else UiKit.MUTED))
 
 func _show_detail(rec: Dictionary) -> void:
@@ -76,10 +77,11 @@ func _show_detail(rec: Dictionary) -> void:
 	var outcome := str(rec.get("outcome", ""))
 	detail_box.add_child(UiKit.label(UiKit.outcome_text(outcome), 24, UiKit.ACCENT))
 	detail_box.add_child(UiKit.label(
-		"%s · %s\nSeed %s · %s · loại 13 model %s · %s vòng" % [
+		"%s · %s\nSeed %s · %s · loại 13 model %s · mô hình chiến đấu %s v%s · %s vòng" % [
 			str(rec.get("createdAt", "")), str(rec.get("formationName", "")),
 			str(rec.get("seed", "")), str(rec.get("mode", "")),
-			str(rec.get("type13Model", "")), str(rec.get("rounds", 0))], 13, UiKit.MUTED))
+			str(rec.get("type13Model", "")), str(rec.get("combatModel", "LEGACY_SKILL_SIM")),
+			str(rec.get("combatModelVersion", "1")), str(rec.get("rounds", 0))], 13, UiKit.MUTED))
 
 	var summary: Dictionary = rec.get("summary", {})
 	if not summary.is_empty():
@@ -144,10 +146,14 @@ func _replay(rec: Dictionary, new_seed: int) -> void:
 		formation["allies"].append({"heroId": str(entry.get("heroId", "")), "level": int(entry.get("level", 1))})
 	for entry in scenario.get("enemies", []):
 		formation["enemies"].append({"heroId": str(entry.get("heroId", "")), "level": int(entry.get("level", 1))})
+	# Records saved before combat models existed have no combatModel field and replay with
+	# LEGACY_SKILL_SIM, so old history stays compatible.
 	app.show_screen("battle", {
 		"scenario": scenario, "formation": formation, "seed": new_seed,
 		"mode": str(rec.get("mode", AppState.mode)),
-		"model": str(rec.get("type13Model", AppState.type13_model))
+		"model": str(rec.get("type13Model", AppState.type13_model)),
+		"combatModel": str(rec.get("combatModel", "LEGACY_SKILL_SIM")),
+		"combatModelVersion": str(rec.get("combatModelVersion", "1"))
 	})
 
 func _clear_history() -> void:

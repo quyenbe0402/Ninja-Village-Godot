@@ -53,6 +53,7 @@ func _ready() -> void:
 	_test_invalid_formations()
 	_test_corrupted_saved_formation()
 	_test_valid_formation()
+	_test_combat_model_selection()
 	_test_production_preserved()
 	AppState.cleanup_test_storage()
 	print("app_state_tests: %d checks, %d failures" % [checks, failures.size()])
@@ -212,6 +213,43 @@ func _test_valid_formation() -> void:
 		_check(int(evolved.get("level", 0)) == 17, "valid level preserved")
 		_check(is_equal_approx(float(evolved.get("gearPower", 0.0)), AppState.equipment_power([60])), "valid equipment gearPower preserved")
 		_check(float(evolved.get("power", 0.0)) > 0.0, "valid unit has derived BP")
+
+func _test_combat_model_selection() -> void:
+	_check(AppState.combat_model == "LEGACY_SKILL_SIM", "default combat model is LEGACY_SKILL_SIM")
+	_check(AppState.combat_model_version == "1", "default combat model version is 1")
+	AppState.set_combat_model("SEQUENTIAL_BP_V1")
+	_check(AppState.combat_model == "SEQUENTIAL_BP_V1", "combat model selector accepts SEQUENTIAL_BP_V1")
+	var parsed = JSON.parse_string(FileAccess.get_file_as_string(AppState.settings_path()))
+	_check(parsed is Dictionary and str(parsed.get("combatModel", "")) == "SEQUENTIAL_BP_V1", "settings persist combatModel")
+	_check(parsed is Dictionary and str(parsed.get("combatModelVersion", "")) == "1", "settings persist combatModelVersion")
+	AppState.combat_model = "LEGACY_SKILL_SIM"
+	AppState.load_settings()
+	_check(AppState.combat_model == "SEQUENTIAL_BP_V1" and AppState.combat_model_version == "1", "settings reload restores combat model and version")
+	AppState.set_combat_model("NOT_A_MODEL")
+	_check(AppState.combat_model == "LEGACY_SKILL_SIM", "unknown combat model falls back to LEGACY_SKILL_SIM")
+	AppState.set_combat_model("SEQUENTIAL_BP_V1")
+	var scenario: Dictionary = AppState.scenario_from_formation(_valid_formation())
+	var strict_result: Dictionary = AppState.run_battle(scenario, 7, "STRICT", "B")
+	_check(strict_result.get("status") == "UNSUPPORTED" and str(strict_result.get("combatModel", "")) == "SEQUENTIAL_BP_V1", "SEQUENTIAL_BP_V1 is refused in STRICT mode")
+	var seq_result: Dictionary = AppState.run_battle(scenario, 7, "EXPERIMENTAL", "B")
+	_check(seq_result.get("status") == "EXPERIMENTAL_ONLY" and str(seq_result.get("combatModel", "")) == "SEQUENTIAL_BP_V1", "run_battle runs SEQUENTIAL_BP_V1 in EXPERIMENTAL mode")
+	_check(str(seq_result.get("combatModelVersion", "")) == "1", "sequential result carries combatModelVersion")
+	var saw_active_pair := false
+	var saw_collision := false
+	for ev in seq_result.get("events", []):
+		if ev is Dictionary and str(ev.get("kind", "")) == "active_pair":
+			saw_active_pair = true
+		if ev is Dictionary and str(ev.get("kind", "")) == "bp.collision":
+			saw_collision = true
+	_check(saw_active_pair and saw_collision, "sequential run emits active_pair and bp.collision events")
+	var legacy_result: Dictionary = AppState.run_battle(scenario, 7, "EXPERIMENTAL", "B", "LEGACY_SKILL_SIM")
+	_check(legacy_result.get("status") == "EXPERIMENTAL_ONLY", "explicit LEGACY_SKILL_SIM override runs legacy simulator")
+	var legacy_has_sequential_events := false
+	for ev in legacy_result.get("events", []):
+		if ev is Dictionary and (str(ev.get("kind", "")) == "active_pair" or str(ev.get("kind", "")) == "bp.collision"):
+			legacy_has_sequential_events = true
+	_check(not legacy_has_sequential_events, "legacy simulator does not emit sequential events")
+	AppState.set_combat_model("LEGACY_SKILL_SIM")
 
 func _test_production_preserved() -> void:
 	var production_after := _snapshot_protected(OS.get_user_data_dir())

@@ -5,6 +5,7 @@ var app: Control
 var params: Dictionary = {}
 var mode_selector: OptionButton
 var model_selector: OptionButton
+var combat_selector: OptionButton
 var speed_selector: OptionButton
 var status_label: Label
 
@@ -57,6 +58,23 @@ func _ready() -> void:
 		AppState.set_type13("B" if i == 0 else "A")
 		_flash("Đã lưu loại 13 model %s." % AppState.type13_model))
 	model_box.add_child(model_selector)
+
+	var combat_panel := UiKit.panel(UiKit.PANEL)
+	content.add_child(combat_panel)
+	var combat_box := UiKit.vbox(combat_panel, 6)
+	combat_box.add_child(UiKit.label("Mô hình chiến đấu", 17))
+	combat_box.add_child(UiKit.label(
+		"LEGACY_SKILL_SIM (mặc định) giữ mô hình cũ. SEQUENTIAL_BP_V1 là mô hình tuần tự thử nghiệm " +
+		"(EXPERIMENTAL_ONLY), không phải công thức gốc C 8.1.", 13, UiKit.MUTED))
+	combat_selector = OptionButton.new()
+	combat_selector.custom_minimum_size = Vector2(0, 44)
+	combat_selector.add_item("LEGACY_SKILL_SIM")
+	combat_selector.add_item("SEQUENTIAL_BP_V1 (thử nghiệm)")
+	combat_selector.select(0 if AppState.combat_model == "LEGACY_SKILL_SIM" else 1)
+	combat_selector.item_selected.connect(func(i):
+		AppState.set_combat_model("LEGACY_SKILL_SIM" if i == 0 else "SEQUENTIAL_BP_V1")
+		_flash("Đã lưu mô hình chiến đấu %s v%s." % [AppState.combat_model, AppState.combat_model_version]))
+	combat_box.add_child(combat_selector)
 
 	var speed_panel := UiKit.panel(UiKit.PANEL)
 	content.add_child(speed_panel)

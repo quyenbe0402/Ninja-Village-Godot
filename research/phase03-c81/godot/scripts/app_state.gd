@@ -11,11 +11,16 @@ const MAX_LEVEL := 99
 const MAX_ROUNDS := 100
 const MAX_UNITS_PER_SIDE := 32
 const PROTECTED_FILES := ["formations.json", "history.json", "settings.json"]
+const COMBAT_MODELS := ["LEGACY_SKILL_SIM", "SEQUENTIAL_BP_V1"]
+const COMBAT_MODEL_VERSION := "1"
+const DEFAULT_COMBAT_MODEL := "LEGACY_SKILL_SIM"
 
 var engine_root: EngineRoot
 var description: DescriptionResolver
 var mode: String = "STRICT"
 var type13_model: String = "B"
+var combat_model: String = "LEGACY_SKILL_SIM"
+var combat_model_version: String = "1"
 var playback_speed: int = 1
 var formations: Array = []
 var history: Array = []
@@ -144,11 +149,16 @@ func set_type13(model: String) -> void:
 	engine_root.set_type13_model(model)
 	save_settings()
 
+func set_combat_model(new_model: String) -> void:
+	combat_model = new_model if COMBAT_MODELS.has(new_model) else DEFAULT_COMBAT_MODEL
+	combat_model_version = COMBAT_MODEL_VERSION
+	save_settings()
+
 func save_settings() -> void:
 	var f := FileAccess.open(settings_path(), FileAccess.WRITE)
 	if f == null:
 		return
-	f.store_string(JSON.stringify({"mode": mode, "type13Model": type13_model, "playbackSpeed": playback_speed}, "\t"))
+	f.store_string(JSON.stringify({"mode": mode, "type13Model": type13_model, "combatModel": combat_model, "combatModelVersion": combat_model_version, "playbackSpeed": playback_speed}, "\t"))
 	f.close()
 
 func load_settings() -> void:
@@ -164,6 +174,9 @@ func load_settings() -> void:
 	if mode != "STRICT" and mode != "EXPERIMENTAL":
 		mode = "STRICT"
 	type13_model = str(parsed.get("type13Model", "B"))
+	var parsed_combat_model := str(parsed.get("combatModel", DEFAULT_COMBAT_MODEL))
+	combat_model = parsed_combat_model if COMBAT_MODELS.has(parsed_combat_model) else DEFAULT_COMBAT_MODEL
+	combat_model_version = str(parsed.get("combatModelVersion", COMBAT_MODEL_VERSION))
 	playback_speed = int(parsed.get("playbackSpeed", 1))
 	engine_root.engine.set_mode(mode)
 	engine_root.set_type13_model(type13_model)
@@ -471,15 +484,18 @@ func _unit_from_entry(entry: Dictionary, side: String) -> Dictionary:
 		unit["isCommemSusanooSasuke"] = bool(entry["isCommemSusanooSasuke"])
 	return unit
 
-func run_battle(scenario: Dictionary, seed_value: int, battle_mode: String, model: String) -> Dictionary:
+func run_battle(scenario: Dictionary, seed_value: int, battle_mode: String, model: String, combat_model_override: String = "") -> Dictionary:
 	# Validate before touching RNG, event log or battle state (G11).
 	var validation := validate_scenario(scenario)
 	if not validation["ok"]:
 		return {"status": "INVALID_FORMATION", "mode": battle_mode, "reason": "invalid formation", "errors": validation["errors"]}
+	var effective_model := combat_model_override if combat_model_override != "" else combat_model
+	if not COMBAT_MODELS.has(effective_model):
+		effective_model = DEFAULT_COMBAT_MODEL
 	engine_root.reset(seed_value)
 	engine_root.set_type13_model(model)
 	engine_root.engine.set_mode(battle_mode)
-	var sim := engine_root.make_simulator(int(scenario.get("maxRounds", 10)), 4)
+	var sim = engine_root.make_battle_simulator(int(scenario.get("maxRounds", 10)), 4, effective_model, int(scenario.get("maxConfrontations", 100)), int(scenario.get("maxRevivesPerUnit", 1)))
 	return sim.run(scenario)
 
 # ---------- saved formations / history ----------

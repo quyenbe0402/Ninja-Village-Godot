@@ -11,6 +11,8 @@ var formation: Dictionary = {}
 var seed_value := 1
 var battle_mode := "EXPERIMENTAL"
 var model := "B"
+var combat_model := "LEGACY_SKILL_SIM"
+var combat_model_version := "1"
 var detail_box: VBoxContainer
 
 func _ready() -> void:
@@ -22,6 +24,8 @@ func _ready() -> void:
 	seed_value = int(payload.get("seed", record.get("seed", 1)))
 	battle_mode = str(payload.get("mode", record.get("mode", "EXPERIMENTAL")))
 	model = str(payload.get("model", record.get("type13Model", "B")))
+	combat_model = str(payload.get("combatModel", record.get("combatModel", "LEGACY_SKILL_SIM")))
+	combat_model_version = str(payload.get("combatModelVersion", record.get("combatModelVersion", "1")))
 
 	var root := VBoxContainer.new()
 	root.set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -45,8 +49,8 @@ func _ready() -> void:
 		"max_rounds", "draw": outcome_color = UiKit.WARN
 	root.add_child(UiKit.label(UiKit.outcome_text(outcome), 28, outcome_color))
 	root.add_child(UiKit.label(
-		"Seed %d · %s · loại 13 model %s · %d vòng · %s" % [
-			seed_value, battle_mode, model, int(record.get("rounds", 0)),
+		"Seed %d · %s · loại 13 model %s · mô hình chiến đấu %s v%s · %d vòng · %s" % [
+			seed_value, battle_mode, model, combat_model, combat_model_version, int(record.get("rounds", 0)),
 			str(record.get("formationName", formation.get("name", "")))], 14, UiKit.MUTED))
 
 	var scroll := UiKit.scroll(root)
@@ -159,5 +163,6 @@ func _replay(new_seed: int) -> void:
 		return
 	app.show_screen("battle", {
 		"scenario": scenario, "formation": formation, "seed": new_seed,
-		"mode": battle_mode, "model": model
+		"mode": battle_mode, "model": model,
+		"combatModel": combat_model, "combatModelVersion": combat_model_version
 	})
