@@ -12,7 +12,11 @@ func _ready() -> void:
 	_probe_g5_replay_sync()
 	_probe_g6_evolution_stage()
 	_probe_g7_saved_formation()
+	_probe_g9_storage_isolation()
+	_probe_g10_explicit_overrides()
+	_probe_g11_invalid_validation()
 	print("PHASE031_PROBE_JSON=" + JSON.stringify(findings))
+	AppState.cleanup_test_storage()
 	get_tree().quit(0)
 
 func _root_cards() -> Array:
@@ -139,11 +143,7 @@ func _probe_g6_evolution_stage() -> void:
 	}
 
 func _probe_g7_saved_formation() -> void:
-	var backup := ""
-	var had_backup := FileAccess.file_exists(AppState.FORMATIONS_PATH)
-	if had_backup:
-		backup = FileAccess.get_file_as_string(AppState.FORMATIONS_PATH)
-	var original: Array = AppState.formations.duplicate(true)
+	# Uses only isolated test storage; never backs up or rewrites production save files.
 	AppState.formations = [
 		{"name": "probe-save", "maxRounds": 10,
 		"allies": [{"instanceId": "allies_1", "heroId": "11100", "rootHeroId": "10100", "stageIndex": 1, "level": 17, "equipment": [60]}],
@@ -156,11 +156,58 @@ func _probe_g7_saved_formation() -> void:
 	var first: Dictionary = loaded[0]["allies"][0] if loaded.size() > 0 and loaded[0].get("allies") is Array and loaded[0]["allies"].size() > 0 else {}
 	var loaded_equipment: Array = first.get("equipment", []) if first.get("equipment") is Array else []
 	var ok: bool = loaded.size() == 1 and str(first.get("heroId", "")) == "11100" and int(first.get("stageIndex", -1)) == 1 and int(first.get("level", 0)) == 17 and loaded_equipment.size() == 1 and int(loaded_equipment[0]) == 60
-	AppState.formations = original
-	if had_backup:
-		var f := FileAccess.open(AppState.FORMATIONS_PATH, FileAccess.WRITE)
-		f.store_string(backup)
-		f.close()
-	else:
-		DirAccess.remove_absolute(ProjectSettings.globalize_path(AppState.FORMATIONS_PATH))
-	findings["G7_saved_formation"] = {"loaded": loaded.size(), "first": first, "resolved": ok}
+	findings["G7_saved_formation"] = {"loaded": loaded.size(), "first": first, "storageDir": AppState.storage_dir, "resolved": ok}
+
+func _probe_g9_storage_isolation() -> void:
+	var status: Dictionary = AppState.storage_status()
+	var dir := str(status.get("storageDir", ""))
+	findings["G9_storage_isolation"] = {
+		"testStorage": status.get("testStorage"), "storageDir": dir,
+		"productionUserDir": status.get("userDataDir"),
+		"resolved": status.get("testStorage") == true and dir.contains("ninja-village-test-storage") and not dir.begins_with("user://")
+	}
+
+func _probe_g10_explicit_overrides() -> void:
+	var formation := {"name": "probe", "maxRounds": 5,
+		"allies": [
+			{"heroId": "10142", "level": 10, "isNaruto": false},
+			{"heroId": "15117", "level": 10, "isCommemSusanooSasuke": false},
+			{"heroId": "15343", "level": 10}
+		],
+		"enemies": [{"heroId": "10101", "level": 10}]}
+	var scenario: Dictionary = AppState.scenario_from_formation(formation)
+	var allies: Array = scenario.get("allies", [])
+	var ok: bool = allies.size() == 3 and allies[0].get("isNaruto") == false and allies[1].get("isCommemSusanooSasuke") == false and allies[2].get("isNaruto") == false
+	findings["G10_explicit_overrides"] = {
+		"hero10142_naruto_false": allies[0].get("isNaruto") if allies.size() > 0 else null,
+		"hero15117_commem_false": allies[1].get("isCommemSusanooSasuke") if allies.size() > 1 else null,
+		"hero15343_type42_no_naruto_name": allies[2].get("isNaruto") if allies.size() > 2 else null,
+		"resolved": ok
+	}
+
+func _probe_g11_invalid_validation() -> void:
+	var output := {}
+	for hero_id in ["999999", ""]:
+		var formation := {"name": "probe", "maxRounds": 5,
+			"allies": [{"heroId": hero_id, "level": 10}],
+			"enemies": [{"heroId": "10101", "level": 10}]}
+		var validation: Dictionary = AppState.validate_formation(formation)
+		var scenario: Dictionary = AppState.scenario_from_formation(formation)
+		var rng_before: int = AppState.engine_root.rng.draws.size()
+		var log_before: int = AppState.engine_root.log_ref.events.size()
+		var battle: Dictionary = AppState.run_battle(scenario, 1, "EXPERIMENTAL", "B")
+		output[hero_id if hero_id != "" else "<empty>"] = {
+			"validationOk": validation.get("ok"),
+			"errorCodes": (validation.get("errors", []) as Array).map(func(e): return e.get("code")),
+			"scenarioStatus": scenario.get("status"),
+			"battleStatus": battle.get("status"),
+			"unitsBuilt": (scenario.get("allies", []) as Array).size() + (scenario.get("enemies", []) as Array).size(),
+			"rngUnchanged": AppState.engine_root.rng.draws.size() == rng_before,
+			"logUnchanged": AppState.engine_root.log_ref.events.size() == log_before
+		}
+	var resolved := true
+	for key in output.keys():
+		var row: Dictionary = output[key]
+		if row["validationOk"] != false or row["battleStatus"] != "INVALID_FORMATION" or row["unitsBuilt"] != 0 or row["rngUnchanged"] != true or row["logUnchanged"] != true:
+			resolved = false
+	findings["G11_invalid_validation"] = {"cases": output, "resolved": resolved}

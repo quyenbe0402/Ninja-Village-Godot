@@ -299,13 +299,17 @@ func _test_replay_and_save() -> void:
 		var first_ally: Dictionary = seeded_frames[0]["allies"][0]
 		check((first_ally["statuses"] as Array).has("seal"), "replay first frame keeps initial scenario status")
 	var saved := BattleReplay.to_record(result, scenario, 33, "EXPERIMENTAL", "B")
-	var path := "user://formations_test.json"
+	# Test artifact goes to a unique temp dir, never to user:// player storage (G9).
+	var temp_dir := OS.get_temp_dir().path_join("ninja-village-test-storage").path_join("engine-%d-%d" % [OS.get_process_id(), Time.get_ticks_usec()])
+	DirAccess.make_dir_recursive_absolute(temp_dir)
+	var path := temp_dir.path_join("formations_test.json")
 	var f := FileAccess.open(path, FileAccess.WRITE)
 	f.store_string(JSON.stringify({"formations": [{"name": "test", "allies": scenario["allies"], "enemies": scenario["enemies"]}]}))
 	f.close()
 	var loaded = JSON.parse_string(FileAccess.get_file_as_string(path))
 	check_eq(loaded["formations"][0]["allies"][0]["instanceId"], "a1", "formation save and load")
-	DirAccess.remove_absolute(ProjectSettings.globalize_path(path))
+	DirAccess.remove_absolute(path)
+	DirAccess.remove_absolute(temp_dir)
 	check_eq(saved["seed"], 33, "replay record keeps the seed")
 
 func _test_default_3v3_diagnostic() -> void:

@@ -7,7 +7,7 @@ extends SceneTree
 func _initialize() -> void:
 	var args := OS.get_cmdline_user_args()
 	var input_path := "res://fixtures/scenarios.json"
-	var output_path := "user://godot_results.jsonl"
+	var output_path := OS.get_temp_dir().path_join("ninja-village-test-storage").path_join("godot_results_%d.jsonl" % OS.get_process_id())
 	var index := 0
 	while index < args.size():
 		if args[index] == "--in" and index + 1 < args.size():

@@ -146,9 +146,9 @@ func _ready() -> void:
 	_check(battle.result.get("status") == "UNSUPPORTED", "STRICT battle refused")
 	await get_tree().process_frame
 
-	# Clean up the test artifacts from user storage.
-	AppState.clear_history()
-	AppState.formations = []
-	AppState.save_formations()
+	_check(AppState.test_storage == true, "ui smoke runs on isolated test storage")
+	_check(not AppState.storage_dir.begins_with("user://"), "ui smoke storage is not user://")
+	# No cleanup of production data: all writes above went to isolated temporary storage.
 	print("ui_smoke: " + ("FAILED" if failed else "PASSED"))
+	AppState.cleanup_test_storage()
 	get_tree().quit(1 if failed else 0)

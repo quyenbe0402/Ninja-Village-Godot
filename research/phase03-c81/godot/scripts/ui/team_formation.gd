@@ -232,6 +232,11 @@ func _load_selected_formation() -> void:
 	load_formation(AppState.formations[saved_selector.selected])
 
 func load_formation(formation: Dictionary) -> void:
+	var validation: Dictionary = AppState.validate_formation(formation)
+	if not validation["ok"]:
+		status_label.text = "Không tải được đội hình: %s" % _validation_summary(validation["errors"])
+		status_label.add_theme_color_override("font_color", UiKit.ENEMY)
+		return
 	var allies: Array = formation.get("allies", [])
 	var allies_count := allies.size()
 	if allies_count <= 1:
@@ -276,8 +281,24 @@ func _apply_entries(slots: Array, entries: Array) -> void:
 					break
 		slot["gear"].select(gear_index)
 
+func _validation_summary(errors: Array) -> String:
+	var parts: Array = []
+	for e in errors:
+		if e is Dictionary:
+			parts.append("%s (%s)" % [str(e.get("code", "error")), str(e.get("path", ""))])
+	return ", ".join(parts) if not parts.is_empty() else "lỗi không xác định"
+
 func _start_battle() -> void:
 	var formation := _current_formation()
+	var validation: Dictionary = AppState.validate_formation(formation)
+	if not validation["ok"]:
+		status_label.text = "Đội hình không hợp lệ: %s" % _validation_summary(validation["errors"])
+		status_label.add_theme_color_override("font_color", UiKit.ENEMY)
+		return
 	var scenario := AppState.scenario_from_formation(formation)
+	if scenario.get("status") == "INVALID_FORMATION":
+		status_label.text = "Đội hình không hợp lệ: %s" % _validation_summary(scenario.get("validationErrors", []))
+		status_label.add_theme_color_override("font_color", UiKit.ENEMY)
+		return
 	var seed_value := 1 + (Time.get_ticks_msec() % 100000)
 	app.show_screen("battle", {"scenario": scenario, "formation": formation, "seed": seed_value, "mode": AppState.mode, "model": AppState.type13_model})

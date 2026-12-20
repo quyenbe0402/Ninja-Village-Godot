@@ -129,7 +129,14 @@ func _start(same_seed: bool) -> void:
 		return
 	if result.get("status") != "EXPERIMENTAL_ONLY":
 		battle_box.visible = false
-		notice_box.add_child(UiKit.label("Không chạy được trận: %s" % str(result.get("reason", result.get("status"))), 16, UiKit.ENEMY))
+		var detail := str(result.get("reason", result.get("status")))
+		if result.get("errors") is Array and not (result["errors"] as Array).is_empty():
+			var codes: Array = []
+			for e in result["errors"]:
+				if e is Dictionary:
+					codes.append(str(e.get("code", "error")))
+			detail = ", ".join(codes)
+		notice_box.add_child(UiKit.label("Không chạy được trận: %s" % detail, 16, UiKit.ENEMY))
 		return
 	battle_box.visible = true
 	if not AppState.engine_root.log_ref.events.is_empty():
