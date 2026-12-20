@@ -1,5 +1,13 @@
 # PROJECT_STATUS — Trạng thái dự án
 
+## 2026-12-21 — Nhánh phục hồi file lưu
+
+`fix/phase03-save-recovery` phát triển từ `3faf208` trong bản làm việc riêng. Phạm vi gồm AppState, SaveStore, bốn màn hình và kiểm thử. Luật chiến đấu và dữ liệu gốc giữ nguyên. Bảng trạng thái ngày 20/12 phía dưới mô tả bản trước đợt này.
+
+Kết quả trên nhánh với ba file hồ sơ có sẵn gồm 111 test JavaScript, 200 kiểm tra engine, 244 kiểm tra AppState, 171 kiểm tra mô phỏng tuần tự và 9 test Python. Số kiểm tra AppState giảm một cho mỗi file hồ sơ chưa tồn tại.
+
+Chạy `godot --headless --path research/phase03-c81/godot res://tests/app_state_tests.tscn` sau khi import bằng Godot 4.8. Bộ AppState của nhánh này có 244 kiểm tra. Cơ chế sao lưu và các giới hạn được ghi trong `docs/KNOWN_BUGS.md`.
+
 Cập nhật: 2026-12-20 (đã áp dụng Phase 03.1 Runtime Integration Rework, Phase 03.2 Runtime Corrections + Combat Research, Phase 03.3 Stage A–J và Priority 2 Visual Battle trên baseline `v0.3.0-audit-baseline`).
 
 Priority 2 (màn hình trận đấu): sân đấu trực quan với thẻ nhân vật, portrait, thanh BP động, dự bị theo thứ tự, hiệu ứng kỹ năng/va chạm/sát thương/ngã xuống/thay người, màn thắng-thua, tốc độ 1x–2x–4x và nút bỏ qua. Ảnh và MP4 chứng minh hiển thị thực tế nằm trong `docs/visual-battle/` (xem README ở đó). Luật chiến đấu, RNG và kết quả trận không đổi.

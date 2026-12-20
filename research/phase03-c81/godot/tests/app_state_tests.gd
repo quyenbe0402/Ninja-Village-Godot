@@ -54,6 +54,7 @@ func _ready() -> void:
 	_test_corrupted_saved_formation()
 	_test_valid_formation()
 	_test_combat_model_selection()
+	_test_recovery()
 	_test_production_preserved()
 	AppState.cleanup_test_storage()
 	print("app_state_tests: %d checks, %d failures" % [checks, failures.size()])
@@ -195,6 +196,8 @@ func _test_corrupted_saved_formation() -> void:
 	AppState.formations = []
 	AppState.load_formations()
 	_check(AppState.formations.size() == 1, "saved formation with invalid entry loads for inspection")
+	_check(FileAccess.get_file_as_string(path + ".corrupt") == "{ not valid json", "truncated original preserved")
+	DirAccess.remove_absolute(path + ".corrupt")
 	var validation: Dictionary = AppState.validate_formation(AppState.formations[0])
 	_check(not validation["ok"] and _has_error_code(validation, "unknown_hero_id"), "saved corrupted formation entry rejected by validation")
 	AppState.formations = []
@@ -256,3 +259,91 @@ func _test_combat_model_selection() -> void:
 func _test_production_preserved() -> void:
 	var production_after := _snapshot_protected(OS.get_user_data_dir())
 	_check(JSON.stringify(production_before) == JSON.stringify(production_after), "production player files unchanged byte-for-byte after sentinel suite")
+
+func _write_profile(path: String, text: String) -> void:
+	var file := FileAccess.open(path, FileAccess.WRITE)
+	file.store_string(text)
+	file.close()
+
+func _test_recovery() -> void:
+	if not AppState.test_storage_owned:
+		_check(false, "recovery tests require a disposable directory")
+		return
+	var fp := AppState.formations_path()
+	var hp := AppState.history_path()
+	var sp := AppState.settings_path()
+	_write_profile(fp + ".corrupt", "prior backup")
+	var damaged := JSON.stringify({"formations": [{"name": "Đầu"}, null, {"name": "Cuối"}]})
+	var records := [{"seed": 1}, 12, {"scenario": null}, {"summary": []},
+		{"finalState": {"allies": [null]}}, {"skillCounts": {"2": {}}},
+		{"scenario": {"enemies": [false]}}, {"eventStats": {}}, {"seed": 2}]
+	_write_profile(fp, damaged)
+	_write_profile(hp, JSON.stringify({"records": records}))
+	_write_profile(sp, JSON.stringify({"mode": "STRICT", "type13Model": "A", "playbackSpeed": {}}))
+	AppState.storage_errors.clear()
+	AppState.load_formations()
+	AppState.load_history()
+	AppState.load_settings()
+	_check(AppState.storage_errors.size() == 9, "all damaged fields reported")
+	_check(AppState.playback_speed == 1 and AppState.type13_model == "A", "repair only bad setting")
+	_check(AppState.formations.size() == 2 and AppState.formations.back().name == "Cuối", "retain later formation")
+	_check(AppState.history.size() == 2 and AppState.history.back().seed == 2, "retain later battle")
+	_check(FileAccess.get_file_as_string(fp) == damaged, "no rewrite on read")
+	var main = load("res://scenes/main.tscn").instantiate()
+	add_child(main)
+	main.show_screen("formation")
+	_check(main.current_screen.saved_selector.item_count == 2, "both choices reachable")
+	_check(main.current_screen.status_label.text.contains("Bản gốc"), "formation recovery notice")
+	main.show_screen("history")
+	_check(main.current_screen.list_box.get_child(0).text.contains("Không đọc được"), "history recovery notice")
+	_check(main.current_screen.list_box.find_children("*", "Button", false, false).size() == 2, "two complete history rows")
+	main.current_screen._show_detail(AppState.history.back())
+	_check(main.current_screen.detail_box.get_child_count() >= 4, "legacy detail opens")
+	var input := _valid_formation()
+	_check(AppState.save_formation(input), "new formation succeeds after recovery")
+	_check(not input.has("savedAt"), "caller input unchanged")
+	input.allies.clear()
+	_check(AppState.formations.back().allies.size() == 2, "saved formation is a snapshot")
+	_check(FileAccess.get_file_as_string(fp + ".corrupt") == "prior backup", "earlier backup retained")
+	_check(FileAccess.get_file_as_string(fp + ".corrupt.1") == damaged, "second backup retained")
+	AppState.load_formations()
+	_check(AppState.formations.size() == 3, "valid formations survive restart")
+	var entry := {"seed": 3, "summary": {"totalDamageDealt": 0.25}}
+	_check(AppState.add_history(entry), "history writes after recovery")
+	entry.summary.totalDamageDealt = 2.0
+	_check(AppState.history.front().summary.totalDamageDealt == 0.25, "history owns its nested data")
+	_check(FileAccess.get_file_as_string(hp + ".corrupt") == JSON.stringify({"records": records}), "original history retained")
+	AppState.load_history()
+	_check(AppState.history.size() == 3 and AppState.history[0].seed == 3, "newest record first")
+	_check(AppState.save_settings() and FileAccess.file_exists(sp + ".corrupt"), "damaged settings retained")
+	_check(not AppState.needs_recovery(AppState.SETTINGS_FILE), "successful save clears recovery warning")
+	_write_profile(sp, JSON.stringify({"playbackSpeed": "4", "mode": "BROKEN", "type13Model": []}))
+	AppState.load_settings()
+	_check(AppState.playback_speed == 4 and AppState.mode == "STRICT" and AppState.type13_model == "B", "old numeric string and safe defaults")
+	_check(AppState.needs_recovery(AppState.SETTINGS_FILE), "bad model or mode flagged")
+	var before := _snapshot_protected(AppState.storage_dir)
+	# A directory in place of the staging file forces a write failure even as root.
+	for path in [hp, fp, sp]:
+		_check(DirAccess.make_dir_absolute(path + ".pending") == OK, "block temporary file")
+	_check(not AppState.add_history({"seed": 4}) and AppState.history.size() == 3, "failed append rolled back")
+	main.current_screen._clear_history()
+	main.current_screen._clear_history()
+	_check(AppState.history.size() == 3 and not main.current_screen.clear_button.disabled, "failed clear keeps rows")
+	main.show_screen("formation")
+	main.current_screen._save_formation()
+	_check(AppState.formations.size() == 3 and main.current_screen.status_label.text.contains("Không thể lưu"), "failed formation save is visible")
+	main.show_screen("settings")
+	main.current_screen.speed_selector.item_selected.emit(1)
+	_check(main.current_screen.status_label.text.contains("không ghi được"), "failed settings save is visible")
+	_check(before == _snapshot_protected(AppState.storage_dir), "all three originals unchanged")
+	for path in [hp, fp, sp]:
+		DirAccess.remove_absolute(path + ".pending")
+	main.free()
+	var many := []
+	for i in AppState.MAX_HISTORY + 3:
+		many.append({"seed": i})
+	_write_profile(hp, JSON.stringify({"records": many}))
+	AppState.load_history()
+	_check(AppState.history.size() == AppState.MAX_HISTORY and AppState.history.back().seed == 49, "cap preserves newest rows")
+	_check(AppState.clear_history() and AppState.history.is_empty(), "clear succeeds after storage recovers")
+	_check(not FileAccess.file_exists(hp + ".corrupt.1"), "explicit clear does not make a new backup")

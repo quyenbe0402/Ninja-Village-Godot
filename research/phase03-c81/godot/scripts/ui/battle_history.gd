@@ -44,6 +44,8 @@ func _ready() -> void:
 
 func _build_list() -> void:
 	UiKit.clear_children(list_box)
+	if AppState.needs_recovery(AppState.HISTORY_FILE):
+		list_box.add_child(UiKit.label("Không đọc được toàn bộ lịch sử. Chỉ hiển thị các trận còn đọc được.", 14, UiKit.WARN))
 	if AppState.history.is_empty():
 		list_box.add_child(UiKit.label("Chưa có trận nào được lưu.", 15, UiKit.MUTED))
 		return
@@ -162,7 +164,9 @@ func _clear_history() -> void:
 		clear_button.text = "Bấm lần nữa để xóa"
 		return
 	clear_armed = false
-	AppState.clear_history()
+	if not AppState.clear_history():
+		clear_button.text = "Xóa thất bại · Thử lại"
+		return
 	clear_button.text = "Xóa lịch sử"
 	clear_button.disabled = true
 	detail_scroll.visible = false

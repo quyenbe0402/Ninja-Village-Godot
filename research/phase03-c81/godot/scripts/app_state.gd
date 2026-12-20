@@ -30,7 +30,11 @@ var pending: Dictionary = {}
 var storage_dir: String = "user://"
 var test_storage: bool = false
 var test_storage_owned: bool = false
-var storage_errors: Array = []
+const SaveStore := preload("res://scripts/save_store.gd")
+var _store := SaveStore.new()
+var storage_errors: Array:
+	get: return _store.errors
+	set(value): _store.errors = value
 
 func _ready() -> void:
 	_configure_storage()
@@ -99,6 +103,9 @@ func history_path() -> String:
 func settings_path() -> String:
 	return storage_file_path(SETTINGS_FILE)
 
+func needs_recovery(file_name: String) -> bool:
+	return _store.needs_recovery(storage_file_path(file_name))
+
 func storage_status() -> Dictionary:
 	return {
 		"storageDir": storage_dir,
@@ -139,55 +146,59 @@ func _remove_tree(path: String) -> void:
 
 # ---------- settings ----------
 
-func set_mode(new_mode: String) -> void:
-	mode = new_mode
+func set_mode(new_mode: String) -> bool:
+	mode = "EXPERIMENTAL" if new_mode == "EXPERIMENTAL" else "STRICT"
 	engine_root.engine.set_mode(mode)
-	save_settings()
+	return save_settings()
 
-func set_type13(model: String) -> void:
-	type13_model = model
-	engine_root.set_type13_model(model)
-	save_settings()
+func set_type13(model: String) -> bool:
+	type13_model = "A" if model == "A" else "B"
+	engine_root.set_type13_model(type13_model)
+	return save_settings()
 
 func combat_model_default_version(model: String) -> String:
 	return "2" if model == "SEQUENTIAL_BP_V2" else "1"
 
-func set_combat_model(new_model: String) -> void:
+func set_combat_model(new_model: String) -> bool:
 	combat_model = new_model if COMBAT_MODELS.has(new_model) else DEFAULT_COMBAT_MODEL
 	combat_model_version = combat_model_default_version(combat_model)
-	save_settings()
+	return save_settings()
 
-func save_settings() -> void:
-	var f := FileAccess.open(settings_path(), FileAccess.WRITE)
-	if f == null:
-		return
-	f.store_string(JSON.stringify({"mode": mode, "type13Model": type13_model, "combatModel": combat_model, "combatModelVersion": combat_model_version, "playbackSpeed": playback_speed}, "\t"))
-	f.close()
+func save_settings() -> bool:
+	return _store.save(settings_path(), {
+		"mode": mode, "type13Model": type13_model, "combatModel": combat_model,
+		"combatModelVersion": combat_model_version, "playbackSpeed": playback_speed
+	})
 
 func load_settings() -> void:
 	var path := settings_path()
-	if not FileAccess.file_exists(path):
+	var parsed = _store.read_object(path, "corrupted_settings")
+	if parsed == null:
 		return
-	var parser := JSON.new()
-	if parser.parse(FileAccess.get_file_as_string(path)) != OK or not (parser.data is Dictionary):
-		storage_errors.append(_storage_error("corrupted_settings", path, "settings file must contain an object"))
-		return
-	var parsed: Dictionary = parser.data
 	mode = str(parsed.get("mode", "STRICT"))
 	if mode != "STRICT" and mode != "EXPERIMENTAL":
+		_store.report(path, "corrupted_settings", "invalid mode")
 		mode = "STRICT"
-	type13_model = str(parsed.get("type13Model", "B"))
+	if str(parsed.get("type13Model", "B")) not in ["A", "B"]:
+		_store.report(path, "corrupted_settings", "invalid type13Model")
+	type13_model = "A" if str(parsed.get("type13Model")) == "A" else "B"
 	var parsed_combat_model := str(parsed.get("combatModel", DEFAULT_COMBAT_MODEL))
 	# Old settings saved the previous sequential selection as SEQUENTIAL_BP_V1; new
 	# battles use the current rules version. Saved history records keep their own
 	# combatModelVersion and replay under that saved version.
+	if not COMBAT_MODELS.has(parsed_combat_model):
+		_store.report(path, "corrupted_settings", "invalid combatModel")
 	if parsed_combat_model == "SEQUENTIAL_BP_V1":
 		combat_model = "SEQUENTIAL_BP_V2"
 		combat_model_version = "2"
 	else:
 		combat_model = parsed_combat_model if COMBAT_MODELS.has(parsed_combat_model) else DEFAULT_COMBAT_MODEL
-		combat_model_version = str(parsed.get("combatModelVersion", combat_model_default_version(combat_model)))
-	playback_speed = int(parsed.get("playbackSpeed", 1))
+		combat_model_version = combat_model_default_version(combat_model)
+	var speed = _parse_int_id(parsed.get("playbackSpeed", 1))
+	if speed == null or not BattlePresentation.SPEEDS.has(speed):
+		_store.report(path, "corrupted_settings", "invalid playbackSpeed")
+		speed = BattlePresentation.clamp_speed(speed) if speed != null else 1
+	playback_speed = speed
 	engine_root.engine.set_mode(mode)
 	engine_root.set_type13_model(type13_model)
 
@@ -275,9 +286,6 @@ func _validation_error(code: String, path: String, message: String, value = null
 	if value != null:
 		out["value"] = value
 	return out
-
-func _storage_error(code: String, path: String, message: String) -> Dictionary:
-	return {"code": code, "path": path, "message": message}
 
 func _parse_int_id(value) -> Variant:
 	if typeof(value) == TYPE_INT:
@@ -518,57 +526,42 @@ func run_battle(scenario: Dictionary, seed_value: int, battle_mode: String, mode
 
 # ---------- saved formations / history ----------
 
-func save_formation(formation: Dictionary) -> void:
-	formation["savedAt"] = Time.get_datetime_string_from_system()
-	formations.append(formation)
-	save_formations()
+func save_formation(formation: Dictionary) -> bool:
+	var snapshot := formation.duplicate(true)
+	snapshot["savedAt"] = Time.get_datetime_string_from_system()
+	formations.append(snapshot)
+	if save_formations():
+		return true
+	formations.pop_back()
+	return false
 
-func save_formations() -> void:
-	var path := formations_path()
-	var f := FileAccess.open(path, FileAccess.WRITE)
-	if f == null:
-		storage_errors.append(_storage_error("write_failed", path, "cannot write formations file"))
-		return
-	f.store_string(JSON.stringify({"schema": "ninja-village/phase03/formations/v1", "formations": formations}, "\t"))
-	f.close()
+func save_formations() -> bool:
+	return _store.save(formations_path(), {"schema": "ninja-village/phase03/formations/v1", "formations": formations})
 
 func load_formations() -> void:
-	var path := formations_path()
-	if not FileAccess.file_exists(path):
-		return
-	var text := FileAccess.get_file_as_string(path)
-	var parser := JSON.new()
-	if parser.parse(text) != OK or not (parser.data is Dictionary) or not (parser.data.get("formations") is Array):
-		storage_errors.append(_storage_error("corrupted_saved_formations", path, "saved formations file must contain a formations array"))
-		return
-	formations = parser.data["formations"]
+	# Keep dictionary entries available for inspection and full validation on load.
+	var rows = _store.read_rows(formations_path(), "formations", "corrupted_saved_formations")
+	if rows != null:
+		formations = rows
 
-func add_history(record: Dictionary) -> void:
-	history.push_front(record)
-	while history.size() > MAX_HISTORY:
-		history.pop_back()
-	var path := history_path()
-	var f := FileAccess.open(path, FileAccess.WRITE)
-	if f == null:
-		storage_errors.append(_storage_error("write_failed", path, "cannot write history file"))
-		return
-	f.store_string(JSON.stringify({"schema": "ninja-village/phase03/history/v1", "records": history}, "\t"))
-	f.close()
+func add_history(record: Dictionary) -> bool:
+	var updated := history.slice(0, MAX_HISTORY - 1)
+	updated.push_front(record.duplicate(true))
+	if not _store.save(history_path(), {"schema": "ninja-village/phase03/history/v1", "records": updated}):
+		return false
+	history = updated
+	return true
 
 func load_history() -> void:
-	var path := history_path()
-	if not FileAccess.file_exists(path):
+	var rows = _store.read_rows(history_path(), "records", "corrupted_history", SaveStore.history_row)
+	if rows == null:
 		return
-	var parser := JSON.new()
-	if parser.parse(FileAccess.get_file_as_string(path)) == OK and parser.data is Dictionary and parser.data.get("records") is Array:
-		history = parser.data["records"]
-	else:
-		storage_errors.append(_storage_error("corrupted_history", path, "history file must contain a records array"))
+	if rows.size() > MAX_HISTORY:
+		_store.report(history_path(), "corrupted_history", "history exceeds record limit")
+	history = rows.slice(0, MAX_HISTORY)
 
-func clear_history() -> void:
+func clear_history() -> bool:
+	if not _store.save(history_path(), {"schema": "ninja-village/phase03/history/v1", "records": []}, false):
+		return false
 	history = []
-	var path := history_path()
-	var f := FileAccess.open(path, FileAccess.WRITE)
-	if f != null:
-		f.store_string(JSON.stringify({"schema": "ninja-village/phase03/history/v1", "records": []}, "\t"))
-		f.close()
+	return true

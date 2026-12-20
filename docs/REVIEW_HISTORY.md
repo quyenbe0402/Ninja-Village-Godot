@@ -1,5 +1,19 @@
 # REVIEW_HISTORY — Lịch sử review và xử lý
 
+## 2026-12-21 — Kiểm tra cục bộ hồ sơ bị hỏng
+
+Tự kiểm tra trên `3faf208`. Đang chờ GPT review độc lập.
+
+| Trường hợp | Kết quả cần giữ | Kiểm tra |
+|---|---|---|
+| Mục hỏng nằm giữa hai mục hợp lệ | Cả hai vẫn truy cập được và có cảnh báo | `_test_recovery` mở màn hình Đội hình, Lịch sử và chi tiết trận |
+| File lỗi được ghi lại | Giữ bản đầu, không ghi đè bản sao cũ, không thay đổi khi chỉ đọc | `_test_corrupted_saved_formation` và `_test_recovery` |
+| Chặn đường dẫn `.pending` | Không mất dữ liệu đang có, không báo lưu thành công | So sánh ba file trước và sau khi gây lỗi, sau đó bỏ chặn và thử xóa lại |
+
+Kiểm tra bổ sung trong `scripts/test_abort_validation.py` tái hiện khóa tạm, phát hiện thay đổi file thật trong hồ sơ thử và từ chối log có lỗi GDScript dù mã thoát là 0 hoặc đã tới điểm kiểm tra trước khi dừng.
+
+Đề nghị reviewer xem thêm khả năng đọc bản ghi cũ, việc giữ bản sao sau khi xóa lịch sử và lỗi ghi bộ nhớ trên thiết bị thật. Chưa duyệt merge.
+
 ## Phase 03.1 — Godot Runtime Integration Rework (2026-12-20)
 
 Nguồn phát hiện: `docs/KNOWN_BUGS.md` mục 2 (G1–G8) và yêu cầu Phase 03.1. Lưu ý: file `NinjaVillage-Runtime-Audit.zip` không có trên máy tại thời điểm thực hiện; đã tái hiện độc lập bằng `research/phase03-c81/godot/tests/runtime_probe.tscn`.

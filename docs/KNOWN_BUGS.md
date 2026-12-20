@@ -1,5 +1,17 @@
 # KNOWN_BUGS — Lỗi đã biết
 
+## 2026-12-21 — Lỗi đọc và ghi hồ sơ cục bộ
+
+Đã tái hiện trên `3faf208` và sửa ở nhánh `fix/phase03-save-recovery`. Giá trị `null` trong danh sách đội hình hoặc số trong danh sách trận từng làm giao diện bỏ qua các mục tiếp theo. `playbackSpeed` kiểu object từng gây lỗi ép kiểu. Khi ghi thất bại, giao diện từng có thể báo thành công hoặc hiển thị dữ liệu chưa lưu.
+
+Đã sửa báo động giả khi chạy song song. Godot tạo rồi gỡ `.recovery_mode_lock` giữa hai lần chụp thư mục. SHA-256 của ba file JSON trước và sau trùng nhau. Kiểm tra mới vẫn theo dõi mọi file khác ở thư mục gốc, kể cả `.pending` và `.corrupt`, cùng toàn bộ cây thư mục hồ sơ đối chứng.
+
+Giới hạn còn lại của cơ chế phục hồi
+
+- JSON bị cắt ngang được giữ để kiểm tra khi lưu lại. Ứng dụng không tự suy đoán các phần bị thiếu. Lỗi có thể phục hồi theo từng mục chỉ khi JSON còn phân tích được.
+- Bản sao `.corrupt*` nằm cục bộ, có thể chứa lịch sử cũ và chưa có giao diện quản lý. Xóa lịch sử hiện hành không xóa bản sao đã tồn tại. Không đưa file lưu hoặc bản sao vào Git.
+- Thử nghiệm đã chặn đường dẫn tạm và kiểm tra file cũ theo byte. Chưa kiểm chứng tình huống mất điện hoặc nhiều tiến trình ghi cùng hồ sơ trên Android.
+
 Cập nhật: 2026-12-20 (Phase 03.3 Stage B–J). Baseline này **không sửa gameplay gốc**; các lỗi dưới đây được ghi lại để review.
 
 ## 1. Lỗi lịch sử đã sửa (theo hồ sơ review)

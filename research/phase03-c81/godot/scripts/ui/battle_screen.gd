@@ -275,7 +275,8 @@ func _finish() -> void:
 		var record := BattleReplay.to_record(result, scenario, seed_value, battle_mode, model, combat_model, combat_model_version)
 		record["formationName"] = str(formation.get("name", ""))
 		AppState.pending = {"record": record, "result": result, "scenario": scenario, "formation": formation, "seed": seed_value, "mode": battle_mode, "model": model, "combatModel": combat_model, "combatModelVersion": combat_model_version}
-		AppState.add_history(record)
+		if not AppState.add_history(record):
+			outcome_label.text += " · Không lưu được lịch sử"
 
 func _toggle_play() -> void:
 	if playing:

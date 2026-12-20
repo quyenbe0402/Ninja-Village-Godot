@@ -39,8 +39,8 @@ func _ready() -> void:
 	mode_selector.add_item("EXPERIMENTAL")
 	mode_selector.select(0 if AppState.mode == "STRICT" else 1)
 	mode_selector.item_selected.connect(func(i):
-		AppState.set_mode("STRICT" if i == 0 else "EXPERIMENTAL")
-		_flash("Đã lưu chế độ %s." % AppState.mode))
+		var ok := AppState.set_mode("STRICT" if i == 0 else "EXPERIMENTAL")
+		_flash(ok, "Đã lưu chế độ %s." % AppState.mode))
 	mode_box.add_child(mode_selector)
 
 	var model_panel := UiKit.panel(UiKit.PANEL)
@@ -55,8 +55,8 @@ func _ready() -> void:
 	model_selector.add_item("Model A")
 	model_selector.select(0 if AppState.type13_model == "B" else 1)
 	model_selector.item_selected.connect(func(i):
-		AppState.set_type13("B" if i == 0 else "A")
-		_flash("Đã lưu loại 13 model %s." % AppState.type13_model))
+		var ok := AppState.set_type13("B" if i == 0 else "A")
+		_flash(ok, "Đã lưu loại 13 model %s." % AppState.type13_model))
 	model_box.add_child(model_selector)
 
 	var combat_panel := UiKit.panel(UiKit.PANEL)
@@ -72,8 +72,8 @@ func _ready() -> void:
 	combat_selector.add_item("SEQUENTIAL_BP_V2 (thử nghiệm)")
 	combat_selector.select(0 if AppState.combat_model == "LEGACY_SKILL_SIM" else 1)
 	combat_selector.item_selected.connect(func(i):
-		AppState.set_combat_model("LEGACY_SKILL_SIM" if i == 0 else "SEQUENTIAL_BP_V2")
-		_flash("Đã lưu mô hình chiến đấu %s v%s." % [AppState.combat_model, AppState.combat_model_version]))
+		var ok := AppState.set_combat_model("LEGACY_SKILL_SIM" if i == 0 else "SEQUENTIAL_BP_V2")
+		_flash(ok, "Đã lưu mô hình chiến đấu %s v%s." % [AppState.combat_model, AppState.combat_model_version]))
 	combat_box.add_child(combat_selector)
 
 	var speed_panel := UiKit.panel(UiKit.PANEL)
@@ -88,8 +88,8 @@ func _ready() -> void:
 	speed_selector.select(speed_index if speed_index >= 0 else 0)
 	speed_selector.item_selected.connect(func(i):
 		AppState.playback_speed = [1, 2, 4][i]
-		AppState.save_settings()
-		_flash("Đã lưu tốc độ x%d." % AppState.playback_speed))
+		var ok := AppState.save_settings()
+		_flash(ok, "Đã lưu tốc độ x%d." % AppState.playback_speed))
 	speed_box.add_child(speed_selector)
 
 	var info := UiKit.panel(UiKit.PANEL_ALT)
@@ -103,6 +103,10 @@ func _ready() -> void:
 
 	status_label = UiKit.label("", 13, UiKit.OK)
 	root.add_child(status_label)
+	if AppState.needs_recovery(AppState.SETTINGS_FILE):
+		status_label.add_theme_color_override("font_color", UiKit.WARN)
+		status_label.text = "Đã dùng giá trị mặc định cho cài đặt không đọc được."
 
-func _flash(text: String) -> void:
-	status_label.text = text
+func _flash(ok: bool, text: String) -> void:
+	status_label.add_theme_color_override("font_color", UiKit.OK if ok else UiKit.ENEMY)
+	status_label.text = text if ok else "Chỉ áp dụng trong phiên này vì không ghi được cài đặt."

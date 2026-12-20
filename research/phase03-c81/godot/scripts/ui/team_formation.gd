@@ -112,6 +112,8 @@ func _ready() -> void:
 	_refresh_saved_list()
 	_build_slots()
 	_update_status()
+	if AppState.needs_recovery(AppState.FORMATIONS_FILE):
+		status_label.text += "\nMột phần dữ liệu đội hình không đọc được. Bản gốc sẽ được giữ khi lưu."
 
 func _update_status() -> void:
 	if AppState.mode == "STRICT":
@@ -233,7 +235,10 @@ func _refresh_saved_list() -> void:
 		saved_selector.select(saved_selector.item_count - 1)
 
 func _save_formation() -> void:
-	AppState.save_formation(_current_formation())
+	if not AppState.save_formation(_current_formation()):
+		status_label.text = "Không thể lưu đội hình. Hãy kiểm tra bộ nhớ máy."
+		status_label.add_theme_color_override("font_color", UiKit.ENEMY)
+		return
 	_refresh_saved_list()
 	status_label.text = "Đã lưu đội hình vào bộ nhớ máy."
 	status_label.add_theme_color_override("font_color", UiKit.OK)

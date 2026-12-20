@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-21 — Phục hồi file lưu BattleLab
+
+- Thêm `godot/scripts/save_store.gd` để đọc từng mục, báo vị trí lỗi và lưu qua file tạm cùng thư mục. Kiểm tra số byte UTF-8 trước khi đổi tên.
+- Đội hình và lịch sử giữ nguyên thứ tự các mục đọc được. Cài đặt sai kiểu dùng giá trị dự phòng. Ba màn hình báo khi dữ liệu cần phục hồi.
+- Lần lưu tiếp theo giữ nguyên bản lỗi dưới đuôi `.corrupt` và so sánh SHA-256 trước khi thay thế. Bản sao trùng tên được đánh số. Lệnh xóa lịch sử có xác nhận không tạo thêm bản sao.
+- Kiểm tra hồ sơ người chơi bỏ qua đúng file khóa tạm của Godot ở thư mục gốc. Bất kỳ lỗi script nào trong log đều làm bài kiểm tra thất bại, kể cả khi tiến trình trả về 0.
+- Bổ sung 36 kiểm tra trong `godot/tests/app_state_tests.gd`, gồm hồ sơ lỗi một phần, trường lồng sai kiểu, trạng thái giao diện và đường dẫn tạm bị chặn.
+
 ## 2026-12-20 — Priority 2 rework round 1 (review findings)
 
 - B1: người đã gục không còn quay lại sân. `BattleReplay.build_frames` ghi nhớ `unit.replaced` (bị loại → người vào thay) và cập nhật cặp active ngay ở frame thay người; các frame `active_pair`/`round.start` về sau có nhắc lại id cũ cũng được ánh xạ sang người vào thay. `battle_arena._view_for` thêm chốt chặn: frame còn ghi tên người đã gục không được kéo thẻ cũ trở lại.
