@@ -16,3 +16,18 @@ Nguồn phát hiện: `docs/KNOWN_BUGS.md` mục 2 (G1–G8) và yêu cầu Phas
 | G8 | Archive review cũ thiếu file nguồn | P2 | script đóng gói kiểm completeness, `MANIFEST.sha256` | RESOLVED trong repo (11 file nguồn + 18 fixture đã commit); gói `NinjaVillage-C81-Runtime-Fixes-review.zip` tạo local, không commit (theo workflow không bắt buộc ZIP) |
 
 Chi tiết: `review/phase03-1-runtime-fixes/REPORT_VI.md`.
+
+
+## Phase 03.2 — Runtime Corrections and Combat Research (2026-12-20)
+
+Nguồn phát hiện: review độc lập của GPT trên commit `b689c917c650d5df7bf7320e3a583f921bd873cf` (G9–G11 + kiểm chứng trang bị + điều tra G1). Chưa merge vào `main`/`develop`.
+
+| # | Phát hiện | Mức độ | Bằng chứng tái hiện/kiểm tra | Trạng thái |
+|---|---|---|---|---|
+| G9 | Test phá dữ liệu người chơi thật | P0 | `SAVE_DATA_ISOLATION_CHECK.json` (sentinel 1 formation/1 history/EXPERIMENTAL giữ nguyên SHA-256; 3 file người chơi thật giữ nguyên; `storage_abort_test` exit -9 vẫn an toàn), `app_state_tests` 194 check | RESOLVED — test dùng storage tạm cô lập, không backup/restore |
+| G10 | Override `false` bị bỏ qua; type 42 bị coi là Naruto | P1 | probe G10 (`10142` false→false, `15117` false→false, `15343` type42→false), `app_state_tests` | RESOLVED — override true/false được ưu tiên; eligibility chưa giải quyết được ghi rõ |
+| G11 | Hero 999999 tạo unit với power 100 | P1 | probe G11 (`unknown_hero_id`, `missing_hero_id`, unitsBuilt=0, RNG/log unchanged), `app_state_tests` 17 ca lỗi | RESOLVED — lỗi có cấu trúc; không tạo unit/BP giả; không đụng RNG/log |
+| EQ | 71 skill phụ thuộc trang bị chưa kiểm chứng runtime | P1 | `EQUIPMENT_EFFECT_RESULTS.json`: 48 type 2 + 23 type 22 = 71/71 phản ứng trang bị; attackerOnly 71/71 | VERIFIED (runtime) — ownership/công thức gốc `INFERRED` |
+| G1 | 100/100 trận 3v3 mặc định chạm `max_rounds` | P1 | `ORIGINAL_COMBAT_INVESTIGATION.md`, `COMBAT_HYPOTHESES.json`, `VIDEO_BATTLE_OBSERVATIONS.json` (14/14 log contacts + 84/84 video pairs khớp `min`) | INVESTIGATED — giữ nguyên engine; không thêm công thức suy đoán; bằng chứng còn thiếu được liệt kê |
+
+Kiểm thử Phase 03.2: JS 88/88; GDScript engine 200 check; AppState 194 check; UI smoke 30 check PASSED; runtime probe PASS; equipment 71/71; differential 1200/1200 (26/26 type, 498/498 skill); sentinel + file người chơi byte-for-byte preserved. Logs: `review/phase03-2-runtime-corrections/logs/`.

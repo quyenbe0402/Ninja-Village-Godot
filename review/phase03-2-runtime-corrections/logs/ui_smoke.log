@@ -1,0 +1,33 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+ok: menu shown
+ok: current is main_menu
+ok: collection shown
+ok: collection detail opens
+ok: formation shown
+ok: formation saved
+ok: saved formation restores root card
+ok: saved formation restores evolution stage (11100)
+ok: saved formation restores level
+ok: saved formation restores equipment
+ok: Naruto unit carries gender from form data
+ok: Naruto unit carries character identity
+ok: Sasuke 15117 is marked commemorative Susanoo Sasuke
+ok: Tsunade unit carries female gender
+ok: skill-less Genin card has no fabricated fallback skill
+ok: equipment selection populates runtime gearPower
+ok: gearPower matches equipment table
+ok: battle shown
+ok: battle frames built (273)
+ok: UI battle uses selected evolution stage
+ok: replay final frame matches battle finalState
+ok: battle record pending
+ok: results shown
+ok: history shown
+ok: history has record
+ok: history detail opens
+ok: settings shown
+ok: STRICT battle refused
+ok: ui smoke runs on isolated test storage
+ok: ui smoke storage is not user://
+ui_smoke: PASSED

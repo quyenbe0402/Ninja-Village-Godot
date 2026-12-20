@@ -7,15 +7,22 @@
 cd research/phase03-c81
 node --test tests/*.test.mjs                              # kỳ vọng: 88/88 PASS
 
-# 2) GDScript engine — 192 check (chạy --import một lần nếu cache .godot/ chưa có)
+# 2) Toàn bộ runtime tests + sentinel bảo vệ dữ liệu người chơi (khuyến nghị)
+python3 research/phase03-c81/scripts/run_runtime_tests.py  # kỳ vọng: run_runtime_tests: PASSED
+
+# Hoặc chạy lẻ từng bộ Godot (tất cả tự dùng storage tạm cô lập):
 GODOT=/home/hieu/tools/Godot_v4.8-stable_linux.x86_64
 $GODOT --headless --path research/phase03-c81/godot --import
 $GODOT --headless --path research/phase03-c81/godot --script tests/engine_tests.gd
-                                                          # kỳ vọng: 192 checks, 0 failures
-
-# 3) UI smoke — 14 bước, 7 màn
+                                                          # kỳ vọng: 200 checks, 0 failures
+$GODOT --headless --path research/phase03-c81/godot res://tests/app_state_tests.tscn
+                                                          # kỳ vọng: 194 checks, 0 failures
 $GODOT --headless --path research/phase03-c81/godot res://tests/ui_smoke.tscn
-                                                          # kỳ vọng: PASSED
+                                                          # kỳ vọng: PASSED (30 check)
+$GODOT --headless --path research/phase03-c81/godot res://tests/runtime_probe.tscn
+                                                          # kỳ vọng: PHASE031_PROBE_JSON (G2–G7, G9–G11 resolved)
+$GODOT --headless --path research/phase03-c81/godot --script tests/equipment_effect_validation.gd -- --out=/tmp/equip.json
+                                                          # kỳ vọng: 71 skills (type2=48, type22=23)
 ```
 
 ## 2. Bộ test archived (không phải runtime, giữ làm hồi quy)
@@ -41,11 +48,13 @@ node tests/core.mjs && node tests/app.mjs && node tests/hardening.mjs   # 42 + 4
 | Bộ | Số test | Kết quả |
 |---|---:|---|
 | phase03-c81 JS | 88 | PASS |
-| GDScript engine | 192 check | 0 failures |
-| UI smoke | 14 bước | PASSED |
-| Recovery 02.2 | 86 | PASS |
-| Phase 03.1 | 319 | PASS |
-| **Tổng chạy trực tiếp** | **699** | **PASS** |
+| GDScript engine | 200 check | 0 failures |
+| AppState tests | 194 check | 0 failures |
+| UI smoke | 30 check | PASSED |
+| Equipment validation | 71 skill | 71/71 phản ứng trang bị |
+| Recovery 02.2 (archived) | 86 | PASS |
+| Phase 03.1 (archived) | 319 | PASS |
+| **Tổng runtime Phase 03.2** | **583** | **PASS** |
 
 ## 5. Giới hạn
 

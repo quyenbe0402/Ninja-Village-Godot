@@ -14,7 +14,7 @@ Không nhúng web, không gọi server. Toàn bộ dữ liệu chiến đấu l�
 | JS reference engine (ESM, dùng cho differential test) | `research/phase03-c81/engine/` |
 | Dữ liệu C 8.1 | `research/phase03-c81/godot/data/` (`SKILL_DATABASE_C81.json`, `SKILL_PARAMETER_MAPPING.json`, `BOND_DATA.json`) |
 | Fixtures differential (1.200 scenario) | `research/phase03-c81/godot/fixtures/` |
-| Test | `research/phase03-c81/tests/` (88 JS test), `research/phase03-c81/godot/tests/` (192 check + UI smoke) |
+| Test | `research/phase03-c81/tests/` (88 JS test), `research/phase03-c81/godot/tests/` (200 engine + 194 AppState check + UI smoke + runtime probe + equipment validation) |
 
 Chế độ chạy:
 
@@ -42,7 +42,7 @@ cd research/phase03-c81 && node --test tests/*.test.mjs        # 88/88 PASS
 # Godot engine tests (chạy --import một lần nếu chưa có cache .godot/)
 GODOT=/home/hieu/tools/Godot_v4.8-stable_linux.x86_64
 $GODOT --headless --path research/phase03-c81/godot --import
-$GODOT --headless --path research/phase03-c81/godot --script tests/engine_tests.gd   # 192 checks, 0 failures
+$GODOT --headless --path research/phase03-c81/godot --script tests/engine_tests.gd   # 200 checks, 0 failures
 
 # Godot UI smoke
 $GODOT --headless --path research/phase03-c81/godot res://tests/ui_smoke.tscn        # PASSED

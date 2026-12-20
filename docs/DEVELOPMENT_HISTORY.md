@@ -20,4 +20,6 @@ Dự án chưa có Git history trước baseline này; lịch sử dựng lại 
 | Git baseline | 20/12 | Khởi tạo repo private, `.gitignore`, docs, commit baseline, nhánh `main`/`develop`, tag `v0.3.0-audit-baseline` | Repo `quyenbe0402/Ninja-Village-Godot` |
 | Phase 03.1 — Runtime Integration Rework | 20/12 | Sửa G2–G7 (fallback skill, equipment runtime, gender/identity, replay sync, evolution stage, load formation), probe G1–G7, E2E UI test, đóng gói đầy đủ | `review/phase03-1-runtime-fixes/`, `NinjaVillage-C81-Runtime-Fixes-review.zip` |
 
+| Phase 03.2 — Runtime Corrections & Combat Research | 20/12 | Sửa G9 (storage test cô lập + sentinel), G10 (override true/false), G11 (validate formation); kiểm chứng 71 skill trang bị; điều tra combat gốc (log mẫu + 84 cặp video) | `review/phase03-2-runtime-corrections/`, `SAVE_DATA_ISOLATION_REPORT.md`, `CHARACTER_VALIDATION_REPORT.md`, `EQUIPMENT_EFFECT_VALIDATION.md`, `ORIGINAL_COMBAT_INVESTIGATION.md`, `COMBAT_HYPOTHESES.json`, `VIDEO_BATTLE_OBSERVATIONS.json` |
+
 Chi tiết theo phase: `review/full-project-audit/DEVELOPMENT_HISTORY.md`, `PHASE_HISTORY.md`.

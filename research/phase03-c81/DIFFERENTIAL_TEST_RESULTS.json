@@ -1,6 +1,6 @@
 {
   "schema": "ninja-village/phase03/differential-test-results/v1",
-  "generatedAt": "2026-12-20T05:06:00.357Z",
+  "generatedAt": "2026-12-20T06:16:17.145Z",
   "reference": "research/phase03-c81/engine (JavaScript, Phase 02.2 + round-start patch)",
   "candidate": "research/phase03-c81/godot/scripts/engine (GDScript)",
   "comparedFields": [

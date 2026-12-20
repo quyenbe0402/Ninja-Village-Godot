@@ -1,0 +1,87 @@
+{
+  "schema": "ninja-village/phase03-2/save-data-isolation-check/v1",
+  "sentinelDir": "/tmp/ninja-village-sentinel-phbithad",
+  "sentinelFiles": {
+    "formations.json": "db4ed4122cf7698188fc52a1ed11ac23584211c510edd61b47bd7d321017e275",
+    "history.json": "658575ef6b335a3f90a29531f20ab29528844649929646e7a96a8def7aebb281",
+    "settings.json": "4e946359fd58dec4bd25fbff2aa36a993112adf3a3d86bd6b863571e7f597d18"
+  },
+  "sentinelPreservedByteForByte": true,
+  "realUserDataDir": "/home/hieu/.local/share/godot/app_userdata/Ninja Village BattleLab",
+  "realPlayerFilesBefore": {
+    "formations.json": "c406d5c484d552c0d3077bc88cb9b4bc5777213421fcb1cf6915d605d953b56d",
+    "history.json": "595ac19541e7aa7af9e3fad3eb2f5b440bd98dd91ce4d0a21aa07fc3cee67b46",
+    "settings.json": "a79c4c4ceb24d4d90b5c573cf1a9b3b9dbd773c9b8424302366577f08b8e6d98"
+  },
+  "realPlayerFilesAfter": {
+    "formations.json": "c406d5c484d552c0d3077bc88cb9b4bc5777213421fcb1cf6915d605d953b56d",
+    "history.json": "595ac19541e7aa7af9e3fad3eb2f5b440bd98dd91ce4d0a21aa07fc3cee67b46",
+    "settings.json": "a79c4c4ceb24d4d90b5c573cf1a9b3b9dbd773c9b8424302366577f08b8e6d98"
+  },
+  "realPlayerFilesPreservedByteForByte": true,
+  "steps": [
+    {
+      "name": "js_tests",
+      "exitCode": 0,
+      "expectedZero": true,
+      "ok": true,
+      "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/js_tests.log"
+    },
+    {
+      "name": "gd_engine_tests",
+      "exitCode": 0,
+      "expectedZero": true,
+      "ok": true,
+      "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/gd_engine_tests.log"
+    },
+    {
+      "name": "app_state_tests",
+      "exitCode": 0,
+      "expectedZero": true,
+      "ok": true,
+      "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/app_state_tests.log"
+    },
+    {
+      "name": "ui_smoke",
+      "exitCode": 0,
+      "expectedZero": true,
+      "ok": true,
+      "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/ui_smoke.log"
+    },
+    {
+      "name": "runtime_probe",
+      "exitCode": 0,
+      "expectedZero": true,
+      "ok": true,
+      "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/runtime_probe.log"
+    },
+    {
+      "name": "equipment_effect_validation",
+      "exitCode": 0,
+      "expectedZero": true,
+      "ok": true,
+      "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/equipment_effect_validation.log"
+    },
+    {
+      "name": "storage_abort_test",
+      "exitCode": -9,
+      "expectedZero": false,
+      "ok": true,
+      "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/storage_abort_test.log"
+    },
+    {
+      "name": "differential_godot",
+      "exitCode": 0,
+      "expectedZero": true,
+      "ok": true,
+      "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/differential_godot.log"
+    },
+    {
+      "name": "differential_compare",
+      "exitCode": 0,
+      "expectedZero": true,
+      "ok": true,
+      "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/differential_compare.log"
+    }
+  ]
+}

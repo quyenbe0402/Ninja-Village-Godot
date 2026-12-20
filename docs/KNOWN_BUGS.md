@@ -9,27 +9,32 @@ Chi tiết đầy đủ 18 mục (P0-1, P0-2, P1-1, P1-2, R-1…R-12) trong
 input không hợp lệ, coverage gộp sai, tiêu thụ trạng thái sai thời điểm, ID ngoài direct lọt nhánh thử nghiệm,
 log bị mutate, RNG > 2^32, thiếu phân biệt blocked/applied/triggered — tất cả đã sửa và có test hồi quy.
 
-## 2. Lỗi/giới hạn do GPT review độc lập phát hiện (CHƯA SỬA)
+## 2. Lỗi/giới hạn do GPT review độc lập phát hiện
 
-Các mục dưới đây do reviewer GPT độc lập báo cáo. Chưa được sửa trong baseline này; cần tái hiện bằng test trước khi sửa.
+Các mục dưới đây do reviewer GPT độc lập báo cáo. Trạng thái cập nhật đến Phase 03.2 (2026-12-20).
 
 | # | Lỗi | Mô tả | Trạng thái |
 |---|---|---|---|
-| G1 | Tất cả 100 trận 3v3 mặc định đều chạm `max_rounds` | Trận 3v3 mặc định (cả hai bên thẻ mặc định) không kết thúc theo HP mà hết số vòng tối đa | INVESTIGATED (Phase 03.1) — tái hiện 100/100; nguyên nhân: policy giảm % BP hiện tại + roll xác suất + 10 vòng + thiếu ordinary attack xác minh. Không bịa công thức/không ép winner |
+| G1 | Tất cả 100 trận 3v3 mặc định đều chạm `max_rounds` | Trận 3v3 mặc định (cả hai bên thẻ mặc định) không kết thúc theo HP mà hết số vòng tối đa | INVESTIGATED (Phase 03.1/03.2) — tái hiện 100/100, 0 death. Điều tra log gốc 14 vòng: va chạm cơ bản trừ `min(BP,BP)` cho cả hai (14/14 mẫu, 84/84 cặp video), kỹ năng during-battle trước va chạm, thay unit kế tiếp, giữ BP dư. Chưa rõ giới hạn vòng/hòa gốc; không thêm công thức suy đoán vào engine. Xem `ORIGINAL_COMBAT_INVESTIGATION.md`, `COMBAT_HYPOTHESES.json`, `VIDEO_BATTLE_OBSERVATIONS.json` |
 | G2 | Năm thẻ không có kỹ năng nhận fallback skill ngoài ý muốn | 5 thẻ không có skill trong dữ liệu vẫn được gán một kỹ năng dự phòng khi dựng trận | RESOLVED — bỏ fallback; 10171–10175 giữ `skills: []` |
 | G3 | Kỹ năng phụ thuộc trang bị thiếu dữ liệu trang bị runtime | Engine không có dữ liệu equipment lúc chạy nên các skill cần trang bị không tính đúng | RESOLVED — nạp `EQUIPMENT_DATA.json`, chọn trang bị, tính `gearPower` (INFERRED policy) |
-| G4 | Thiếu tích hợp giới tính và điều kiện nhân vật | Chưa lọc áp dụng skill/bond theo gender và eligibility của nhân vật | RESOLVED — gender/isNaruto/isCommemSusanooSasuke từ form (INFERRED), cho phép ghi đè |
+| G4 | Thiếu tích hợp giới tính và điều kiện nhân vật | Chưa lọc áp dụng skill/bond theo gender và eligibility của nhân vật | RESOLVED (Phase 03.2 bổ sung G10) — gender/isNaruto/isCommemSusanooSasuke từ form (INFERRED); override `true` và `false` được ưu tiên; bỏ suy diễn Naruto từ skill type 42; form 15343/15346/16343/16346 `UNRESOLVED`. Xem `CHARACTER_VALIDATION_REPORT.md` |
 | G5 | Replay lệch đồng bộ trạng thái | Frame replay không đồng bộ đúng trạng thái (HP/status/power) với event log ở một số thời điểm | RESOLVED — seed status scenario, đồng bộ power/alive/status/outcome theo event |
 | G6 | Hạn chế chọn giai đoạn tiến hoá (evolution stage) | Formation/chọn thẻ chưa hỗ trợ đầy đủ các stage tiến hoá | RESOLVED — picker bậc tiến hóa trong formation UI |
 | G7 | Hạn chế tải formation đã lưu | Load formation đã lưu không khôi phục đầy đủ thông tin (hero/skill/stage/level) | RESOLVED — danh sách + nút tải; khôi phục root/stage/level/trang bị |
 | G8 | Archive review cũ thiếu test dependency của phase archived | ZIP review trước thiếu 11 file nguồn chỉ mục (work/evidence/ghidra scripts) | RESOLVED — gói mới kiểm completeness toàn bộ `research/phase03-c81/` + `MANIFEST.sha256` |
+| G9 | Test tự động phá dữ liệu người chơi | `ui_smoke.gd`/`runtime_probe.gd` ghi/xoá `user://formations.json`, `history.json`, `settings.json`; hồ sơ 1 formation/1 history/EXPERIMENTAL bị đổi thành 0/0/STRICT dù test PASSED | RESOLVED (Phase 03.2) — test tự động dùng storage tạm cô lập; không backup/restore; harness sentinel kiểm tra byte-for-byte file thật + test kill bất thường. Xem `SAVE_DATA_ISOLATION_REPORT.md` |
+| G10 | Override boolean `false` bị bỏ qua | Hero 10142 `isNaruto=false` vẫn trả `true`; 15117 `isCommemSusanooSasuke=false` vẫn trả `true`; type 42 bị dùng làm bằng chứng Naruto | RESOLVED (Phase 03.2) — override `true`/`false` được ưu tiên; bỏ suy diễn Naruto từ type 42; ghi rõ eligibility chưa giải quyết. Xem `CHARACTER_VALIDATION_REPORT.md` |
+| G11 | Hero không hợp lệ vẫn tạo unit | `heroId=999999` tạo unit playable với power 100; không kiểm tra level/trang bị/tiến hoá/formation hỏng | RESOLVED (Phase 03.2) — `validate_formation`/`validate_scenario` trả lỗi có cấu trúc; `run_battle` từ chối trước khi đụng RNG/log; không tạo unit/BP giả. Xem `CHARACTER_VALIDATION_REPORT.md` |
 
 ## 3. Giới hạn cốt lõi (không phải regression)
 
 - **0/498 kỹ năng, 0/26 loại có công thức gốc xác minh** — mọi luật hiệu ứng là mô phỏng `EXPERIMENTAL_ONLY`.
 - **STRICT** từ chối toàn bộ 6.477 bản ghi.
 - Type 13 A/B: 63 ID có `y>0, z=0`; chưa xác định công thức đúng.
-- Type 42: chỉ nhận Naruto `isNaruto === true` / Sasuke commem; biến thể khác UNKNOWN.
+- Type 42: runtime không còn coi việc có skill type 42 là bằng chứng Naruto; form 15343/15346/16343/16346 (Father&Son/Fire&Wind) `UNRESOLVED`; Sasuke commem vẫn suy diễn từ skill 22348/chuỗi 15117 (INFERRED).
+- Type 2/22 gear ownership: runtime hiện dùng `gearPower` của attacker cho cả 71 skill (đo 71/71 attackerOnly); quyền sở hữu/công thức gốc chưa xác minh (`INFERRED`). Xem `EQUIPMENT_EFFECT_VALIDATION.md`.
+- Original combat: chưa rõ công thức sinh trận server/client, giới hạn vòng gốc, xử lý hòa gốc; chưa tích hợp va chạm cơ bản `min(BP,BP)` vào engine `EXPERIMENTAL`.
 - Thứ tự trigger/death/simultaneous elimination chưa xác minh; hòa hai bên cùng chết quy ước `draw`.
 - Differential test chỉ so JS reference với GDScript port (cùng logic), không chứng minh đúng game gốc.
 - Chưa có Android integration test cho BattleLab hiện tại; UI smoke chạy headless trên PC.
