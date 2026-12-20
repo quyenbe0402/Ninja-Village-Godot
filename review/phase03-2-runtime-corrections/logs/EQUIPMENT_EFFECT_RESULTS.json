@@ -1,0 +1,8087 @@
+{
+	"basePower": 10000.0,
+	"engine": "GDScript runtime BattleEngine (EXPERIMENTAL)",
+	"equipmentItems": {
+		"high_id": 88,
+		"high_name": "Truth-Seeking Balls",
+		"high_power": 713.0,
+		"itemCount": 94,
+		"low_id": 32,
+		"low_name": "Golden Armguard",
+		"low_power": 1.0
+	},
+	"equipmentSource": "godot/data/EQUIPMENT_DATA.json",
+	"ownershipCheck": {
+		"byType": {
+			"2": {
+				"attackerOnly": 48,
+				"both": 0,
+				"defenderOnly": 0,
+				"neither": 0
+			},
+			"22": {
+				"attackerOnly": 23,
+				"both": 0,
+				"defenderOnly": 0,
+				"neither": 0
+			}
+		},
+		"confidence": "INFERRED — runtime behavior measured; original game ownership rule is not verified.",
+		"highItem": {
+			"id": 88,
+			"name": "Truth-Seeking Balls",
+			"power": 713.0
+		},
+		"lowItem": {
+			"id": 32,
+			"name": "Golden Armguard",
+			"power": 1.0
+		},
+		"observedRule": "Type 2 and type 22 in the current runtime both read attacker gearPower (ctx.gearPower). No skill changed when only the defender carried equipment.",
+		"totals": {
+			"attackerOnly": 71,
+			"both": 0,
+			"defenderOnly": 0,
+			"neither": 0
+		}
+	},
+	"policy": {
+		"evidenceLabel": "INFERRED",
+		"gearPower": "sum(eattack + edefense) of equipped items (INFERRED)",
+		"ownership": "Type 2 adds to the acting unit using ctx.gearPower (actor). Type 22 subtracts from the current enemy using ctx.gearPower (actor). Current runtime therefore uses ATTACKER equipment for both types; original ownership is NOT verified (INFERRED)."
+	},
+	"rounds": 1,
+	"schema": "ninja-village/phase03-2/equipment-effect-validation/v1",
+	"skillCounts": {
+		"expectedType2": 48,
+		"expectedType22": 23,
+		"total": 71,
+		"type2": 48,
+		"type22": 23
+	},
+	"skills": [
+		{
+			"name": "Goemon",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9543.68,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -456.32,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.36,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.639999999999418,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9543.68,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -456.32,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.36,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.639999999999418,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21011,
+			"type": 22,
+			"x": 32.0,
+			"y": 64.0,
+			"z": 0.0
+		},
+		{
+			"name": "Yokai n. J.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9572.2,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -427.799999999999,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.4,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.600000000000364,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9572.2,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -427.799999999999,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.4,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.600000000000364,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21026,
+			"type": 22,
+			"x": 30.0,
+			"y": 60.0,
+			"z": 0.0
+		},
+		{
+			"name": "Kaze n. Y.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10356.5,
+					"allyBefore": 10000.0,
+					"allyDelta": 356.5,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.5,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.5,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10356.5,
+					"allyBefore": 10000.0,
+					"allyDelta": 356.5,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.5,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.5,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21043,
+			"type": 2,
+			"x": 25.0,
+			"y": 50.0,
+			"z": 0.0
+		},
+		{
+			"name": "Nezumi K.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10370.76,
+					"allyBefore": 10000.0,
+					"allyDelta": 370.76,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.52,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.520000000000437,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10370.76,
+					"allyBefore": 10000.0,
+					"allyDelta": 370.76,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.52,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.520000000000437,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21052,
+			"type": 2,
+			"x": 26.0,
+			"y": 52.0,
+			"z": 0.0
+		},
+		{
+			"name": "Rakurai",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10385.02,
+					"allyBefore": 10000.0,
+					"allyDelta": 385.02,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.54,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.540000000000873,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10385.02,
+					"allyBefore": 10000.0,
+					"allyDelta": 385.02,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.54,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.540000000000873,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21055,
+			"type": 2,
+			"x": 27.0,
+			"y": 54.0,
+			"z": 0.0
+		},
+		{
+			"name": "E. S. S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10399.28,
+					"allyBefore": 10000.0,
+					"allyDelta": 399.280000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.56,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.559999999999491,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10399.28,
+					"allyBefore": 10000.0,
+					"allyDelta": 399.280000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.56,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.559999999999491,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21056,
+			"type": 2,
+			"x": 28.0,
+			"y": 56.0,
+			"z": 0.0
+		},
+		{
+			"name": "Bluntsword S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9714.8,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -285.200000000001,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.6,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.399999999999636,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9714.8,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -285.200000000001,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.6,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.399999999999636,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21060,
+			"type": 22,
+			"x": 20.0,
+			"y": 40.0,
+			"z": 0.0
+		},
+		{
+			"name": "10 P. C.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10285.2,
+					"allyBefore": 10000.0,
+					"allyDelta": 285.200000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.4,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.399999999999636,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10285.2,
+					"allyBefore": 10000.0,
+					"allyDelta": 285.200000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.4,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.399999999999636,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21063,
+			"type": 2,
+			"x": 20.0,
+			"y": 40.0,
+			"z": 0.0
+		},
+		{
+			"name": "Azure S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10285.2,
+					"allyBefore": 10000.0,
+					"allyDelta": 285.200000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.4,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.399999999999636,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10285.2,
+					"allyBefore": 10000.0,
+					"allyDelta": 285.200000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.4,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.399999999999636,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21067,
+			"type": 2,
+			"x": 20.0,
+			"y": 40.0,
+			"z": 0.0
+		},
+		{
+			"name": "Sen'ei J.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10356.5,
+					"allyBefore": 10000.0,
+					"allyDelta": 356.5,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.5,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.5,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10356.5,
+					"allyBefore": 10000.0,
+					"allyDelta": 356.5,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.5,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.5,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21084,
+			"type": 2,
+			"x": 25.0,
+			"y": 50.0,
+			"z": 0.0
+		},
+		{
+			"name": "Cho G.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9714.8,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -285.200000000001,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.6,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.399999999999636,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9714.8,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -285.200000000001,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.6,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.399999999999636,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21101,
+			"type": 22,
+			"x": 20.0,
+			"y": 40.0,
+			"z": 0.0
+		},
+		{
+			"name": "Fire-Wind F.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9786.1,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -213.9,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.7,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.299999999999272,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9786.1,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -213.9,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.7,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.299999999999272,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21113,
+			"type": 22,
+			"x": 15.0,
+			"y": 30.0,
+			"z": 0.0
+		},
+		{
+			"name": "Makyo H.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9771.84,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -228.16,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.68,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.319999999999709,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9771.84,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -228.16,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.68,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.319999999999709,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21114,
+			"type": 22,
+			"x": 16.0,
+			"y": 32.0,
+			"z": 0.0
+		},
+		{
+			"name": "Hosenka n. J.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10228.16,
+					"allyBefore": 10000.0,
+					"allyDelta": 228.16,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.319999999999709,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10228.16,
+					"allyBefore": 10000.0,
+					"allyDelta": 228.16,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.319999999999709,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21117,
+			"type": 2,
+			"x": 16.0,
+			"y": 32.0,
+			"z": 0.0
+		},
+		{
+			"name": "Raigo: S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10385.02,
+					"allyBefore": 10000.0,
+					"allyDelta": 385.02,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.54,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.540000000000873,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10385.02,
+					"allyBefore": 10000.0,
+					"allyDelta": 385.02,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.54,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.540000000000873,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21120,
+			"type": 2,
+			"x": 26.0,
+			"y": 54.0,
+			"z": 0.0
+		},
+		{
+			"name": "Gosuiwan n. J.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10427.8,
+					"allyBefore": 10000.0,
+					"allyDelta": 427.799999999999,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.6,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.600000000000364,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10427.8,
+					"allyBefore": 10000.0,
+					"allyDelta": 427.799999999999,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.6,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.600000000000364,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21142,
+			"type": 2,
+			"x": 27.0,
+			"y": 60.0,
+			"z": 0.0
+		},
+		{
+			"name": "Kokuu n. J.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10356.5,
+					"allyBefore": 10000.0,
+					"allyDelta": 356.5,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.5,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.5,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10356.5,
+					"allyBefore": 10000.0,
+					"allyDelta": 356.5,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.5,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.5,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21143,
+			"type": 2,
+			"x": 25.0,
+			"y": 50.0,
+			"z": 0.0
+		},
+		{
+			"name": "FALSE D.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9643.5,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -356.5,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.5,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.5,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9643.5,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -356.5,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.5,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.5,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21146,
+			"type": 22,
+			"x": 25.0,
+			"y": 50.0,
+			"z": 0.0
+		},
+		{
+			"name": "Silent K.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9714.8,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -285.200000000001,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.6,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.399999999999636,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9714.8,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -285.200000000001,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.6,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.399999999999636,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21149,
+			"type": 22,
+			"x": 20.0,
+			"y": 40.0,
+			"z": 0.0
+		},
+		{
+			"name": "C4·Karura",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10377.89,
+					"allyBefore": 10000.0,
+					"allyDelta": 377.889999999999,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.53,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.530000000000655,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10377.89,
+					"allyBefore": 10000.0,
+					"allyDelta": 377.889999999999,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.53,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.530000000000655,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21154,
+			"type": 2,
+			"x": 26.0,
+			"y": 53.0,
+			"z": 0.0
+		},
+		{
+			"name": "Rasenshuriken",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10370.76,
+					"allyBefore": 10000.0,
+					"allyDelta": 370.76,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.52,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.520000000000437,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10370.76,
+					"allyBefore": 10000.0,
+					"allyDelta": 370.76,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.52,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.520000000000437,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21155,
+			"type": 2,
+			"x": 25.0,
+			"y": 52.0,
+			"z": 0.0
+		},
+		{
+			"name": "Shakugaryugan",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10370.76,
+					"allyBefore": 10000.0,
+					"allyDelta": 370.76,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.52,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.520000000000437,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10370.76,
+					"allyBefore": 10000.0,
+					"allyDelta": 370.76,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.52,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.520000000000437,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21160,
+			"type": 2,
+			"x": 26.0,
+			"y": 52.0,
+			"z": 0.0
+		},
+		{
+			"name": "Muki T.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10570.4,
+					"allyBefore": 10000.0,
+					"allyDelta": 570.4,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.8,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.799999999999272,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10570.4,
+					"allyBefore": 10000.0,
+					"allyDelta": 570.4,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.8,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.799999999999272,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21163,
+			"type": 2,
+			"x": 40.0,
+			"y": 80.0,
+			"z": 0.0
+		},
+		{
+			"name": "Bashosen",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10570.4,
+					"allyBefore": 10000.0,
+					"allyDelta": 570.4,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.8,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.799999999999272,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10570.4,
+					"allyBefore": 10000.0,
+					"allyDelta": 570.4,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.8,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.799999999999272,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21181,
+			"type": 2,
+			"x": 40.0,
+			"y": 80.0,
+			"z": 0.0
+		},
+		{
+			"name": "Benihisago",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10570.4,
+					"allyBefore": 10000.0,
+					"allyDelta": 570.4,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.8,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.799999999999272,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10570.4,
+					"allyBefore": 10000.0,
+					"allyDelta": 570.4,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.8,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.799999999999272,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21183,
+			"type": 2,
+			"x": 40.0,
+			"y": 80.0,
+			"z": 0.0
+		},
+		{
+			"name": "Silent K.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9572.2,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -427.799999999999,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.4,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.600000000000364,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9572.2,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -427.799999999999,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.4,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.600000000000364,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21195,
+			"type": 22,
+			"x": 33.0,
+			"y": 60.0,
+			"z": 0.0
+		},
+		{
+			"name": "Ice S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10484.84,
+					"allyBefore": 10000.0,
+					"allyDelta": 484.84,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.68,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.680000000000291,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10484.84,
+					"allyBefore": 10000.0,
+					"allyDelta": 484.84,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.68,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.680000000000291,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21205,
+			"type": 2,
+			"x": 34.0,
+			"y": 68.0,
+			"z": 0.0
+		},
+		{
+			"name": "Ice S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10399.28,
+					"allyBefore": 10000.0,
+					"allyDelta": 399.280000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.56,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.559999999999491,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10399.28,
+					"allyBefore": 10000.0,
+					"allyDelta": 399.280000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.56,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.559999999999491,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21207,
+			"type": 2,
+			"x": 28.0,
+			"y": 56.0,
+			"z": 0.0
+		},
+		{
+			"name": "Rasenshuriken",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10484.84,
+					"allyBefore": 10000.0,
+					"allyDelta": 484.84,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.68,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.680000000000291,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10484.84,
+					"allyBefore": 10000.0,
+					"allyDelta": 484.84,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.68,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.680000000000291,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21230,
+			"type": 2,
+			"x": 34.0,
+			"y": 68.0,
+			"z": 0.0
+		},
+		{
+			"name": "Goemon",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9429.6,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -570.4,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.2,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.799999999999272,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9429.6,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -570.4,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.2,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.799999999999272,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21234,
+			"type": 22,
+			"x": 40.0,
+			"y": 80.0,
+			"z": 0.0
+		},
+		{
+			"name": "Iron M.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10377.89,
+					"allyBefore": 10000.0,
+					"allyDelta": 377.889999999999,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.53,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.530000000000655,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10377.89,
+					"allyBefore": 10000.0,
+					"allyDelta": 377.889999999999,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.53,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.530000000000655,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21247,
+			"type": 2,
+			"x": 26.0,
+			"y": 53.0,
+			"z": 0.0
+		},
+		{
+			"name": "Hook A.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21248,
+			"type": 2,
+			"x": 32.0,
+			"y": 64.0,
+			"z": 0.0
+		},
+		{
+			"name": "Kessho G.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10377.89,
+					"allyBefore": 10000.0,
+					"allyDelta": 377.889999999999,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.53,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.530000000000655,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10377.89,
+					"allyBefore": 10000.0,
+					"allyDelta": 377.889999999999,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.53,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.530000000000655,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21249,
+			"type": 2,
+			"x": 26.0,
+			"y": 53.0,
+			"z": 0.0
+		},
+		{
+			"name": "Hasho K.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9622.11,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -377.889999999999,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.47,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.530000000000655,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9622.11,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -377.889999999999,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.47,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.530000000000655,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21250,
+			"type": 22,
+			"x": 26.0,
+			"y": 53.0,
+			"z": 0.0
+		},
+		{
+			"name": "Sasumata A.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9543.68,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -456.32,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.36,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.639999999999418,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9543.68,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -456.32,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.36,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.639999999999418,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21251,
+			"type": 22,
+			"x": 32.0,
+			"y": 64.0,
+			"z": 0.0
+		},
+		{
+			"name": "Gama I. S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10377.89,
+					"allyBefore": 10000.0,
+					"allyDelta": 377.889999999999,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.53,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.530000000000655,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10377.89,
+					"allyBefore": 10000.0,
+					"allyDelta": 377.889999999999,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.53,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.530000000000655,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21252,
+			"type": 2,
+			"x": 26.0,
+			"y": 53.0,
+			"z": 0.0
+		},
+		{
+			"name": "Zesshi N.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9622.11,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -377.889999999999,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.47,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.530000000000655,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9622.11,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -377.889999999999,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.47,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.530000000000655,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21254,
+			"type": 22,
+			"x": 26.0,
+			"y": 53.0,
+			"z": 0.0
+		},
+		{
+			"name": "Henge: K.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10534.75,
+					"allyBefore": 10000.0,
+					"allyDelta": 534.75,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.75,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.75,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10534.75,
+					"allyBefore": 10000.0,
+					"allyDelta": 534.75,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.75,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.75,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21255,
+			"type": 2,
+			"x": 38.0,
+			"y": 75.0,
+			"z": 0.0
+		},
+		{
+			"name": "Restriction",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9707.67,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -292.33,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.59,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.409999999999854,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9707.67,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -292.33,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.59,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.409999999999854,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21256,
+			"type": 22,
+			"x": 21.0,
+			"y": 41.0,
+			"z": 0.0
+		},
+		{
+			"name": "Toxic V.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9429.6,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -570.4,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.2,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.799999999999272,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9429.6,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -570.4,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.2,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.799999999999272,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21264,
+			"type": 22,
+			"x": 40.0,
+			"y": 80.0,
+			"z": 0.0
+		},
+		{
+			"name": "Gama T.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21269,
+			"type": 2,
+			"x": 32.0,
+			"y": 64.0,
+			"z": 0.0
+		},
+		{
+			"name": "Hurricane",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21273,
+			"type": 2,
+			"x": 32.0,
+			"y": 64.0,
+			"z": 0.0
+		},
+		{
+			"name": "Kiko J.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21274,
+			"type": 2,
+			"x": 32.0,
+			"y": 64.0,
+			"z": 0.0
+		},
+		{
+			"name": "Poison M. H.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9543.68,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -456.32,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.36,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.639999999999418,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9543.68,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -456.32,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.36,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.639999999999418,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21290,
+			"type": 22,
+			"x": 32.0,
+			"y": 64.0,
+			"z": 0.0
+		},
+		{
+			"name": "Kageyose n. J.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10534.75,
+					"allyBefore": 10000.0,
+					"allyDelta": 534.75,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.75,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.75,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10534.75,
+					"allyBefore": 10000.0,
+					"allyDelta": 534.75,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.75,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.75,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21293,
+			"type": 2,
+			"x": 38.0,
+			"y": 75.0,
+			"z": 0.0
+		},
+		{
+			"name": "Heavy S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10392.15,
+					"allyBefore": 10000.0,
+					"allyDelta": 392.15,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.55,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.549999999999272,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10392.15,
+					"allyBefore": 10000.0,
+					"allyDelta": 392.15,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.55,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.549999999999272,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21295,
+			"type": 2,
+			"x": 28.0,
+			"y": 55.0,
+			"z": 0.0
+		},
+		{
+			"name": "Mugen n. S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10570.4,
+					"allyBefore": 10000.0,
+					"allyDelta": 570.4,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.8,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.799999999999272,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10570.4,
+					"allyBefore": 10000.0,
+					"allyDelta": 570.4,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.8,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.799999999999272,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21313,
+			"type": 2,
+			"x": 40.0,
+			"y": 80.0,
+			"z": 0.0
+		},
+		{
+			"name": "Yokai n. J.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9358.3,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -641.700000000001,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.1,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.899999999999636,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9358.3,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -641.700000000001,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.1,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.899999999999636,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21365,
+			"type": 22,
+			"x": 40.0,
+			"y": 90.0,
+			"z": 0.0
+		},
+		{
+			"name": "Nezumi K.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10570.4,
+					"allyBefore": 10000.0,
+					"allyDelta": 570.4,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.8,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.799999999999272,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10570.4,
+					"allyBefore": 10000.0,
+					"allyDelta": 570.4,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.8,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.799999999999272,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21393,
+			"type": 2,
+			"x": 40.0,
+			"y": 80.0,
+			"z": 0.0
+		},
+		{
+			"name": "Chakra S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9429.6,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -570.4,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.2,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.799999999999272,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9429.6,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -570.4,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.2,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.799999999999272,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 21712,
+			"type": 22,
+			"x": 40.0,
+			"y": 80.0,
+			"z": 0.0
+		},
+		{
+			"name": "Kaze n. Y.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22043,
+			"type": 2,
+			"x": 29.75,
+			"y": 59.5,
+			"z": 0.0
+		},
+		{
+			"name": "Nezumi K.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22052,
+			"type": 2,
+			"x": 29.75,
+			"y": 59.5,
+			"z": 0.0
+		},
+		{
+			"name": "Rakurai",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22055,
+			"type": 2,
+			"x": 29.75,
+			"y": 59.5,
+			"z": 0.0
+		},
+		{
+			"name": "E. S. S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22056,
+			"type": 2,
+			"x": 29.75,
+			"y": 59.5,
+			"z": 0.0
+		},
+		{
+			"name": "Raigo: S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22120,
+			"type": 2,
+			"x": 29.75,
+			"y": 59.5,
+			"z": 0.0
+		},
+		{
+			"name": "Gosuiwan n. J.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10499.1,
+					"allyBefore": 10000.0,
+					"allyDelta": 499.1,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.7,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.700000000000728,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10499.1,
+					"allyBefore": 10000.0,
+					"allyDelta": 499.1,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.7,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.700000000000728,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22142,
+			"type": 2,
+			"x": 29.75,
+			"y": 70.0,
+			"z": 0.0
+		},
+		{
+			"name": "Kokuu n. J.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22143,
+			"type": 2,
+			"x": 29.75,
+			"y": 59.5,
+			"z": 0.0
+		},
+		{
+			"name": "FALSE D.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9575.765,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -424.235000000001,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.405,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.594999999999345,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9575.765,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -424.235000000001,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.405,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.594999999999345,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22146,
+			"type": 22,
+			"x": 29.75,
+			"y": 59.5,
+			"z": 0.0
+		},
+		{
+			"name": "C4·Karura",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22154,
+			"type": 2,
+			"x": 29.75,
+			"y": 59.5,
+			"z": 0.0
+		},
+		{
+			"name": "Rasenshuriken",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22155,
+			"type": 2,
+			"x": 29.75,
+			"y": 59.5,
+			"z": 0.0
+		},
+		{
+			"name": "Shakugaryugan",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22160,
+			"type": 2,
+			"x": 29.75,
+			"y": 59.5,
+			"z": 0.0
+		},
+		{
+			"name": "Ice S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10424.235,
+					"allyBefore": 10000.0,
+					"allyDelta": 424.235000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.595,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.594999999999345,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22207,
+			"type": 2,
+			"x": 29.75,
+			"y": 59.5,
+			"z": 0.0
+		},
+		{
+			"name": "Iron M.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22247,
+			"type": 2,
+			"x": 32.0,
+			"y": 64.0,
+			"z": 0.0
+		},
+		{
+			"name": "Kessho G.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22249,
+			"type": 2,
+			"x": 32.0,
+			"y": 64.0,
+			"z": 0.0
+		},
+		{
+			"name": "Hasho K.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9543.68,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -456.32,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.36,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.639999999999418,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9543.68,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -456.32,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.36,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.639999999999418,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22250,
+			"type": 22,
+			"x": 32.0,
+			"y": 64.0,
+			"z": 0.0
+		},
+		{
+			"name": "Sasumata A.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9465.25,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -534.75,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.25,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.75,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9465.25,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -534.75,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.25,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.75,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22251,
+			"type": 22,
+			"x": 38.0,
+			"y": 75.0,
+			"z": 0.0
+		},
+		{
+			"name": "Gama I. S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22252,
+			"type": 2,
+			"x": 32.0,
+			"y": 64.0,
+			"z": 0.0
+		},
+		{
+			"name": "Heavy S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10456.32,
+					"allyBefore": 10000.0,
+					"allyDelta": 456.32,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.64,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.639999999999418,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 22295,
+			"type": 2,
+			"x": 32.0,
+			"y": 64.0,
+			"z": 0.0
+		},
+		{
+			"name": "Bluntsword S.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9650.63,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -349.370000000001,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.51,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.489999999999782,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9650.63,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -349.370000000001,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.51,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.489999999999782,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 23060,
+			"type": 22,
+			"x": 24.5,
+			"y": 49.0,
+			"z": 0.0
+		},
+		{
+			"name": "10 P. C.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10349.37,
+					"allyBefore": 10000.0,
+					"allyDelta": 349.370000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.49,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.489999999999782,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10349.37,
+					"allyBefore": 10000.0,
+					"allyDelta": 349.370000000001,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.49,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.489999999999782,
+					"allyEvents": 1,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 1,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 0,
+					"outcome": "max_rounds",
+					"resultType": 2,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 23063,
+			"type": 2,
+			"x": 24.5,
+			"y": 49.0,
+			"z": 0.0
+		},
+		{
+			"name": "Silent K.",
+			"respondsToEquipment": true,
+			"scenarios": {
+				"attacker_high_defender_low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [
+						32
+					],
+					"defenderGearPower": 1.0,
+					"enemyAfter": 9650.63,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -349.370000000001,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"attacker_low_defender_high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [
+						88
+					],
+					"defenderGearPower": 713.0,
+					"enemyAfter": 9999.51,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.489999999999782,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"high": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						88
+					],
+					"attackerGearPower": 713.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9650.63,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -349.370000000001,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"low": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [
+						32
+					],
+					"attackerGearPower": 1.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 9999.51,
+					"enemyBefore": 10000.0,
+					"enemyDelta": -0.489999999999782,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				},
+				"none": {
+					"actionEvents": 1,
+					"allyAfter": 10000.0,
+					"allyBefore": 10000.0,
+					"allyDelta": 0.0,
+					"allyEvents": 0,
+					"attackerGearIds": [],
+					"attackerGearPower": 0.0,
+					"defenderGearIds": [],
+					"defenderGearPower": 0.0,
+					"enemyAfter": 10000.0,
+					"enemyBefore": 10000.0,
+					"enemyDelta": 0.0,
+					"enemyEvents": 1,
+					"outcome": "max_rounds",
+					"resultType": 22,
+					"status": "EXPERIMENTAL_ONLY"
+				}
+			},
+			"skillId": 23149,
+			"type": 22,
+			"x": 24.5,
+			"y": 49.0,
+			"z": 0.0
+		}
+	]
+}
