@@ -3,7 +3,7 @@
 // Original trigger order, durations, stacking, RNG and target selection remain UNKNOWN.
 const OPPOSITE = { allies: 'enemies', enemies: 'allies' };
 const BLOCKING = ['seal', 'silence', 'ninjutsuDisabled', 'ninjutsuNegated'];
-const TARGETS_NEEDING_ENEMY = new Set(['current_enemy', 'enemy', 'all_enemy', 'all_enemies', 'enemy_team', 'allies+enemies', 'ally_naruto']);
+export const TARGETS_NEEDING_ENEMY = new Set(['current_enemy', 'enemy', 'all_enemy', 'all_enemies', 'enemy_team', 'allies+enemies', 'ally_naruto']);
 
 // Phase 02.2 hard limits. They make every battle finite before execution starts.
 export const MAX_ROUNDS = 100;
@@ -14,7 +14,7 @@ export const MAX_TRIGGER_DEPTH_LIMIT = 16;
 export const MAX_POWER = 1e15;
 const MAX_IDENTIFIER_LENGTH = 128;
 
-function isPlainObject(value) {
+export function isPlainObject(value) {
   return Boolean(value) && typeof value === 'object' && !Array.isArray(value);
 }
 
@@ -29,7 +29,7 @@ function validateIdentifier(value, label) {
   return text;
 }
 
-function validateNumberField(value, label, { min = 0, max = MAX_POWER, integer = false } = {}) {
+export function validateNumberField(value, label, { min = 0, max = MAX_POWER, integer = false } = {}) {
   if (typeof value !== 'number' || !Number.isFinite(value)) throw new Error(`invalid ${label}: must be a finite number`);
   if (integer && !Number.isInteger(value)) throw new Error(`invalid ${label}: must be an integer`);
   if (value < min) throw new Error(`invalid ${label}: must be >= ${min}`);
@@ -60,7 +60,7 @@ function validateUnitRaw(raw, side, index) {
 }
 
 // All explicit instanceIds from both teams are reserved before any implicit id is generated.
-function reserveExplicitIds(list, side, explicitIds, usedIds) {
+export function reserveExplicitIds(list, side, explicitIds, usedIds) {
   (list || []).forEach((raw, index) => {
     validateUnitRaw(raw, side, index);
     if (raw.instanceId == null) return;
@@ -87,7 +87,7 @@ function makeUniqueInstanceId(base, used) {
 //   side       = 'allies' | 'enemies'
 //   rootId     = shared character lineage (defaults to heroId) for duplicate-character conditions
 // Legacy `id` is kept for backwards compatibility with Phase 02 callers and outputs.
-function prepareUnits(list, side, explicitIds, usedIds) {
+export function prepareUnits(list, side, explicitIds, usedIds) {
   return (list || []).map((raw, index) => {
     const u = structuredClone(raw);
     const legacyRaw = u.id;
@@ -150,9 +150,9 @@ function validateSchedule(rawSchedule, allies, enemies, maxRounds, explicitIds) 
     return { ...structuredClone(raw), side: raw.side, unitId, skillId: raw.skillId ?? null, extraAction: extra, extraActionReason: reason };
   });
 }
-function cloneStateUnits(units) { return structuredClone(units); }
-function isAlive(u) { return Boolean(u) && u.alive !== false && Number(u.power) > 0; }
-function unitRef(u) { return u.instanceId ?? u.id; }
+export function cloneStateUnits(units) { return structuredClone(units); }
+export function isAlive(u) { return Boolean(u) && u.alive !== false && Number(u.power) > 0; }
+export function unitRef(u) { return u.instanceId ?? u.id; }
 
 export class BattleSimulator {
   constructor(engine, { maxRounds = 10, maxTriggerDepth = 4 } = {}) {

@@ -1,0 +1,1848 @@
+{
+  "schema": "ninja-village/phase03-3/collision-regression/v1",
+  "generatedAt": "2026-12-20T08:07:28.601Z",
+  "combatModel": "SEQUENTIAL_BP_V1",
+  "provenance": {
+    "video": "VIDEO_BATTLE_OBSERVATIONS.json (84 cross-version observations, OBSERVED_LOW; not direct C 8.1)",
+    "sample": "research/phase01/evidence/contacts.tsv (14 APK A Ninja Coming 1.0.6 sample contacts)",
+    "directC81": "no direct C 8.1 battle contact log exists in the repository (0 fixtures)"
+  },
+  "videoCases": [
+    {
+      "id": "V2_29-30",
+      "videoId": "V2",
+      "before": {
+        "attacker": 61175,
+        "defender": 13456
+      },
+      "recordedAfter": {
+        "attacker": 47719,
+        "defender": 0
+      },
+      "expectedDamage": 13456,
+      "expectedAfter": {
+        "attacker": 47719,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-29.jpg|evidence/video/frames/V2-30.jpg"
+    },
+    {
+      "id": "V2_39-40",
+      "videoId": "V2",
+      "before": {
+        "attacker": 1,
+        "defender": 4843
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 4842
+      },
+      "expectedDamage": 1,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 4842
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-39.jpg|evidence/video/frames/V2-40.jpg"
+    },
+    {
+      "id": "V2_66-67",
+      "videoId": "V2",
+      "before": {
+        "attacker": 21128,
+        "defender": 1
+      },
+      "recordedAfter": {
+        "attacker": 21127,
+        "defender": 0
+      },
+      "expectedDamage": 1,
+      "expectedAfter": {
+        "attacker": 21127,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-66.jpg|evidence/video/frames/V2-67.jpg"
+    },
+    {
+      "id": "V2_75-76",
+      "videoId": "V2",
+      "before": {
+        "attacker": 21127,
+        "defender": 6233
+      },
+      "recordedAfter": {
+        "attacker": 14894,
+        "defender": 0
+      },
+      "expectedDamage": 6233,
+      "expectedAfter": {
+        "attacker": 14894,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-75.jpg|evidence/video/frames/V2-76.jpg"
+    },
+    {
+      "id": "V2_80-81",
+      "videoId": "V2",
+      "before": {
+        "attacker": 19362,
+        "defender": 4843
+      },
+      "recordedAfter": {
+        "attacker": 14519,
+        "defender": 0
+      },
+      "expectedDamage": 4843,
+      "expectedAfter": {
+        "attacker": 14519,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-80.jpg|evidence/video/frames/V2-81.jpg"
+    },
+    {
+      "id": "V2_91-92",
+      "videoId": "V2",
+      "before": {
+        "attacker": 10852,
+        "defender": 9017
+      },
+      "recordedAfter": {
+        "attacker": 1835,
+        "defender": 0
+      },
+      "expectedDamage": 9017,
+      "expectedAfter": {
+        "attacker": 1835,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-91.jpg|evidence/video/frames/V2-92.jpg"
+    },
+    {
+      "id": "V2_100-101",
+      "videoId": "V2",
+      "before": {
+        "attacker": 1835,
+        "defender": 12266
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 10431
+      },
+      "expectedDamage": 1835,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 10431
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-100.jpg|evidence/video/frames/V2-101.jpg"
+    },
+    {
+      "id": "V2_111-112",
+      "videoId": "V2",
+      "before": {
+        "attacker": 9256,
+        "defender": 15523
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 6267
+      },
+      "expectedDamage": 9256,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 6267
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-111.jpg|evidence/video/frames/V2-112.jpg"
+    },
+    {
+      "id": "V2_114-115",
+      "videoId": "V2",
+      "before": {
+        "attacker": 11276,
+        "defender": 6267
+      },
+      "recordedAfter": {
+        "attacker": 5009,
+        "defender": 0
+      },
+      "expectedDamage": 6267,
+      "expectedAfter": {
+        "attacker": 5009,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-114.jpg|evidence/video/frames/V2-115.jpg"
+    },
+    {
+      "id": "V2_134-135",
+      "videoId": "V2",
+      "before": {
+        "attacker": 8786,
+        "defender": 8178
+      },
+      "recordedAfter": {
+        "attacker": 608,
+        "defender": 0
+      },
+      "expectedDamage": 8178,
+      "expectedAfter": {
+        "attacker": 608,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-134.jpg|evidence/video/frames/V2-135.jpg"
+    },
+    {
+      "id": "V2_151-152",
+      "videoId": "V2",
+      "before": {
+        "attacker": 7420,
+        "defender": 574
+      },
+      "recordedAfter": {
+        "attacker": 6846,
+        "defender": 0
+      },
+      "expectedDamage": 574,
+      "expectedAfter": {
+        "attacker": 6846,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-151.jpg|evidence/video/frames/V2-152.jpg"
+    },
+    {
+      "id": "V2_170-171",
+      "videoId": "V2",
+      "before": {
+        "attacker": 8507,
+        "defender": 2411
+      },
+      "recordedAfter": {
+        "attacker": 6096,
+        "defender": 0
+      },
+      "expectedDamage": 2411,
+      "expectedAfter": {
+        "attacker": 6096,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-170.jpg|evidence/video/frames/V2-171.jpg"
+    },
+    {
+      "id": "V2_192-193",
+      "videoId": "V2",
+      "before": {
+        "attacker": 6641,
+        "defender": 5114
+      },
+      "recordedAfter": {
+        "attacker": 1527,
+        "defender": 0
+      },
+      "expectedDamage": 5114,
+      "expectedAfter": {
+        "attacker": 1527,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-192.jpg|evidence/video/frames/V2-193.jpg"
+    },
+    {
+      "id": "V2_200-201",
+      "videoId": "V2",
+      "before": {
+        "attacker": 7135,
+        "defender": 1858
+      },
+      "recordedAfter": {
+        "attacker": 5277,
+        "defender": 0
+      },
+      "expectedDamage": 1858,
+      "expectedAfter": {
+        "attacker": 5277,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-200.jpg|evidence/video/frames/V2-201.jpg"
+    },
+    {
+      "id": "V2_216-217",
+      "videoId": "V2",
+      "before": {
+        "attacker": 10158,
+        "defender": 5371
+      },
+      "recordedAfter": {
+        "attacker": 4787,
+        "defender": 0
+      },
+      "expectedDamage": 5371,
+      "expectedAfter": {
+        "attacker": 4787,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-216.jpg|evidence/video/frames/V2-217.jpg"
+    },
+    {
+      "id": "V2_221-222",
+      "videoId": "V2",
+      "before": {
+        "attacker": 4548,
+        "defender": 5203
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 655
+      },
+      "expectedDamage": 4548,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 655
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-221.jpg|evidence/video/frames/V2-222.jpg"
+    },
+    {
+      "id": "V2_238-239",
+      "videoId": "V2",
+      "before": {
+        "attacker": 19513,
+        "defender": 54879
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 35366
+      },
+      "expectedDamage": 19513,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 35366
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-238.jpg|evidence/video/frames/V2-239.jpg"
+    },
+    {
+      "id": "V2_242-243",
+      "videoId": "V2",
+      "before": {
+        "attacker": 31287,
+        "defender": 35366
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 4079
+      },
+      "expectedDamage": 31287,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 4079
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-242.jpg|evidence/video/frames/V2-243.jpg"
+    },
+    {
+      "id": "V2_249-250",
+      "videoId": "V2",
+      "before": {
+        "attacker": 2620,
+        "defender": 29078
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 26458
+      },
+      "expectedDamage": 2620,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 26458
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-249.jpg|evidence/video/frames/V2-250.jpg"
+    },
+    {
+      "id": "V2_252-253",
+      "videoId": "V2",
+      "before": {
+        "attacker": 21706,
+        "defender": 26458
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 4752
+      },
+      "expectedDamage": 21706,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 4752
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-252.jpg|evidence/video/frames/V2-253.jpg"
+    },
+    {
+      "id": "V2_266-267",
+      "videoId": "V2",
+      "before": {
+        "attacker": 2758,
+        "defender": 39773
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 37015
+      },
+      "expectedDamage": 2758,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 37015
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-266.jpg|evidence/video/frames/V2-267.jpg"
+    },
+    {
+      "id": "V2_275-276",
+      "videoId": "V2",
+      "before": {
+        "attacker": 5444,
+        "defender": 48119
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 42675
+      },
+      "expectedDamage": 5444,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 42675
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-275.jpg|evidence/video/frames/V2-276.jpg"
+    },
+    {
+      "id": "V2_280-281",
+      "videoId": "V2",
+      "before": {
+        "attacker": 8109,
+        "defender": 55477
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 47368
+      },
+      "expectedDamage": 8109,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 47368
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-280.jpg|evidence/video/frames/V2-281.jpg"
+    },
+    {
+      "id": "V2_288-289",
+      "videoId": "V2",
+      "before": {
+        "attacker": 4580,
+        "defender": 61578
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 56998
+      },
+      "expectedDamage": 4580,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 56998
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-288.jpg|evidence/video/frames/V2-289.jpg"
+    },
+    {
+      "id": "V2_293-294",
+      "videoId": "V2",
+      "before": {
+        "attacker": 6561,
+        "defender": 74097
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 67536
+      },
+      "expectedDamage": 6561,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 67536
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-293.jpg|evidence/video/frames/V2-294.jpg"
+    },
+    {
+      "id": "V2_302-303",
+      "videoId": "V2",
+      "before": {
+        "attacker": 4573,
+        "defender": 87796
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 83223
+      },
+      "expectedDamage": 4573,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 83223
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-302.jpg|evidence/video/frames/V2-303.jpg"
+    },
+    {
+      "id": "V2_309-310",
+      "videoId": "V2",
+      "before": {
+        "attacker": 4177,
+        "defender": 83223
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 79046
+      },
+      "expectedDamage": 4177,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 79046
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-309.jpg|evidence/video/frames/V2-310.jpg"
+    },
+    {
+      "id": "V2_316-317",
+      "videoId": "V2",
+      "before": {
+        "attacker": 5835,
+        "defender": 64455
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 58620
+      },
+      "expectedDamage": 5835,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 58620
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V2-316.jpg|evidence/video/frames/V2-317.jpg"
+    },
+    {
+      "id": "V3_34-35",
+      "videoId": "V3",
+      "before": {
+        "attacker": 8775,
+        "defender": 12474
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 3699
+      },
+      "expectedDamage": 8775,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 3699
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-34.jpg|evidence/video/frames/V3-35.jpg"
+    },
+    {
+      "id": "V3_42-43",
+      "videoId": "V3",
+      "before": {
+        "attacker": 4449,
+        "defender": 5398
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 949
+      },
+      "expectedDamage": 4449,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 949
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-42.jpg|evidence/video/frames/V3-43.jpg"
+    },
+    {
+      "id": "V3_54-55",
+      "videoId": "V3",
+      "before": {
+        "attacker": 6615,
+        "defender": 1384
+      },
+      "recordedAfter": {
+        "attacker": 5231,
+        "defender": 0
+      },
+      "expectedDamage": 1384,
+      "expectedAfter": {
+        "attacker": 5231,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-54.jpg|evidence/video/frames/V3-55.jpg"
+    },
+    {
+      "id": "V3_76-77",
+      "videoId": "V3",
+      "before": {
+        "attacker": 3103,
+        "defender": 3489
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 386
+      },
+      "expectedDamage": 3103,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 386
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-76.jpg|evidence/video/frames/V3-77.jpg"
+    },
+    {
+      "id": "V3_81-82",
+      "videoId": "V3",
+      "before": {
+        "attacker": 4455,
+        "defender": 329
+      },
+      "recordedAfter": {
+        "attacker": 4126,
+        "defender": 0
+      },
+      "expectedDamage": 329,
+      "expectedAfter": {
+        "attacker": 4126,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-81.jpg|evidence/video/frames/V3-82.jpg"
+    },
+    {
+      "id": "V3_93-94",
+      "videoId": "V3",
+      "before": {
+        "attacker": 4126,
+        "defender": 10744
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 6618
+      },
+      "expectedDamage": 4126,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 6618
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-93.jpg|evidence/video/frames/V3-94.jpg"
+    },
+    {
+      "id": "V3_100-101",
+      "videoId": "V3",
+      "before": {
+        "attacker": 3081,
+        "defender": 9658
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 6577
+      },
+      "expectedDamage": 3081,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 6577
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-100.jpg|evidence/video/frames/V3-101.jpg"
+    },
+    {
+      "id": "V3_115-116",
+      "videoId": "V3",
+      "before": {
+        "attacker": 9178,
+        "defender": 9483
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 305
+      },
+      "expectedDamage": 9178,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 305
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-115.jpg|evidence/video/frames/V3-116.jpg"
+    },
+    {
+      "id": "V3_130-131",
+      "videoId": "V3",
+      "before": {
+        "attacker": 7624,
+        "defender": 6106
+      },
+      "recordedAfter": {
+        "attacker": 1518,
+        "defender": 0
+      },
+      "expectedDamage": 6106,
+      "expectedAfter": {
+        "attacker": 1518,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-130.jpg|evidence/video/frames/V3-131.jpg"
+    },
+    {
+      "id": "V3_143-144",
+      "videoId": "V3",
+      "before": {
+        "attacker": 1768,
+        "defender": 7970
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 6202
+      },
+      "expectedDamage": 1768,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 6202
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-143.jpg|evidence/video/frames/V3-144.jpg"
+    },
+    {
+      "id": "V3_160-161",
+      "videoId": "V3",
+      "before": {
+        "attacker": 11642,
+        "defender": 6872
+      },
+      "recordedAfter": {
+        "attacker": 4770,
+        "defender": 0
+      },
+      "expectedDamage": 6872,
+      "expectedAfter": {
+        "attacker": 4770,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-160.jpg|evidence/video/frames/V3-161.jpg"
+    },
+    {
+      "id": "V3_172-173",
+      "videoId": "V3",
+      "before": {
+        "attacker": 7703,
+        "defender": 23589
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 15886
+      },
+      "expectedDamage": 7703,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 15886
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-172.jpg|evidence/video/frames/V3-173.jpg"
+    },
+    {
+      "id": "V3_183-184",
+      "videoId": "V3",
+      "before": {
+        "attacker": 6451,
+        "defender": 31226
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 24775
+      },
+      "expectedDamage": 6451,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 24775
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-183.jpg|evidence/video/frames/V3-184.jpg"
+    },
+    {
+      "id": "V3_207-208",
+      "videoId": "V3",
+      "before": {
+        "attacker": 4969,
+        "defender": 38767
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 33798
+      },
+      "expectedDamage": 4969,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 33798
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-207.jpg|evidence/video/frames/V3-208.jpg"
+    },
+    {
+      "id": "V3_220-221",
+      "videoId": "V3",
+      "before": {
+        "attacker": 4467,
+        "defender": 49324
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 44857
+      },
+      "expectedDamage": 4467,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 44857
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-220.jpg|evidence/video/frames/V3-221.jpg"
+    },
+    {
+      "id": "V3_232-233",
+      "videoId": "V3",
+      "before": {
+        "attacker": 13308,
+        "defender": 49786
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 36478
+      },
+      "expectedDamage": 13308,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 36478
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-232.jpg|evidence/video/frames/V3-233.jpg"
+    },
+    {
+      "id": "V3_244-245",
+      "videoId": "V3",
+      "before": {
+        "attacker": 6810,
+        "defender": 79661
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 72851
+      },
+      "expectedDamage": 6810,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 72851
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-244.jpg|evidence/video/frames/V3-245.jpg"
+    },
+    {
+      "id": "V3_253-254",
+      "videoId": "V3",
+      "before": {
+        "attacker": 6731,
+        "defender": 138213
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 131482
+      },
+      "expectedDamage": 6731,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 131482
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-253.jpg|evidence/video/frames/V3-254.jpg"
+    },
+    {
+      "id": "V3_265-266",
+      "videoId": "V3",
+      "before": {
+        "attacker": 5625,
+        "defender": 259905
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 254280
+      },
+      "expectedDamage": 5625,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 254280
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-265.jpg|evidence/video/frames/V3-266.jpg"
+    },
+    {
+      "id": "V3_274-275",
+      "videoId": "V3",
+      "before": {
+        "attacker": 5511,
+        "defender": 482424
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 476913
+      },
+      "expectedDamage": 5511,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 476913
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-274.jpg|evidence/video/frames/V3-275.jpg"
+    },
+    {
+      "id": "V3_295-296",
+      "videoId": "V3",
+      "before": {
+        "attacker": 293059,
+        "defender": 6796
+      },
+      "recordedAfter": {
+        "attacker": 286263,
+        "defender": 0
+      },
+      "expectedDamage": 6796,
+      "expectedAfter": {
+        "attacker": 286263,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-295.jpg|evidence/video/frames/V3-296.jpg"
+    },
+    {
+      "id": "V3_300-301",
+      "videoId": "V3",
+      "before": {
+        "attacker": 243324,
+        "defender": 10992
+      },
+      "recordedAfter": {
+        "attacker": 232332,
+        "defender": 0
+      },
+      "expectedDamage": 10992,
+      "expectedAfter": {
+        "attacker": 232332,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-300.jpg|evidence/video/frames/V3-301.jpg"
+    },
+    {
+      "id": "V3_309-310",
+      "videoId": "V3",
+      "before": {
+        "attacker": 197483,
+        "defender": 15094
+      },
+      "recordedAfter": {
+        "attacker": 182389,
+        "defender": 0
+      },
+      "expectedDamage": 15094,
+      "expectedAfter": {
+        "attacker": 182389,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-309.jpg|evidence/video/frames/V3-310.jpg"
+    },
+    {
+      "id": "V3_314-315",
+      "videoId": "V3",
+      "before": {
+        "attacker": 155031,
+        "defender": 10480
+      },
+      "recordedAfter": {
+        "attacker": 144551,
+        "defender": 0
+      },
+      "expectedDamage": 10480,
+      "expectedAfter": {
+        "attacker": 144551,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-314.jpg|evidence/video/frames/V3-315.jpg"
+    },
+    {
+      "id": "V3_329-330",
+      "videoId": "V3",
+      "before": {
+        "attacker": 142812,
+        "defender": 1784
+      },
+      "recordedAfter": {
+        "attacker": 141028,
+        "defender": 0
+      },
+      "expectedDamage": 1784,
+      "expectedAfter": {
+        "attacker": 141028,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-329.jpg|evidence/video/frames/V3-330.jpg"
+    },
+    {
+      "id": "V3_335-336",
+      "videoId": "V3",
+      "before": {
+        "attacker": 175720,
+        "defender": 4463
+      },
+      "recordedAfter": {
+        "attacker": 171257,
+        "defender": 0
+      },
+      "expectedDamage": 4463,
+      "expectedAfter": {
+        "attacker": 171257,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-335.jpg|evidence/video/frames/V3-336.jpg"
+    },
+    {
+      "id": "V3_348-349",
+      "videoId": "V3",
+      "before": {
+        "attacker": 181379,
+        "defender": 6670
+      },
+      "recordedAfter": {
+        "attacker": 174709,
+        "defender": 0
+      },
+      "expectedDamage": 6670,
+      "expectedAfter": {
+        "attacker": 174709,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-348.jpg|evidence/video/frames/V3-349.jpg"
+    },
+    {
+      "id": "V3_357-358",
+      "videoId": "V3",
+      "before": {
+        "attacker": 148503,
+        "defender": 34039
+      },
+      "recordedAfter": {
+        "attacker": 114464,
+        "defender": 0
+      },
+      "expectedDamage": 34039,
+      "expectedAfter": {
+        "attacker": 114464,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-357.jpg|evidence/video/frames/V3-358.jpg"
+    },
+    {
+      "id": "V3_362-363",
+      "videoId": "V3",
+      "before": {
+        "attacker": 97295,
+        "defender": 7543
+      },
+      "recordedAfter": {
+        "attacker": 89752,
+        "defender": 0
+      },
+      "expectedDamage": 7543,
+      "expectedAfter": {
+        "attacker": 89752,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-362.jpg|evidence/video/frames/V3-363.jpg"
+    },
+    {
+      "id": "V3_367-368",
+      "videoId": "V3",
+      "before": {
+        "attacker": 76290,
+        "defender": 12201
+      },
+      "recordedAfter": {
+        "attacker": 64089,
+        "defender": 0
+      },
+      "expectedDamage": 12201,
+      "expectedAfter": {
+        "attacker": 64089,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-367.jpg|evidence/video/frames/V3-368.jpg"
+    },
+    {
+      "id": "V3_376-377",
+      "videoId": "V3",
+      "before": {
+        "attacker": 54476,
+        "defender": 16753
+      },
+      "recordedAfter": {
+        "attacker": 37723,
+        "defender": 0
+      },
+      "expectedDamage": 16753,
+      "expectedAfter": {
+        "attacker": 37723,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-376.jpg|evidence/video/frames/V3-377.jpg"
+    },
+    {
+      "id": "V3_387-388",
+      "videoId": "V3",
+      "before": {
+        "attacker": 39952,
+        "defender": 11507
+      },
+      "recordedAfter": {
+        "attacker": 28445,
+        "defender": 0
+      },
+      "expectedDamage": 11507,
+      "expectedAfter": {
+        "attacker": 28445,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-387.jpg|evidence/video/frames/V3-388.jpg"
+    },
+    {
+      "id": "V3_396-397",
+      "videoId": "V3",
+      "before": {
+        "attacker": 21592,
+        "defender": 9159
+      },
+      "recordedAfter": {
+        "attacker": 12433,
+        "defender": 0
+      },
+      "expectedDamage": 9159,
+      "expectedAfter": {
+        "attacker": 12433,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-396.jpg|evidence/video/frames/V3-397.jpg"
+    },
+    {
+      "id": "V3_407-408",
+      "videoId": "V3",
+      "before": {
+        "attacker": 13168,
+        "defender": 8166
+      },
+      "recordedAfter": {
+        "attacker": 5002,
+        "defender": 0
+      },
+      "expectedDamage": 8166,
+      "expectedAfter": {
+        "attacker": 5002,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-407.jpg|evidence/video/frames/V3-408.jpg"
+    },
+    {
+      "id": "V3_415-416",
+      "videoId": "V3",
+      "before": {
+        "attacker": 5002,
+        "defender": 8752
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 3750
+      },
+      "expectedDamage": 5002,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 3750
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-415.jpg|evidence/video/frames/V3-416.jpg"
+    },
+    {
+      "id": "V3_424-425",
+      "videoId": "V3",
+      "before": {
+        "attacker": 6459,
+        "defender": 5215
+      },
+      "recordedAfter": {
+        "attacker": 1244,
+        "defender": 0
+      },
+      "expectedDamage": 5215,
+      "expectedAfter": {
+        "attacker": 1244,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-424.jpg|evidence/video/frames/V3-425.jpg"
+    },
+    {
+      "id": "V3_431-432",
+      "videoId": "V3",
+      "before": {
+        "attacker": 1244,
+        "defender": 3180
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 1936
+      },
+      "expectedDamage": 1244,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 1936
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-431.jpg|evidence/video/frames/V3-432.jpg"
+    },
+    {
+      "id": "V3_434-435",
+      "videoId": "V3",
+      "before": {
+        "attacker": 3076,
+        "defender": 1936
+      },
+      "recordedAfter": {
+        "attacker": 1140,
+        "defender": 0
+      },
+      "expectedDamage": 1936,
+      "expectedAfter": {
+        "attacker": 1140,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-434.jpg|evidence/video/frames/V3-435.jpg"
+    },
+    {
+      "id": "V3_441-442",
+      "videoId": "V3",
+      "before": {
+        "attacker": 1140,
+        "defender": 4401
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 3261
+      },
+      "expectedDamage": 1140,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 3261
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-441.jpg|evidence/video/frames/V3-442.jpg"
+    },
+    {
+      "id": "V3_449-450",
+      "videoId": "V3",
+      "before": {
+        "attacker": 2345,
+        "defender": 4239
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 1894
+      },
+      "expectedDamage": 2345,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 1894
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-449.jpg|evidence/video/frames/V3-450.jpg"
+    },
+    {
+      "id": "V3_454-455",
+      "videoId": "V3",
+      "before": {
+        "attacker": 4773,
+        "defender": 2462
+      },
+      "recordedAfter": {
+        "attacker": 2311,
+        "defender": 0
+      },
+      "expectedDamage": 2462,
+      "expectedAfter": {
+        "attacker": 2311,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-454.jpg|evidence/video/frames/V3-455.jpg"
+    },
+    {
+      "id": "V3_465-466",
+      "videoId": "V3",
+      "before": {
+        "attacker": 2703,
+        "defender": 3698
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 995
+      },
+      "expectedDamage": 2703,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 995
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V3-465.jpg|evidence/video/frames/V3-466.jpg"
+    },
+    {
+      "id": "V5_32-33",
+      "videoId": "V5",
+      "before": {
+        "attacker": 4413,
+        "defender": 3863
+      },
+      "recordedAfter": {
+        "attacker": 550,
+        "defender": 0
+      },
+      "expectedDamage": 3863,
+      "expectedAfter": {
+        "attacker": 550,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V5-32.jpg|evidence/video/frames/V5-33.jpg"
+    },
+    {
+      "id": "V5_51-52",
+      "videoId": "V5",
+      "before": {
+        "attacker": 715,
+        "defender": 2575
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 1860
+      },
+      "expectedDamage": 715,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 1860
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V5-51.jpg|evidence/video/frames/V5-52.jpg"
+    },
+    {
+      "id": "V5_59-60",
+      "videoId": "V5",
+      "before": {
+        "attacker": 9644,
+        "defender": 2139
+      },
+      "recordedAfter": {
+        "attacker": 7505,
+        "defender": 0
+      },
+      "expectedDamage": 2139,
+      "expectedAfter": {
+        "attacker": 7505,
+        "defender": 0
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V5-59.jpg|evidence/video/frames/V5-60.jpg"
+    },
+    {
+      "id": "V5_69-70",
+      "videoId": "V5",
+      "before": {
+        "attacker": 3701,
+        "defender": 9990
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 6289
+      },
+      "expectedDamage": 3701,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 6289
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V5-69.jpg|evidence/video/frames/V5-70.jpg"
+    },
+    {
+      "id": "V5_83-84",
+      "videoId": "V5",
+      "before": {
+        "attacker": 4898,
+        "defender": 11507
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 6609
+      },
+      "expectedDamage": 4898,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 6609
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V5-83.jpg|evidence/video/frames/V5-84.jpg"
+    },
+    {
+      "id": "V5_93-94",
+      "videoId": "V5",
+      "before": {
+        "attacker": 4714,
+        "defender": 12092
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 7378
+      },
+      "expectedDamage": 4714,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 7378
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V5-93.jpg|evidence/video/frames/V5-94.jpg"
+    },
+    {
+      "id": "V5_102-103",
+      "videoId": "V5",
+      "before": {
+        "attacker": 4160,
+        "defender": 13500
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 9340
+      },
+      "expectedDamage": 4160,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 9340
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V5-102.jpg|evidence/video/frames/V5-103.jpg"
+    },
+    {
+      "id": "V5_112-113",
+      "videoId": "V5",
+      "before": {
+        "attacker": 3973,
+        "defender": 17089
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 13116
+      },
+      "expectedDamage": 3973,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 13116
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V5-112.jpg|evidence/video/frames/V5-113.jpg"
+    },
+    {
+      "id": "V5_125-126",
+      "videoId": "V5",
+      "before": {
+        "attacker": 5150,
+        "defender": 18462
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 13312
+      },
+      "expectedDamage": 5150,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 13312
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V5-125.jpg|evidence/video/frames/V5-126.jpg"
+    },
+    {
+      "id": "V5_138-139",
+      "videoId": "V5",
+      "before": {
+        "attacker": 3079,
+        "defender": 27296
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 24217
+      },
+      "expectedDamage": 3079,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 24217
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V5-138.jpg|evidence/video/frames/V5-139.jpg"
+    },
+    {
+      "id": "V5_147-148",
+      "videoId": "V5",
+      "before": {
+        "attacker": 2520,
+        "defender": 44313
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 41793
+      },
+      "expectedDamage": 2520,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 41793
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V5-147.jpg|evidence/video/frames/V5-148.jpg"
+    },
+    {
+      "id": "V5_157-158",
+      "videoId": "V5",
+      "before": {
+        "attacker": 2349,
+        "defender": 76475
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 74126
+      },
+      "expectedDamage": 2349,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 74126
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V5-157.jpg|evidence/video/frames/V5-158.jpg"
+    },
+    {
+      "id": "V5_172-173",
+      "videoId": "V5",
+      "before": {
+        "attacker": 1642,
+        "defender": 135640
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 133998
+      },
+      "expectedDamage": 1642,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 133998
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V5-172.jpg|evidence/video/frames/V5-173.jpg"
+    },
+    {
+      "id": "V8_210-212",
+      "videoId": "V8",
+      "before": {
+        "attacker": 46289,
+        "defender": 48213
+      },
+      "recordedAfter": {
+        "attacker": 0,
+        "defender": 1924
+      },
+      "expectedDamage": 46289,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 1924
+      },
+      "evidenceClass": "cross-version OBSERVED_LOW",
+      "frameEvidence": "evidence/video/frames/V8-210.jpg|evidence/video/frames/V8-211.jpg|evidence/video/frames/V8-212.jpg"
+    }
+  ],
+  "sampleCases": [
+    {
+      "id": "sample-r1",
+      "round": 1,
+      "before": {
+        "attacker": 2549,
+        "defender": 1168
+      },
+      "recordedDamage": 1168,
+      "recordedPredictedMin": 1168,
+      "expectedDamage": 1168,
+      "expectedAfter": {
+        "attacker": 1381,
+        "defender": 0
+      },
+      "evidence": "bce.r1[3] 4_1_-1168_-1168_0",
+      "recordedVerdict": "PASS"
+    },
+    {
+      "id": "sample-r2",
+      "round": 2,
+      "before": {
+        "attacker": 803,
+        "defender": 745
+      },
+      "recordedDamage": 745,
+      "recordedPredictedMin": 745,
+      "expectedDamage": 745,
+      "expectedAfter": {
+        "attacker": 58,
+        "defender": 0
+      },
+      "evidence": "bce.r2[5] 4_1_-745_-745_0",
+      "recordedVerdict": "PASS"
+    },
+    {
+      "id": "sample-r3",
+      "round": 3,
+      "before": {
+        "attacker": 58,
+        "defender": 1598
+      },
+      "recordedDamage": 58,
+      "recordedPredictedMin": 58,
+      "expectedDamage": 58,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 1540
+      },
+      "evidence": "bce.r3[1] 4_0_-58_-58_0",
+      "recordedVerdict": "PASS"
+    },
+    {
+      "id": "sample-r4",
+      "round": 4,
+      "before": {
+        "attacker": 1189,
+        "defender": 2002
+      },
+      "recordedDamage": 1189,
+      "recordedPredictedMin": 1189,
+      "expectedDamage": 1189,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 813
+      },
+      "evidence": "bce.r4[5] 4_0_-1189_-1189_0",
+      "recordedVerdict": "PASS"
+    },
+    {
+      "id": "sample-r5",
+      "round": 5,
+      "before": {
+        "attacker": 1650,
+        "defender": 2179
+      },
+      "recordedDamage": 1650,
+      "recordedPredictedMin": 1650,
+      "expectedDamage": 1650,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 529
+      },
+      "evidence": "bce.r5[3] 4_0_-1650_-1650_0",
+      "recordedVerdict": "PASS"
+    },
+    {
+      "id": "sample-r6",
+      "round": 6,
+      "before": {
+        "attacker": 1426,
+        "defender": 429
+      },
+      "recordedDamage": 429,
+      "recordedPredictedMin": 429,
+      "expectedDamage": 429,
+      "expectedAfter": {
+        "attacker": 997,
+        "defender": 0
+      },
+      "evidence": "bce.r6[2] 4_1_-429_-429_0",
+      "recordedVerdict": "PASS"
+    },
+    {
+      "id": "sample-r7",
+      "round": 7,
+      "before": {
+        "attacker": 997,
+        "defender": 1916
+      },
+      "recordedDamage": 997,
+      "recordedPredictedMin": 997,
+      "expectedDamage": 997,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 919
+      },
+      "evidence": "bce.r7[2] 4_0_-997_-997_0",
+      "recordedVerdict": "PASS"
+    },
+    {
+      "id": "sample-r8",
+      "round": 8,
+      "before": {
+        "attacker": 1375,
+        "defender": 894
+      },
+      "recordedDamage": 894,
+      "recordedPredictedMin": 894,
+      "expectedDamage": 894,
+      "expectedAfter": {
+        "attacker": 481,
+        "defender": 0
+      },
+      "evidence": "bce.r8[3] 4_1_-894_-894_0",
+      "recordedVerdict": "PASS"
+    },
+    {
+      "id": "sample-r9",
+      "round": 9,
+      "before": {
+        "attacker": 882,
+        "defender": 1083
+      },
+      "recordedDamage": 882,
+      "recordedPredictedMin": 882,
+      "expectedDamage": 882,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 201
+      },
+      "evidence": "bce.r9[2] 4_0_-882_-882_0",
+      "recordedVerdict": "PASS"
+    },
+    {
+      "id": "sample-r10",
+      "round": 10,
+      "before": {
+        "attacker": 713,
+        "defender": 712
+      },
+      "recordedDamage": 712,
+      "recordedPredictedMin": 712,
+      "expectedDamage": 712,
+      "expectedAfter": {
+        "attacker": 1,
+        "defender": 0
+      },
+      "evidence": "bce.r10[3] 4_1_-712_-712_0",
+      "recordedVerdict": "PASS"
+    },
+    {
+      "id": "sample-r11",
+      "round": 11,
+      "before": {
+        "attacker": 1,
+        "defender": 692
+      },
+      "recordedDamage": 1,
+      "recordedPredictedMin": 1,
+      "expectedDamage": 1,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 691
+      },
+      "evidence": "bce.r11[3] 4_0_-1_-1_0",
+      "recordedVerdict": "PASS"
+    },
+    {
+      "id": "sample-r12",
+      "round": 12,
+      "before": {
+        "attacker": 857,
+        "defender": 845
+      },
+      "recordedDamage": 845,
+      "recordedPredictedMin": 845,
+      "expectedDamage": 845,
+      "expectedAfter": {
+        "attacker": 12,
+        "defender": 0
+      },
+      "evidence": "bce.r12[2] 4_1_-845_-845_0",
+      "recordedVerdict": "PASS"
+    },
+    {
+      "id": "sample-r13",
+      "round": 13,
+      "before": {
+        "attacker": 13,
+        "defender": 1090
+      },
+      "recordedDamage": 13,
+      "recordedPredictedMin": 13,
+      "expectedDamage": 13,
+      "expectedAfter": {
+        "attacker": 0,
+        "defender": 1077
+      },
+      "evidence": "bce.r13[2] 4_0_-13_-13_0",
+      "recordedVerdict": "PASS"
+    },
+    {
+      "id": "sample-r14",
+      "round": 14,
+      "before": {
+        "attacker": 925,
+        "defender": 916
+      },
+      "recordedDamage": 916,
+      "recordedPredictedMin": 916,
+      "expectedDamage": 916,
+      "expectedAfter": {
+        "attacker": 9,
+        "defender": 0
+      },
+      "evidence": "bce.r14[2] 4_1_-916_-916_0",
+      "recordedVerdict": "PASS"
+    }
+  ]
+}

@@ -45,6 +45,16 @@ static func create(mode: String = "STRICT", seed: int = 1, scripted = null, type
 func make_simulator(max_rounds: int = 10, max_trigger_depth: int = 4) -> BattleSimulator:
 	return BattleSimulator.new(engine, max_rounds, max_trigger_depth)
 
+# Explicit combat model selection. LEGACY_SKILL_SIM preserves the existing model.
+# SEQUENTIAL_BP_V1 is EXPERIMENTAL_ONLY.
+func make_battle_simulator(max_rounds: int = 10, max_trigger_depth: int = 4, combat_model: String = "LEGACY_SKILL_SIM", max_confrontations: int = 100, max_revives_per_unit: int = 1):
+	if combat_model == "SEQUENTIAL_BP_V1":
+		return SequentialBattleSimulator.new(engine, max_rounds, max_trigger_depth, max_confrontations, max_revives_per_unit)
+	if combat_model == "LEGACY_SKILL_SIM" or combat_model == "":
+		return BattleSimulator.new(engine, max_rounds, max_trigger_depth)
+	push_error("unknown combatModel: " + combat_model)
+	return BattleSimulator.new(engine, max_rounds, max_trigger_depth)
+
 # Re-bind a fresh RNG, log and status manager without reloading the 2.7 MB data file.
 # Used for many sequential battles (differential runs, replay, rematch).
 func reset(p_seed: int = 1, scripted = null) -> void:

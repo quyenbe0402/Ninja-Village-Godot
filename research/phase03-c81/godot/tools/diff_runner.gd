@@ -8,12 +8,15 @@ func _initialize() -> void:
 	var args := OS.get_cmdline_user_args()
 	var input_path := "res://fixtures/scenarios.json"
 	var output_path := OS.get_temp_dir().path_join("ninja-village-test-storage").path_join("godot_results_%d.jsonl" % OS.get_process_id())
+	var combat_model := "LEGACY_SKILL_SIM"
 	var index := 0
 	while index < args.size():
 		if args[index] == "--in" and index + 1 < args.size():
 			input_path = args[index + 1]
 		elif args[index] == "--out" and index + 1 < args.size():
 			output_path = args[index + 1]
+		elif args[index] == "--model" and index + 1 < args.size():
+			combat_model = args[index + 1]
 		index += 1
 	if not FileAccess.file_exists(input_path):
 		push_error("missing fixtures: " + input_path)
@@ -39,7 +42,7 @@ func _initialize() -> void:
 		var model := str(entry.get("type13Model", "B"))
 		root.reset(seed_value)
 		root.set_type13_model(model)
-		var sim := root.make_simulator(int(scenario.get("maxRounds", 10)), 4)
+		var sim = root.make_battle_simulator(int(scenario.get("maxRounds", 10)), 4, combat_model, int(scenario.get("maxConfrontations", 100)), int(scenario.get("maxRevivesPerUnit", 1)))
 		var result: Dictionary = sim.run(scenario)
 		if result.get("status") == "INVALID_SCENARIO":
 			failures += 1
@@ -48,6 +51,8 @@ func _initialize() -> void:
 			"seed": result.get("seed"), "rounds": result.get("rounds"),
 			"finalState": result.get("finalState"), "events": result.get("events"),
 			"rngLog": result.get("rngLog"), "summary": result.get("summary"),
+			"actionCounters": result.get("actionCounters"), "triggerLog": result.get("triggerLog"),
+			"combatModel": result.get("combatModel"),
 			"reason": result.get("reason")
 		}
 		out.store_line(JSON.stringify(line, "", false, true))

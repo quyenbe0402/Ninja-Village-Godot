@@ -284,6 +284,14 @@ export class SkillEngine {
         out.push({ target: targetId, op: action.op, skipped: true, reason: 'poisoned unit cannot be revived' });
         continue;
       }
+      // Sequential model safety guard (EXPERIMENTAL_ONLY): finite revive cap per unit.
+      // Legacy contexts never set reviveLimitReached, so legacy behavior is unchanged.
+      if (action.op === 'revivePct' && ctx.reviveLimitReached && ctx.reviveLimitReached[String(targetId)] === true) {
+        const skipEv = this.log.record({ kind: 'skill.experimental.action_skip', skillId: Number(skill.id), round, target: targetId, reason: 'revive limit reached' });
+        events.push(skipEv);
+        out.push({ target: targetId, op: action.op, skipped: true, reason: 'revive limit reached' });
+        continue;
+      }
       const hostile = action.op === 'subPct'
         || (action.op === 'set' && Number(action.pct) < Number(unit.power))
         || (action.op === 'flag' && HOSTILE_FLAG_STATUSES.has(action.status));

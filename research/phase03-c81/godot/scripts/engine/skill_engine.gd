@@ -195,7 +195,8 @@ func _check_condition(condition, ctx: Dictionary) -> Dictionary:
 			return {"ok": float(ctx.get("enemy", {}).get("power", 0)) < float(ctx["self"].get("power", 0)), "reason": "enemy BP not lower"}
 		"enemy_male":
 			var e = ctx.get("enemy")
-			var male: bool = e is Dictionary and (e.get("gender") == "male" or e.get("gender") == "M" or e.get("gender") == 1 or e.get("isMale") == true)
+			var g = e.get("gender") if e is Dictionary else null
+			var male: bool = e is Dictionary and (g == "male" or g == "M" or ((typeof(g) == TYPE_INT or typeof(g) == TYPE_FLOAT) and int(g) == 1) or e.get("isMale") == true)
 			return {"ok": male, "reason": "current enemy is not male"}
 		"ally_lower":
 			return {"ok": _sum_alive(allies) < _sum_alive(enemies), "reason": "ally BP is not lower"}
@@ -430,6 +431,14 @@ func _apply_action(skill: Dictionary, action: Dictionary, ctx: Dictionary, round
 			var skip_ev := log_ref.record({"kind": "skill.experimental.action_skip", "skillId": int(skill["id"]), "round": round, "target": target_id, "reason": "poisoned unit cannot be revived"})
 			events.append(skip_ev)
 			out.append({"target": target_id, "op": action["op"], "skipped": true, "reason": "poisoned unit cannot be revived"})
+			continue
+		# Sequential model safety guard (EXPERIMENTAL_ONLY): finite revive cap per unit.
+		# Legacy contexts never set reviveLimitReached, so legacy behavior is unchanged.
+		var revive_limits = ctx.get("reviveLimitReached")
+		if action["op"] == "revivePct" and revive_limits is Dictionary and revive_limits.has(str(target_id)):
+			var limit_ev := log_ref.record({"kind": "skill.experimental.action_skip", "skillId": int(skill["id"]), "round": round, "target": target_id, "reason": "revive limit reached"})
+			events.append(limit_ev)
+			out.append({"target": target_id, "op": action["op"], "skipped": true, "reason": "revive limit reached"})
 			continue
 		var hostile: bool = action["op"] == "subPct" \
 			or (action["op"] == "set" and float(action.get("pct", 0)) < float(unit.get("power", 0))) \

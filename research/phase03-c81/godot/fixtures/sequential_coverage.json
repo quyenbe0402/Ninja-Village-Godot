@@ -1,0 +1,26 @@
+{
+  "schema": "ninja-village/phase03-3/sequential-differential-fixtures",
+  "combatModel": "SEQUENTIAL_BP_V1",
+  "fixtures": 1224,
+  "directSkills": 498,
+  "coveredSkills": 498,
+  "missingSkills": [],
+  "types": 26,
+  "coveredTypes": 26,
+  "breakdown": {
+    "perSkill": 498,
+    "perType": 26,
+    "mixed": 700
+  },
+  "scenarioTags": {
+    "oneVOne": 620,
+    "threeVThree": 148,
+    "fiveVFive": 124,
+    "asymmetric": 211,
+    "duplicateHeroes": 627,
+    "equipment": 1209,
+    "deathRevival": 367,
+    "statuses": 601,
+    "safetyLimit": 1224
+  }
+}

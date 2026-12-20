@@ -157,6 +157,8 @@ def main() -> int:
         steps.append(run_step("js_tests", ["bash", "-lc", "node --test tests/*.test.mjs"], PHASE, env, log_dir))
         steps.append(run_step("gd_engine_tests", [godot, "--headless", "--path", str(GODOT_DIR), "--script", "tests/engine_tests.gd"], PROJECT, env, log_dir))
         steps.append(run_step("app_state_tests", [godot, "--headless", "--path", str(GODOT_DIR), "res://tests/app_state_tests.tscn"], PROJECT, env, log_dir))
+        steps.append(run_step("sequential_battle_tests_godot", [godot, "--headless", "--path", str(GODOT_DIR), "--script", "tests/sequential_battle_tests.gd"], PROJECT, env, log_dir))
+        steps.append(run_step("sequential_collision_regression_godot", [godot, "--headless", "--path", str(GODOT_DIR), "--script", "tests/sequential_collision_regression.gd"], PROJECT, env, log_dir))
         steps.append(run_step("ui_smoke", [godot, "--headless", "--path", str(GODOT_DIR), "res://tests/ui_smoke.tscn"], PROJECT, env, log_dir))
         steps.append(run_step("runtime_probe", [godot, "--headless", "--path", str(GODOT_DIR), "res://tests/runtime_probe.tscn"], PROJECT, env, log_dir))
         equip_out = log_dir / "EQUIPMENT_EFFECT_RESULTS.json"
