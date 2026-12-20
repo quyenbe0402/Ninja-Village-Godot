@@ -13,7 +13,13 @@ at the project base resolution 720x1280, against real card data and the
 | `04-death.png` | Death: dimmed, tilted card with the "GỤC" stamp and crossed portrait. |
 | `05-replacement.png` | Replacement: the reserve ninja enters with a scale/fade and a ring; the reserve list drops the ninja who entered. |
 | `06-battle-end.png` | Victory: "THẮNG LỢI" overlay with winner line, seed/model detail and the buttons "Xem kết quả" and "Đấu lại"; the full event log stays visible. |
-| `battle-playthrough.mp4` | One full battle at 2x speed (13.1 s, 480x852), captured frame by frame from the running screen. |
+| `07-defeat.png` | Defeat: "THẤT BẠI" overlay from a second real battle (seed 777, weak allies), with the enemy winner line and a defeated ally card. |
+| `battle-playthrough.mp4` | One full battle at 2x speed (14.7 s, 480x854), captured frame by frame from the running screen; the clip keeps running until the victory overlay has fully faded in. |
+
+All PNGs are 720x1280 (the project base resolution). The MP4 is 480x854.
+The capture renders into an offscreen 720x1280 viewport, so the images keep that size
+even when the desktop window is smaller. These previews are committed on purpose;
+`.gitignore` has an explicit exception for `docs/visual-battle/*.png` and `*.mp4`.
 
 ## How to regenerate
 

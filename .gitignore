@@ -177,3 +177,7 @@ research/phase02/evidence/*
 *secret*
 inspection.private.json
 hwMagicConfig.json
+
+# --- Battle previews (evidence, committed on purpose) ---
+!docs/visual-battle/*.png
+!docs/visual-battle/*.mp4
