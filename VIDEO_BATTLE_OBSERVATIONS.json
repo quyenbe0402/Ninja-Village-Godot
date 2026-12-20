@@ -1,0 +1,4687 @@
+{
+  "schema": "ninja-village/phase03-2/video-battle-observations/v1",
+  "generatedAt": "2026-12-20",
+  "sourceTable": "research/phase01/VIDEO_EVIDENCE.tsv",
+  "sourceVideoMetadata": "research/phase01/evidence/video/sources.tsv",
+  "method": "Human transcription of displayed BP values on sampled frames from 8 local original gameplay videos (00-nguon/). Contact pairs require readable values before and after the confrontation. Character identities and skill opcodes cannot be identified from the frame pair alone.",
+  "limitations": [
+    "Manual selection bias toward frames with readable numbers.",
+    "Videos span several platforms/builds (Windows Phone, Android, UWP); not all are the reviewed C 8.1 APK.",
+    "No battle log or opcode is available for video records; the min-subtraction prediction is compared to displayed numbers only.",
+    "Frames are sampled at 0.2-1 Hz; intermediate skill activations and BP values between samples are not observed.",
+    "Character names are not recorded in the source table and are left UNKNOWN.",
+    "V3_282-283 is a steal-like effect (NOT_TESTED), not a contact."
+  ],
+  "counts": {
+    "contactEncounters": 84,
+    "contactMatchesMinSubtraction": 84,
+    "otherObservedEvents": 21,
+    "sourceRows": 105
+  },
+  "encounters": [
+    {
+      "id": "V2_29-30",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 29,
+        "end": 30
+      },
+      "timestampLabel": "29s-30s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 61175,
+        "defender": 13456
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 47719,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -13456,
+        "defender": -13456
+      },
+      "predictedMinSubtraction": 13456,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 47719
+      },
+      "nextEncounter": "V2_39-40",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-29.jpg|evidence/video/frames/V2-30.jpg"
+    },
+    {
+      "id": "V2_39-40",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 39,
+        "end": 40
+      },
+      "timestampLabel": "39s-40s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 1,
+        "defender": 4843
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 4842
+      },
+      "change": {
+        "attacker": -1,
+        "defender": -1
+      },
+      "predictedMinSubtraction": 1,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 4842
+      },
+      "nextEncounter": "V2_66-67",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-39.jpg|evidence/video/frames/V2-40.jpg"
+    },
+    {
+      "id": "V2_66-67",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 66,
+        "end": 67
+      },
+      "timestampLabel": "66s-67s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 21128,
+        "defender": 1
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 21127,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -1,
+        "defender": -1
+      },
+      "predictedMinSubtraction": 1,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 21127
+      },
+      "nextEncounter": "V2_75-76",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-66.jpg|evidence/video/frames/V2-67.jpg"
+    },
+    {
+      "id": "V2_75-76",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 75,
+        "end": 76
+      },
+      "timestampLabel": "75s-76s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 21127,
+        "defender": 6233
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 14894,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -6233,
+        "defender": -6233
+      },
+      "predictedMinSubtraction": 6233,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 14894
+      },
+      "nextEncounter": "V2_80-81",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-75.jpg|evidence/video/frames/V2-76.jpg"
+    },
+    {
+      "id": "V2_80-81",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 80,
+        "end": 81
+      },
+      "timestampLabel": "80s-81s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 19362,
+        "defender": 4843
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 14519,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -4843,
+        "defender": -4843
+      },
+      "predictedMinSubtraction": 4843,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 14519
+      },
+      "nextEncounter": "V2_91-92",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-80.jpg|evidence/video/frames/V2-81.jpg"
+    },
+    {
+      "id": "V2_91-92",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 91,
+        "end": 92
+      },
+      "timestampLabel": "91s-92s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 10852,
+        "defender": 9017
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 1835,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -9017,
+        "defender": -9017
+      },
+      "predictedMinSubtraction": 9017,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 1835
+      },
+      "nextEncounter": "V2_100-101",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-91.jpg|evidence/video/frames/V2-92.jpg"
+    },
+    {
+      "id": "V2_100-101",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 100,
+        "end": 101
+      },
+      "timestampLabel": "100s-101s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 1835,
+        "defender": 12266
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 10431
+      },
+      "change": {
+        "attacker": -1835,
+        "defender": -1835
+      },
+      "predictedMinSubtraction": 1835,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 10431
+      },
+      "nextEncounter": "V2_111-112",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-100.jpg|evidence/video/frames/V2-101.jpg"
+    },
+    {
+      "id": "V2_111-112",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 111,
+        "end": 112
+      },
+      "timestampLabel": "111s-112s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 9256,
+        "defender": 15523
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 6267
+      },
+      "change": {
+        "attacker": -9256,
+        "defender": -9256
+      },
+      "predictedMinSubtraction": 9256,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 6267
+      },
+      "nextEncounter": "V2_114-115",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-111.jpg|evidence/video/frames/V2-112.jpg"
+    },
+    {
+      "id": "V2_114-115",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 114,
+        "end": 115
+      },
+      "timestampLabel": "114s-115s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 11276,
+        "defender": 6267
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 5009,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -6267,
+        "defender": -6267
+      },
+      "predictedMinSubtraction": 6267,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 5009
+      },
+      "nextEncounter": "V2_134-135",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-114.jpg|evidence/video/frames/V2-115.jpg"
+    },
+    {
+      "id": "V2_134-135",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 134,
+        "end": 135
+      },
+      "timestampLabel": "134s-135s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 8786,
+        "defender": 8178
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 608,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -8178,
+        "defender": -8178
+      },
+      "predictedMinSubtraction": 8178,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 608
+      },
+      "nextEncounter": "V2_151-152",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-134.jpg|evidence/video/frames/V2-135.jpg"
+    },
+    {
+      "id": "V2_151-152",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 151,
+        "end": 152
+      },
+      "timestampLabel": "151s-152s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 7420,
+        "defender": 574
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 6846,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -574,
+        "defender": -574
+      },
+      "predictedMinSubtraction": 574,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 6846
+      },
+      "nextEncounter": "V2_170-171",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-151.jpg|evidence/video/frames/V2-152.jpg"
+    },
+    {
+      "id": "V2_170-171",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 170,
+        "end": 171
+      },
+      "timestampLabel": "170s-171s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 8507,
+        "defender": 2411
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 6096,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -2411,
+        "defender": -2411
+      },
+      "predictedMinSubtraction": 2411,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 6096
+      },
+      "nextEncounter": "V2_192-193",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-170.jpg|evidence/video/frames/V2-171.jpg"
+    },
+    {
+      "id": "V2_192-193",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 192,
+        "end": 193
+      },
+      "timestampLabel": "192s-193s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 6641,
+        "defender": 5114
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 1527,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -5114,
+        "defender": -5114
+      },
+      "predictedMinSubtraction": 5114,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 1527
+      },
+      "nextEncounter": "V2_200-201",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-192.jpg|evidence/video/frames/V2-193.jpg"
+    },
+    {
+      "id": "V2_200-201",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 200,
+        "end": 201
+      },
+      "timestampLabel": "200s-201s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 7135,
+        "defender": 1858
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 5277,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -1858,
+        "defender": -1858
+      },
+      "predictedMinSubtraction": 1858,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 5277
+      },
+      "nextEncounter": "V2_216-217",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-200.jpg|evidence/video/frames/V2-201.jpg"
+    },
+    {
+      "id": "V2_216-217",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 216,
+        "end": 217
+      },
+      "timestampLabel": "216s-217s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 10158,
+        "defender": 5371
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 4787,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -5371,
+        "defender": -5371
+      },
+      "predictedMinSubtraction": 5371,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 4787
+      },
+      "nextEncounter": "V2_221-222",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-216.jpg|evidence/video/frames/V2-217.jpg"
+    },
+    {
+      "id": "V2_221-222",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 221,
+        "end": 222
+      },
+      "timestampLabel": "221s-222s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 4548,
+        "defender": 5203
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 655
+      },
+      "change": {
+        "attacker": -4548,
+        "defender": -4548
+      },
+      "predictedMinSubtraction": 4548,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 655
+      },
+      "nextEncounter": "V2_238-239",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-221.jpg|evidence/video/frames/V2-222.jpg"
+    },
+    {
+      "id": "V2_238-239",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 238,
+        "end": 239
+      },
+      "timestampLabel": "238s-239s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 19513,
+        "defender": 54879
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 35366
+      },
+      "change": {
+        "attacker": -19513,
+        "defender": -19513
+      },
+      "predictedMinSubtraction": 19513,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 35366
+      },
+      "nextEncounter": "V2_242-243",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-238.jpg|evidence/video/frames/V2-239.jpg"
+    },
+    {
+      "id": "V2_242-243",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 242,
+        "end": 243
+      },
+      "timestampLabel": "242s-243s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 31287,
+        "defender": 35366
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 4079
+      },
+      "change": {
+        "attacker": -31287,
+        "defender": -31287
+      },
+      "predictedMinSubtraction": 31287,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 4079
+      },
+      "nextEncounter": "V2_249-250",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-242.jpg|evidence/video/frames/V2-243.jpg"
+    },
+    {
+      "id": "V2_249-250",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 249,
+        "end": 250
+      },
+      "timestampLabel": "249s-250s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 2620,
+        "defender": 29078
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 26458
+      },
+      "change": {
+        "attacker": -2620,
+        "defender": -2620
+      },
+      "predictedMinSubtraction": 2620,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 26458
+      },
+      "nextEncounter": "V2_252-253",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-249.jpg|evidence/video/frames/V2-250.jpg"
+    },
+    {
+      "id": "V2_252-253",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 252,
+        "end": 253
+      },
+      "timestampLabel": "252s-253s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 21706,
+        "defender": 26458
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 4752
+      },
+      "change": {
+        "attacker": -21706,
+        "defender": -21706
+      },
+      "predictedMinSubtraction": 21706,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 4752
+      },
+      "nextEncounter": "V2_266-267",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-252.jpg|evidence/video/frames/V2-253.jpg"
+    },
+    {
+      "id": "V2_266-267",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 266,
+        "end": 267
+      },
+      "timestampLabel": "266s-267s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 2758,
+        "defender": 39773
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 37015
+      },
+      "change": {
+        "attacker": -2758,
+        "defender": -2758
+      },
+      "predictedMinSubtraction": 2758,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 37015
+      },
+      "nextEncounter": "V2_275-276",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-266.jpg|evidence/video/frames/V2-267.jpg"
+    },
+    {
+      "id": "V2_275-276",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 275,
+        "end": 276
+      },
+      "timestampLabel": "275s-276s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 5444,
+        "defender": 48119
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 42675
+      },
+      "change": {
+        "attacker": -5444,
+        "defender": -5444
+      },
+      "predictedMinSubtraction": 5444,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 42675
+      },
+      "nextEncounter": "V2_280-281",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-275.jpg|evidence/video/frames/V2-276.jpg"
+    },
+    {
+      "id": "V2_280-281",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 280,
+        "end": 281
+      },
+      "timestampLabel": "280s-281s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 8109,
+        "defender": 55477
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 47368
+      },
+      "change": {
+        "attacker": -8109,
+        "defender": -8109
+      },
+      "predictedMinSubtraction": 8109,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 47368
+      },
+      "nextEncounter": "V2_288-289",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-280.jpg|evidence/video/frames/V2-281.jpg"
+    },
+    {
+      "id": "V2_288-289",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 288,
+        "end": 289
+      },
+      "timestampLabel": "288s-289s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 4580,
+        "defender": 61578
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 56998
+      },
+      "change": {
+        "attacker": -4580,
+        "defender": -4580
+      },
+      "predictedMinSubtraction": 4580,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 56998
+      },
+      "nextEncounter": "V2_293-294",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-288.jpg|evidence/video/frames/V2-289.jpg"
+    },
+    {
+      "id": "V2_293-294",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 293,
+        "end": 294
+      },
+      "timestampLabel": "293s-294s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 6561,
+        "defender": 74097
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 67536
+      },
+      "change": {
+        "attacker": -6561,
+        "defender": -6561
+      },
+      "predictedMinSubtraction": 6561,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 67536
+      },
+      "nextEncounter": "V2_302-303",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-293.jpg|evidence/video/frames/V2-294.jpg"
+    },
+    {
+      "id": "V2_302-303",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 302,
+        "end": 303
+      },
+      "timestampLabel": "302s-303s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 4573,
+        "defender": 87796
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 83223
+      },
+      "change": {
+        "attacker": -4573,
+        "defender": -4573
+      },
+      "predictedMinSubtraction": 4573,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 83223
+      },
+      "nextEncounter": "V2_309-310",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-302.jpg|evidence/video/frames/V2-303.jpg"
+    },
+    {
+      "id": "V2_309-310",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 309,
+        "end": 310
+      },
+      "timestampLabel": "309s-310s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 4177,
+        "defender": 83223
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 79046
+      },
+      "change": {
+        "attacker": -4177,
+        "defender": -4177
+      },
+      "predictedMinSubtraction": 4177,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 79046
+      },
+      "nextEncounter": "V2_316-317",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-309.jpg|evidence/video/frames/V2-310.jpg"
+    },
+    {
+      "id": "V2_316-317",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "videoSha256": "b9fc9d24a8dba3b18e28d2c7a94a87a2a12cd37de2c35620b5048fd1b607bb05",
+      "timestampSeconds": {
+        "start": 316,
+        "end": 317
+      },
+      "timestampLabel": "316s-317s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 5835,
+        "defender": 64455
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 58620
+      },
+      "change": {
+        "attacker": -5835,
+        "defender": -5835
+      },
+      "predictedMinSubtraction": 5835,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 58620
+      },
+      "nextEncounter": null,
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V2-316.jpg|evidence/video/frames/V2-317.jpg"
+    },
+    {
+      "id": "V3_34-35",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 34,
+        "end": 35
+      },
+      "timestampLabel": "34s-35s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 8775,
+        "defender": 12474
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 3699
+      },
+      "change": {
+        "attacker": -8775,
+        "defender": -8775
+      },
+      "predictedMinSubtraction": 8775,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 3699
+      },
+      "nextEncounter": "V3_42-43",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-34.jpg|evidence/video/frames/V3-35.jpg"
+    },
+    {
+      "id": "V3_42-43",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 42,
+        "end": 43
+      },
+      "timestampLabel": "42s-43s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 4449,
+        "defender": 5398
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 949
+      },
+      "change": {
+        "attacker": -4449,
+        "defender": -4449
+      },
+      "predictedMinSubtraction": 4449,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 949
+      },
+      "nextEncounter": "V3_54-55",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-42.jpg|evidence/video/frames/V3-43.jpg"
+    },
+    {
+      "id": "V3_54-55",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 54,
+        "end": 55
+      },
+      "timestampLabel": "54s-55s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 6615,
+        "defender": 1384
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 5231,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -1384,
+        "defender": -1384
+      },
+      "predictedMinSubtraction": 1384,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 5231
+      },
+      "nextEncounter": "V3_76-77",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-54.jpg|evidence/video/frames/V3-55.jpg"
+    },
+    {
+      "id": "V3_76-77",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 76,
+        "end": 77
+      },
+      "timestampLabel": "76s-77s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 3103,
+        "defender": 3489
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 386
+      },
+      "change": {
+        "attacker": -3103,
+        "defender": -3103
+      },
+      "predictedMinSubtraction": 3103,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 386
+      },
+      "nextEncounter": "V3_81-82",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-76.jpg|evidence/video/frames/V3-77.jpg"
+    },
+    {
+      "id": "V3_81-82",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 81,
+        "end": 82
+      },
+      "timestampLabel": "81s-82s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 4455,
+        "defender": 329
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 4126,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -329,
+        "defender": -329
+      },
+      "predictedMinSubtraction": 329,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 4126
+      },
+      "nextEncounter": "V3_93-94",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-81.jpg|evidence/video/frames/V3-82.jpg"
+    },
+    {
+      "id": "V3_93-94",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 93,
+        "end": 94
+      },
+      "timestampLabel": "93s-94s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 4126,
+        "defender": 10744
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 6618
+      },
+      "change": {
+        "attacker": -4126,
+        "defender": -4126
+      },
+      "predictedMinSubtraction": 4126,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 6618
+      },
+      "nextEncounter": "V3_100-101",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-93.jpg|evidence/video/frames/V3-94.jpg"
+    },
+    {
+      "id": "V3_100-101",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 100,
+        "end": 101
+      },
+      "timestampLabel": "100s-101s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 3081,
+        "defender": 9658
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 6577
+      },
+      "change": {
+        "attacker": -3081,
+        "defender": -3081
+      },
+      "predictedMinSubtraction": 3081,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 6577
+      },
+      "nextEncounter": "V3_115-116",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-100.jpg|evidence/video/frames/V3-101.jpg"
+    },
+    {
+      "id": "V3_115-116",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 115,
+        "end": 116
+      },
+      "timestampLabel": "115s-116s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 9178,
+        "defender": 9483
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 305
+      },
+      "change": {
+        "attacker": -9178,
+        "defender": -9178
+      },
+      "predictedMinSubtraction": 9178,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 305
+      },
+      "nextEncounter": "V3_130-131",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-115.jpg|evidence/video/frames/V3-116.jpg"
+    },
+    {
+      "id": "V3_130-131",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 130,
+        "end": 131
+      },
+      "timestampLabel": "130s-131s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 7624,
+        "defender": 6106
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 1518,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -6106,
+        "defender": -6106
+      },
+      "predictedMinSubtraction": 6106,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 1518
+      },
+      "nextEncounter": "V3_143-144",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-130.jpg|evidence/video/frames/V3-131.jpg"
+    },
+    {
+      "id": "V3_143-144",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 143,
+        "end": 144
+      },
+      "timestampLabel": "143s-144s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 1768,
+        "defender": 7970
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 6202
+      },
+      "change": {
+        "attacker": -1768,
+        "defender": -1768
+      },
+      "predictedMinSubtraction": 1768,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 6202
+      },
+      "nextEncounter": "V3_160-161",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-143.jpg|evidence/video/frames/V3-144.jpg"
+    },
+    {
+      "id": "V3_160-161",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 160,
+        "end": 161
+      },
+      "timestampLabel": "160s-161s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 11642,
+        "defender": 6872
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 4770,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -6872,
+        "defender": -6872
+      },
+      "predictedMinSubtraction": 6872,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 4770
+      },
+      "nextEncounter": "V3_172-173",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-160.jpg|evidence/video/frames/V3-161.jpg"
+    },
+    {
+      "id": "V3_172-173",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 172,
+        "end": 173
+      },
+      "timestampLabel": "172s-173s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 7703,
+        "defender": 23589
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 15886
+      },
+      "change": {
+        "attacker": -7703,
+        "defender": -7703
+      },
+      "predictedMinSubtraction": 7703,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 15886
+      },
+      "nextEncounter": "V3_183-184",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-172.jpg|evidence/video/frames/V3-173.jpg"
+    },
+    {
+      "id": "V3_183-184",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 183,
+        "end": 184
+      },
+      "timestampLabel": "183s-184s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 6451,
+        "defender": 31226
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 24775
+      },
+      "change": {
+        "attacker": -6451,
+        "defender": -6451
+      },
+      "predictedMinSubtraction": 6451,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 24775
+      },
+      "nextEncounter": "V3_207-208",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-183.jpg|evidence/video/frames/V3-184.jpg"
+    },
+    {
+      "id": "V3_207-208",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 207,
+        "end": 208
+      },
+      "timestampLabel": "207s-208s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 4969,
+        "defender": 38767
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 33798
+      },
+      "change": {
+        "attacker": -4969,
+        "defender": -4969
+      },
+      "predictedMinSubtraction": 4969,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 33798
+      },
+      "nextEncounter": "V3_220-221",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-207.jpg|evidence/video/frames/V3-208.jpg"
+    },
+    {
+      "id": "V3_220-221",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 220,
+        "end": 221
+      },
+      "timestampLabel": "220s-221s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 4467,
+        "defender": 49324
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 44857
+      },
+      "change": {
+        "attacker": -4467,
+        "defender": -4467
+      },
+      "predictedMinSubtraction": 4467,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 44857
+      },
+      "nextEncounter": "V3_232-233",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-220.jpg|evidence/video/frames/V3-221.jpg"
+    },
+    {
+      "id": "V3_232-233",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 232,
+        "end": 233
+      },
+      "timestampLabel": "232s-233s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 13308,
+        "defender": 49786
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 36478
+      },
+      "change": {
+        "attacker": -13308,
+        "defender": -13308
+      },
+      "predictedMinSubtraction": 13308,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 36478
+      },
+      "nextEncounter": "V3_244-245",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-232.jpg|evidence/video/frames/V3-233.jpg"
+    },
+    {
+      "id": "V3_244-245",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 244,
+        "end": 245
+      },
+      "timestampLabel": "244s-245s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 6810,
+        "defender": 79661
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 72851
+      },
+      "change": {
+        "attacker": -6810,
+        "defender": -6810
+      },
+      "predictedMinSubtraction": 6810,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 72851
+      },
+      "nextEncounter": "V3_253-254",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-244.jpg|evidence/video/frames/V3-245.jpg"
+    },
+    {
+      "id": "V3_253-254",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 253,
+        "end": 254
+      },
+      "timestampLabel": "253s-254s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 6731,
+        "defender": 138213
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 131482
+      },
+      "change": {
+        "attacker": -6731,
+        "defender": -6731
+      },
+      "predictedMinSubtraction": 6731,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 131482
+      },
+      "nextEncounter": "V3_265-266",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-253.jpg|evidence/video/frames/V3-254.jpg"
+    },
+    {
+      "id": "V3_265-266",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 265,
+        "end": 266
+      },
+      "timestampLabel": "265s-266s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 5625,
+        "defender": 259905
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 254280
+      },
+      "change": {
+        "attacker": -5625,
+        "defender": -5625
+      },
+      "predictedMinSubtraction": 5625,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 254280
+      },
+      "nextEncounter": "V3_274-275",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-265.jpg|evidence/video/frames/V3-266.jpg"
+    },
+    {
+      "id": "V3_274-275",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 274,
+        "end": 275
+      },
+      "timestampLabel": "274s-275s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 5511,
+        "defender": 482424
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 476913
+      },
+      "change": {
+        "attacker": -5511,
+        "defender": -5511
+      },
+      "predictedMinSubtraction": 5511,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 476913
+      },
+      "nextEncounter": "V3_295-296",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-274.jpg|evidence/video/frames/V3-275.jpg"
+    },
+    {
+      "id": "V3_295-296",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 295,
+        "end": 296
+      },
+      "timestampLabel": "295s-296s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 293059,
+        "defender": 6796
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 286263,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -6796,
+        "defender": -6796
+      },
+      "predictedMinSubtraction": 6796,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 286263
+      },
+      "nextEncounter": "V3_300-301",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-295.jpg|evidence/video/frames/V3-296.jpg"
+    },
+    {
+      "id": "V3_300-301",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 300,
+        "end": 301
+      },
+      "timestampLabel": "300s-301s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 243324,
+        "defender": 10992
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 232332,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -10992,
+        "defender": -10992
+      },
+      "predictedMinSubtraction": 10992,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 232332
+      },
+      "nextEncounter": "V3_309-310",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-300.jpg|evidence/video/frames/V3-301.jpg"
+    },
+    {
+      "id": "V3_309-310",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 309,
+        "end": 310
+      },
+      "timestampLabel": "309s-310s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 197483,
+        "defender": 15094
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 182389,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -15094,
+        "defender": -15094
+      },
+      "predictedMinSubtraction": 15094,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 182389
+      },
+      "nextEncounter": "V3_314-315",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-309.jpg|evidence/video/frames/V3-310.jpg"
+    },
+    {
+      "id": "V3_314-315",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 314,
+        "end": 315
+      },
+      "timestampLabel": "314s-315s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 155031,
+        "defender": 10480
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 144551,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -10480,
+        "defender": -10480
+      },
+      "predictedMinSubtraction": 10480,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 144551
+      },
+      "nextEncounter": "V3_329-330",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-314.jpg|evidence/video/frames/V3-315.jpg"
+    },
+    {
+      "id": "V3_329-330",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 329,
+        "end": 330
+      },
+      "timestampLabel": "329s-330s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 142812,
+        "defender": 1784
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 141028,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -1784,
+        "defender": -1784
+      },
+      "predictedMinSubtraction": 1784,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 141028
+      },
+      "nextEncounter": "V3_335-336",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-329.jpg|evidence/video/frames/V3-330.jpg"
+    },
+    {
+      "id": "V3_335-336",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 335,
+        "end": 336
+      },
+      "timestampLabel": "335s-336s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 175720,
+        "defender": 4463
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 171257,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -4463,
+        "defender": -4463
+      },
+      "predictedMinSubtraction": 4463,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 171257
+      },
+      "nextEncounter": "V3_348-349",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-335.jpg|evidence/video/frames/V3-336.jpg"
+    },
+    {
+      "id": "V3_348-349",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 348,
+        "end": 349
+      },
+      "timestampLabel": "348s-349s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 181379,
+        "defender": 6670
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 174709,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -6670,
+        "defender": -6670
+      },
+      "predictedMinSubtraction": 6670,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 174709
+      },
+      "nextEncounter": "V3_357-358",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-348.jpg|evidence/video/frames/V3-349.jpg"
+    },
+    {
+      "id": "V3_357-358",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 357,
+        "end": 358
+      },
+      "timestampLabel": "357s-358s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 148503,
+        "defender": 34039
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 114464,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -34039,
+        "defender": -34039
+      },
+      "predictedMinSubtraction": 34039,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 114464
+      },
+      "nextEncounter": "V3_362-363",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-357.jpg|evidence/video/frames/V3-358.jpg"
+    },
+    {
+      "id": "V3_362-363",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 362,
+        "end": 363
+      },
+      "timestampLabel": "362s-363s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 97295,
+        "defender": 7543
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 89752,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -7543,
+        "defender": -7543
+      },
+      "predictedMinSubtraction": 7543,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 89752
+      },
+      "nextEncounter": "V3_367-368",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-362.jpg|evidence/video/frames/V3-363.jpg"
+    },
+    {
+      "id": "V3_367-368",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 367,
+        "end": 368
+      },
+      "timestampLabel": "367s-368s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 76290,
+        "defender": 12201
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 64089,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -12201,
+        "defender": -12201
+      },
+      "predictedMinSubtraction": 12201,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 64089
+      },
+      "nextEncounter": "V3_376-377",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-367.jpg|evidence/video/frames/V3-368.jpg"
+    },
+    {
+      "id": "V3_376-377",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 376,
+        "end": 377
+      },
+      "timestampLabel": "376s-377s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 54476,
+        "defender": 16753
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 37723,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -16753,
+        "defender": -16753
+      },
+      "predictedMinSubtraction": 16753,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 37723
+      },
+      "nextEncounter": "V3_387-388",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-376.jpg|evidence/video/frames/V3-377.jpg"
+    },
+    {
+      "id": "V3_387-388",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 387,
+        "end": 388
+      },
+      "timestampLabel": "387s-388s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 39952,
+        "defender": 11507
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 28445,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -11507,
+        "defender": -11507
+      },
+      "predictedMinSubtraction": 11507,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 28445
+      },
+      "nextEncounter": "V3_396-397",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-387.jpg|evidence/video/frames/V3-388.jpg"
+    },
+    {
+      "id": "V3_396-397",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 396,
+        "end": 397
+      },
+      "timestampLabel": "396s-397s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 21592,
+        "defender": 9159
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 12433,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -9159,
+        "defender": -9159
+      },
+      "predictedMinSubtraction": 9159,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 12433
+      },
+      "nextEncounter": "V3_407-408",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-396.jpg|evidence/video/frames/V3-397.jpg"
+    },
+    {
+      "id": "V3_407-408",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 407,
+        "end": 408
+      },
+      "timestampLabel": "407s-408s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 13168,
+        "defender": 8166
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 5002,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -8166,
+        "defender": -8166
+      },
+      "predictedMinSubtraction": 8166,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 5002
+      },
+      "nextEncounter": "V3_415-416",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-407.jpg|evidence/video/frames/V3-408.jpg"
+    },
+    {
+      "id": "V3_415-416",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 415,
+        "end": 416
+      },
+      "timestampLabel": "415s-416s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 5002,
+        "defender": 8752
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 3750
+      },
+      "change": {
+        "attacker": -5002,
+        "defender": -5002
+      },
+      "predictedMinSubtraction": 5002,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 3750
+      },
+      "nextEncounter": "V3_424-425",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-415.jpg|evidence/video/frames/V3-416.jpg"
+    },
+    {
+      "id": "V3_424-425",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 424,
+        "end": 425
+      },
+      "timestampLabel": "424s-425s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 6459,
+        "defender": 5215
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 1244,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -5215,
+        "defender": -5215
+      },
+      "predictedMinSubtraction": 5215,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 1244
+      },
+      "nextEncounter": "V3_431-432",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-424.jpg|evidence/video/frames/V3-425.jpg"
+    },
+    {
+      "id": "V3_431-432",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 431,
+        "end": 432
+      },
+      "timestampLabel": "431s-432s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 1244,
+        "defender": 3180
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 1936
+      },
+      "change": {
+        "attacker": -1244,
+        "defender": -1244
+      },
+      "predictedMinSubtraction": 1244,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 1936
+      },
+      "nextEncounter": "V3_434-435",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-431.jpg|evidence/video/frames/V3-432.jpg"
+    },
+    {
+      "id": "V3_434-435",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 434,
+        "end": 435
+      },
+      "timestampLabel": "434s-435s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 3076,
+        "defender": 1936
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 1140,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -1936,
+        "defender": -1936
+      },
+      "predictedMinSubtraction": 1936,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 1140
+      },
+      "nextEncounter": "V3_441-442",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-434.jpg|evidence/video/frames/V3-435.jpg"
+    },
+    {
+      "id": "V3_441-442",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 441,
+        "end": 442
+      },
+      "timestampLabel": "441s-442s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 1140,
+        "defender": 4401
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 3261
+      },
+      "change": {
+        "attacker": -1140,
+        "defender": -1140
+      },
+      "predictedMinSubtraction": 1140,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 3261
+      },
+      "nextEncounter": "V3_449-450",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-441.jpg|evidence/video/frames/V3-442.jpg"
+    },
+    {
+      "id": "V3_449-450",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 449,
+        "end": 450
+      },
+      "timestampLabel": "449s-450s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 2345,
+        "defender": 4239
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 1894
+      },
+      "change": {
+        "attacker": -2345,
+        "defender": -2345
+      },
+      "predictedMinSubtraction": 2345,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 1894
+      },
+      "nextEncounter": "V3_454-455",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-449.jpg|evidence/video/frames/V3-450.jpg"
+    },
+    {
+      "id": "V3_454-455",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 454,
+        "end": 455
+      },
+      "timestampLabel": "454s-455s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 4773,
+        "defender": 2462
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 2311,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -2462,
+        "defender": -2462
+      },
+      "predictedMinSubtraction": 2462,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 2311
+      },
+      "nextEncounter": "V3_465-466",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-454.jpg|evidence/video/frames/V3-455.jpg"
+    },
+    {
+      "id": "V3_465-466",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "videoSha256": "d4de3efa6967a613d0c0c3432cbd2f5bdbd6394437e9a758bc5108386fceb1cd",
+      "timestampSeconds": {
+        "start": 465,
+        "end": 466
+      },
+      "timestampLabel": "465s-466s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 2703,
+        "defender": 3698
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 995
+      },
+      "change": {
+        "attacker": -2703,
+        "defender": -2703
+      },
+      "predictedMinSubtraction": 2703,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 995
+      },
+      "nextEncounter": null,
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V3-465.jpg|evidence/video/frames/V3-466.jpg"
+    },
+    {
+      "id": "V5_32-33",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "videoSha256": "9e629c89dfc0f0278d0bef2bf4b4e94901316266f4a157fbd89312e45c9c3868",
+      "timestampSeconds": {
+        "start": 32,
+        "end": 33
+      },
+      "timestampLabel": "32s-33s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 4413,
+        "defender": 3863
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 550,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -3863,
+        "defender": -3863
+      },
+      "predictedMinSubtraction": 3863,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 550
+      },
+      "nextEncounter": "V5_51-52",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V5-32.jpg|evidence/video/frames/V5-33.jpg"
+    },
+    {
+      "id": "V5_51-52",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "videoSha256": "9e629c89dfc0f0278d0bef2bf4b4e94901316266f4a157fbd89312e45c9c3868",
+      "timestampSeconds": {
+        "start": 51,
+        "end": 52
+      },
+      "timestampLabel": "51s-52s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 715,
+        "defender": 2575
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 1860
+      },
+      "change": {
+        "attacker": -715,
+        "defender": -715
+      },
+      "predictedMinSubtraction": 715,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 1860
+      },
+      "nextEncounter": "V5_59-60",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V5-51.jpg|evidence/video/frames/V5-52.jpg"
+    },
+    {
+      "id": "V5_59-60",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "videoSha256": "9e629c89dfc0f0278d0bef2bf4b4e94901316266f4a157fbd89312e45c9c3868",
+      "timestampSeconds": {
+        "start": 59,
+        "end": 60
+      },
+      "timestampLabel": "59s-60s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 9644,
+        "defender": 2139
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 7505,
+        "defender": 0
+      },
+      "change": {
+        "attacker": -2139,
+        "defender": -2139
+      },
+      "predictedMinSubtraction": 2139,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "attacker",
+      "remainingBp": {
+        "attacker": 7505
+      },
+      "nextEncounter": "V5_69-70",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V5-59.jpg|evidence/video/frames/V5-60.jpg"
+    },
+    {
+      "id": "V5_69-70",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "videoSha256": "9e629c89dfc0f0278d0bef2bf4b4e94901316266f4a157fbd89312e45c9c3868",
+      "timestampSeconds": {
+        "start": 69,
+        "end": 70
+      },
+      "timestampLabel": "69s-70s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 3701,
+        "defender": 9990
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 6289
+      },
+      "change": {
+        "attacker": -3701,
+        "defender": -3701
+      },
+      "predictedMinSubtraction": 3701,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 6289
+      },
+      "nextEncounter": "V5_83-84",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V5-69.jpg|evidence/video/frames/V5-70.jpg"
+    },
+    {
+      "id": "V5_83-84",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "videoSha256": "9e629c89dfc0f0278d0bef2bf4b4e94901316266f4a157fbd89312e45c9c3868",
+      "timestampSeconds": {
+        "start": 83,
+        "end": 84
+      },
+      "timestampLabel": "83s-84s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 4898,
+        "defender": 11507
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 6609
+      },
+      "change": {
+        "attacker": -4898,
+        "defender": -4898
+      },
+      "predictedMinSubtraction": 4898,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 6609
+      },
+      "nextEncounter": "V5_93-94",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V5-83.jpg|evidence/video/frames/V5-84.jpg"
+    },
+    {
+      "id": "V5_93-94",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "videoSha256": "9e629c89dfc0f0278d0bef2bf4b4e94901316266f4a157fbd89312e45c9c3868",
+      "timestampSeconds": {
+        "start": 93,
+        "end": 94
+      },
+      "timestampLabel": "93s-94s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 4714,
+        "defender": 12092
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 7378
+      },
+      "change": {
+        "attacker": -4714,
+        "defender": -4714
+      },
+      "predictedMinSubtraction": 4714,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 7378
+      },
+      "nextEncounter": "V5_102-103",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V5-93.jpg|evidence/video/frames/V5-94.jpg"
+    },
+    {
+      "id": "V5_102-103",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "videoSha256": "9e629c89dfc0f0278d0bef2bf4b4e94901316266f4a157fbd89312e45c9c3868",
+      "timestampSeconds": {
+        "start": 102,
+        "end": 103
+      },
+      "timestampLabel": "102s-103s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 4160,
+        "defender": 13500
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 9340
+      },
+      "change": {
+        "attacker": -4160,
+        "defender": -4160
+      },
+      "predictedMinSubtraction": 4160,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 9340
+      },
+      "nextEncounter": "V5_112-113",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V5-102.jpg|evidence/video/frames/V5-103.jpg"
+    },
+    {
+      "id": "V5_112-113",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "videoSha256": "9e629c89dfc0f0278d0bef2bf4b4e94901316266f4a157fbd89312e45c9c3868",
+      "timestampSeconds": {
+        "start": 112,
+        "end": 113
+      },
+      "timestampLabel": "112s-113s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 3973,
+        "defender": 17089
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 13116
+      },
+      "change": {
+        "attacker": -3973,
+        "defender": -3973
+      },
+      "predictedMinSubtraction": 3973,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 13116
+      },
+      "nextEncounter": "V5_125-126",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V5-112.jpg|evidence/video/frames/V5-113.jpg"
+    },
+    {
+      "id": "V5_125-126",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "videoSha256": "9e629c89dfc0f0278d0bef2bf4b4e94901316266f4a157fbd89312e45c9c3868",
+      "timestampSeconds": {
+        "start": 125,
+        "end": 126
+      },
+      "timestampLabel": "125s-126s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 5150,
+        "defender": 18462
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 13312
+      },
+      "change": {
+        "attacker": -5150,
+        "defender": -5150
+      },
+      "predictedMinSubtraction": 5150,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 13312
+      },
+      "nextEncounter": "V5_138-139",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V5-125.jpg|evidence/video/frames/V5-126.jpg"
+    },
+    {
+      "id": "V5_138-139",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "videoSha256": "9e629c89dfc0f0278d0bef2bf4b4e94901316266f4a157fbd89312e45c9c3868",
+      "timestampSeconds": {
+        "start": 138,
+        "end": 139
+      },
+      "timestampLabel": "138s-139s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 3079,
+        "defender": 27296
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 24217
+      },
+      "change": {
+        "attacker": -3079,
+        "defender": -3079
+      },
+      "predictedMinSubtraction": 3079,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 24217
+      },
+      "nextEncounter": "V5_147-148",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V5-138.jpg|evidence/video/frames/V5-139.jpg"
+    },
+    {
+      "id": "V5_147-148",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "videoSha256": "9e629c89dfc0f0278d0bef2bf4b4e94901316266f4a157fbd89312e45c9c3868",
+      "timestampSeconds": {
+        "start": 147,
+        "end": 148
+      },
+      "timestampLabel": "147s-148s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 2520,
+        "defender": 44313
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 41793
+      },
+      "change": {
+        "attacker": -2520,
+        "defender": -2520
+      },
+      "predictedMinSubtraction": 2520,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 41793
+      },
+      "nextEncounter": "V5_157-158",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V5-147.jpg|evidence/video/frames/V5-148.jpg"
+    },
+    {
+      "id": "V5_157-158",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "videoSha256": "9e629c89dfc0f0278d0bef2bf4b4e94901316266f4a157fbd89312e45c9c3868",
+      "timestampSeconds": {
+        "start": 157,
+        "end": 158
+      },
+      "timestampLabel": "157s-158s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 2349,
+        "defender": 76475
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 74126
+      },
+      "change": {
+        "attacker": -2349,
+        "defender": -2349
+      },
+      "predictedMinSubtraction": 2349,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 74126
+      },
+      "nextEncounter": "V5_172-173",
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V5-157.jpg|evidence/video/frames/V5-158.jpg"
+    },
+    {
+      "id": "V5_172-173",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "videoSha256": "9e629c89dfc0f0278d0bef2bf4b4e94901316266f4a157fbd89312e45c9c3868",
+      "timestampSeconds": {
+        "start": 172,
+        "end": 173
+      },
+      "timestampLabel": "172s-173s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 1642,
+        "defender": 135640
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 133998
+      },
+      "change": {
+        "attacker": -1642,
+        "defender": -1642
+      },
+      "predictedMinSubtraction": 1642,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 133998
+      },
+      "nextEncounter": null,
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V5-172.jpg|evidence/video/frames/V5-173.jpg"
+    },
+    {
+      "id": "V8_210-212",
+      "videoId": "V8",
+      "videoFilename": "00-nguon/YTSave.to_YouTube_Media_kpTBlpFhTmY_Ninja-Village-UWP-Ninja-Is-Coming_002_360p.mp4",
+      "videoSha256": "540d8cd98c4199c7f8cf8acc9793aeded433999ff17220ca885f24dcb86eac27",
+      "timestampSeconds": {
+        "start": 210,
+        "end": 212
+      },
+      "timestampLabel": "210s-212s",
+      "attackingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "left displayed BP (ATK column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "defendingNinja": {
+        "identity": null,
+        "identityStatus": "UNKNOWN",
+        "side": "right displayed BP (DEF column in VIDEO_EVIDENCE.tsv)",
+        "note": "Character name is not recoverable from the manually transcribed display values."
+      },
+      "initialBp": {
+        "attacker": 46289,
+        "defender": 48213
+      },
+      "skillActivation": null,
+      "skillActivationStatus": "NOT_RESOLVED from sampled frame pair; the pair was selected to show the confrontation. Skill overlays appear between other sampled seconds and are not mapped to opcodes.",
+      "bpAfterSkillActivation": null,
+      "bpAfterConfrontation": {
+        "attacker": 0,
+        "defender": 1924
+      },
+      "change": {
+        "attacker": -46289,
+        "defender": -46289
+      },
+      "predictedMinSubtraction": 46289,
+      "matchesMinSubtraction": true,
+      "survivingNinja": "defender",
+      "remainingBp": {
+        "defender": 1924
+      },
+      "nextEncounter": null,
+      "category": "contact",
+      "observedStatus": "OBSERVED",
+      "evidenceConfidence": "OBSERVED_LOW (manual frame transcription selected for readable numbers; multiple platforms and duplicate recordings; no battle log/opcode available)",
+      "notes": "two_powers_to_one_zero",
+      "frameEvidence": "evidence/video/frames/V8-210.jpg|evidence/video/frames/V8-211.jpg|evidence/video/frames/V8-212.jpg"
+    }
+  ],
+  "otherObservedEvents": [
+    {
+      "id": "V3_282-283",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "timestampSeconds": {
+        "start": 282,
+        "end": 283
+      },
+      "category": "steal",
+      "visibleBefore": {
+        "left": 5553,
+        "right": 359593
+      },
+      "visibleAfter": {
+        "left": 405618,
+        "right": 0
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "Gods_Authority_left_gain_400065_right_zero_clipped",
+      "frameEvidence": "evidence/video/frames/V3-282.jpg|evidence/video/frames/V3-283.jpg"
+    },
+    {
+      "id": "V2_55-56",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "timestampSeconds": {
+        "start": 55,
+        "end": 56
+      },
+      "category": "buff",
+      "visibleBefore": {
+        "left": 9224,
+        "right": 2008
+      },
+      "visibleAfter": {
+        "left": 33715,
+        "right": 2008
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "Gracious_Deity_Gates_+24491",
+      "frameEvidence": "evidence/video/frames/V2-55.jpg|evidence/video/frames/V2-56.jpg"
+    },
+    {
+      "id": "V2_58-59",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "timestampSeconds": {
+        "start": 58,
+        "end": 59
+      },
+      "category": "steal",
+      "visibleBefore": {
+        "left": 33715,
+        "right": 2008
+      },
+      "visibleAfter": {
+        "left": 0,
+        "right": 44717
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "Gods_Authority_+42709_attack_clamped",
+      "frameEvidence": "evidence/video/frames/V2-58.jpg|evidence/video/frames/V2-59.jpg"
+    },
+    {
+      "id": "V2_59-62",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "timestampSeconds": {
+        "start": 59,
+        "end": 62
+      },
+      "category": "post_zero",
+      "visibleBefore": {
+        "left": 0,
+        "right": 44717
+      },
+      "visibleAfter": {
+        "left": 0,
+        "right": 38009
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "RESTRAIN_at_zero_DEF_-6707_displayed_check_adjacent_frames",
+      "frameEvidence": "evidence/video/frames/V2-59.jpg|evidence/video/frames/V2-60.jpg|evidence/video/frames/V2-61.jpg|evidence/video/frames/V2-62.jpg"
+    },
+    {
+      "id": "V2_220-221",
+      "videoId": "V2",
+      "videoFilename": "00-nguon/Beautiful Mei Terumi!!! - NINJA VILLAGE WINDOWS PHONE - YouTube.mp4",
+      "timestampSeconds": {
+        "start": 220,
+        "end": 221
+      },
+      "category": "restraint",
+      "visibleBefore": {
+        "left": 4787,
+        "right": 4003
+      },
+      "visibleAfter": {
+        "left": 4548,
+        "right": 5203
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "RESTRAIN_219_-239_+1200",
+      "frameEvidence": "evidence/video/frames/V2-220.jpg|evidence/video/frames/V2-221.jpg"
+    },
+    {
+      "id": "V3_56-57",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "timestampSeconds": {
+        "start": 56,
+        "end": 57
+      },
+      "category": "debuff",
+      "visibleBefore": {
+        "left": 5231,
+        "right": 5332
+      },
+      "visibleAfter": {
+        "left": 1,
+        "right": 5332
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "ATK_-5230_after_replacement",
+      "frameEvidence": "evidence/video/frames/V3-56.jpg|evidence/video/frames/V3-57.jpg"
+    },
+    {
+      "id": "V3_62-63",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "timestampSeconds": {
+        "start": 62,
+        "end": 63
+      },
+      "category": "transfer",
+      "visibleBefore": {
+        "left": 1,
+        "right": 5332
+      },
+      "visibleAfter": {
+        "left": 2133,
+        "right": 3200
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "beast_overlay_60_+2132_-2132",
+      "frameEvidence": "evidence/video/frames/V3-62.jpg|evidence/video/frames/V3-63.jpg"
+    },
+    {
+      "id": "V3_63-69",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "timestampSeconds": {
+        "start": 63,
+        "end": 69
+      },
+      "category": "revival",
+      "visibleBefore": {
+        "left": 2133,
+        "right": 3200
+      },
+      "visibleAfter": {
+        "left": 2133,
+        "right": 3200
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "blue_overlay_65_roster_D_13_to_14_at_67_power_read_at_69",
+      "frameEvidence": "evidence/video/frames/V3-63.jpg|evidence/video/frames/V3-64.jpg|evidence/video/frames/V3-65.jpg|evidence/video/frames/V3-66.jpg|evidence/video/frames/V3-67.jpg|evidence/video/frames/V3-68.jpg|evidence/video/frames/V3-69.jpg"
+    },
+    {
+      "id": "V3_69-70",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "timestampSeconds": {
+        "start": 69,
+        "end": 70
+      },
+      "category": "buff",
+      "visibleBefore": {
+        "left": 2133,
+        "right": 3200
+      },
+      "visibleAfter": {
+        "left": 3327,
+        "right": 3200
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "Chakra_Enhanced_Strength_+1194",
+      "frameEvidence": "evidence/video/frames/V3-69.jpg|evidence/video/frames/V3-70.jpg"
+    },
+    {
+      "id": "V3_73-74",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "timestampSeconds": {
+        "start": 73,
+        "end": 74
+      },
+      "category": "mixed",
+      "visibleBefore": {
+        "left": 3327,
+        "right": 3200
+      },
+      "visibleAfter": {
+        "left": 2387,
+        "right": 4104
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "ATK_-940_DEF_+904",
+      "frameEvidence": "evidence/video/frames/V3-73.jpg|evidence/video/frames/V3-74.jpg"
+    },
+    {
+      "id": "V3_75-76",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "timestampSeconds": {
+        "start": 75,
+        "end": 76
+      },
+      "category": "restraint",
+      "visibleBefore": {
+        "left": 2387,
+        "right": 4104
+      },
+      "visibleAfter": {
+        "left": 3103,
+        "right": 3489
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "RESTRAIN_+716_-615",
+      "frameEvidence": "evidence/video/frames/V3-75.jpg|evidence/video/frames/V3-76.jpg"
+    },
+    {
+      "id": "V3_175-176",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "timestampSeconds": {
+        "start": 175,
+        "end": 176
+      },
+      "category": "post_zero",
+      "visibleBefore": {
+        "left": 0,
+        "right": 15886
+      },
+      "visibleAfter": {
+        "left": 0,
+        "right": 21397
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "Healing_Jutsu_DEF_+5511",
+      "frameEvidence": "evidence/video/frames/V3-175.jpg|evidence/video/frames/V3-176.jpg"
+    },
+    {
+      "id": "V3_326-329",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "timestampSeconds": {
+        "start": 326,
+        "end": 329
+      },
+      "category": "revival",
+      "visibleBefore": {
+        "left": 142812,
+        "right": 1784
+      },
+      "visibleAfter": {
+        "left": 142812,
+        "right": 1784
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "Art_of_Rinne_Rebirth_D_6_to_14",
+      "frameEvidence": "evidence/video/frames/V3-326.jpg|evidence/video/frames/V3-327.jpg|evidence/video/frames/V3-328.jpg|evidence/video/frames/V3-329.jpg"
+    },
+    {
+      "id": "V3_375-376",
+      "videoId": "V3",
+      "videoFilename": "00-nguon/COME BACK IS NOT REAL!!! - NINJA VILLAGE WINDOWS PHONE.mp4",
+      "timestampSeconds": {
+        "start": 375,
+        "end": 376
+      },
+      "category": "restraint",
+      "visibleBefore": {
+        "left": 64089,
+        "right": 12887
+      },
+      "visibleAfter": {
+        "left": 54476,
+        "right": 16753
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "RESTRAIN_-9613_+3866",
+      "frameEvidence": "evidence/video/frames/V3-375.jpg|evidence/video/frames/V3-376.jpg"
+    },
+    {
+      "id": "V5_47-49",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "timestampSeconds": {
+        "start": 47,
+        "end": 49
+      },
+      "category": "revival",
+      "visibleBefore": {
+        "left": 550,
+        "right": 3029
+      },
+      "visibleAfter": {
+        "left": 550,
+        "right": 3029
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "Worldly_Resurrection_46_D_9_to_10",
+      "frameEvidence": "evidence/video/frames/V5-47.jpg|evidence/video/frames/V5-48.jpg|evidence/video/frames/V5-49.jpg"
+    },
+    {
+      "id": "V5_49-51",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "timestampSeconds": {
+        "start": 49,
+        "end": 51
+      },
+      "category": "restraint",
+      "visibleBefore": {
+        "left": 550,
+        "right": 3029
+      },
+      "visibleAfter": {
+        "left": 715,
+        "right": 2575
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "RESTRAIN_+165_-454",
+      "frameEvidence": "evidence/video/frames/V5-49.jpg|evidence/video/frames/V5-50.jpg|evidence/video/frames/V5-51.jpg"
+    },
+    {
+      "id": "V5_58-59",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "timestampSeconds": {
+        "start": 58,
+        "end": 59
+      },
+      "category": "restraint",
+      "visibleBefore": {
+        "left": 11345,
+        "right": 1860
+      },
+      "visibleAfter": {
+        "left": 9644,
+        "right": 2139
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "RESTRAIN_-1701_+279",
+      "frameEvidence": "evidence/video/frames/V5-58.jpg|evidence/video/frames/V5-59.jpg"
+    },
+    {
+      "id": "V5_128-129",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "timestampSeconds": {
+        "start": 128,
+        "end": 129
+      },
+      "category": "post_zero",
+      "visibleBefore": {
+        "left": 0,
+        "right": 13312
+      },
+      "visibleAfter": {
+        "left": 0,
+        "right": 14917
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "DEF_+1605",
+      "frameEvidence": "evidence/video/frames/V5-128.jpg|evidence/video/frames/V5-129.jpg"
+    },
+    {
+      "id": "V5_171-172",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "timestampSeconds": {
+        "start": 171,
+        "end": 172
+      },
+      "category": "restraint",
+      "visibleBefore": {
+        "left": 1931,
+        "right": 104339
+      },
+      "visibleAfter": {
+        "left": 1642,
+        "right": 135640
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "ATK_-289_DEF_+31301",
+      "frameEvidence": "evidence/video/frames/V5-171.jpg|evidence/video/frames/V5-172.jpg"
+    },
+    {
+      "id": "V5_175-176",
+      "videoId": "V5",
+      "videoFilename": "00-nguon/NINJA VILLAGE WINDOWS PHONE - WTF SAKURA - YouTube.mp4",
+      "timestampSeconds": {
+        "start": 175,
+        "end": 176
+      },
+      "category": "post_zero",
+      "visibleBefore": {
+        "left": 0,
+        "right": 133998
+      },
+      "visibleAfter": {
+        "left": 0,
+        "right": 135603
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "Healing_Jutsu_DEF_+1605",
+      "frameEvidence": "evidence/video/frames/V5-175.jpg|evidence/video/frames/V5-176.jpg"
+    },
+    {
+      "id": "V8_219-220",
+      "videoId": "V8",
+      "videoFilename": "00-nguon/YTSave.to_YouTube_Media_kpTBlpFhTmY_Ninja-Village-UWP-Ninja-Is-Coming_002_360p.mp4",
+      "timestampSeconds": {
+        "start": 219,
+        "end": 220
+      },
+      "category": "buff",
+      "visibleBefore": {
+        "left": 38789,
+        "right": 1924
+      },
+      "visibleAfter": {
+        "left": 38789,
+        "right": 27835
+      },
+      "verdict": "NOT_TESTED",
+      "observedStatus": "OBSERVED",
+      "notes": "DEF_gain_25911_by_subtraction",
+      "frameEvidence": "evidence/video/frames/V8-219.jpg|evidence/video/frames/V8-220.jpg"
+    }
+  ]
+}

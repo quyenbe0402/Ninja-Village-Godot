@@ -1,0 +1,453 @@
+{
+  "schema": "ninja-village/phase03-2/combat-hypotheses/v1",
+  "generatedAt": "2026-12-20",
+  "scope": "Original combat mechanics investigation for G1. No engine rule is changed in Phase 03.2.",
+  "sources": [
+    {
+      "file": "research/phase01/evidence/A/battleSample.json",
+      "label": "VERIFIED_DATA — original C 8.1 client battle sample log (14 rounds, 39 actions, 7 vs 8 units)",
+      "shaNote": "sample kept unchanged"
+    },
+    {
+      "file": "research/phase01/evidence/contacts.tsv",
+      "label": "14/14 contact records matched min subtraction"
+    },
+    {
+      "file": "research/phase01/COMBAT_FORMULA_VERIFICATION.md",
+      "label": "Phase 01 verification"
+    },
+    {
+      "file": "research/phase01/VIDEO_EVIDENCE.tsv",
+      "label": "OBSERVED — 105 manual video observations, 84 usable contact pairs"
+    },
+    {
+      "file": "research/phase02/evidence/trace.json",
+      "label": "Parsed trace of the battle sample"
+    },
+    {
+      "file": "research/phase02/evidence/sandbox.json",
+      "label": "INFERRED_VALIDATED + REMAKE_DECISION contact sandbox"
+    },
+    {
+      "file": "research/phase01/MASTER_GAME_SPEC.md",
+      "label": "Prior specification and evidence labels"
+    }
+  ],
+  "questions": {
+    "sequential1v1_or_team_based": {
+      "answer": "Sequential front-unit duels. Only the first living unit on each side (a and d queues) interacts; reserves keep their listed BP until they reach the front.",
+      "evidence": "trace.json: round 1 uses 109358 (1961) vs 105203 (1373); reserves 166504 (1828) etc. are untouched until the front unit is removed (d:out:105203). Each opcode-4 contact acts on one instance per side.",
+      "confidence": "VERIFIED_DATA for the sample; INFERRED for all modes"
+    },
+    "opposing_bp_directly_collide": {
+      "answer": "Yes. At each opcode-4 contact both front units lose the same amount m = min(attacker current BP, defender current BP).",
+      "evidence": "14/14 contacts in contacts.tsv match (ATK−m, DEF−m) with zero difference.",
+      "confidence": "INFERRED_VALIDATED (Phase 01/02) on 14 sample contacts; 84 video pairs OBSERVED consistent"
+    },
+    "stronger_retains_remaining_bp": {
+      "answer": "Yes. The stronger unit keeps current BP minus the weaker unit BP; the weaker unit reaches 0 and is removed.",
+      "evidence": "Round 1: 2549 vs 1168 -> 1381 vs 0; Round 10: 713 vs 712 -> 1 vs 0; Round 14: 925 vs 916 -> 9 vs 0. 84 video pairs show the same pattern.",
+      "confidence": "INFERRED_VALIDATED"
+    },
+    "both_sides_attack_simultaneously": {
+      "answer": "The basic contact is symmetric/simultaneous (both lose the same min amount), not alternating attacker-only damage.",
+      "evidence": "Every opcode-4 token has two equal negative deltas, e.g. 4_1_-1168_-1168_0 -> -1168 both sides.",
+      "confidence": "INFERRED_VALIDATED"
+    },
+    "ordinary_attack_phase": {
+      "answer": "In the recorded sample, opcode 4 is the basic confrontation at the end of each round after during-battle skills. No separate ordinary-attack opcode appears in the 39-action sample. The min-subtraction rule is the best-supported candidate for that basic confrontation; a separate conventional attack formula was not found in the recovered data.",
+      "evidence": [
+        "Opcode counts in sample: 1=5, 2=12, 3=6, 4=14, 6=1, 7=1. Every round contains exactly one opcode-4 contact; only round 4 has an opcode 6 after the clash (death-triggered skill).",
+        "13/14 rounds end directly with opcode 4; round 4 ends with opcode 6 after opcode 4."
+      ],
+      "confidence": "INFERRED for rule; UNKNOWN whether all modes use a distinct ordinary attack"
+    },
+    "skills_before_bp_comparison": {
+      "answer": "Yes for during-battle skills in the recorded sample. Opcodes 2 (Ninjutsu), 3 (element/attribute shift) and 7 (revival) occur before the round-ending opcode 4 clash.",
+      "evidence": "All 14 rounds: every during-battle opcode 2/3 occurs before that round opcode 4. Round 4 has opcode 7 (revival) then opcode 2 then opcode 3 then opcode 4; opcode 6 follows the clash.",
+      "confidence": "VERIFIED_DATA for sample"
+    },
+    "skills_after_bp_comparison": {
+      "answer": "Only death-triggered skills (opcode 6) appear after the opcode-4 clash in the sample (round 4 step 6). Other after-clash phases are not present.",
+      "evidence": "Only round 4 has an opcode after the clash: [6] (death-triggered). All other rounds end at opcode 4.",
+      "confidence": "VERIFIED_DATA for sample"
+    },
+    "defeated_ninja_replaced": {
+      "answer": "Yes. When the front unit reaches 0 it leaves the queue and the next unit becomes the front for the next round.",
+      "evidence": "Round 1: d:out:105203 -> 144944 (876) becomes defender; Round 2: d:out:144944 -> 80477 (1598); Round 4: deferred death then replacements a:out:166504, d:out:80477; Round 14: d empty -> attacker wins.",
+      "confidence": "VERIFIED_DATA for sample"
+    },
+    "remaining_bp_carries_to_next_encounter": {
+      "answer": "Yes for the surviving front unit; it keeps its reduced BP into the next round. A replacement enters with its listed BP (not reduced by the previous unit loss).",
+      "evidence": "Round 1 attacker 109358 ends 1381 and starts round 2 at 1381; Round 2 ends 58 and round 3 starts at 58. Replacement 144944 enters round 2 at 876 (its initial listed BP).",
+      "confidence": "VERIFIED_DATA for sample"
+    },
+    "ties_resolution": {
+      "answer": "UNKNOWN for the original server log. The sample has no equal-BP final clash. The sandbox policy removes both equal units in the same round and reports a draw if both queues become empty; that both-eliminated handling is a REMAKE_DECISION.",
+      "evidence": "sandbox.json round 2: 500 vs 500 -> both eliminated, survivors continue with next units. No original log record of a final tie.",
+      "confidence": "UNKNOWN for original"
+    },
+    "victory_determination": {
+      "answer": "The side with at least one unit remaining wins; sample outcome fr=1 matches attacker side survivors (135188 with BP 9). A final tie winner code is UNKNOWN.",
+      "evidence": "battleSample fr=1, survivors attacker 135188 power 9, defender queue empty; Phase 01 JS context 983893 maps fr 1/2 to attacker/defender win.",
+      "confidence": "VERIFIED_DATA for sample"
+    },
+    "original_round_limit": {
+      "answer": "UNKNOWN. The 14-round original sample ends because the defender queue is empty, not by a round cap. No original client/server evidence of a round limit was found. The runtime 10-round cap is an EXPERIMENTAL harness policy.",
+      "evidence": "battleSample has rounds r1..r14 and final defender elimination in r14; no cap marker. Runtime maxRounds=10 default is in engine policy, not original data.",
+      "confidence": "UNKNOWN for original"
+    },
+    "why_runtime_default_3v3_hits_max_rounds": {
+      "answer": "The EXPERIMENTAL runtime implements only description-derived percentage skills and a 10-round harness cap; it has no basic/ordinary confrontation step. Default 3v3 units have percentage-of-current-BP skills with chance rolls that cannot reduce 6 units to zero in 10 rounds, so 100/100 seeds end at max_rounds with 0 death events.",
+      "evidence": "runtime_probe G1: seeds=100, outcomes={max_rounds:100}, deathEvents=0; engine_tests _test_default_3v3_diagnostic 100/100.",
+      "confidence": "VERIFIED_DATA for runtime behavior"
+    }
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "Whole-team BP totals collide each round (team-based combat).",
+      "verdict": "REJECTED",
+      "evidence": [
+        "trace.json round 1 acts only on 109358 and 105203; reserves unchanged.",
+        "Team totals are never subtracted; only front instances change."
+      ],
+      "confidence": "REJECTED by sample"
+    },
+    {
+      "id": "H2",
+      "statement": "Sequential front-unit duels; each opcode-4 contact subtracts m = min(attacker current BP, defender current BP) from both, stronger keeps remainder, weaker is replaced.",
+      "verdict": "SUPPORTED",
+      "evidence": [
+        "14/14 sample contacts match with difference 0.",
+        "84 readable video contact pairs match symmetric min subtraction.",
+        "Replacement and BP carry-over follow the queue in all 14 rounds."
+      ],
+      "confidence": "INFERRED_VALIDATED (sample) + OBSERVED (video)"
+    },
+    {
+      "id": "H3",
+      "statement": "Stronger ninja wins without losing any BP.",
+      "verdict": "REJECTED",
+      "evidence": [
+        "Round 1: 2549 vs 1168 -> 1381 vs 0 (stronger lost 1168).",
+        "All 14 contacts subtract the same amount from both sides."
+      ],
+      "confidence": "REJECTED by sample"
+    },
+    {
+      "id": "H4",
+      "statement": "Weak unit is removed and the stronger keeps its current BP unchanged.",
+      "verdict": "REJECTED",
+      "evidence": [
+        "Every contact reduces the stronger unit by the weaker unit current BP."
+      ],
+      "confidence": "REJECTED by sample"
+    },
+    {
+      "id": "H5",
+      "statement": "Both sides attack simultaneously but deal independent full damage to each other (e.g. each loses the opponent current BP).",
+      "verdict": "REJECTED",
+      "evidence": [
+        "Both lose min(ATK,DEF), not each other current BP; e.g. 2549 vs 1168 -> both lose 1168, not 2549/1168.",
+        "84 video pairs change by equal magnitude."
+      ],
+      "confidence": "REJECTED by sample and video"
+    },
+    {
+      "id": "H6",
+      "statement": "Basic confrontation happens after during-battle skills in each round.",
+      "verdict": "SUPPORTED",
+      "evidence": [
+        "In all 14 rounds, opcode 2/3 skills precede the round-ending opcode 4.",
+        "Round 4 opcode 7 revival precedes skills and clash."
+      ],
+      "confidence": "VERIFIED_DATA for sample"
+    },
+    {
+      "id": "H7",
+      "statement": "Skills activate only after BP comparison.",
+      "verdict": "REJECTED for during-battle skills; LIMITED SUPPORT for death-triggered opcode 6.",
+      "evidence": [
+        "During-battle skills opcode 2/3 always precede opcode 4 in sample.",
+        "Round 4 step 6 opcode 6 follows the clash after unit death."
+      ],
+      "confidence": "VERIFIED_DATA for sample"
+    },
+    {
+      "id": "H8",
+      "statement": "A defeated front unit is replaced by the next unit in order; surviving unit carries remaining BP into next encounter.",
+      "verdict": "SUPPORTED",
+      "evidence": [
+        "d:out:105203 then 144944 enters at 876; attacker 109358 carries 1381 -> round 2 starts 1381.",
+        "Round 14 defender eliminated, attacker 135188 remains with 9."
+      ],
+      "confidence": "VERIFIED_DATA for sample"
+    },
+    {
+      "id": "H9",
+      "statement": "When both front units reach 0, both are removed and next units continue; final both-empty is a draw (winner null).",
+      "verdict": "UNVERIFIED ORIGINAL — REMAKE_DECISION in sandbox",
+      "evidence": [
+        "sandbox.json round 2 removes both 101 and 202.",
+        "No final tie in original sample; original tie code UNKNOWN."
+      ],
+      "confidence": "REMAKE_DECISION / UNKNOWN"
+    },
+    {
+      "id": "H10",
+      "statement": "Original combat has a hard round limit.",
+      "verdict": "UNKNOWN",
+      "evidence": [
+        "Sample ends at round 14 by queue elimination; no cap event or cap marker.",
+        "Runtime 10-round default is harness policy, not recovered original data."
+      ],
+      "confidence": "UNKNOWN"
+    },
+    {
+      "id": "H11",
+      "statement": "A separate ordinary-attack formula exists besides the opcode-4 confrontation and is needed to end battles.",
+      "verdict": "UNRESOLVED — not found in sample; min rule is the supported basic contact rule",
+      "evidence": [
+        "Sample has no separate ordinary attack opcode beyond 4.",
+        "Phase 01 min-subtraction is INFERRED_VALIDATED on 14/14 contacts and OBSERVED on 84 video pairs, but the hidden client/server generation algorithm and round cap are unrecovered."
+      ],
+      "confidence": "UNKNOWN"
+    }
+  ],
+  "sampleStats": {
+    "rounds": 14,
+    "actions": 39,
+    "opcodeCounts": {
+      "1": 5,
+      "3": 6,
+      "4": 14,
+      "2": 12,
+      "7": 1,
+      "6": 1
+    },
+    "contacts": 14,
+    "contactsMatched": 14,
+    "videoContacts": 84,
+    "videoContactsMatched": 84,
+    "allRoundsEndWithContact": false,
+    "roundTokenSummary": [
+      {
+        "round": 1,
+        "opcodes": [
+          1,
+          3,
+          4
+        ],
+        "tokens": [
+          "1_1_7_0_0",
+          "3_1_588_-205",
+          "4_1_-1168_-1168_0"
+        ],
+        "clashIndex": 2,
+        "opsAfterClash": []
+      },
+      {
+        "round": 2,
+        "opcodes": [
+          1,
+          2,
+          2,
+          3,
+          4
+        ],
+        "tokens": [
+          "1_0_1_0_0",
+          "2_0_60005_-414_0_0",
+          "2_0_60006_-349_0_0",
+          "3_1_185_-131",
+          "4_1_-745_-745_0"
+        ],
+        "clashIndex": 4,
+        "opsAfterClash": []
+      },
+      {
+        "round": 3,
+        "opcodes": [
+          4
+        ],
+        "tokens": [
+          "4_0_-58_-58_0"
+        ],
+        "clashIndex": 0,
+        "opsAfterClash": []
+      },
+      {
+        "round": 4,
+        "opcodes": [
+          1,
+          7,
+          2,
+          3,
+          4,
+          6
+        ],
+        "tokens": [
+          "1_1_2_0_0",
+          "7_1_109358|1961",
+          "2_0_50114_-430_0_0",
+          "3_0_-209_462",
+          "4_0_-1189_-1189_0",
+          "6_1_50019_0_-1278_0"
+        ],
+        "clashIndex": 4,
+        "opsAfterClash": [
+          6
+        ]
+      },
+      {
+        "round": 5,
+        "opcodes": [
+          2,
+          2,
+          4
+        ],
+        "tokens": [
+          "2_0_50006_-614_0_0",
+          "2_1_50116_303_0_0",
+          "4_0_-1650_-1650_0"
+        ],
+        "clashIndex": 2,
+        "opsAfterClash": []
+      },
+      {
+        "round": 6,
+        "opcodes": [
+          2,
+          4
+        ],
+        "tokens": [
+          "2_1_50051_0_-100_0",
+          "4_1_-429_-429_0"
+        ],
+        "clashIndex": 1,
+        "opsAfterClash": []
+      },
+      {
+        "round": 7,
+        "opcodes": [
+          2,
+          4
+        ],
+        "tokens": [
+          "2_0_60028_0_495_0",
+          "4_0_-997_-997_0"
+        ],
+        "clashIndex": 1,
+        "opsAfterClash": []
+      },
+      {
+        "round": 8,
+        "opcodes": [
+          2,
+          2,
+          4
+        ],
+        "tokens": [
+          "2_0_60028_0_271_0",
+          "2_1_50007_0_-296_0",
+          "4_1_-894_-894_0"
+        ],
+        "clashIndex": 2,
+        "opsAfterClash": []
+      },
+      {
+        "round": 9,
+        "opcodes": [
+          1,
+          4
+        ],
+        "tokens": [
+          "1_1_9_401_-401",
+          "4_0_-882_-882_0"
+        ],
+        "clashIndex": 1,
+        "opsAfterClash": []
+      },
+      {
+        "round": 10,
+        "opcodes": [
+          1,
+          2,
+          4
+        ],
+        "tokens": [
+          "1_0_9_-240_240",
+          "2_0_50065_0_271_0",
+          "4_1_-712_-712_0"
+        ],
+        "clashIndex": 2,
+        "opsAfterClash": []
+      },
+      {
+        "round": 11,
+        "opcodes": [
+          2,
+          3,
+          4
+        ],
+        "tokens": [
+          "2_1_60034_0_-315_0",
+          "3_1_0_-121",
+          "4_0_-1_-1_0"
+        ],
+        "clashIndex": 2,
+        "opsAfterClash": []
+      },
+      {
+        "round": 12,
+        "opcodes": [
+          2,
+          4
+        ],
+        "tokens": [
+          "2_0_50034_0_154_0",
+          "4_1_-845_-845_0"
+        ],
+        "clashIndex": 1,
+        "opsAfterClash": []
+      },
+      {
+        "round": 13,
+        "opcodes": [
+          3,
+          4
+        ],
+        "tokens": [
+          "3_1_1_-192",
+          "4_0_-13_-13_0"
+        ],
+        "clashIndex": 1,
+        "opsAfterClash": []
+      },
+      {
+        "round": 14,
+        "opcodes": [
+          3,
+          4
+        ],
+        "tokens": [
+          "3_1_120_-161",
+          "4_1_-916_-916_0"
+        ],
+        "clashIndex": 1,
+        "opsAfterClash": []
+      }
+    ],
+    "roundsWithClashFollowedOnlyByDeathTrigger": 14,
+    "roundsWithOpcodeAfterClash": 1
+  },
+  "missingEvidence": [
+    "Original server/client battle generation algorithm (skill order, chance rolls, targeting, round cap).",
+    "Whether every game mode uses the same opcode-4 confrontation rule and whether a hard round limit exists.",
+    "Original tie resolution and draw winner code.",
+    "Character identity mapping for the manually transcribed video frame pairs.",
+    "Exact opcode mapping for video records (no logs for videos)."
+  ],
+  "implementationDecision": "Preserve the current EXPERIMENTAL engine in Phase 03.2. Do not add a speculative ordinary attack formula. The prior INFERRED_VALIDATED min-subtraction rule is recorded as the best candidate for a future reviewed implementation; STRICT must remain unsupported until original mechanics are verified."
+}
