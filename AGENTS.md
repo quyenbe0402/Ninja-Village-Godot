@@ -3,6 +3,27 @@
 Repository: `quyenbe0402/Ninja-Village-Godot` (PRIVATE).
 Runtime hiện tại: `research/phase03-c81/godot/`. Reference engine: `research/phase03-c81/engine/`.
 
+## 0. Permanent GitHub workflow (bắt buộc — cập nhật 2026-12-20)
+
+GitHub integration with the independent GPT reviewer is established. Follow this workflow for every task:
+
+1. **Develop on `develop` or a dedicated branch** (`feature/*`, `fix/*`, `research/*`).
+2. **Do not modify `main` directly.** `main` is the reviewed, stable baseline.
+3. **Complete implementation and relevant tests** before committing.
+4. **Review `git status` and `git diff`** before every commit.
+5. **Preserve unrelated user changes.** Never discard, reset or overwrite work that is not part of the task.
+6. **Commit completed work** with focused, descriptive messages.
+7. **Push completed work** to the private repository `quyenbe0402/Ninja-Village-Godot`.
+8. **Update these docs after each task**:
+   - `docs/PROJECT_STATUS.md`
+   - `docs/CHANGELOG.md`
+   - `docs/REVIEW_HISTORY.md`
+   - `docs/KNOWN_BUGS.md`
+9. **End-of-task report must include**: branch name, commit SHA, GitHub commit URL, files changed, tests passed/failed, remaining issues, items requiring GPT review.
+10. **Do not merge into `main` without review approval.**
+11. **Never force push. Never expose private credentials.**
+12. **ZIP source archives are not required** for routine code reviews unless the user explicitly requests one.
+
 ## 1. Quy tắc bắt buộc
 
 - **Preserve verified original data.** Không sửa dữ liệu gốc đã giải mã (`research/skill-effect-recovery-02/data/decoded_*`, `SKILL_DATABASE_C81.json`, …).
@@ -32,8 +53,10 @@ Runtime hiện tại: `research/phase03-c81/godot/`. Reference engine: `research
 | `fix/*` | Sửa lỗi |
 | `research/*` | Thử nghiệm nghiên cứu |
 
-Quy trình: tạo nhánh từ `develop` → commit nhỏ → PR vào `develop` (mẫu: `.github/PULL_REQUEST_TEMPLATE.md`) → review → merge. Không bật auto-merge.
+Quy trình: tạo nhánh từ `develop` → commit nhỏ → PR vào `develop` (mẫu: `.github/PULL_REQUEST_TEMPLATE.md`) → review → merge vào `develop` → chỉ merge vào `main` khi có review approval. Không bật auto-merge.
 Tag baseline đầu tiên: `v0.3.0-audit-baseline`.
+
+Không commit trực tiếp lên `main`. Không force push. Không đưa ZIP source archive vào commit trừ khi được yêu cầu rõ ràng.
 
 ## 4. Kiểm tra nhanh trước khi commit
 
