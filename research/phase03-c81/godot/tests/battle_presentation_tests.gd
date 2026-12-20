@@ -34,13 +34,16 @@ func _scenario() -> Dictionary:
 		"maxConfrontations": 20
 	}
 
-func _run(seed_value: int = 7) -> Dictionary:
+func _run(seed_value: int = 7, combat_model: String = "SEQUENTIAL_BP_V2") -> Dictionary:
 	var root := EngineRoot.create("EXPERIMENTAL", seed_value)
-	var sim = root.make_battle_simulator(10, 4, "SEQUENTIAL_BP_V1", 20, 1)
-	return sim.run(_scenario())
+	var sim = root.make_battle_simulator(10, 4, combat_model, 20, 1)
+	var result: Dictionary = sim.run(_scenario())
+	check(str(result.get("combatModel", combat_model)) == combat_model, "battle result carries the played combat model (%s)" % combat_model)
+	return result
 
 func _initialize() -> void:
 	_test_speeds()
+	_test_versioned_battles()
 	_test_cue_mapping()
 	_test_damage_numbers()
 	_test_real_frames()
@@ -153,6 +156,20 @@ func _test_real_frames() -> void:
 	check(BattlePresentation.banner_color("allies_win") != BattlePresentation.banner_color("enemies_win"), "victory and defeat use different colors")
 
 # Playback at every speed visits the same frames in the same order, with the same result.
+# V1 and V2 both feed the same presentation layer; the screen only reads frames.
+func _test_versioned_battles() -> void:
+	var v1 := _run(5, "SEQUENTIAL_BP_V1")
+	var v2 := _run(5, "SEQUENTIAL_BP_V2")
+	check_eq(str(v1.get("status", "")), "EXPERIMENTAL_ONLY", "V1 battle ran")
+	check_eq(str(v2.get("status", "")), "EXPERIMENTAL_ONLY", "V2 battle ran")
+	var v1_frames := BattleReplay.build_frames(v1, _scenario())
+	var v2_frames := BattleReplay.build_frames(v2, _scenario())
+	check(v1_frames.size() > 0 and v2_frames.size() > 0, "both rule versions produce replay frames")
+	var v2_kinds := {}
+	for frame in v2_frames:
+		v2_kinds[BattlePresentation.cue_kind(frame)] = true
+	check(v2_kinds.has("collision"), "V2 frames map to collision cues")
+
 func _test_speed_never_changes_result() -> void:
 	var result := _run(11)
 	var frames := BattleReplay.build_frames(result, _scenario())

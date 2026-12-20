@@ -312,7 +312,14 @@ func _update_cards(frame: Dictionary, animate: bool) -> void:
 		var card: CombatCard = cards[side]
 		var is_new := id != str(shown.get(side, "")) and str(shown.get(side, "")) != ""
 		var m: Dictionary = meta.get(id, {})
-		card.apply_view(view, m, BattlePresentation.is_active(frame, side, id), animate, speed)
+		var active_flag := BattlePresentation.is_active(frame, side, id)
+		# Frames before the first active_pair (battle.init) carry no active id yet.
+		# The first living ninja of the roster is the one on stage.
+		var combat: Dictionary = frame.get("combat", {}) if frame.get("combat") is Dictionary else {}
+		var active_key := "activeAllies" if side == "allies" else "activeEnemies"
+		if str(combat.get(active_key, "")) == "":
+			active_flag = float(view.get("power", 0)) > 0.0
+		card.apply_view(view, m, active_flag, animate, speed)
 		shown[side] = id
 		if is_new and animate:
 			var was_dead: bool = float(view.get("power", 0)) > 0.0
@@ -416,7 +423,7 @@ func _play_cue(frame: Dictionary, _prev_frame: Dictionary) -> void:
 func _show_round(frame: Dictionary) -> void:
 	var round_number := int(frame.get("round", 0))
 	var combat: Dictionary = frame.get("combat", {}) if frame.get("combat") is Dictionary else {}
-	if combat_model == "SEQUENTIAL_BP_V1":
+	if combat_model.begins_with("SEQUENTIAL_BP_"):
 		round_banner.text = "LƯỢT %d" % round_number
 	else:
 		round_banner.text = "VÒNG %d" % round_number

@@ -13,8 +13,9 @@
 - Danh sách dự bị hai bên theo đúng thứ tự roster; mục đầu tiên có dấu ▶ là người vào sân tiếp theo; khi thay người, danh sách cập nhật ngay.
 - Hiệu ứng theo sự kiện engine: banner tên kỹ năng + vòng sáng trên người dùng kỹ năng, lao tới mục tiêu rồi lùi về, vòng va chạm + chớp sáng khi chạm, số sát thương bay lên và mờ dần (to + vàng khi đòn kết liễu), ngã xuống có dấu GỤC, người dự bị vào sân, màn hình thắng/thua với nút xem kết quả và đấu lại.
 - Điều khiển tốc độ 1x/2x/4x đổi thời lượng tween và nhịp frame (`battle_presentation.gd`), thêm nút "Bỏ qua ⏭" chạy tới cuối trận; tốc độ không đổi kết quả trận vì view chỉ đọc frame replay dựng từ event log.
-- Thêm `tests/battle_presentation_tests.gd` (88 check): map event → cue, thời lượng theo tốc độ, dữ liệu số sát thương, và tốc độ 1x/2x/4x chạy đúng thứ tự frame và giữ nguyên kết quả/finalState.
+- Thêm `tests/battle_presentation_tests.gd` (96 check): map event → cue, thời lượng theo tốc độ, dữ liệu số sát thương, V1/V2 cùng hiển thị được, và tốc độ 1x/2x/4x chạy đúng thứ tự frame và giữ nguyên kết quả/finalState.
 - Thêm tool ghi hình `tools/capture_battle_frames.tscn` (windowed, lưu viewport PNG) và bộ ảnh/MP4 trong `docs/visual-battle/` kèm README danh sách art còn thiếu.
+- Log replay dịch tên pha của engine (`start`/`pre_contact`/`collision`) sang tiếng Việt; khung đầu trận hiển thị đúng ninja đang đấu thay vì để cả hai là dự bị.
 - Không đổi luật chiến đấu, RNG, kết quả trận, dữ liệu gốc hay file lưu người chơi.
 
 ## 2026-12-20 — Phase 03.3 Stage B–J: SEQUENTIAL_BP_V1 experimental combat model

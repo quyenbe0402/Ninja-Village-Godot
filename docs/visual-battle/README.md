@@ -3,7 +3,7 @@
 These PNGs and the MP4 come from the real battle screen, not from a mock.
 They were captured with `research/phase03-c81/godot/tools/capture_battle_frames.tscn`
 at the project base resolution 720x1280, against real card data and the
-`SEQUENTIAL_BP_V1` combat model (seed 12345, formation "Ghi hình 3v3").
+`SEQUENTIAL_BP_V2` combat model (seed 12345, formation "Ghi hình 3v3").
 
 | File | What it shows |
 |---|---|
@@ -13,7 +13,7 @@ at the project base resolution 720x1280, against real card data and the
 | `04-death.png` | Death: dimmed, tilted card with the "GỤC" stamp and crossed portrait. |
 | `05-replacement.png` | Replacement: the reserve ninja enters with a scale/fade and a ring; the reserve list drops the ninja who entered. |
 | `06-battle-end.png` | Victory: "THẮNG LỢI" overlay with winner line, seed/model detail and the buttons "Xem kết quả" and "Đấu lại"; the full event log stays visible. |
-| `battle-playthrough.mp4` | One full battle at 2x speed (13.3 s, 480x852), captured frame by frame from the running screen. |
+| `battle-playthrough.mp4` | One full battle at 2x speed (13.1 s, 480x852), captured frame by frame from the running screen. |
 
 ## How to regenerate
 

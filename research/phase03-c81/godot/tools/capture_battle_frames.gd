@@ -32,7 +32,7 @@ func _ready() -> void:
 	main.show_screen("battle", {
 		"scenario": scenario, "formation": formation, "seed": 12345,
 		"mode": "EXPERIMENTAL", "model": "B",
-		"combatModel": "SEQUENTIAL_BP_V1", "combatModelVersion": "1"
+		"combatModel": "SEQUENTIAL_BP_V2", "combatModelVersion": "2"
 	})
 	await _frames_settle(6)
 	battle = main.current_screen

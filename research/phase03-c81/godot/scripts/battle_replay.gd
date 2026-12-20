@@ -32,7 +32,7 @@ static func _text_for(ev: Dictionary) -> String:
 		"round.end":
 			return "Hết vòng %d" % int(ev.get("round", 0))
 		"active_pair":
-			return "Cặp đang đấu (%s): %s vs %s" % [str(ev.get("phase", "")), str(ev.get("allies", "")), str(ev.get("enemies", ""))]
+			return "Cặp đang đấu (%s): %s vs %s" % [_phase_text(str(ev.get("phase", ""))), str(ev.get("allies", "")), str(ev.get("enemies", ""))]
 		"bp.collision":
 			return "Va chạm BP: %s (%d) vs %s (%d) · sát thương %d · còn %d/%d" % [
 				str(ev.get("attackerInstanceId", ev.get("attacker", ""))), int(round(float(ev.get("attackerBefore", 0)))),
@@ -85,6 +85,18 @@ static func _text_for(ev: Dictionary) -> String:
 			return "Hòa"
 		_:
 			return ""
+
+# Engine phase names are English; the battle log is Vietnamese.
+static func _phase_text(phase: String) -> String:
+	match phase:
+		"start":
+			return "đầu lượt"
+		"pre_contact":
+			return "trước va chạm"
+		"collision":
+			return "va chạm"
+		_:
+			return phase
 
 static func build_frames(result: Dictionary, scenario: Dictionary) -> Array:
 	var allies := _seed_view(scenario.get("allies", []), "allies")
