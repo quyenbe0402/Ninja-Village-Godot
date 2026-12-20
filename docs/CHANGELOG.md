@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 2026-12-20 — Priority 2 rework round 1 (review findings)
+
+- B1: người đã gục không còn quay lại sân. `BattleReplay.build_frames` ghi nhớ `unit.replaced` (bị loại → người vào thay) và cập nhật cặp active ngay ở frame thay người; các frame `active_pair`/`round.start` về sau có nhắc lại id cũ cũng được ánh xạ sang người vào thay. `battle_arena._view_for` thêm chốt chặn: frame còn ghi tên người đã gục không được kéo thẻ cũ trở lại.
+- B2: mọi hiệu ứng (sát thương, kỹ năng, gục, hồi sinh) đi theo `instanceId` qua `_unit_node`/`_unit_center`; ninja không ở cặp active thì nháy chip dự bị của chính nó, không đụng thẻ của đấu sĩ khác. Đòn va chạm chỉ lao tới khi attacker thật sự đang trên sân.
+- M1: thêm `tests/battle_playback_tests.tscn` (120 check) chạy vòng phát thật của `battle_screen._process` ở 1x/2x/4x trên V1 và V2, nút Bỏ qua, chuỗi thay người→hết vòng, định tuyến hiệu ứng và thứ tự dự bị.
+- M2: danh sách dự bị lọc trước (bỏ người đang đấu và người đã gục) rồi mới đánh số từ 1 và gắn dấu ▶ cho người vào sân tiếp theo; huy hiệu người vào thay là ĐANG ĐẤU.
+- M3: thẻ đấu sĩ rộng hơn (0,42 bề ngang, tối đa 310 px), portrait 98 px, chữ tên 17, cấp/sao/kiểu 13, % BP 16, BP số 13, kỹ năng 11, chip dự bị 13, log 13, tiêu đề và banner lớn hơn.
+- M4/m4: bỏ loại trừ preview trong `.gitignore` và commit 7 ảnh + 1 MP4; ảnh PNG đúng 720x1280, video 480x854 dài 14,7 s, thêm ảnh thất bại.
+- m1: số sát thương lấy mốc cố định lúc va chạm nên không trôi theo đòn lùi; m2: dấu GỤC chuyển xuống dưới portrait, không đè dấu chéo và chữ viết tắt; m3: tool ghi hình ghi thêm 1,8 s sau khi overlay thắng hiện ra.
+- Tool ghi hình render vào `SubViewport` 720x1280 nên ảnh giữ đúng kích thước nền tảng dù cửa sổ desktop nhỏ hơn. Không đổi luật chiến đấu, RNG, seed, replay version, file engine hay save người chơi.
+
 ## 2026-12-20 — Phase 03.3 G19 rework: SEQUENTIAL_BP_V2 versioning
 
 - Tách sửa lỗi G19 thành luật version mới: `SEQUENTIAL_BP_V2` (`combatModelVersion: "2"`) dùng thứ tự bên pre-contact ngẫu nhiên có seed khi cả hai bên cùng có kỹ năng during-battle; `SEQUENTIAL_BP_V1` (`"1"`) giữ nguyên thứ tự allies-first cũ để bản ghi cũ chạy lại đúng kết quả cũ.
