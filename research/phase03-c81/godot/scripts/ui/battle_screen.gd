@@ -1,7 +1,7 @@
-# Screen 4 - battle: teams, BP, statuses, event log, playback controls.
+# Screen 4 - battle: visual arena (cards, portraits, BP bars, effects, reserves),
+# event log and playback controls. Playback is driven only by replay frames built
+# from engine events, so speed and skipping can never change the battle result.
 extends Control
-
-const FRAME_SECONDS := 0.65
 
 var app
 var params: Dictionary = {}
@@ -25,12 +25,13 @@ var saved := false
 var round_label: Label
 var outcome_label: Label
 var log_label: RichTextLabel
-var unit_labels: Dictionary = {}
 var play_button: Button
-var speed_button: Button
 var results_button: Button
+var skip_button: Button
+var speed_buttons: Dictionary = {}
 var notice_box: VBoxContainer
 var battle_box: VBoxContainer
+var arena: BattleArena
 
 func _ready() -> void:
 	scenario = params.get("scenario", {})
@@ -40,77 +41,113 @@ func _ready() -> void:
 	model = str(params.get("model", AppState.type13_model))
 	combat_model = str(params.get("combatModel", AppState.combat_model))
 	combat_model_version = str(params.get("combatModelVersion", AppState.combat_model_version))
-	speed = AppState.playback_speed
+	speed = BattlePresentation.clamp_speed(AppState.playback_speed)
 
 	var root := VBoxContainer.new()
 	root.set_anchors_preset(Control.PRESET_FULL_RECT)
-	root.add_theme_constant_override("separation", 8)
+	root.add_theme_constant_override("separation", 6)
 	add_child(root)
 
 	var header := HBoxContainer.new()
+	header.add_theme_constant_override("separation", 6)
 	root.add_child(header)
 	header.add_child(UiKit.button("‹ Đội hình", func(): app.show_screen("formation")))
-	round_label = UiKit.label("", 16, UiKit.MUTED)
-	header.add_child(round_label)
 	var spacer := Control.new()
 	spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(spacer)
-	outcome_label = UiKit.label("", 16, UiKit.ACCENT)
+	outcome_label = UiKit.label("", 15, UiKit.ACCENT)
+	outcome_label.autowrap_mode = TextServer.AUTOWRAP_OFF
+	outcome_label.clip_text = true
+	outcome_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	outcome_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	header.add_child(outcome_label)
+
+	round_label = UiKit.label("", 12, UiKit.MUTED)
+	root.add_child(round_label)
 
 	notice_box = VBoxContainer.new()
 	notice_box.add_theme_constant_override("separation", 8)
 	root.add_child(notice_box)
 
 	battle_box = VBoxContainer.new()
-	battle_box.add_theme_constant_override("separation", 8)
+	battle_box.add_theme_constant_override("separation", 6)
 	battle_box.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	root.add_child(battle_box)
 
-	combat_label = UiKit.label("", 13, UiKit.ACCENT)
-	battle_box.add_child(combat_label)
+	arena = BattleArena.new()
+	arena.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	arena.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	arena.custom_minimum_size = Vector2(0, 560)
+	battle_box.add_child(arena)
+	arena.setup(scenario, combat_model)
+	arena.set_speed(speed)
+	arena.results_requested.connect(_open_results)
+	arena.replay_requested.connect(func(): _start(true))
 
-	var teams := HBoxContainer.new()
-	teams.add_theme_constant_override("separation", 8)
-	battle_box.add_child(teams)
-	teams.add_child(_team_panel("allies", "Phe ta", UiKit.ALLY))
-	teams.add_child(_team_panel("enemies", "Phe địch", UiKit.ENEMY))
+	combat_label = UiKit.label("", 10, UiKit.ACCENT)
+	combat_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	combat_label.custom_minimum_size = Vector2(0, 30)
+	combat_label.clip_text = true
+	battle_box.add_child(combat_label)
 
 	log_label = RichTextLabel.new()
 	log_label.bbcode_enabled = false
 	log_label.scroll_following = true
-	log_label.custom_minimum_size = Vector2(0, 220)
-	log_label.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	log_label.add_theme_font_size_override("normal_font_size", 13)
+	log_label.custom_minimum_size = Vector2(0, 84)
+	log_label.clip_contents = true
+	log_label.add_theme_font_size_override("normal_font_size", 10)
 	battle_box.add_child(log_label)
 
-	var controls := HBoxContainer.new()
-	controls.add_theme_constant_override("separation", 6)
+	var controls := VBoxContainer.new()
+	controls.add_theme_constant_override("separation", 4)
 	root.add_child(controls)
+
+	var speed_row := HBoxContainer.new()
+	speed_row.add_theme_constant_override("separation", 4)
+	controls.add_child(speed_row)
+	var speed_caption := UiKit.label("Tốc độ", 12, UiKit.MUTED)
+	speed_caption.autowrap_mode = TextServer.AUTOWRAP_OFF
+	speed_row.add_child(speed_caption)
+	for value in BattlePresentation.speed_choices():
+		var b := UiKit.button("%dx" % int(value), func(): _set_speed(int(value)))
+		b.custom_minimum_size = Vector2(54, 38)
+		b.add_theme_font_size_override("font_size", 14)
+		speed_row.add_child(b)
+		speed_buttons[int(value)] = b
+	var speed_spacer := Control.new()
+	speed_spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	speed_row.add_child(speed_spacer)
+	skip_button = UiKit.button("Bỏ qua ⏭", func(): _skip_to_end(), UiKit.WARN)
+	skip_button.custom_minimum_size = Vector2(110, 38)
+	skip_button.add_theme_font_size_override("font_size", 14)
+	speed_row.add_child(skip_button)
+
+	var controls_row := HBoxContainer.new()
+	controls_row.add_theme_constant_override("separation", 4)
+	controls.add_child(controls_row)
 	play_button = UiKit.button("Tạm dừng", func(): _toggle_play(), UiKit.ALLY)
-	controls.add_child(play_button)
-	controls.add_child(UiKit.button("Từng bước", func(): _step()))
-	speed_button = UiKit.button("Tốc độ x%d" % speed, func(): _cycle_speed())
-	controls.add_child(speed_button)
-	controls.add_child(UiKit.button("Chạy lại (cùng seed)", func(): _start(true)))
-	controls.add_child(UiKit.button("Seed mới", func(): _start(false)))
+	play_button.custom_minimum_size = Vector2(84, 40)
+	play_button.add_theme_font_size_override("font_size", 14)
+	controls_row.add_child(play_button)
+	var step_button := UiKit.button("Bước", func(): _step())
+	step_button.custom_minimum_size = Vector2(64, 40)
+	step_button.add_theme_font_size_override("font_size", 14)
+	controls_row.add_child(step_button)
+	var replay_button := UiKit.button("Chạy lại", func(): _start(true))
+	replay_button.custom_minimum_size = Vector2(74, 40)
+	replay_button.add_theme_font_size_override("font_size", 14)
+	controls_row.add_child(replay_button)
+	var seed_button := UiKit.button("Seed mới", func(): _start(false))
+	seed_button.custom_minimum_size = Vector2(78, 40)
+	seed_button.add_theme_font_size_override("font_size", 14)
+	controls_row.add_child(seed_button)
 	results_button = UiKit.button("Kết quả", func(): _open_results(), UiKit.OK)
-	controls.add_child(results_button)
+	results_button.custom_minimum_size = Vector2(70, 40)
+	results_button.add_theme_font_size_override("font_size", 14)
+	controls_row.add_child(results_button)
 
+	_update_speed_buttons()
 	_start(true)
-
-func _team_panel(side: String, title: String, color: Color) -> Control:
-	var panel := UiKit.panel(UiKit.PANEL)
-	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	var box := UiKit.vbox(panel, 4)
-	box.add_child(UiKit.label(title, 15, color))
-	var units: Array = scenario.get(side, [])
-	for unit in units:
-		var id := str(unit.get("instanceId", ""))
-		var label := UiKit.label("", 13)
-		box.add_child(label)
-		unit_labels[id] = label
-	return panel
 
 func _start(same_seed: bool) -> void:
 	if not same_seed:
@@ -121,6 +158,9 @@ func _start(same_seed: bool) -> void:
 	frame_index = 0
 	playing = false
 	accumulator = 0.0
+	log_label.clear()
+	outcome_label.text = ""
+	arena.reset_stage()
 	AppState.engine_root.reset(seed_value)
 	result = AppState.run_battle(scenario, seed_value, battle_mode, model, combat_model, combat_model_version)
 	if result.has("combatModel"):
@@ -152,14 +192,12 @@ func _start(same_seed: bool) -> void:
 		notice_box.add_child(UiKit.label("Không chạy được trận: %s" % detail, 16, UiKit.ENEMY))
 		return
 	battle_box.visible = true
-	if not AppState.engine_root.log_ref.events.is_empty():
-		pass
 	frames = BattleReplay.build_frames(result, scenario)
-	log_label.clear()
-	active_ids = {"allies": "", "enemies": ""}
 	combat_label.text = ""
-	round_label.text = "Seed %d · %s · loại 13 model %s · mô hình chiến đấu %s" % [seed_value, battle_mode, model, combat_model]
-	outcome_label.text = ""
+	round_label.text = "Seed %d · %s · loại 13 model %s · %s v%s" % [seed_value, battle_mode, model, combat_model, combat_model_version]
+	if frames.is_empty():
+		_finish()
+		return
 	_apply_frame(0)
 	frame_index = 0
 	playing = true
@@ -168,9 +206,10 @@ func _start(same_seed: bool) -> void:
 func _process(delta: float) -> void:
 	if not playing or frames.is_empty():
 		return
-	accumulator += delta * float(speed)
-	while accumulator >= FRAME_SECONDS:
-		accumulator -= FRAME_SECONDS
+	accumulator += delta
+	var guard := 0
+	while accumulator >= _frame_seconds_at(frame_index):
+		accumulator -= _frame_seconds_at(frame_index)
 		if frame_index + 1 >= frames.size():
 			playing = false
 			play_button.text = "Phát"
@@ -178,62 +217,59 @@ func _process(delta: float) -> void:
 			return
 		frame_index += 1
 		_apply_frame(frame_index)
+		guard += 1
+		if guard > 64:
+			accumulator = 0.0
+			break
 
-func _apply_frame(index: int) -> void:
-	if frames.is_empty():
+func _frame_seconds_at(index: int) -> float:
+	if index < 0 or index >= frames.size():
+		return 0.1
+	return BattlePresentation.frame_seconds(BattlePresentation.cue_kind(frames[index]), speed)
+
+func _apply_frame(index: int, animate: bool = true, add_log: bool = true) -> void:
+	if frames.is_empty() or index < 0 or index >= frames.size():
 		return
 	var frame: Dictionary = frames[index]
 	var combat: Dictionary = frame.get("combat", {})
 	active_ids = {"allies": str(combat.get("activeAllies", "")), "enemies": str(combat.get("activeEnemies", ""))}
-	round_label.text = "Seed %d · vòng %d · %s · model %s · %s" % [seed_value, int(frame.get("round", 0)), battle_mode, model, combat_model]
-	for side in ["allies", "enemies"]:
-		for view in frame.get(side, []):
-			var id := str(view.get("instanceId", ""))
-			if not unit_labels.has(id):
-				continue
-			var power := float(view.get("power", 0))
-			var initial := maxf(1.0, float(view.get("initialPower", power)))
-			var pct := int(round(100.0 * power / initial))
-			var statuses: Array = view.get("statuses", [])
-			var status_text := "" if statuses.is_empty() else " · " + ", ".join(statuses)
-			var alive: bool = view.get("alive", true) == true
-			var alive_text := "" if alive else "  (gục)"
-			var role_text := ""
-			if combat_model.begins_with("SEQUENTIAL_BP_") and alive:
-				role_text = "  [đang đấu]" if str(active_ids[side]) == id else "  [dự bị]"
-			var name := str(view.get("name", ""))
-			if name == "":
-				name = id
-			unit_labels[id].text = "%s%s  %d/%d BP (%d%%)%s%s" % [name, role_text, int(round(power)), int(round(initial)), pct, status_text, alive_text]
-			unit_labels[id].add_theme_color_override("font_color", UiKit.TEXT if alive else UiKit.MUTED)
-	if combat_model.begins_with("SEQUENTIAL_BP_"):
-		var reserve_a: Array = combat.get("reservesAllies", [])
-		var reserve_e: Array = combat.get("reservesEnemies", [])
-		var collision_text := "chưa có"
-		if combat.get("lastCollision") is Dictionary and not (combat["lastCollision"] as Dictionary).is_empty():
-			var c: Dictionary = combat["lastCollision"]
-			collision_text = "%s (%d) vs %s (%d), còn %d/%d" % [
-				str(c.get("attackerInstanceId", "")), int(round(float(c.get("attackerBefore", 0)))),
-				str(c.get("defenderInstanceId", "")), int(round(float(c.get("defenderBefore", 0)))),
-				int(round(float(c.get("attackerAfter", 0)))), int(round(float(c.get("defenderAfter", 0))))]
-		var winner := str(combat.get("winnerSide", "")) if combat.get("winnerSide") != null else ""
-		combat_label.text = "%s v%s · đang đấu: %s vs %s · dự bị: %d/%d · va chạm: %d (%s) · gục: %d · thay thế: %d · thắng: %s%s" % [
-			combat_model, combat_model_version,
-			str(combat.get("activeAllies", "")) if str(combat.get("activeAllies", "")) != "" else "-",
-			str(combat.get("activeEnemies", "")) if str(combat.get("activeEnemies", "")) != "" else "-",
-			reserve_a.size(), reserve_e.size(), int(combat.get("collisionCount", 0)), collision_text,
-			(combat.get("deadUnits", []) as Array).size(), int(combat.get("replacementCount", 0)),
-			winner if winner != "" else "chưa", " · giới hạn an toàn" if combat.get("safetyLimitReached", false) == true else ""]
+	round_label.text = "Seed %d · lượt %d · %s · %s v%s · tốc độ %dx" % [
+		seed_value, int(frame.get("round", 0)), battle_mode, combat_model, combat_model_version, speed]
+	arena.apply_frame(frame, frames[index - 1] if index > 0 else frame, animate)
+	_update_combat_label(frame)
 	var text := str(frame.get("text", ""))
-	if text != "":
-		log_label.append_text("V%d  %s\n" % [int(frame.get("round", 0)), text])
-	if index == frames.size() - 1:
+	if text != "" and add_log:
+		log_label.append_text("L%d  %s\n" % [int(frame.get("round", 0)), text])
+	if index == frames.size() - 1 and not animate:
 		_finish()
+
+func _update_combat_label(frame: Dictionary) -> void:
+	var combat: Dictionary = frame.get("combat", {})
+	if combat.is_empty():
+		combat_label.text = ""
+		return
+	var reserve_a: Array = combat.get("reservesAllies", [])
+	var reserve_e: Array = combat.get("reservesEnemies", [])
+	var winner := str(combat.get("winnerSide", "")) if combat.get("winnerSide") != null else ""
+	combat_label.text = "%s v%s · đấu: %s vs %s · dự bị %d/%d\nva chạm %d · gục %d · thay thế %d · thắng: %s%s" % [
+		combat_model, combat_model_version,
+		str(combat.get("activeAllies", "")) if str(combat.get("activeAllies", "")) != "" else "-",
+		str(combat.get("activeEnemies", "")) if str(combat.get("activeEnemies", "")) != "" else "-",
+		reserve_a.size(), reserve_e.size(), int(combat.get("collisionCount", 0)),
+		(combat.get("deadUnits", []) as Array).size(), int(combat.get("replacementCount", 0)),
+		winner if winner != "" else "chưa", " · giới hạn an toàn" if combat.get("safetyLimitReached", false) == true else ""]
 
 func _finish() -> void:
 	var outcome := str(result.get("outcome", ""))
 	outcome_label.text = UiKit.outcome_text(outcome)
 	results_button.disabled = false
+	if not frames.is_empty():
+		_update_combat_label(frames[frames.size() - 1])
+		arena.apply_frame(frames[frames.size() - 1], frames[frames.size() - 1], false)
+	var rounds := int((result.get("summary", {}) as Dictionary).get("roundsPlayed", 0))
+	var detail := "Seed %d · %d lượt · %s v%s" % [seed_value, rounds, combat_model, combat_model_version]
+	if not arena.victory_visible():
+		arena.show_victory(outcome, detail)
 	if not saved:
 		saved = true
 		var record := BattleReplay.to_record(result, scenario, seed_value, battle_mode, model, combat_model, combat_model_version)
@@ -242,8 +278,17 @@ func _finish() -> void:
 		AppState.add_history(record)
 
 func _toggle_play() -> void:
-	playing = not playing
-	play_button.text = "Tạm dừng" if playing else "Phát"
+	if playing:
+		playing = false
+		play_button.text = "Phát"
+		return
+	if frames.is_empty():
+		return
+	if frame_index >= frames.size() - 1:
+		_start(true)
+		return
+	playing = true
+	play_button.text = "Tạm dừng"
 
 func _step() -> void:
 	playing = false
@@ -251,13 +296,41 @@ func _step() -> void:
 	if frame_index + 1 < frames.size():
 		frame_index += 1
 		_apply_frame(frame_index)
+	else:
+		_finish()
 
-func _cycle_speed() -> void:
-	speed = 2 if speed == 1 else (4 if speed == 2 else 1)
+func _set_speed(value: int) -> void:
+	speed = BattlePresentation.clamp_speed(value)
 	AppState.playback_speed = speed
 	AppState.save_settings()
-	speed_button.text = "Tốc độ x%d" % speed
-	play_button.text = "Tạm dừng" if playing else "Phát"
+	arena.set_speed(speed)
+	_update_speed_buttons()
+	accumulator = 0.0
+
+func _update_speed_buttons() -> void:
+	for value in speed_buttons.keys():
+		var b: Button = speed_buttons[value]
+		var selected := int(value) == speed
+		var color := UiKit.ACCENT if selected else UiKit.PANEL_ALT
+		b.add_theme_stylebox_override("normal", UiKit.style(color))
+		b.add_theme_stylebox_override("hover", UiKit.style(color.lightened(0.12)))
+		b.add_theme_stylebox_override("pressed", UiKit.style(color.darkened(0.15)))
+		b.add_theme_color_override("font_color", Color("0a0f1a") if selected else UiKit.TEXT)
+
+func _skip_to_end() -> void:
+	if frames.is_empty():
+		return
+	playing = false
+	play_button.text = "Phát"
+	accumulator = 0.0
+	var from := frame_index + 1
+	for i in range(from, frames.size()):
+		var text := str(frames[i].get("text", ""))
+		if text != "":
+			log_label.append_text("L%d  %s\n" % [int(frames[i].get("round", 0)), text])
+	frame_index = frames.size() - 1
+	_apply_frame(frame_index, false, false)
+	_finish()
 
 func _open_results() -> void:
 	if AppState.pending.is_empty():
