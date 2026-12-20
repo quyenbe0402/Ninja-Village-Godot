@@ -7,6 +7,16 @@
 - Thêm test hồi quy lịch sử (JS SEQ-22, Godot `_test_versioned_replay`) kiểm tra kết quả replay seeds 1..100 cho V1/V2, và test một bên không tốn thêm RNG (SEQ-23, `_test_one_sided_rng`).
 - Cập nhật `G19_SIDE_BIAS_REPORT.md` (dịch chuỗi RNG dùng chung và ảnh hưởng replay cũ), `SEQUENTIAL_BP_COMBAT_SPEC.md`, `REPLAY_COMPATIBILITY_REPORT.md`.
 
+## 2026-12-20 — Priority 2: visual battle screen
+
+- Màn hình trận đấu có sân khấu thực sự: `battle_arena.gd` dựng hai đấu sĩ đối diện (trái/phải), thẻ nhân vật (`combat_card.gd`) với portrait (`ninja_portrait.gd`), tên, cấp, sao, kiểu, thanh BP có ghost bar tụt chậm, huy hiệu ĐANG ĐẤU/DỰ BỊ, hiệu ứng trạng thái.
+- Danh sách dự bị hai bên theo đúng thứ tự roster; mục đầu tiên có dấu ▶ là người vào sân tiếp theo; khi thay người, danh sách cập nhật ngay.
+- Hiệu ứng theo sự kiện engine: banner tên kỹ năng + vòng sáng trên người dùng kỹ năng, lao tới mục tiêu rồi lùi về, vòng va chạm + chớp sáng khi chạm, số sát thương bay lên và mờ dần (to + vàng khi đòn kết liễu), ngã xuống có dấu GỤC, người dự bị vào sân, màn hình thắng/thua với nút xem kết quả và đấu lại.
+- Điều khiển tốc độ 1x/2x/4x đổi thời lượng tween và nhịp frame (`battle_presentation.gd`), thêm nút "Bỏ qua ⏭" chạy tới cuối trận; tốc độ không đổi kết quả trận vì view chỉ đọc frame replay dựng từ event log.
+- Thêm `tests/battle_presentation_tests.gd` (88 check): map event → cue, thời lượng theo tốc độ, dữ liệu số sát thương, và tốc độ 1x/2x/4x chạy đúng thứ tự frame và giữ nguyên kết quả/finalState.
+- Thêm tool ghi hình `tools/capture_battle_frames.tscn` (windowed, lưu viewport PNG) và bộ ảnh/MP4 trong `docs/visual-battle/` kèm README danh sách art còn thiếu.
+- Không đổi luật chiến đấu, RNG, kết quả trận, dữ liệu gốc hay file lưu người chơi.
+
 ## 2026-12-20 — Phase 03.3 Stage B–J: SEQUENTIAL_BP_V1 experimental combat model
 
 - Thêm mô hình chiến đấu tuần tự `SEQUENTIAL_BP_V1` (version `1`, `EXPERIMENTAL_ONLY`) ở cả JS (`engine/sequential_combat.mjs`) và GDScript (`godot/scripts/engine/sequential_combat.gd`); giữ nguyên `LEGACY_SKILL_SIM`, `STRICT` vẫn từ chối mô phỏng.

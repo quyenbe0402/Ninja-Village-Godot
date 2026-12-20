@@ -1,6 +1,8 @@
 # PROJECT_STATUS — Trạng thái dự án
 
-Cập nhật: 2026-12-20 (đã áp dụng Phase 03.1 Runtime Integration Rework, Phase 03.2 Runtime Corrections + Combat Research và Phase 03.3 Stage A–J trên baseline `v0.3.0-audit-baseline`).
+Cập nhật: 2026-12-20 (đã áp dụng Phase 03.1 Runtime Integration Rework, Phase 03.2 Runtime Corrections + Combat Research, Phase 03.3 Stage A–J và Priority 2 Visual Battle trên baseline `v0.3.0-audit-baseline`).
+
+Priority 2 (màn hình trận đấu): sân đấu trực quan với thẻ nhân vật, portrait, thanh BP động, dự bị theo thứ tự, hiệu ứng kỹ năng/va chạm/sát thương/ngã xuống/thay người, màn thắng-thua, tốc độ 1x–2x–4x và nút bỏ qua. Ảnh và MP4 chứng minh hiển thị thực tế nằm trong `docs/visual-battle/` (xem README ở đó). Luật chiến đấu, RNG và kết quả trận không đổi.
 
 ## 1. Runtime hiện tại
 
@@ -37,6 +39,7 @@ Chế độ: `STRICT` (mặc định, từ chối 6.477/6.477 bản ghi) và `EX
 | `research/phase03-c81/godot`: `--script tests/sequential_battle_tests.gd` | 72 checks, 0 failures (CASE 1–8 + lifecycle) |
 | `research/phase03-c81/godot`: `res://tests/app_state_tests.tscn` | 207 checks, 0 failures (G9/G10/G11 + chọn/lưu mô hình chiến đấu) |
 | `research/phase03-c81/godot`: `res://tests/ui_smoke.tscn` | PASSED (53 check, end-to-end formation UI, sequential replay/history, legacy replay compatibility, storage cô lập) |
+| `research/phase03-c81/godot`: `--script tests/battle_presentation_tests.gd` | 88 check, 0 failures (event→cue, thời lượng theo tốc độ, số sát thương, tốc độ không đổi kết quả) |
 | `research/phase03-c81/godot`: `res://tests/runtime_probe.tscn` | G2–G7, G9–G11 resolved; G1 tái hiện 100/100 `max_rounds` có giải thích |
 | `research/phase03-c81/godot`: `--script tests/equipment_effect_validation.gd` | 71/71 skill phản ứng trang bị (48 type 2, 23 type 22) |
 | Harness sentinel `scripts/run_runtime_tests.py` | Sentinels + 3 file người chơi thật giữ nguyên byte-for-byte; `storage_abort_test` exit -9 an toàn |
@@ -49,9 +52,11 @@ Chế độ: `STRICT` (mặc định, từ chối 6.477/6.477 bản ghi) và `EX
 | So sánh 3v3 mặc định seed 1–100 | Legacy 100/100 `max_rounds`; sequential 98 `allies_win`, 2 `enemies_win`, trung bình 4,71 vòng |
 | Stress legacy (báo cáo lưu sẵn) | 10.000 seed (02.2), 12.000 seed mở rộng (Phase 03): 0 lỗi |
 
-Tổng test runtime chạy trực tiếp Phase 03.3 (chưa kể harness/differential/stress/collision): 108 + 200 + 207 + 72 + 53 + 71 = **711**, cộng archived 86 + 319 (đã chạy Phase 03.1).
+Tổng test runtime chạy trực tiếp Phase 03.3 + Priority 2 (chưa kể harness/differential/stress/collision): 108 + 200 + 207 + 72 + 53 + 71 + 88 = **799**, cộng archived 86 + 319 (đã chạy Phase 03.1).
 
-Ghi chú Phase 03.1: đã sửa G2–G7, bổ sung `data/EQUIPMENT_DATA.json` (94 item gốc), chọn bậc tiến hóa/trang bị/tải formation trong UI, đồng bộ replay. Ghi chú Phase 03.2: sửa G9 (storage test cô lập + sentinel), G10 (override true/false, bỏ suy diễn Naruto từ type 42), G11 (validate formation lỗi có cấu trúc, không tạo unit giả, không đụng RNG/log); kiểm chứng 71 skill trang bị; điều tra combat gốc (14/14 log + 84/84 video cặp khớp `min`) và giữ nguyên engine G1. Ghi chú Phase 03.3: sửa G12 (nguồn trận mẫu là APK A, không phải C 8.1), G13 (abort test bắt buộc exit -9 + checkpoint), sửa lỗi kiểu `enemy_male` ở Godot (G14); thêm `SEQUENTIAL_BP_V1` thử nghiệm ở JS/GDScript, tích hợp BattleLab (selector, replay sự kiện mới, lưu `combatModel`/`combatModelVersion`, tương thích record cũ), 1224 differential + 10.000 stress + collision regression + so sánh 3v3 mặc định. Xem `docs/REVIEW_HISTORY.md`, `SEQUENTIAL_BP_COMBAT_SPEC.md`, `COMBAT_EVIDENCE_PROVENANCE.md`, `UNKNOWN_COMBAT_MECHANICS.md`, `REPLAY_COMPATIBILITY_REPORT.md` và các JSON kết quả ở thư mục gốc.
+Ghi chú Phase 03.1: đã sửa G2–G7, bổ sung `data/EQUIPMENT_DATA.json` (94 item gốc), chọn bậc tiến hóa/trang bị/tải formation trong UI, đồng bộ replay. Ghi chú Phase 03.2: sửa G9 (storage test cô lập + sentinel), G10 (override true/false, bỏ suy diễn Naruto từ type 42), G11 (validate formation lỗi có cấu trúc, không tạo unit giả, không đụng RNG/log); kiểm chứng 71 skill trang bị; điều tra combat gốc (14/14 log + 84/84 video cặp khớp `min`) và giữ nguyên engine G1. Ghi chú Phase 03.3: sửa G12 (nguồn trận mẫu là APK A, không phải C 8.1), G13 (abort test bắt buộc exit -9 + checkpoint), sửa lỗi kiểu `enemy_male` ở Godot (G14); thêm `SEQUENTIAL_BP_V1` thử nghiệm ở JS/GDScript, tích hợp BattleLab (selector, replay sự kiện mới, lưu `combatModel`/`combatModelVersion`, tương thích record cũ), 1224 differential + 10.000 stress + collision regression + so sánh 3v3 mặc định. Ghi chú Priority 2: màn hình trận được dựng lại thành sân đấu quan sát được (`battle_arena.gd`, `combat_card.gd`, `ninja_portrait.gd`, `battle_presentation.gd`); chỉ đọc frame replay nên tốc độ và bỏ qua không đổi kết quả; thêm 88 check presentation, tool ghi hình và 6 ảnh + 1 MP4 trong `docs/visual-battle/`. Chưa có art gốc nên portrait/nền/hiệu ứng là placeholder vẽ bằng node Godot (danh sách art cần nằm trong `docs/visual-battle/README.md`).
+
+Xem `docs/REVIEW_HISTORY.md`, `SEQUENTIAL_BP_COMBAT_SPEC.md`, `COMBAT_EVIDENCE_PROVENANCE.md`, `UNKNOWN_COMBAT_MECHANICS.md`, `REPLAY_COMPATIBILITY_REPORT.md` và các JSON kết quả ở thư mục gốc.
 
 ## 4. Giới hạn đã biết (tóm tắt)
 
@@ -62,6 +67,9 @@ Ghi chú Phase 03.1: đã sửa G2–G7, bổ sung `data/EQUIPMENT_DATA.json` (9
 - Eligibility nhân vật Naruto/Sasuke commem chưa xác minh hoàn toàn; các form type 42 15343/15346/16343/16346 `UNRESOLVED`.
 - Chưa có tích hợp Android hoàn chỉnh cho BattleLab hiện tại.
 - Các lỗi do GPT review độc lập phát hiện: xem `docs/KNOWN_BUGS.md` mục 2.
+- Không có art gốc cho trận đấu: portrait, nền sân, hiệu ứng kỹ năng/va chạm và khung thẻ là placeholder vẽ bằng node Godot; danh sách art cần ở `docs/visual-battle/README.md`.
+- Ảnh/MP4 chứng minh hiển thị phải chạy Godot có cửa sổ (không chạy `--headless`), nên chưa tự động hóa vào CI.
+- Engine không báo `crit` hay `type advantage`, nên số sát thương chỉ khác kích thước/màu khi đòn làm BP về 0 (do event báo), không bịa thêm loại đòn.
 - Không có quản lý phụ thuộc (package.json/requirements); chưa có CI.
 
 Tài liệu chi tiết: `review/full-project-audit/CURRENT_IMPLEMENTATION_STATUS.md`.
