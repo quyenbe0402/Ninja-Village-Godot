@@ -1,0 +1,189 @@
+{
+  "15/50024": {
+    "owner": 15,
+    "id": 50024,
+    "chance": 9,
+    "effect": "residual",
+    "percent": 60,
+    "remaining": 35,
+    "trigger": "before"
+  },
+  "15/50109": {
+    "owner": 15,
+    "id": 50109,
+    "chance": 18,
+    "effect": "copyPower",
+    "percent": 16,
+    "trigger": "before"
+  },
+  "19/50113": {
+    "owner": 19,
+    "id": 50113,
+    "chance": 33,
+    "effect": "immune",
+    "percent": 0,
+    "trigger": "reaction"
+  },
+  "19/50114": {
+    "owner": 19,
+    "id": 50114,
+    "chance": 16,
+    "effect": "reduce",
+    "percent": 19,
+    "trigger": "before"
+  },
+  "21/50032": {
+    "owner": 21,
+    "id": 50032,
+    "chance": 9,
+    "effect": "residual",
+    "percent": 65,
+    "remaining": 40,
+    "trigger": "before"
+  },
+  "21/50116": {
+    "owner": 21,
+    "id": 50116,
+    "chance": 25,
+    "effect": "gearBoost",
+    "percent": 52,
+    "trigger": "before"
+  },
+  "22/50012": {
+    "owner": 22,
+    "id": 50012,
+    "chance": 100,
+    "effect": "duplicate",
+    "percent": 28,
+    "trigger": "before"
+  },
+  "22/50055": {
+    "owner": 22,
+    "id": 50055,
+    "chance": 22,
+    "effect": "restore",
+    "percent": 20,
+    "trigger": "victory"
+  },
+  "69/50034": {
+    "owner": 69,
+    "id": 50034,
+    "chance": 22,
+    "effect": "increase",
+    "percent": 20,
+    "trigger": "before"
+  },
+  "77/50050": {
+    "owner": 77,
+    "id": 50050,
+    "chance": 19,
+    "effect": "increase",
+    "percent": 25,
+    "trigger": "before"
+  },
+  "77/50051": {
+    "owner": 77,
+    "id": 50051,
+    "chance": 17,
+    "effect": "reduce",
+    "percent": 19,
+    "trigger": "before"
+  },
+  "83/50010": {
+    "owner": 83,
+    "id": 50010,
+    "chance": 10,
+    "effect": "revive",
+    "percent": 90,
+    "trigger": "revival"
+  },
+  "111/50006": {
+    "owner": 111,
+    "id": 50006,
+    "chance": 25,
+    "effect": "reduce",
+    "percent": 28,
+    "trigger": "before"
+  },
+  "111/50007": {
+    "owner": 111,
+    "id": 50007,
+    "chance": 32,
+    "effect": "gearLoss",
+    "percent": 64,
+    "trigger": "before"
+  },
+  "113/50010": {
+    "owner": 113,
+    "id": 50010,
+    "chance": 13,
+    "effect": "revive",
+    "percent": 120,
+    "trigger": "revival"
+  },
+  "114/50012": {
+    "owner": 114,
+    "id": 50012,
+    "chance": 100,
+    "effect": "duplicate",
+    "percent": 40,
+    "trigger": "before"
+  },
+  "114/50013": {
+    "owner": 114,
+    "id": 50013,
+    "chance": 35,
+    "effect": "restore",
+    "percent": 25,
+    "trigger": "victory"
+  },
+  "116/50015": {
+    "owner": 116,
+    "id": 50015,
+    "chance": 27,
+    "effect": "dual",
+    "percent": 12,
+    "trigger": "before"
+  },
+  "116/50016": {
+    "owner": 116,
+    "id": 50016,
+    "chance": 28,
+    "effect": "transfer",
+    "percent": 80,
+    "trigger": "before"
+  },
+  "118/50019": {
+    "owner": 118,
+    "id": 50019,
+    "chance": 9,
+    "effect": "revenge",
+    "percent": 80,
+    "trigger": "defeat",
+    "experimental": true
+  },
+  "119/50020": {
+    "owner": 119,
+    "id": 50020,
+    "chance": 30,
+    "effect": "gearLoss",
+    "percent": 60,
+    "trigger": "before"
+  },
+  "119/50021": {
+    "owner": 119,
+    "id": 50021,
+    "chance": 25,
+    "effect": "transfer",
+    "percent": 65,
+    "trigger": "before"
+  },
+  "152/60005": {
+    "owner": 152,
+    "id": 60005,
+    "chance": 25,
+    "effect": "reduce",
+    "percent": 30,
+    "trigger": "before"
+  }
+}

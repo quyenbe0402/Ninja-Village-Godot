@@ -1,0 +1,2482 @@
+{
+  "version": 1,
+  "seed": 106,
+  "policy": {
+    "pre": [
+      "beasts",
+      "skills",
+      "elements"
+    ],
+    "post": [
+      "defeat",
+      "victory",
+      "revival"
+    ],
+    "sideOrder": [
+      "a",
+      "d"
+    ],
+    "mode": "strict",
+    "altar": false,
+    "passives": true,
+    "limit": 128,
+    "label": "REMAKE_DECISION"
+  },
+  "stats": [
+    {
+      "side": "a",
+      "instance": 1,
+      "template": 21,
+      "stats": {
+        "atk": {
+          "ui": 657,
+          "base": 657,
+          "source": "UI_PROXY",
+          "b": 0,
+          "call": 0,
+          "group": 65,
+          "gear": 0,
+          "total": 1084
+        },
+        "def": {
+          "ui": 492,
+          "base": 492,
+          "source": "UI_PROXY",
+          "b": 0,
+          "call": 0,
+          "group": 0,
+          "gear": 0,
+          "total": 492
+        },
+        "bonds": [
+          30141,
+          30193
+        ],
+        "xpEntry": "915"
+      }
+    },
+    {
+      "side": "a",
+      "instance": 2,
+      "template": 22,
+      "stats": {
+        "atk": {
+          "ui": 492,
+          "base": 492,
+          "source": "UI_PROXY",
+          "b": 0,
+          "call": 0,
+          "group": 0,
+          "gear": 0,
+          "total": 492
+        },
+        "def": {
+          "ui": 657,
+          "base": 657,
+          "source": "UI_PROXY",
+          "b": 0,
+          "call": 0,
+          "group": 37,
+          "gear": 0,
+          "total": 900
+        },
+        "bonds": [
+          30193
+        ],
+        "xpEntry": "915"
+      }
+    },
+    {
+      "side": "a",
+      "instance": 3,
+      "template": 15,
+      "stats": {
+        "atk": {
+          "ui": 657,
+          "base": 657,
+          "source": "UI_PROXY",
+          "b": 0,
+          "call": 0,
+          "group": 35,
+          "gear": 0,
+          "total": 886
+        },
+        "def": {
+          "ui": 492,
+          "base": 492,
+          "source": "UI_PROXY",
+          "b": 0,
+          "call": 0,
+          "group": 0,
+          "gear": 0,
+          "total": 492
+        },
+        "bonds": [
+          30193
+        ],
+        "xpEntry": "915"
+      }
+    },
+    {
+      "side": "d",
+      "instance": 100,
+      "template": 19,
+      "stats": {
+        "atk": {
+          "ui": 492,
+          "base": 492,
+          "source": "UI_PROXY",
+          "b": 0,
+          "call": 0,
+          "group": 0,
+          "gear": 0,
+          "total": 492
+        },
+        "def": {
+          "ui": 657,
+          "base": 657,
+          "source": "UI_PROXY",
+          "b": 0,
+          "call": 0,
+          "group": 35,
+          "gear": 0,
+          "total": 886
+        },
+        "bonds": [
+          30203
+        ],
+        "xpEntry": "915"
+      }
+    },
+    {
+      "side": "d",
+      "instance": 101,
+      "template": 111,
+      "stats": {
+        "atk": {
+          "ui": 655,
+          "base": 655,
+          "source": "UI_PROXY",
+          "b": 0,
+          "call": 0,
+          "group": 0,
+          "gear": 0,
+          "total": 655
+        },
+        "def": {
+          "ui": 849,
+          "base": 849,
+          "source": "UI_PROXY",
+          "b": 0,
+          "call": 0,
+          "group": 10,
+          "gear": 0,
+          "total": 933
+        },
+        "bonds": [
+          30024
+        ],
+        "xpEntry": "1144"
+      }
+    },
+    {
+      "side": "d",
+      "instance": 102,
+      "template": 114,
+      "stats": {
+        "atk": {
+          "ui": 622,
+          "base": 622,
+          "source": "UI_PROXY",
+          "b": 0,
+          "call": 0,
+          "group": 0,
+          "gear": 0,
+          "total": 622
+        },
+        "def": {
+          "ui": 800,
+          "base": 800,
+          "source": "UI_PROXY",
+          "b": 0,
+          "call": 0,
+          "group": 35,
+          "gear": 0,
+          "total": 1080
+        },
+        "bonds": [
+          30024
+        ],
+        "xpEntry": "1144"
+      }
+    }
+  ],
+  "issues": [
+    "unsupported passive beast 9"
+  ],
+  "events": [
+    {
+      "round": 0,
+      "kind": "init",
+      "side": "a",
+      "title": "Initialize",
+      "id": 0,
+      "actor": 1,
+      "before": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 1084,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 100,
+            "template": 19,
+            "power": 886,
+            "initial": 886,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 933,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 1084,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 100,
+            "template": 19,
+            "power": 886,
+            "initial": 886,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 933,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "detail": {
+        "pre": [
+          "beasts",
+          "skills",
+          "elements"
+        ],
+        "post": [
+          "defeat",
+          "victory",
+          "revival"
+        ],
+        "sideOrder": [
+          "a",
+          "d"
+        ],
+        "mode": "strict",
+        "altar": false,
+        "passives": true,
+        "limit": 128,
+        "label": "REMAKE_DECISION"
+      },
+      "seq": 0
+    },
+    {
+      "round": 1,
+      "kind": "select",
+      "side": "a",
+      "title": "Select active",
+      "id": 0,
+      "actor": 1,
+      "before": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 1084,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 100,
+            "template": 19,
+            "power": 886,
+            "initial": 886,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 933,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 1084,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 100,
+            "template": 19,
+            "power": 886,
+            "initial": 886,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 933,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "detail": {},
+      "seq": 1
+    },
+    {
+      "round": 1,
+      "kind": "contact",
+      "side": "a",
+      "title": "Clash",
+      "id": 0,
+      "actor": 1,
+      "before": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 1084,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 100,
+            "template": 19,
+            "power": 886,
+            "initial": 886,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 933,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 198,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 100,
+            "template": 19,
+            "power": 0,
+            "initial": 886,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 933,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        -886,
+        -886
+      ],
+      "detail": {
+        "damage": 886,
+        "rule": "INFERRED_VALIDATED"
+      },
+      "seq": 2
+    },
+    {
+      "round": 1,
+      "kind": "replace",
+      "side": "d",
+      "title": "Replace",
+      "id": 0,
+      "actor": 100,
+      "before": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 198,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 100,
+            "template": 19,
+            "power": 0,
+            "initial": 886,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 933,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 198,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 933,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "detail": {
+        "eliminated": [
+          100
+        ]
+      },
+      "seq": 3
+    },
+    {
+      "round": 2,
+      "kind": "select",
+      "side": "a",
+      "title": "Select active",
+      "id": 0,
+      "actor": 1,
+      "before": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 198,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 933,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 198,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 933,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "detail": {},
+      "seq": 4
+    },
+    {
+      "round": 2,
+      "kind": "beast",
+      "side": "d",
+      "title": "Shukaku",
+      "id": 1,
+      "actor": 101,
+      "before": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 198,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 933,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 198,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 933,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": true
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "detail": {
+        "level": 2,
+        "rate": 0,
+        "phase": "before"
+      },
+      "seq": 5
+    },
+    {
+      "round": 2,
+      "kind": "skill",
+      "side": "d",
+      "title": "Big Ball Rasengan",
+      "id": 50006,
+      "actor": 101,
+      "before": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 198,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 933,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": true
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 143,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 933,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": true
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        -55,
+        0
+      ],
+      "detail": {
+        "effect": "reduce",
+        "trigger": "before",
+        "passive": 0,
+        "altar": false,
+        "status": "REMAKE_DECISION"
+      },
+      "seq": 6
+    },
+    {
+      "round": 2,
+      "kind": "contact",
+      "side": "a",
+      "title": "Clash",
+      "id": 0,
+      "actor": 1,
+      "before": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 143,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 933,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": true
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 0,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 790,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": true
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        -143,
+        -143
+      ],
+      "detail": {
+        "damage": 143,
+        "rule": "INFERRED_VALIDATED"
+      },
+      "seq": 7
+    },
+    {
+      "round": 2,
+      "kind": "replace",
+      "side": "a",
+      "title": "Replace",
+      "id": 0,
+      "actor": 1,
+      "before": {
+        "a": [
+          {
+            "instance": 1,
+            "template": 21,
+            "power": 0,
+            "initial": 1084,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 790,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": true
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 790,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": true
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "detail": {
+        "eliminated": [
+          1
+        ]
+      },
+      "seq": 8
+    },
+    {
+      "round": 3,
+      "kind": "select",
+      "side": "a",
+      "title": "Select active",
+      "id": 0,
+      "actor": 2,
+      "before": {
+        "a": [
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 790,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": true
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 790,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "detail": {},
+      "seq": 9
+    },
+    {
+      "round": 3,
+      "kind": "contact",
+      "side": "a",
+      "title": "Clash",
+      "id": 0,
+      "actor": 2,
+      "before": {
+        "a": [
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 492,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 790,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 0,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 298,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        -492,
+        -492
+      ],
+      "detail": {
+        "damage": 492,
+        "rule": "INFERRED_VALIDATED"
+      },
+      "seq": 10
+    },
+    {
+      "round": 3,
+      "kind": "replace",
+      "side": "a",
+      "title": "Replace",
+      "id": 0,
+      "actor": 2,
+      "before": {
+        "a": [
+          {
+            "instance": 2,
+            "template": 22,
+            "power": 0,
+            "initial": 492,
+            "nature": 3,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 298,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 298,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "detail": {
+        "eliminated": [
+          2
+        ]
+      },
+      "seq": 11
+    },
+    {
+      "round": 4,
+      "kind": "select",
+      "side": "a",
+      "title": "Select active",
+      "id": 0,
+      "actor": 3,
+      "before": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 298,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 298,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "detail": {},
+      "seq": 12
+    },
+    {
+      "round": 4,
+      "kind": "skill",
+      "side": "a",
+      "title": "Flame Control",
+      "id": 50109,
+      "actor": 3,
+      "before": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 886,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 298,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 933,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 298,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        47,
+        0
+      ],
+      "detail": {
+        "effect": "copyPower",
+        "trigger": "before",
+        "passive": 0,
+        "altar": false,
+        "status": "REMAKE_DECISION"
+      },
+      "seq": 13
+    },
+    {
+      "round": 4,
+      "kind": "element",
+      "side": "a",
+      "title": "Element clash",
+      "id": 0,
+      "actor": 3,
+      "before": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 933,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 298,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 1072,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 254,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        139,
+        -44
+      ],
+      "detail": {
+        "rates": [
+          15,
+          -15
+        ]
+      },
+      "seq": 14
+    },
+    {
+      "round": 4,
+      "kind": "contact",
+      "side": "a",
+      "title": "Clash",
+      "id": 0,
+      "actor": 3,
+      "before": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 1072,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 254,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 818,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 0,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        -254,
+        -254
+      ],
+      "detail": {
+        "damage": 254,
+        "rule": "INFERRED_VALIDATED"
+      },
+      "seq": 15
+    },
+    {
+      "round": 4,
+      "kind": "replace",
+      "side": "d",
+      "title": "Replace",
+      "id": 0,
+      "actor": 101,
+      "before": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 818,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 101,
+            "template": 111,
+            "power": 0,
+            "initial": 933,
+            "nature": 2,
+            "super": false,
+            "immune": false
+          },
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 818,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "detail": {
+        "eliminated": [
+          101
+        ]
+      },
+      "seq": 16
+    },
+    {
+      "round": 5,
+      "kind": "select",
+      "side": "a",
+      "title": "Select active",
+      "id": 0,
+      "actor": 3,
+      "before": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 818,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 818,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "detail": {},
+      "seq": 17
+    },
+    {
+      "round": 5,
+      "kind": "contact",
+      "side": "a",
+      "title": "Clash",
+      "id": 0,
+      "actor": 3,
+      "before": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 818,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 1080,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 0,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 262,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        -818,
+        -818
+      ],
+      "detail": {
+        "damage": 818,
+        "rule": "INFERRED_VALIDATED"
+      },
+      "seq": 18
+    },
+    {
+      "round": 5,
+      "kind": "skill",
+      "side": "d",
+      "title": "Hundreds of Healings",
+      "id": 50013,
+      "actor": 102,
+      "before": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 0,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 262,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 0,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 532,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        0,
+        270
+      ],
+      "detail": {
+        "effect": "restore",
+        "trigger": "victory",
+        "passive": 0,
+        "altar": false,
+        "status": "REMAKE_DECISION"
+      },
+      "seq": 19
+    },
+    {
+      "round": 5,
+      "kind": "replace",
+      "side": "a",
+      "title": "Replace",
+      "id": 0,
+      "actor": 3,
+      "before": {
+        "a": [
+          {
+            "instance": 3,
+            "template": 15,
+            "power": 0,
+            "initial": 886,
+            "nature": 1,
+            "super": false,
+            "immune": false
+          }
+        ],
+        "d": [
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 532,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [],
+        "d": [
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 532,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "detail": {
+        "eliminated": [
+          3
+        ]
+      },
+      "seq": 20
+    },
+    {
+      "round": 5,
+      "kind": "complete",
+      "side": "a",
+      "title": "Complete",
+      "id": 0,
+      "actor": 0,
+      "before": {
+        "a": [],
+        "d": [
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 532,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "after": {
+        "a": [],
+        "d": [
+          {
+            "instance": 102,
+            "template": 114,
+            "power": 532,
+            "initial": 1080,
+            "nature": 5,
+            "super": false,
+            "immune": false
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "detail": {
+        "winner": "d",
+        "reason": "LAST_TEAM",
+        "label": "REMAKE_DECISION",
+        "rounds": 5
+      },
+      "seq": 21
+    }
+  ],
+  "draws": [
+    {
+      "tag": "1/d/100/beast/1",
+      "raw": 1190343873,
+      "limit": 100,
+      "value": 27
+    },
+    {
+      "tag": "1/a/1/skill/50032",
+      "raw": 3836118828,
+      "limit": 100,
+      "value": 89
+    },
+    {
+      "tag": "1/d/100/skill/50114",
+      "raw": 1712019611,
+      "limit": 100,
+      "value": 39
+    },
+    {
+      "tag": "2/a/1/beast/9",
+      "raw": 2540909886,
+      "limit": 100,
+      "value": 59
+    },
+    {
+      "tag": "2/d/101/beast/1",
+      "raw": 126704517,
+      "limit": 100,
+      "value": 2
+    },
+    {
+      "tag": "2/a/1/skill/50032",
+      "raw": 3775960864,
+      "limit": 100,
+      "value": 87
+    },
+    {
+      "tag": "2/d/101/skill/50006",
+      "raw": 144531455,
+      "limit": 100,
+      "value": 3
+    },
+    {
+      "tag": "3/a/2/beast/9",
+      "raw": 3230887250,
+      "limit": 100,
+      "value": 75
+    },
+    {
+      "tag": "3/d/101/beast/1",
+      "raw": 1853631625,
+      "limit": 100,
+      "value": 43
+    },
+    {
+      "tag": "3/d/101/skill/50006",
+      "raw": 2883374164,
+      "limit": 100,
+      "value": 67
+    },
+    {
+      "tag": "4/d/101/beast/1",
+      "raw": 3829582755,
+      "limit": 100,
+      "value": 89
+    },
+    {
+      "tag": "4/a/3/skill/50024",
+      "raw": 1407270054,
+      "limit": 100,
+      "value": 32
+    },
+    {
+      "tag": "4/a/3/skill/50109",
+      "raw": 692005837,
+      "limit": 100,
+      "value": 16
+    },
+    {
+      "tag": "4/d/101/skill/50006",
+      "raw": 3340557000,
+      "limit": 100,
+      "value": 77
+    },
+    {
+      "tag": "5/a/3/beast/9",
+      "raw": 899268487,
+      "limit": 100,
+      "value": 20
+    },
+    {
+      "tag": "5/d/102/beast/1",
+      "raw": 3954997050,
+      "limit": 100,
+      "value": 92
+    },
+    {
+      "tag": "5/a/3/skill/50024",
+      "raw": 4046200145,
+      "limit": 100,
+      "value": 94
+    },
+    {
+      "tag": "5/a/3/skill/50109",
+      "raw": 3963860604,
+      "limit": 100,
+      "value": 92
+    },
+    {
+      "tag": "5/d/102/skill/50013",
+      "raw": 145792939,
+      "limit": 100,
+      "value": 3
+    }
+  ],
+  "result": {
+    "winner": "d",
+    "reason": "LAST_TEAM",
+    "label": "REMAKE_DECISION",
+    "rounds": 5
+  }
+}

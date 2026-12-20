@@ -132,6 +132,34 @@ research/collection/recovery02/scripts/*
 !research/collection/recovery02/scripts/decode_static.py
 !research/collection/recovery02/scripts/ocr_all_pages.py
 
+# --- Fixtures JSON/TSV nhỏ cần cho test archived (phase02/03/03.1) ---
+!research/phase03.1/evidence/
+research/phase03.1/evidence/*
+!research/phase03.1/evidence/baseline-rules.json
+!research/phase03.1/evidence/generated.json
+!research/phase03.1/evidence/naruto-before.json
+!research/phase03.1/evidence/naruto-after.json
+!research/phase03.1/evidence/StringResources_En.json
+!research/phase03.1/evidence/provenance.json
+
+!research/phase03/evidence/
+research/phase03/evidence/*
+!research/phase03/evidence/generated.json
+!research/phase03/evidence/provenance.json
+
+!research/phase02/evidence/
+research/phase02/evidence/*
+!research/phase02/evidence/inputs.json
+!research/phase02/evidence/battleSample.json
+!research/phase02/evidence/sandbox.json
+!research/phase02/evidence/trials.tsv
+!research/phase02/evidence/sheets.json
+!research/phase02/evidence/audio_frames.json
+!research/phase02/evidence/video.json
+!research/phase02/evidence/trace.json
+!research/phase02/evidence/ORIGINAL_RESEARCH_REGISTRY.json
+!research/phase02/evidence/pixel.json
+
 # --- Bí mật / dữ liệu riêng tư ---
 .env
 .env.*

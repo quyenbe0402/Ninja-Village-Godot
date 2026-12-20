@@ -1,0 +1,77 @@
+{
+  "source": "A 1.0.6",
+  "tables": {
+    "ninja": {
+      "file": "json/NinjiaInfo_En.json",
+      "sha256": "7d04c5402df4e53f429157aa35f72d18f78d99e1fb25afd3c4e3bcf3712880ed",
+      "rows": 211
+    },
+    "gear": {
+      "file": "json/EquipmentInfo_En.json",
+      "sha256": "e90b0e03af6aa8064fc8779eb295d446ee2e6857a7267ff0f26527858dfd2567",
+      "rows": 94
+    },
+    "skill": {
+      "file": "json/NinjiaSkillInfo_En.json",
+      "sha256": "d04b6722f2f7968d8287a10142c1c498b0efa71ccebc305776797fdea5333101",
+      "rows": 199
+    },
+    "magic": {
+      "file": "json/NinjiaMagicSkillInfo_En.json",
+      "sha256": "9b2d398c9ef210f1126987be4839901008a8247e12296193222261197732c6d8",
+      "rows": 12
+    },
+    "bond": {
+      "file": "json/GroupSkill_En.json",
+      "sha256": "d7df33ea5d4996e8dffa23260de6ae28d833f133ca426a54c6c3daabc983408a",
+      "rows": 183
+    },
+    "beast": {
+      "file": "json/Beast_En.json",
+      "sha256": "31a8553fc90753be8d485e28492ef01c810e693877039d17f4e776db2141b629",
+      "rows": 10
+    },
+    "ninjaXP": {
+      "file": "json/NinjiaExperience.json",
+      "sha256": "0d4a349f77ebdfc39bb31f203f4b1c2280050bc5f792a0381d8603cced340a1a",
+      "rows": 5
+    },
+    "playerXP": {
+      "file": "json/PlayerExperience.json",
+      "sha256": "9116b0aced3ab343f8b16581f9e35c53928945e3f1634d5426daaba32aaf7074",
+      "rows": 120
+    },
+    "beastXP": {
+      "file": "json/BeastExperience.json",
+      "sha256": "67b78bba6f7a10dc8dd8f242e43c3f6696bfb46ac738461cb6e0b97c28885dbb",
+      "rows": 10
+    },
+    "fight": {
+      "file": "json/FightBuildingInfo_En.json",
+      "sha256": "dbb7b8dce42c879cf09c7108e06c8f04aa0660c923cb1562708a2c6e341cca93",
+      "rows": 6
+    },
+    "commerce": {
+      "file": "json/CommercialBuildingInfo_En.json",
+      "sha256": "7c5895fa3c6a062b4105244b9b8ad9e13250e433bb26cf88b2eee43241e20e35",
+      "rows": 9
+    },
+    "elements": {
+      "file": "json/StringResources_En.json",
+      "sha256": "62b333542e78c56ff2436514c82db444cc90463cebb6b2d9721942e92d48cc25",
+      "keys": [
+        "STRATEGY_3_4_1",
+        "TEXT_BEAST_ALTER_LEVEL_10_EFFECT",
+        "TEXT_BEAST_ALTER_LEVEL_1_EFFECT",
+        "TEXT_BEAST_ALTER_LEVEL_2_EFFECT",
+        "TEXT_BEAST_ALTER_LEVEL_3_EFFECT",
+        "TEXT_BEAST_ALTER_LEVEL_4_EFFECT",
+        "TEXT_BEAST_ALTER_LEVEL_5_EFFECT",
+        "TEXT_BEAST_ALTER_LEVEL_6_EFFECT",
+        "TEXT_BEAST_ALTER_LEVEL_7_EFFECT",
+        "TEXT_BEAST_ALTER_LEVEL_8_EFFECT",
+        "TEXT_BEAST_ALTER_LEVEL_9_EFFECT"
+      ]
+    }
+  }
+}

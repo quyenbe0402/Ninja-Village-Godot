@@ -1,0 +1,7890 @@
+{
+  "outcome": 1,
+  "fr": 1,
+  "match": true,
+  "survivors": {
+    "a": [
+      {
+        "instance": 135188,
+        "template": 94,
+        "level": 26,
+        "nature": 4,
+        "power": 9,
+        "is_super": 0,
+        "grade": 0
+      }
+    ],
+    "d": []
+  },
+  "events": [
+    {
+      "round": 1,
+      "seq": 1,
+      "token": "1_1_7_0_0",
+      "opcode": 1,
+      "js": 1008952,
+      "before": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1961,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 105203,
+            "template": 152,
+            "level": 50,
+            "nature": 3,
+            "power": 1373,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 144944,
+            "template": 152,
+            "level": 30,
+            "nature": 3,
+            "power": 876,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "applied": [
+        1961,
+        1373
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1961,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 105203,
+            "template": 152,
+            "level": 50,
+            "nature": 3,
+            "power": 1373,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 144944,
+            "template": 152,
+            "level": 30,
+            "nature": 3,
+            "power": 876,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "beast:7"
+      ]
+    },
+    {
+      "round": 1,
+      "seq": 2,
+      "token": "3_1_588_-205",
+      "opcode": 3,
+      "js": 1000526,
+      "before": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1961,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 105203,
+            "template": 152,
+            "level": 50,
+            "nature": 3,
+            "power": 1373,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 144944,
+            "template": 152,
+            "level": 30,
+            "nature": 3,
+            "power": 876,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        588,
+        -205
+      ],
+      "applied": [
+        2549,
+        1168
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 2549,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 105203,
+            "template": 152,
+            "level": 50,
+            "nature": 3,
+            "power": 1168,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 144944,
+            "template": 152,
+            "level": 30,
+            "nature": 3,
+            "power": 876,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 1,
+      "seq": 3,
+      "token": "4_1_-1168_-1168_0",
+      "opcode": 4,
+      "js": 999225,
+      "before": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 2549,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 105203,
+            "template": 152,
+            "level": 50,
+            "nature": 3,
+            "power": 1168,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 144944,
+            "template": 152,
+            "level": 30,
+            "nature": 3,
+            "power": 876,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -1168,
+        -1168
+      ],
+      "applied": [
+        1381,
+        0
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1381,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 144944,
+            "template": 152,
+            "level": 30,
+            "nature": 3,
+            "power": 876,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "d:out:105203"
+      ]
+    },
+    {
+      "round": 2,
+      "seq": 1,
+      "token": "1_0_1_0_0",
+      "opcode": 1,
+      "js": 1008952,
+      "before": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1381,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 144944,
+            "template": 152,
+            "level": 30,
+            "nature": 3,
+            "power": 876,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "applied": [
+        1381,
+        876
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1381,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 144944,
+            "template": 152,
+            "level": 30,
+            "nature": 3,
+            "power": 876,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [
+        "d"
+      ],
+      "active3": [],
+      "flags": [
+        "beast:1"
+      ]
+    },
+    {
+      "round": 2,
+      "seq": 2,
+      "token": "2_0_60005_-414_0_0",
+      "opcode": 2,
+      "js": 1003590,
+      "before": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1381,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 144944,
+            "template": 152,
+            "level": 30,
+            "nature": 3,
+            "power": 876,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -414,
+        0
+      ],
+      "applied": [
+        967,
+        876
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 967,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 144944,
+            "template": 152,
+            "level": 30,
+            "nature": 3,
+            "power": 876,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [
+        "d"
+      ],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 2,
+      "seq": 3,
+      "token": "2_0_60006_-349_0_0",
+      "opcode": 2,
+      "js": 1003590,
+      "before": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 967,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 144944,
+            "template": 152,
+            "level": 30,
+            "nature": 3,
+            "power": 876,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -349,
+        0
+      ],
+      "applied": [
+        618,
+        876
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 618,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 144944,
+            "template": 152,
+            "level": 30,
+            "nature": 3,
+            "power": 876,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [
+        "d"
+      ],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 2,
+      "seq": 4,
+      "token": "3_1_185_-131",
+      "opcode": 3,
+      "js": 1000526,
+      "before": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 618,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 144944,
+            "template": 152,
+            "level": 30,
+            "nature": 3,
+            "power": 876,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        185,
+        -131
+      ],
+      "applied": [
+        803,
+        745
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 803,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 144944,
+            "template": 152,
+            "level": 30,
+            "nature": 3,
+            "power": 745,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [
+        "d"
+      ],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 2,
+      "seq": 5,
+      "token": "4_1_-745_-745_0",
+      "opcode": 4,
+      "js": 999225,
+      "before": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 803,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 144944,
+            "template": 152,
+            "level": 30,
+            "nature": 3,
+            "power": 745,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -745,
+        -745
+      ],
+      "applied": [
+        58,
+        0
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 58,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [
+        "d"
+      ],
+      "active3": [],
+      "flags": [
+        "d:out:144944"
+      ]
+    },
+    {
+      "round": 3,
+      "seq": 1,
+      "token": "4_0_-58_-58_0",
+      "opcode": 4,
+      "js": 999225,
+      "before": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 58,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1598,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -58,
+        -58
+      ],
+      "applied": [
+        0,
+        1540
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1540,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "a:out:109358"
+      ]
+    },
+    {
+      "round": 4,
+      "seq": 1,
+      "token": "1_1_2_0_0",
+      "opcode": 1,
+      "js": 1008952,
+      "before": {
+        "a": [
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1540,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "applied": [
+        1828,
+        1540
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1540,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 1,
+      "pending_after": 1,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "beast:2"
+      ]
+    },
+    {
+      "round": 4,
+      "seq": 2,
+      "token": "7_1_109358|1961",
+      "opcode": 7,
+      "js": 996345,
+      "before": {
+        "a": [
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1540,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        0,
+        0
+      ],
+      "applied": [
+        1828,
+        1540
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1961,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1540,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 1,
+      "pending_after": 1,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "revive:109358|1961"
+      ]
+    },
+    {
+      "round": 4,
+      "seq": 3,
+      "token": "2_0_50114_-430_0_0",
+      "opcode": 2,
+      "js": 1003590,
+      "before": {
+        "a": [
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1828,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1961,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1540,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -430,
+        0
+      ],
+      "applied": [
+        1398,
+        1540
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1398,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1961,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1540,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 1,
+      "pending_after": 1,
+      "immune": [],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 4,
+      "seq": 4,
+      "token": "3_0_-209_462",
+      "opcode": 3,
+      "js": 1000526,
+      "before": {
+        "a": [
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1398,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1961,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 1540,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -209,
+        462
+      ],
+      "applied": [
+        1189,
+        2002
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1189,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1961,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 2002,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 1,
+      "pending_after": 1,
+      "immune": [],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 4,
+      "seq": 5,
+      "token": "4_0_-1189_-1189_0",
+      "opcode": 4,
+      "js": 999225,
+      "before": {
+        "a": [
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 1189,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1961,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 2002,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -1189,
+        -1189
+      ],
+      "applied": [
+        0,
+        813
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 0,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1961,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 813,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 1,
+      "pending_after": 1,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "defer_death"
+      ]
+    },
+    {
+      "round": 4,
+      "seq": 6,
+      "token": "6_1_50019_0_-1278_0",
+      "opcode": 6,
+      "js": 996528,
+      "before": {
+        "a": [
+          {
+            "instance": 166504,
+            "template": 118,
+            "level": 33,
+            "nature": 2,
+            "power": 0,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1961,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 80477,
+            "template": 19,
+            "level": 40,
+            "nature": 6,
+            "power": 813,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        0,
+        -1278
+      ],
+      "applied": [
+        0,
+        0
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1961,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 1,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "after_death",
+        "a:out:166504",
+        "d:out:80477"
+      ]
+    },
+    {
+      "round": 5,
+      "seq": 1,
+      "token": "2_0_50006_-614_0_0",
+      "opcode": 2,
+      "js": 1003590,
+      "before": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1961,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -614,
+        0
+      ],
+      "applied": [
+        1347,
+        2179
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1347,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 5,
+      "seq": 2,
+      "token": "2_1_50116_303_0_0",
+      "opcode": 2,
+      "js": 1003590,
+      "before": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1347,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        303,
+        0
+      ],
+      "applied": [
+        1650,
+        2179
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1650,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 5,
+      "seq": 3,
+      "token": "4_0_-1650_-1650_0",
+      "opcode": 4,
+      "js": 999225,
+      "before": {
+        "a": [
+          {
+            "instance": 109358,
+            "template": 21,
+            "level": 39,
+            "nature": 3,
+            "power": 1650,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 2179,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -1650,
+        -1650
+      ],
+      "applied": [
+        0,
+        529
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 529,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "a:out:109358"
+      ]
+    },
+    {
+      "round": 6,
+      "seq": 1,
+      "token": "2_1_50051_0_-100_0",
+      "opcode": 2,
+      "js": 1003590,
+      "before": {
+        "a": [
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 529,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        0,
+        -100
+      ],
+      "applied": [
+        1426,
+        429
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 429,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 6,
+      "seq": 2,
+      "token": "4_1_-429_-429_0",
+      "opcode": 4,
+      "js": 999225,
+      "before": {
+        "a": [
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 1426,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 110311,
+            "template": 111,
+            "level": 40,
+            "nature": 2,
+            "power": 429,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -429,
+        -429
+      ],
+      "applied": [
+        997,
+        0
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 997,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "d:out:110311"
+      ]
+    },
+    {
+      "round": 7,
+      "seq": 1,
+      "token": "2_0_60028_0_495_0",
+      "opcode": 2,
+      "js": 1003590,
+      "before": {
+        "a": [
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 997,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1421,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        0,
+        495
+      ],
+      "applied": [
+        997,
+        1916
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 997,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1916,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 7,
+      "seq": 2,
+      "token": "4_0_-997_-997_0",
+      "opcode": 4,
+      "js": 999225,
+      "before": {
+        "a": [
+          {
+            "instance": 166836,
+            "template": 77,
+            "level": 33,
+            "nature": 5,
+            "power": 997,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1916,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -997,
+        -997
+      ],
+      "applied": [
+        0,
+        919
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 919,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "a:out:166836"
+      ]
+    },
+    {
+      "round": 8,
+      "seq": 1,
+      "token": "2_0_60028_0_271_0",
+      "opcode": 2,
+      "js": 1003590,
+      "before": {
+        "a": [
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 919,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        0,
+        271
+      ],
+      "applied": [
+        1375,
+        1190
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1190,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 8,
+      "seq": 2,
+      "token": "2_1_50007_0_-296_0",
+      "opcode": 2,
+      "js": 1003590,
+      "before": {
+        "a": [
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 1190,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        0,
+        -296
+      ],
+      "applied": [
+        1375,
+        894
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 894,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 8,
+      "seq": 3,
+      "token": "4_1_-894_-894_0",
+      "opcode": 4,
+      "js": 999225,
+      "before": {
+        "a": [
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 1375,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 146061,
+            "template": 164,
+            "level": 35,
+            "nature": 5,
+            "power": 894,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -894,
+        -894
+      ],
+      "applied": [
+        481,
+        0
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 481,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "d:out:146061"
+      ]
+    },
+    {
+      "round": 9,
+      "seq": 1,
+      "token": "1_1_9_401_-401",
+      "opcode": 1,
+      "js": 1008952,
+      "before": {
+        "a": [
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 481,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1484,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        401,
+        -401
+      ],
+      "applied": [
+        882,
+        1083
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 882,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1083,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "beast:9"
+      ]
+    },
+    {
+      "round": 9,
+      "seq": 2,
+      "token": "4_0_-882_-882_0",
+      "opcode": 4,
+      "js": 999225,
+      "before": {
+        "a": [
+          {
+            "instance": 110778,
+            "template": 111,
+            "level": 38,
+            "nature": 2,
+            "power": 882,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 1083,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -882,
+        -882
+      ],
+      "applied": [
+        0,
+        201
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 201,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "a:out:110778"
+      ]
+    },
+    {
+      "round": 10,
+      "seq": 1,
+      "token": "1_0_9_-240_240",
+      "opcode": 1,
+      "js": 1008952,
+      "before": {
+        "a": [
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 953,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 201,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -240,
+        240
+      ],
+      "applied": [
+        713,
+        441
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 713,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 441,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "beast:9"
+      ]
+    },
+    {
+      "round": 10,
+      "seq": 2,
+      "token": "2_0_50065_0_271_0",
+      "opcode": 2,
+      "js": 1003590,
+      "before": {
+        "a": [
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 713,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 441,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        0,
+        271
+      ],
+      "applied": [
+        713,
+        712
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 713,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 712,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 10,
+      "seq": 3,
+      "token": "4_1_-712_-712_0",
+      "opcode": 4,
+      "js": 999225,
+      "before": {
+        "a": [
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 713,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 82437,
+            "template": 85,
+            "level": 30,
+            "nature": 2,
+            "power": 712,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -712,
+        -712
+      ],
+      "applied": [
+        1,
+        0
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 1,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "d:out:82437"
+      ]
+    },
+    {
+      "round": 11,
+      "seq": 1,
+      "token": "2_1_60034_0_-315_0",
+      "opcode": 2,
+      "js": 1003590,
+      "before": {
+        "a": [
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 1,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 1128,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        0,
+        -315
+      ],
+      "applied": [
+        1,
+        813
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 1,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 813,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 11,
+      "seq": 2,
+      "token": "3_1_0_-121",
+      "opcode": 3,
+      "js": 1000526,
+      "before": {
+        "a": [
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 1,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 813,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        0,
+        -121
+      ],
+      "applied": [
+        1,
+        692
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 1,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 692,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 11,
+      "seq": 3,
+      "token": "4_0_-1_-1_0",
+      "opcode": 4,
+      "js": 999225,
+      "before": {
+        "a": [
+          {
+            "instance": 152428,
+            "template": 167,
+            "level": 31,
+            "nature": 2,
+            "power": 1,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 692,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -1,
+        -1
+      ],
+      "applied": [
+        0,
+        691
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 691,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "a:out:152428"
+      ]
+    },
+    {
+      "round": 12,
+      "seq": 1,
+      "token": "2_0_50034_0_154_0",
+      "opcode": 2,
+      "js": 1003590,
+      "before": {
+        "a": [
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 691,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        0,
+        154
+      ],
+      "applied": [
+        857,
+        845
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 845,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 12,
+      "seq": 2,
+      "token": "4_1_-845_-845_0",
+      "opcode": 4,
+      "js": 999225,
+      "before": {
+        "a": [
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 857,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 112873,
+            "template": 69,
+            "level": 40,
+            "nature": 4,
+            "power": 845,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -845,
+        -845
+      ],
+      "applied": [
+        12,
+        0
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 12,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "d:out:112873"
+      ]
+    },
+    {
+      "round": 13,
+      "seq": 1,
+      "token": "3_1_1_-192",
+      "opcode": 3,
+      "js": 1000526,
+      "before": {
+        "a": [
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 12,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1282,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        1,
+        -192
+      ],
+      "applied": [
+        13,
+        1090
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 13,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1090,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 13,
+      "seq": 2,
+      "token": "4_0_-13_-13_0",
+      "opcode": 4,
+      "js": 999225,
+      "before": {
+        "a": [
+          {
+            "instance": 166458,
+            "template": 99,
+            "level": 29,
+            "nature": 4,
+            "power": 13,
+            "is_super": 0,
+            "grade": 0
+          },
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1090,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -13,
+        -13
+      ],
+      "applied": [
+        0,
+        1077
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1077,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "a:out:166458"
+      ]
+    },
+    {
+      "round": 14,
+      "seq": 1,
+      "token": "3_1_120_-161",
+      "opcode": 3,
+      "js": 1000526,
+      "before": {
+        "a": [
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 805,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 1077,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        120,
+        -161
+      ],
+      "applied": [
+        925,
+        916
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 925,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 916,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": []
+    },
+    {
+      "round": 14,
+      "seq": 2,
+      "token": "4_1_-916_-916_0",
+      "opcode": 4,
+      "js": 999225,
+      "before": {
+        "a": [
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 925,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": [
+          {
+            "instance": 88559,
+            "template": 92,
+            "level": 30,
+            "nature": 5,
+            "power": 916,
+            "is_super": 0,
+            "grade": 0
+          }
+        ]
+      },
+      "delta": [
+        -916,
+        -916
+      ],
+      "applied": [
+        9,
+        0
+      ],
+      "after": {
+        "a": [
+          {
+            "instance": 135188,
+            "template": 94,
+            "level": 26,
+            "nature": 4,
+            "power": 9,
+            "is_super": 0,
+            "grade": 0
+          }
+        ],
+        "d": []
+      },
+      "pending_before": 0,
+      "pending_after": 0,
+      "immune": [],
+      "active3": [],
+      "flags": [
+        "d:out:88559"
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "round": 1,
+      "attacker": 2549,
+      "defender": 1168,
+      "predicted": 1168,
+      "actual": 1168,
+      "difference": 0,
+      "evidence": "bce.r1[3] 4_1_-1168_-1168_0",
+      "verdict": "PASS"
+    },
+    {
+      "round": 2,
+      "attacker": 803,
+      "defender": 745,
+      "predicted": 745,
+      "actual": 745,
+      "difference": 0,
+      "evidence": "bce.r2[5] 4_1_-745_-745_0",
+      "verdict": "PASS"
+    },
+    {
+      "round": 3,
+      "attacker": 58,
+      "defender": 1598,
+      "predicted": 58,
+      "actual": 58,
+      "difference": 0,
+      "evidence": "bce.r3[1] 4_0_-58_-58_0",
+      "verdict": "PASS"
+    },
+    {
+      "round": 4,
+      "attacker": 1189,
+      "defender": 2002,
+      "predicted": 1189,
+      "actual": 1189,
+      "difference": 0,
+      "evidence": "bce.r4[5] 4_0_-1189_-1189_0",
+      "verdict": "PASS"
+    },
+    {
+      "round": 5,
+      "attacker": 1650,
+      "defender": 2179,
+      "predicted": 1650,
+      "actual": 1650,
+      "difference": 0,
+      "evidence": "bce.r5[3] 4_0_-1650_-1650_0",
+      "verdict": "PASS"
+    },
+    {
+      "round": 6,
+      "attacker": 1426,
+      "defender": 429,
+      "predicted": 429,
+      "actual": 429,
+      "difference": 0,
+      "evidence": "bce.r6[2] 4_1_-429_-429_0",
+      "verdict": "PASS"
+    },
+    {
+      "round": 7,
+      "attacker": 997,
+      "defender": 1916,
+      "predicted": 997,
+      "actual": 997,
+      "difference": 0,
+      "evidence": "bce.r7[2] 4_0_-997_-997_0",
+      "verdict": "PASS"
+    },
+    {
+      "round": 8,
+      "attacker": 1375,
+      "defender": 894,
+      "predicted": 894,
+      "actual": 894,
+      "difference": 0,
+      "evidence": "bce.r8[3] 4_1_-894_-894_0",
+      "verdict": "PASS"
+    },
+    {
+      "round": 9,
+      "attacker": 882,
+      "defender": 1083,
+      "predicted": 882,
+      "actual": 882,
+      "difference": 0,
+      "evidence": "bce.r9[2] 4_0_-882_-882_0",
+      "verdict": "PASS"
+    },
+    {
+      "round": 10,
+      "attacker": 713,
+      "defender": 712,
+      "predicted": 712,
+      "actual": 712,
+      "difference": 0,
+      "evidence": "bce.r10[3] 4_1_-712_-712_0",
+      "verdict": "PASS"
+    },
+    {
+      "round": 11,
+      "attacker": 1,
+      "defender": 692,
+      "predicted": 1,
+      "actual": 1,
+      "difference": 0,
+      "evidence": "bce.r11[3] 4_0_-1_-1_0",
+      "verdict": "PASS"
+    },
+    {
+      "round": 12,
+      "attacker": 857,
+      "defender": 845,
+      "predicted": 845,
+      "actual": 845,
+      "difference": 0,
+      "evidence": "bce.r12[2] 4_1_-845_-845_0",
+      "verdict": "PASS"
+    },
+    {
+      "round": 13,
+      "attacker": 13,
+      "defender": 1090,
+      "predicted": 13,
+      "actual": 13,
+      "difference": 0,
+      "evidence": "bce.r13[2] 4_0_-13_-13_0",
+      "verdict": "PASS"
+    },
+    {
+      "round": 14,
+      "attacker": 925,
+      "defender": 916,
+      "predicted": 916,
+      "actual": 916,
+      "difference": 0,
+      "evidence": "bce.r14[2] 4_1_-916_-916_0",
+      "verdict": "PASS"
+    }
+  ]
+}

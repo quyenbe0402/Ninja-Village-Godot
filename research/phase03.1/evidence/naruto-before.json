@@ -1,0 +1,194 @@
+[
+  {
+    "input": {
+      "seed": 1,
+      "script": [
+        0,
+        0
+      ],
+      "a": {
+        "members": [
+          {
+            "instance": 1,
+            "template": 21,
+            "level": 1,
+            "gear": [
+              60
+            ]
+          }
+        ]
+      },
+      "d": {
+        "members": [
+          {
+            "instance": 2,
+            "template": 1,
+            "level": 1
+          }
+        ]
+      }
+    },
+    "draws": [
+      {
+        "tag": "1/a/1/skill/50032",
+        "raw": 0,
+        "limit": 100,
+        "value": 0
+      },
+      {
+        "tag": "1/a/1/skill/50116",
+        "raw": 0,
+        "limit": 100,
+        "value": 0
+      }
+    ],
+    "used": [
+      50032,
+      50116
+    ]
+  },
+  {
+    "input": {
+      "seed": 1,
+      "script": [
+        0,
+        0
+      ],
+      "a": {
+        "members": [
+          {
+            "instance": 1,
+            "template": 21,
+            "level": 29,
+            "gear": [
+              60
+            ]
+          }
+        ]
+      },
+      "d": {
+        "members": [
+          {
+            "instance": 2,
+            "template": 1,
+            "level": 1
+          }
+        ]
+      }
+    },
+    "draws": [
+      {
+        "tag": "1/a/1/skill/50032",
+        "raw": 0,
+        "limit": 100,
+        "value": 0
+      },
+      {
+        "tag": "1/a/1/skill/50116",
+        "raw": 0,
+        "limit": 100,
+        "value": 0
+      }
+    ],
+    "used": [
+      50032,
+      50116
+    ]
+  },
+  {
+    "input": {
+      "seed": 1,
+      "script": [
+        0,
+        0
+      ],
+      "a": {
+        "members": [
+          {
+            "instance": 1,
+            "template": 21,
+            "level": 30,
+            "gear": [
+              60
+            ]
+          }
+        ]
+      },
+      "d": {
+        "members": [
+          {
+            "instance": 2,
+            "template": 1,
+            "level": 1
+          }
+        ]
+      }
+    },
+    "draws": [
+      {
+        "tag": "1/a/1/skill/50032",
+        "raw": 0,
+        "limit": 100,
+        "value": 0
+      },
+      {
+        "tag": "1/a/1/skill/50116",
+        "raw": 0,
+        "limit": 100,
+        "value": 0
+      }
+    ],
+    "used": [
+      50032,
+      50116
+    ]
+  },
+  {
+    "input": {
+      "seed": 1,
+      "script": [
+        0,
+        0
+      ],
+      "a": {
+        "members": [
+          {
+            "instance": 1,
+            "template": 21,
+            "level": 60,
+            "gear": [
+              60
+            ]
+          }
+        ]
+      },
+      "d": {
+        "members": [
+          {
+            "instance": 2,
+            "template": 1,
+            "level": 1
+          }
+        ]
+      }
+    },
+    "draws": [
+      {
+        "tag": "1/a/1/skill/50032",
+        "raw": 0,
+        "limit": 100,
+        "value": 0
+      },
+      {
+        "tag": "1/a/1/skill/50116",
+        "raw": 0,
+        "limit": 100,
+        "value": 0
+      }
+    ],
+    "used": [
+      50032,
+      50116
+    ]
+  }
+]
