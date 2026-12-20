@@ -62,7 +62,7 @@ func _ready() -> void:
 	outcome_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	header.add_child(outcome_label)
 
-	round_label = UiKit.label("", 12, UiKit.MUTED)
+	round_label = UiKit.label("", 13, UiKit.MUTED)
 	root.add_child(round_label)
 
 	notice_box = VBoxContainer.new()
@@ -77,25 +77,25 @@ func _ready() -> void:
 	arena = BattleArena.new()
 	arena.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	arena.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	arena.custom_minimum_size = Vector2(0, 560)
+	arena.custom_minimum_size = Vector2(0, 600)
 	battle_box.add_child(arena)
 	arena.setup(scenario, combat_model)
 	arena.set_speed(speed)
 	arena.results_requested.connect(_open_results)
 	arena.replay_requested.connect(func(): _start(true))
 
-	combat_label = UiKit.label("", 10, UiKit.ACCENT)
+	combat_label = UiKit.label("", 12, UiKit.ACCENT)
 	combat_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	combat_label.custom_minimum_size = Vector2(0, 30)
+	combat_label.custom_minimum_size = Vector2(0, 42)
 	combat_label.clip_text = true
 	battle_box.add_child(combat_label)
 
 	log_label = RichTextLabel.new()
 	log_label.bbcode_enabled = false
 	log_label.scroll_following = true
-	log_label.custom_minimum_size = Vector2(0, 84)
+	log_label.custom_minimum_size = Vector2(0, 104)
 	log_label.clip_contents = true
-	log_label.add_theme_font_size_override("normal_font_size", 10)
+	log_label.add_theme_font_size_override("normal_font_size", 13)
 	battle_box.add_child(log_label)
 
 	var controls := VBoxContainer.new()

@@ -51,36 +51,35 @@ func _build() -> void:
 	portrait.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(portrait)
 
-	name_label = _label(14, UiKit.TEXT)
+	name_label = _label(17, UiKit.TEXT)
 	name_label.clip_text = true
 	name_label.autowrap_mode = TextServer.AUTOWRAP_OFF
 
-	meta_label = _label(11, UiKit.MUTED)
-	type_label = _label(11, UiKit.ACCENT)
-	badge_label = _label(10, UiKit.ACCENT)
-	status_label = _label(10, UiKit.MUTED)
+	meta_label = _label(13, UiKit.MUTED)
+	type_label = _label(13, UiKit.ACCENT)
+	badge_label = _label(12, UiKit.ACCENT)
+	status_label = _label(12, UiKit.MUTED)
 	status_label.clip_text = true
 	status_label.autowrap_mode = TextServer.AUTOWRAP_OFF
 
 	bar_bg = _bar()
 	bar_ghost = _bar()
 	bar_fill = _bar()
-	bar_pct = _label(12, UiKit.TEXT)
+	bar_pct = _label(16, UiKit.TEXT)
 	bar_pct.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	bar_pct.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	bp_label = _label(11, UiKit.MUTED)
+	bp_label = _label(13, UiKit.MUTED)
 	bp_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	skills_label = _label(9, UiKit.MUTED)
+	skills_label = _label(11, UiKit.MUTED)
 	skills_label.clip_text = true
 	skills_label.autowrap_mode = TextServer.AUTOWRAP_OFF
 
-	ko_label = _label(16, UiKit.ENEMY)
+	ko_label = _label(18, UiKit.ENEMY)
 	ko_label.text = "GỤC"
-	ko_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	ko_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	ko_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	ko_label.add_theme_constant_override("outline_size", 5)
 	ko_label.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.75))
-	ko_label.rotation = -0.14
 	ko_label.visible = false
 
 	flash = ColorRect.new()
@@ -151,38 +150,38 @@ func _layout() -> void:
 	var w := size.x
 	var h := size.y
 	var pad := 10.0
-	var portrait_size := Vector2(minf(80.0, w * 0.40), minf(80.0, w * 0.40))
+	var portrait_size := Vector2(minf(98.0, w * 0.42), minf(98.0, w * 0.42))
 	portrait.position = Vector2(pad, pad)
 	portrait.size = portrait_size
 	var text_left := pad + portrait_size.x + 8.0
 	var text_width := maxf(40.0, w - text_left - pad)
-	name_label.position = Vector2(text_left, pad - 2.0)
-	name_label.size = Vector2(text_width, 20.0)
-	meta_label.position = Vector2(text_left, pad + 18.0)
-	meta_label.size = Vector2(text_width, 16.0)
-	type_label.position = Vector2(text_left, pad + 36.0)
-	type_label.size = Vector2(text_width, 16.0)
-	badge_label.position = Vector2(text_left, pad + 54.0)
-	badge_label.size = Vector2(text_width, 14.0)
-	status_label.position = Vector2(pad, pad + portrait_size.y + 4.0)
-	status_label.size = Vector2(w - pad * 2.0, 14.0)
+	name_label.position = Vector2(text_left, pad - 3.0)
+	name_label.size = Vector2(text_width, 24.0)
+	meta_label.position = Vector2(text_left, pad + 21.0)
+	meta_label.size = Vector2(text_width, 18.0)
+	type_label.position = Vector2(text_left, pad + 40.0)
+	type_label.size = Vector2(text_width, 18.0)
+	badge_label.position = Vector2(text_left, pad + 59.0)
+	badge_label.size = Vector2(text_width, 18.0)
+	status_label.position = Vector2(pad, pad + portrait_size.y + 2.0)
+	status_label.size = Vector2(maxf(40.0, w - pad * 2.0 - 78.0), 16.0)
 
-	var bar_y := h - 88.0
+	var bar_y := h - 98.0
 	bar_bg.position = Vector2(pad, bar_y)
-	bar_bg.size = Vector2(w - pad * 2.0, 20.0)
+	bar_bg.size = Vector2(w - pad * 2.0, 26.0)
 	bar_ghost.position = bar_bg.position
 	bar_ghost.size = bar_bg.size
 	bar_fill.position = bar_bg.position
 	bar_fill.size = bar_bg.size
 	bar_pct.position = bar_bg.position
 	bar_pct.size = bar_bg.size
-	bp_label.position = Vector2(pad, bar_y + 20.0)
-	bp_label.size = Vector2(w - pad * 2.0, 16.0)
-	skills_label.position = Vector2(pad, bar_y + 36.0)
-	skills_label.size = Vector2(w - pad * 2.0, 14.0)
-	ko_label.position = portrait.position + Vector2(portrait.size.x * 0.5 - 34.0, portrait.size.y * 0.5 - 13.0)
-	ko_label.size = Vector2(68.0, 26.0)
-	ko_label.pivot_offset = ko_label.size * 0.5
+	bp_label.position = Vector2(pad, bar_y + 26.0)
+	bp_label.size = Vector2(w - pad * 2.0, 18.0)
+	skills_label.position = Vector2(pad, bar_y + 46.0)
+	skills_label.size = Vector2(w - pad * 2.0, 16.0)
+	# The KO stamp sits under the portrait, clear of the cross and the initials.
+	ko_label.position = Vector2(w - pad - 72.0, pad + portrait_size.y - 6.0)
+	ko_label.size = Vector2(72.0, 22.0)
 	flash.position = Vector2.ZERO
 	flash.size = size
 	pivot_offset = size * 0.5
