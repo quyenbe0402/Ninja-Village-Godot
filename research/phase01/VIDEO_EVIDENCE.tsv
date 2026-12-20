@@ -1,0 +1,106 @@
+case	video	start_s	end_s	category	ATK_before	DEF_before	ATK_after	DEF_after	change_ATK	change_DEF	predicted_min	verdict	status	notes	evidence
+V2_29-30	V2	29	30	contact	61175	13456	47719	0	-13456	-13456	13456	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-29.jpg|evidence/video/frames/V2-30.jpg
+V2_39-40	V2	39	40	contact	1	4843	0	4842	-1	-1	1	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-39.jpg|evidence/video/frames/V2-40.jpg
+V2_66-67	V2	66	67	contact	21128	1	21127	0	-1	-1	1	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-66.jpg|evidence/video/frames/V2-67.jpg
+V2_75-76	V2	75	76	contact	21127	6233	14894	0	-6233	-6233	6233	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-75.jpg|evidence/video/frames/V2-76.jpg
+V2_80-81	V2	80	81	contact	19362	4843	14519	0	-4843	-4843	4843	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-80.jpg|evidence/video/frames/V2-81.jpg
+V2_91-92	V2	91	92	contact	10852	9017	1835	0	-9017	-9017	9017	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-91.jpg|evidence/video/frames/V2-92.jpg
+V2_100-101	V2	100	101	contact	1835	12266	0	10431	-1835	-1835	1835	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-100.jpg|evidence/video/frames/V2-101.jpg
+V2_111-112	V2	111	112	contact	9256	15523	0	6267	-9256	-9256	9256	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-111.jpg|evidence/video/frames/V2-112.jpg
+V2_114-115	V2	114	115	contact	11276	6267	5009	0	-6267	-6267	6267	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-114.jpg|evidence/video/frames/V2-115.jpg
+V2_134-135	V2	134	135	contact	8786	8178	608	0	-8178	-8178	8178	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-134.jpg|evidence/video/frames/V2-135.jpg
+V2_151-152	V2	151	152	contact	7420	574	6846	0	-574	-574	574	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-151.jpg|evidence/video/frames/V2-152.jpg
+V2_170-171	V2	170	171	contact	8507	2411	6096	0	-2411	-2411	2411	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-170.jpg|evidence/video/frames/V2-171.jpg
+V2_192-193	V2	192	193	contact	6641	5114	1527	0	-5114	-5114	5114	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-192.jpg|evidence/video/frames/V2-193.jpg
+V2_200-201	V2	200	201	contact	7135	1858	5277	0	-1858	-1858	1858	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-200.jpg|evidence/video/frames/V2-201.jpg
+V2_216-217	V2	216	217	contact	10158	5371	4787	0	-5371	-5371	5371	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-216.jpg|evidence/video/frames/V2-217.jpg
+V2_221-222	V2	221	222	contact	4548	5203	0	655	-4548	-4548	4548	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-221.jpg|evidence/video/frames/V2-222.jpg
+V2_238-239	V2	238	239	contact	19513	54879	0	35366	-19513	-19513	19513	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-238.jpg|evidence/video/frames/V2-239.jpg
+V2_242-243	V2	242	243	contact	31287	35366	0	4079	-31287	-31287	31287	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-242.jpg|evidence/video/frames/V2-243.jpg
+V2_249-250	V2	249	250	contact	2620	29078	0	26458	-2620	-2620	2620	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-249.jpg|evidence/video/frames/V2-250.jpg
+V2_252-253	V2	252	253	contact	21706	26458	0	4752	-21706	-21706	21706	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-252.jpg|evidence/video/frames/V2-253.jpg
+V2_266-267	V2	266	267	contact	2758	39773	0	37015	-2758	-2758	2758	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-266.jpg|evidence/video/frames/V2-267.jpg
+V2_275-276	V2	275	276	contact	5444	48119	0	42675	-5444	-5444	5444	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-275.jpg|evidence/video/frames/V2-276.jpg
+V2_280-281	V2	280	281	contact	8109	55477	0	47368	-8109	-8109	8109	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-280.jpg|evidence/video/frames/V2-281.jpg
+V2_288-289	V2	288	289	contact	4580	61578	0	56998	-4580	-4580	4580	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-288.jpg|evidence/video/frames/V2-289.jpg
+V2_293-294	V2	293	294	contact	6561	74097	0	67536	-6561	-6561	6561	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-293.jpg|evidence/video/frames/V2-294.jpg
+V2_302-303	V2	302	303	contact	4573	87796	0	83223	-4573	-4573	4573	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-302.jpg|evidence/video/frames/V2-303.jpg
+V2_309-310	V2	309	310	contact	4177	83223	0	79046	-4177	-4177	4177	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-309.jpg|evidence/video/frames/V2-310.jpg
+V2_316-317	V2	316	317	contact	5835	64455	0	58620	-5835	-5835	5835	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V2-316.jpg|evidence/video/frames/V2-317.jpg
+V3_34-35	V3	34	35	contact	8775	12474	0	3699	-8775	-8775	8775	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-34.jpg|evidence/video/frames/V3-35.jpg
+V3_42-43	V3	42	43	contact	4449	5398	0	949	-4449	-4449	4449	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-42.jpg|evidence/video/frames/V3-43.jpg
+V3_54-55	V3	54	55	contact	6615	1384	5231	0	-1384	-1384	1384	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-54.jpg|evidence/video/frames/V3-55.jpg
+V3_76-77	V3	76	77	contact	3103	3489	0	386	-3103	-3103	3103	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-76.jpg|evidence/video/frames/V3-77.jpg
+V3_81-82	V3	81	82	contact	4455	329	4126	0	-329	-329	329	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-81.jpg|evidence/video/frames/V3-82.jpg
+V3_93-94	V3	93	94	contact	4126	10744	0	6618	-4126	-4126	4126	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-93.jpg|evidence/video/frames/V3-94.jpg
+V3_100-101	V3	100	101	contact	3081	9658	0	6577	-3081	-3081	3081	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-100.jpg|evidence/video/frames/V3-101.jpg
+V3_115-116	V3	115	116	contact	9178	9483	0	305	-9178	-9178	9178	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-115.jpg|evidence/video/frames/V3-116.jpg
+V3_130-131	V3	130	131	contact	7624	6106	1518	0	-6106	-6106	6106	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-130.jpg|evidence/video/frames/V3-131.jpg
+V3_143-144	V3	143	144	contact	1768	7970	0	6202	-1768	-1768	1768	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-143.jpg|evidence/video/frames/V3-144.jpg
+V3_160-161	V3	160	161	contact	11642	6872	4770	0	-6872	-6872	6872	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-160.jpg|evidence/video/frames/V3-161.jpg
+V3_172-173	V3	172	173	contact	7703	23589	0	15886	-7703	-7703	7703	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-172.jpg|evidence/video/frames/V3-173.jpg
+V3_183-184	V3	183	184	contact	6451	31226	0	24775	-6451	-6451	6451	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-183.jpg|evidence/video/frames/V3-184.jpg
+V3_207-208	V3	207	208	contact	4969	38767	0	33798	-4969	-4969	4969	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-207.jpg|evidence/video/frames/V3-208.jpg
+V3_220-221	V3	220	221	contact	4467	49324	0	44857	-4467	-4467	4467	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-220.jpg|evidence/video/frames/V3-221.jpg
+V3_232-233	V3	232	233	contact	13308	49786	0	36478	-13308	-13308	13308	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-232.jpg|evidence/video/frames/V3-233.jpg
+V3_244-245	V3	244	245	contact	6810	79661	0	72851	-6810	-6810	6810	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-244.jpg|evidence/video/frames/V3-245.jpg
+V3_253-254	V3	253	254	contact	6731	138213	0	131482	-6731	-6731	6731	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-253.jpg|evidence/video/frames/V3-254.jpg
+V3_265-266	V3	265	266	contact	5625	259905	0	254280	-5625	-5625	5625	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-265.jpg|evidence/video/frames/V3-266.jpg
+V3_274-275	V3	274	275	contact	5511	482424	0	476913	-5511	-5511	5511	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-274.jpg|evidence/video/frames/V3-275.jpg
+V3_282-283	V3	282	283	steal	5553	359593	405618	0	400065	-359593		NOT_TESTED	OBSERVED	Gods_Authority_left_gain_400065_right_zero_clipped	evidence/video/frames/V3-282.jpg|evidence/video/frames/V3-283.jpg
+V3_295-296	V3	295	296	contact	293059	6796	286263	0	-6796	-6796	6796	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-295.jpg|evidence/video/frames/V3-296.jpg
+V3_300-301	V3	300	301	contact	243324	10992	232332	0	-10992	-10992	10992	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-300.jpg|evidence/video/frames/V3-301.jpg
+V3_309-310	V3	309	310	contact	197483	15094	182389	0	-15094	-15094	15094	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-309.jpg|evidence/video/frames/V3-310.jpg
+V3_314-315	V3	314	315	contact	155031	10480	144551	0	-10480	-10480	10480	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-314.jpg|evidence/video/frames/V3-315.jpg
+V3_329-330	V3	329	330	contact	142812	1784	141028	0	-1784	-1784	1784	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-329.jpg|evidence/video/frames/V3-330.jpg
+V3_335-336	V3	335	336	contact	175720	4463	171257	0	-4463	-4463	4463	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-335.jpg|evidence/video/frames/V3-336.jpg
+V3_348-349	V3	348	349	contact	181379	6670	174709	0	-6670	-6670	6670	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-348.jpg|evidence/video/frames/V3-349.jpg
+V3_357-358	V3	357	358	contact	148503	34039	114464	0	-34039	-34039	34039	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-357.jpg|evidence/video/frames/V3-358.jpg
+V3_362-363	V3	362	363	contact	97295	7543	89752	0	-7543	-7543	7543	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-362.jpg|evidence/video/frames/V3-363.jpg
+V3_367-368	V3	367	368	contact	76290	12201	64089	0	-12201	-12201	12201	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-367.jpg|evidence/video/frames/V3-368.jpg
+V3_376-377	V3	376	377	contact	54476	16753	37723	0	-16753	-16753	16753	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-376.jpg|evidence/video/frames/V3-377.jpg
+V3_387-388	V3	387	388	contact	39952	11507	28445	0	-11507	-11507	11507	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-387.jpg|evidence/video/frames/V3-388.jpg
+V3_396-397	V3	396	397	contact	21592	9159	12433	0	-9159	-9159	9159	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-396.jpg|evidence/video/frames/V3-397.jpg
+V3_407-408	V3	407	408	contact	13168	8166	5002	0	-8166	-8166	8166	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-407.jpg|evidence/video/frames/V3-408.jpg
+V3_415-416	V3	415	416	contact	5002	8752	0	3750	-5002	-5002	5002	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-415.jpg|evidence/video/frames/V3-416.jpg
+V3_424-425	V3	424	425	contact	6459	5215	1244	0	-5215	-5215	5215	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-424.jpg|evidence/video/frames/V3-425.jpg
+V3_431-432	V3	431	432	contact	1244	3180	0	1936	-1244	-1244	1244	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-431.jpg|evidence/video/frames/V3-432.jpg
+V3_434-435	V3	434	435	contact	3076	1936	1140	0	-1936	-1936	1936	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-434.jpg|evidence/video/frames/V3-435.jpg
+V3_441-442	V3	441	442	contact	1140	4401	0	3261	-1140	-1140	1140	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-441.jpg|evidence/video/frames/V3-442.jpg
+V3_449-450	V3	449	450	contact	2345	4239	0	1894	-2345	-2345	2345	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-449.jpg|evidence/video/frames/V3-450.jpg
+V3_454-455	V3	454	455	contact	4773	2462	2311	0	-2462	-2462	2462	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-454.jpg|evidence/video/frames/V3-455.jpg
+V3_465-466	V3	465	466	contact	2703	3698	0	995	-2703	-2703	2703	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V3-465.jpg|evidence/video/frames/V3-466.jpg
+V5_32-33	V5	32	33	contact	4413	3863	550	0	-3863	-3863	3863	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V5-32.jpg|evidence/video/frames/V5-33.jpg
+V5_51-52	V5	51	52	contact	715	2575	0	1860	-715	-715	715	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V5-51.jpg|evidence/video/frames/V5-52.jpg
+V5_59-60	V5	59	60	contact	9644	2139	7505	0	-2139	-2139	2139	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V5-59.jpg|evidence/video/frames/V5-60.jpg
+V5_69-70	V5	69	70	contact	3701	9990	0	6289	-3701	-3701	3701	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V5-69.jpg|evidence/video/frames/V5-70.jpg
+V5_83-84	V5	83	84	contact	4898	11507	0	6609	-4898	-4898	4898	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V5-83.jpg|evidence/video/frames/V5-84.jpg
+V5_93-94	V5	93	94	contact	4714	12092	0	7378	-4714	-4714	4714	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V5-93.jpg|evidence/video/frames/V5-94.jpg
+V5_102-103	V5	102	103	contact	4160	13500	0	9340	-4160	-4160	4160	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V5-102.jpg|evidence/video/frames/V5-103.jpg
+V5_112-113	V5	112	113	contact	3973	17089	0	13116	-3973	-3973	3973	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V5-112.jpg|evidence/video/frames/V5-113.jpg
+V5_125-126	V5	125	126	contact	5150	18462	0	13312	-5150	-5150	5150	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V5-125.jpg|evidence/video/frames/V5-126.jpg
+V5_138-139	V5	138	139	contact	3079	27296	0	24217	-3079	-3079	3079	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V5-138.jpg|evidence/video/frames/V5-139.jpg
+V5_147-148	V5	147	148	contact	2520	44313	0	41793	-2520	-2520	2520	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V5-147.jpg|evidence/video/frames/V5-148.jpg
+V5_157-158	V5	157	158	contact	2349	76475	0	74126	-2349	-2349	2349	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V5-157.jpg|evidence/video/frames/V5-158.jpg
+V5_172-173	V5	172	173	contact	1642	135640	0	133998	-1642	-1642	1642	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V5-172.jpg|evidence/video/frames/V5-173.jpg
+V2_55-56	V2	55	56	buff	9224	2008	33715	2008	24491	0		NOT_TESTED	OBSERVED	Gracious_Deity_Gates_+24491	evidence/video/frames/V2-55.jpg|evidence/video/frames/V2-56.jpg
+V2_58-59	V2	58	59	steal	33715	2008	0	44717	-33715	42709		NOT_TESTED	OBSERVED	Gods_Authority_+42709_attack_clamped	evidence/video/frames/V2-58.jpg|evidence/video/frames/V2-59.jpg
+V2_59-62	V2	59	62	post_zero	0	44717	0	38009	0	-6708		NOT_TESTED	OBSERVED	RESTRAIN_at_zero_DEF_-6707_displayed_check_adjacent_frames	evidence/video/frames/V2-59.jpg|evidence/video/frames/V2-60.jpg|evidence/video/frames/V2-61.jpg|evidence/video/frames/V2-62.jpg
+V2_220-221	V2	220	221	restraint	4787	4003	4548	5203	-239	1200		NOT_TESTED	OBSERVED	RESTRAIN_219_-239_+1200	evidence/video/frames/V2-220.jpg|evidence/video/frames/V2-221.jpg
+V3_56-57	V3	56	57	debuff	5231	5332	1	5332	-5230	0		NOT_TESTED	OBSERVED	ATK_-5230_after_replacement	evidence/video/frames/V3-56.jpg|evidence/video/frames/V3-57.jpg
+V3_62-63	V3	62	63	transfer	1	5332	2133	3200	2132	-2132		NOT_TESTED	OBSERVED	beast_overlay_60_+2132_-2132	evidence/video/frames/V3-62.jpg|evidence/video/frames/V3-63.jpg
+V3_63-69	V3	63	69	revival	2133	3200	2133	3200	0	0		NOT_TESTED	OBSERVED	blue_overlay_65_roster_D_13_to_14_at_67_power_read_at_69	evidence/video/frames/V3-63.jpg|evidence/video/frames/V3-64.jpg|evidence/video/frames/V3-65.jpg|evidence/video/frames/V3-66.jpg|evidence/video/frames/V3-67.jpg|evidence/video/frames/V3-68.jpg|evidence/video/frames/V3-69.jpg
+V3_69-70	V3	69	70	buff	2133	3200	3327	3200	1194	0		NOT_TESTED	OBSERVED	Chakra_Enhanced_Strength_+1194	evidence/video/frames/V3-69.jpg|evidence/video/frames/V3-70.jpg
+V3_73-74	V3	73	74	mixed	3327	3200	2387	4104	-940	904		NOT_TESTED	OBSERVED	ATK_-940_DEF_+904	evidence/video/frames/V3-73.jpg|evidence/video/frames/V3-74.jpg
+V3_75-76	V3	75	76	restraint	2387	4104	3103	3489	716	-615		NOT_TESTED	OBSERVED	RESTRAIN_+716_-615	evidence/video/frames/V3-75.jpg|evidence/video/frames/V3-76.jpg
+V3_175-176	V3	175	176	post_zero	0	15886	0	21397	0	5511		NOT_TESTED	OBSERVED	Healing_Jutsu_DEF_+5511	evidence/video/frames/V3-175.jpg|evidence/video/frames/V3-176.jpg
+V3_326-329	V3	326	329	revival	142812	1784	142812	1784	0	0		NOT_TESTED	OBSERVED	Art_of_Rinne_Rebirth_D_6_to_14	evidence/video/frames/V3-326.jpg|evidence/video/frames/V3-327.jpg|evidence/video/frames/V3-328.jpg|evidence/video/frames/V3-329.jpg
+V3_375-376	V3	375	376	restraint	64089	12887	54476	16753	-9613	3866		NOT_TESTED	OBSERVED	RESTRAIN_-9613_+3866	evidence/video/frames/V3-375.jpg|evidence/video/frames/V3-376.jpg
+V5_47-49	V5	47	49	revival	550	3029	550	3029	0	0		NOT_TESTED	OBSERVED	Worldly_Resurrection_46_D_9_to_10	evidence/video/frames/V5-47.jpg|evidence/video/frames/V5-48.jpg|evidence/video/frames/V5-49.jpg
+V5_49-51	V5	49	51	restraint	550	3029	715	2575	165	-454		NOT_TESTED	OBSERVED	RESTRAIN_+165_-454	evidence/video/frames/V5-49.jpg|evidence/video/frames/V5-50.jpg|evidence/video/frames/V5-51.jpg
+V5_58-59	V5	58	59	restraint	11345	1860	9644	2139	-1701	279		NOT_TESTED	OBSERVED	RESTRAIN_-1701_+279	evidence/video/frames/V5-58.jpg|evidence/video/frames/V5-59.jpg
+V5_128-129	V5	128	129	post_zero	0	13312	0	14917	0	1605		NOT_TESTED	OBSERVED	DEF_+1605	evidence/video/frames/V5-128.jpg|evidence/video/frames/V5-129.jpg
+V5_171-172	V5	171	172	restraint	1931	104339	1642	135640	-289	31301		NOT_TESTED	OBSERVED	ATK_-289_DEF_+31301	evidence/video/frames/V5-171.jpg|evidence/video/frames/V5-172.jpg
+V5_175-176	V5	175	176	post_zero	0	133998	0	135603	0	1605		NOT_TESTED	OBSERVED	Healing_Jutsu_DEF_+1605	evidence/video/frames/V5-175.jpg|evidence/video/frames/V5-176.jpg
+V8_210-212	V8	210	212	contact	46289	48213	0	1924	-46289	-46289	46289	MATCH	OBSERVED	two_powers_to_one_zero	evidence/video/frames/V8-210.jpg|evidence/video/frames/V8-211.jpg|evidence/video/frames/V8-212.jpg
+V8_219-220	V8	219	220	buff	38789	1924	38789	27835	0	25911		NOT_TESTED	OBSERVED	DEF_gain_25911_by_subtraction	evidence/video/frames/V8-219.jpg|evidence/video/frames/V8-220.jpg

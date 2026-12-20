@@ -1,0 +1,12 @@
+✔ TYPE13-01 all 63 direct type 13 records have y>0, z=0 and display x,y,y (1.107924ms)
+✔ TYPE13-02 isolated MODEL A (y) and MODEL B (z) for 21004 controlled scenarios (44.177143ms)
+✔ TYPE13-03 all 63 type 13 skills: MODEL A uses y, MODEL B default keeps z=0, neither is STRICT (38.646179ms)
+✔ TYPE13-04 default remains MODEL B; selecting MODEL A is explicit and never promoted (9.095938ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 192.142494

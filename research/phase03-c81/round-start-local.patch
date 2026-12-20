@@ -1,0 +1,66 @@
+--- a/engine/battle_sim.mjs
++++ b/engine/battle_sim.mjs
+@@ -216,9 +216,37 @@
+       this._applyNextTurnDebt(state);
+       this._drainDeaths(state, 0);
+       this._drainTriggerQueue(state);
+-      const acts = this._actionsForRound(state, round);
++      // Evaluate only after the complete pending trigger chain has settled.
++      this._updateOutcome(state);
++      const acts = state.ended ? (state.schedule || []).filter(a => a.round === round)
++                               : this._actionsForRound(state, round);
++      const endedAtStart = state.ended;
+       for (const act of acts) {
+         if (state.ended) {
++          // Preserve the scheduled missing-target diagnostic without entering
++          // the action pipeline, advancing automatic slots or consuming statuses.
++          if (endedAtStart) {
++            const actor = this._resolveActor(state[act.side], act.unitId);
++            if (actor && isAlive(actor)) {
++              const pick = this._pickSkill(state, actor, act, false);
++              const skill = engine.registry.skill(pick.skillId);
++              const ctx = this._ctxFor(state, actor, act.side, 'during_battle');
++              if (skill && engine.experimentalEligibility(skill).ok &&
++                  engine.triggers.triggerOf(skill.type) === 'during_battle' &&
++                  !isAlive(ctx.enemy) && this._planNeedsEnemy(engine._buildPlan(skill, ctx))) {
++                state.actionCounters.attempted++;
++                engine.log.record({kind:'skill.action.attempted',round,side:act.side,unitId:unitRef(actor),
++                  heroId:actor.heroId,skillId:pick.skillId,phase:'during_battle',isTrigger:false,
++                  depth:0,copied:!!pick.copied,diagnosticOnly:true});
++                state.actionCounters.skipped++;
++                engine.log.record({kind:'skill.action.result',round,side:act.side,unitId:unitRef(actor),
++                  heroId:actor.heroId,skillId:pick.skillId,type:skill.type,phase:'during_battle',
++                  copied:!!pick.copied,attempted:true,triggered:false,applied:false,executed:false,
++                  outcome:'skipped',reason:'missing target',roll:null,blockedBy:null,isTrigger:false,depth:0});
++                continue;
++              }
++            }
++          }
+           engine.log.record({ kind: 'action.skipped', round, reason: 'battle_over', side: act.side, unitId: act.unitId, skillId: act.skillId ?? null });
+           continue;
+         }
+@@ -549,7 +577,6 @@
+       this.engine.log.record({ kind: 'trigger.start', round: state.round, phase: t.phase, side: t.side, unitId: ownerId, heroId: t.owner.heroId, skillId: t.skillId, sourceSeq: t.sourceSeq, reason: t.reason, depth: t.depth });
+       this._executeScheduledAction(state, t.owner, t.side, { unitId: ownerId, skillId: t.skillId, event: t.event }, { depth: t.depth, isTrigger: true, trigger: t });
+       this._drainDeaths(state, t.depth + 1);
+-      this._updateOutcome(state);
+     }
+   }
+ 
+--- /dev/null
++++ b/tests/round_start.test.mjs
+@@ -0,0 +1,14 @@
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import {createEngine, BattleSimulator,loadDatabase} from '../engine/index.mjs';
++const loaded=loadDatabase();
++for(const debt of [false,true]) test('elimination before ordinary action: '+(debt?'deferred debt':'initial KO'),()=>{
++ const {engine}=createEngine({...loaded,mode:'EXPERIMENTAL',script:[0,0,0]});
++ const r=new BattleSimulator(engine).run({allies:[{id:'a',power:100,skills:[21003]}],enemies:[{id:'b',power:debt?100:0,nextTurnDebtPct:debt?100:null}]});
++ console.log(JSON.stringify({debt,outcome:r.outcome,power:r.finalState.allies[0].power,rng:r.rngLog,events:r.events}));
++ assert.equal(r.outcome,'allies_win');
++ assert.equal(r.rngLog.length,0);
++ assert.equal(r.finalState.allies[0].power,100);
++ assert.equal(r.summary.actionsApplied,0);
++ assert.equal(r.events.filter(x=>x.kind==='battle.end').length,1);
++});

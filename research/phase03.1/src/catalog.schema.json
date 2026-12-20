@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "ninja": {
+      "type": "object",
+      "minProperties": 211,
+      "maxProperties": 211,
+      "propertyNames": {
+        "pattern": "^[0-9]+$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "nid",
+          "nname",
+          "ntype",
+          "nstar",
+          "nattack",
+          "ndefense",
+          "nattackgrowing",
+          "ndefensegrowing",
+          "nskill1",
+          "nskill2",
+          "nvillage",
+          "nsex"
+        ]
+      }
+    },
+    "gear": {
+      "type": "object",
+      "minProperties": 94,
+      "maxProperties": 94,
+      "propertyNames": {
+        "pattern": "^[0-9]+$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "eid",
+          "ename",
+          "etype",
+          "eattack",
+          "edefense",
+          "estar"
+        ]
+      }
+    },
+    "skill": {
+      "type": "object",
+      "minProperties": 199,
+      "maxProperties": 199,
+      "propertyNames": {
+        "pattern": "^[0-9]+$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "nname"
+        ]
+      }
+    },
+    "magic": {
+      "type": "object",
+      "minProperties": 12,
+      "maxProperties": 12,
+      "propertyNames": {
+        "pattern": "^[0-9]+$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "msname",
+          "msexplain"
+        ]
+      }
+    },
+    "bond": {
+      "type": "object",
+      "minProperties": 183,
+      "maxProperties": 183,
+      "propertyNames": {
+        "pattern": "^[0-9]+$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "nname",
+          "gskills"
+        ]
+      }
+    },
+    "beast": {
+      "type": "object",
+      "minProperties": 10,
+      "maxProperties": 10,
+      "propertyNames": {
+        "pattern": "^[0-9]+$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "bid",
+          "bname",
+          "btype",
+          "blevel_1",
+          "blevel_10"
+        ]
+      }
+    },
+    "ninjaXP": {
+      "type": "object",
+      "minProperties": 5,
+      "maxProperties": 5,
+      "propertyNames": {
+        "pattern": "^[0-9]+$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "star",
+          "level_1",
+          "level_60"
+        ]
+      }
+    },
+    "playerXP": {
+      "type": "object",
+      "minProperties": 120,
+      "maxProperties": 120,
+      "propertyNames": {
+        "pattern": "^[0-9]+$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9]+$"
+      }
+    },
+    "beastXP": {
+      "type": "object",
+      "minProperties": 10,
+      "maxProperties": 10,
+      "propertyNames": {
+        "pattern": "^[0-9]+$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9]+$"
+      }
+    },
+    "fight": {
+      "type": "object",
+      "minProperties": 6,
+      "maxProperties": 6,
+      "propertyNames": {
+        "pattern": "^[0-9]+$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "bid",
+          "bname",
+          "blevel_1"
+        ]
+      }
+    },
+    "commerce": {
+      "type": "object",
+      "minProperties": 9,
+      "maxProperties": 9,
+      "propertyNames": {
+        "pattern": "^[0-9]+$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "bid",
+          "bname",
+          "blevel_1"
+        ]
+      }
+    },
+    "elements": {
+      "type": "object",
+      "required": [
+        "STRATEGY_3_4_1"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "ninja",
+    "gear",
+    "skill",
+    "magic",
+    "bond",
+    "beast",
+    "ninjaXP",
+    "playerXP",
+    "beastXP",
+    "fight",
+    "commerce",
+    "elements"
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "schema": "skill-effect-recovery-01/coverage",
+  "modes": [
+    "STRICT",
+    "EXPERIMENTAL"
+  ],
+  "summary": {
+    "directSkills": 498,
+    "directTypes": 26,
+    "skillRecords": 6477,
+    "strictExecutableSkills": 0,
+    "strictExecutableTypes": 0,
+    "experimentalExecutableSkills": 498,
+    "experimentalExecutableTypes": 26,
+    "inferredOnlySkills": 498,
+    "serverDependentSkills": 498,
+    "strictUnsupportedDirectSkills": 498,
+    "experimentalUnsupportedNonDirectSkills": 5979,
+    "verifiedBattleEffectFormulas": 0,
+    "inferredBattleEffectFormulas": 26,
+    "verifiedStatFormulas": [
+      "atk_level",
+      "def_level",
+      "tough_level",
+      "rebirth_multiplier",
+      "bond_bonus_div100",
+      "display_truncation_to_int"
+    ]
+  },
+  "components": {
+    "SkillRegistry": {
+      "path": "engine/database.mjs",
+      "status": "IMPLEMENTED_VERIFIED_DATA"
+    },
+    "DescriptionResolver": {
+      "path": "engine/description.mjs",
+      "status": "IMPLEMENTED_VERIFIED_CODE_DISPLAY"
+    },
+    "StatCalculator": {
+      "path": "engine/stats.mjs",
+      "status": "IMPLEMENTED_VERIFIED_CODE"
+    },
+    "BondResolver": {
+      "path": "engine/bonds.mjs",
+      "status": "IMPLEMENTED_STRICT_NO_APPLY_EXPERIMENTAL_INFERRED"
+    },
+    "TargetResolver": {
+      "path": "engine/targeting.mjs",
+      "status": "IMPLEMENTED_EXPERIMENTAL_INFERRED"
+    },
+    "BuffManager": {
+      "path": "engine/buffs.mjs",
+      "status": "IMPLEMENTED_EXPERIMENTAL_POLICY"
+    },
+    "TriggerSystem": {
+      "path": "engine/triggers.mjs",
+      "status": "IMPLEMENTED_EXPERIMENTAL_INFERRED"
+    },
+    "DeterministicRNG": {
+      "path": "engine/rng.mjs",
+      "status": "IMPLEMENTED_REMAKE_POLICY"
+    },
+    "BattleEventLog": {
+      "path": "engine/skill_engine.mjs",
+      "status": "IMPLEMENTED"
+    },
+    "SkillEngine": {
+      "path": "engine/skill_engine.mjs",
+      "status": "IMPLEMENTED_STRICT_UNSUPPORTED_EXPERIMENTAL_PLANS"
+    }
+  },
+  "types": [
+    {
+      "type": 0,
+      "directSkillCount": 52,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 1,
+      "directSkillCount": 27,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 2,
+      "directSkillCount": 48,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 3,
+      "directSkillCount": 3,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 4,
+      "directSkillCount": 17,
+      "displayBranchVa": "0x858c54",
+      "displayArgs": [
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 5,
+      "directSkillCount": 42,
+      "displayBranchVa": "0x858b28",
+      "displayArgs": [
+        "x",
+        "y",
+        "z"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 7,
+      "directSkillCount": 75,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 10,
+      "directSkillCount": 24,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 13,
+      "directSkillCount": 63,
+      "displayBranchVa": "0x858ad8",
+      "displayArgs": [
+        "x",
+        "y",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 14,
+      "directSkillCount": 29,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 15,
+      "directSkillCount": 3,
+      "displayBranchVa": "0x858a90",
+      "displayArgs": [
+        "x"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 16,
+      "directSkillCount": 29,
+      "displayBranchVa": "0x858a90",
+      "displayArgs": [
+        "x"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 19,
+      "directSkillCount": 6,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 20,
+      "directSkillCount": 9,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 21,
+      "directSkillCount": 31,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 22,
+      "directSkillCount": 23,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 30,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x858bf8",
+      "displayArgs": [],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 31,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x858a90",
+      "displayArgs": [
+        "x"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 32,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x858c54",
+      "displayArgs": [
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 33,
+      "directSkillCount": 4,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 34,
+      "directSkillCount": 5,
+      "displayBranchVa": "0x858a90",
+      "displayArgs": [
+        "x"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 35,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x858a90",
+      "displayArgs": [
+        "x"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 37,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x858c54",
+      "displayArgs": [
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 38,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x858c3c",
+      "displayArgs": [
+        "x",
+        "z"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 41,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    },
+    {
+      "type": 42,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x858a90",
+      "displayArgs": [
+        "x"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "INFERRED",
+      "serverDependent": true
+    }
+  ],
+  "unsupportedPolicy": "STRICT always returns UNSUPPORTED and logs full params; EXPERIMENTAL covers only the 26 direct types and labels plans EXPERIMENTAL_ONLY/INFERRED."
+}

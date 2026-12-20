@@ -1,0 +1,36 @@
+✔ BOND-01 skill0 condition type counts and structure (4.086956ms)
+✔ BOND-02 strict mode never applies inferred bonds; supported inferred checks work with allowInferred (1.035767ms)
+✔ BOND-03 unsupported condition types never silently activate in experimental mode (0.355525ms)
+✔ UPD-01 updatedSkills: 17,456 tuples, 2,378 unique IDs, all in skill.enc, prefixes 21-25 (8.628312ms)
+✔ UPD-02 per-form updatedSkills sums 0..1.45 and 15143 candidates keep raw decimal weights (1.601817ms)
+✔ DB-01 registry counts: 436 roots, 873 forms, 437 evolution steps, 498 direct skills, 26 types, 2378 updated IDs (6.246145ms)
+✔ DB-02 direct skill types are the required 26 types (0.259605ms)
+✔ DB-03 decimal params preserved in raw DB: 77 direct IDs / 125 fields; 1122 total IDs / 1487 fields (5.018038ms)
+✔ DB-04 no per-ninja skill hardcode in database: every form skill exists in skill.enc (7.630846ms)
+✔ DESC-01 normal Sasuke 21031 Susanoo: x=11,y=60,z=40 and exact display text (1.469909ms)
+✔ DESC-02 commemorative Sasuke 22348 Susanoo: x=16,y=80,z=50 (0.291094ms)
+✔ DESC-03 all 498 direct skills resolve in VI without leftover placeholders or truncation loss (38.53356ms)
+✔ DESC-04 display mapping branches: type4 uses y, type32 uses y, type38 uses x+z, type13 uses x+y+y (client display bug) (2.282099ms)
+✔ DESC-05 decimal params: display truncates toward zero, raw values stay decimal (0.172222ms)
+✔ RNG-01 same seed gives same sequence; different seed differs; script is exact (1.679252ms)
+✔ ENGINE-01 STRICT returns UNSUPPORTED for battle skill and logs all params (37.573182ms)
+✔ ENGINE-02 EXPERIMENTAL Susanoo 21031 uses raw x/y/z and applies documented experimental plan (33.938332ms)
+✔ ENGINE-03 EXPERIMENTAL 22348 (16,80,50) and decimal skill 22000: no decimal truncation (54.093228ms)
+✔ ENGINE-04 type13 display shows y twice but experimental raw rule uses z for enemy reduction (27.948907ms)
+✔ INT-01 type4 duplicate enemy condition; type38 seal + BP difference only when self higher (77.592722ms)
+✔ INT-02 poison blocks revival; type30 death trigger disables enemy ninjutsu only on death phase (55.319993ms)
+✔ INT-03 type42 berserk grants immunity to ninjutsu and sets enemy BP to 1; type16 negates after enemy ninjutsu (51.315672ms)
+✔ ENGINE-05 server replay record and buff tick/log behavior (21.401598ms)
+✔ STAT-01 level-1 displayed stats match source data for anchors (1.596266ms)
+✔ STAT-02 floor growth per level and rebirth coefficient from config.rebirth (0.543727ms)
+✔ EVO-01 Sakura commem chain 15143 -> 16143 -> 17143 with costs (0.317113ms)
+✔ EVO-02 4★->5★ and 5★->6★ costs across the 437 steps (3.62949ms)
+✔ ANCHOR-01 Sasuke 10117 / commem 15117 use Susanoo 21031 / 22348 (0.239648ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 468.67871

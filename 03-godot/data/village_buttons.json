@@ -1,0 +1,16 @@
+{
+ "_nguon": "code VillageArea trong main.min.j (bản 1.0.6): toạ độ gốc, DisplayWidth/Height, scale, badge",
+ "left": [
+  {"frame": "icon1_baoxiang",      "y": 365.0,  "w": 66.0, "h": 61.0,  "scale": 1.5, "badge": 6, "action": "bag"},
+  {"frame": "icon1_shangcheng",    "y": 466.5,  "w": 99.0, "h": 91.5,  "scale": 1.0, "badge": 0, "action": "shop"},
+  {"frame": "icon1_xiaoxi",        "y": 568.0,  "w": 66.0, "h": 61.0,  "scale": 1.5, "badge": 0, "action": "messages"},
+  {"frame": "icon_ninjia_pumping", "y": 669.5,  "w": 99.0, "h": 91.5,  "scale": 1.0, "badge": 0, "action": "pumping"}
+ ],
+ "right": [
+  {"frame": "icon1_huodong",       "y": 365.0,  "w": 66.0, "h": 61.0,  "scale": 1.5, "badge": 1, "action": "activity"},
+  {"frame": "icon1_fankui",        "y": 466.5,  "w": 66.0, "h": 61.0,  "scale": 1.5, "badge": 0, "action": "feedback"},
+  {"frame": "button_zhaocaimao",   "y": 575.5,  "w": 99.0, "h": 91.5,  "scale": 1.0, "badge": 0, "action": "fortune"}
+ ],
+ "hidden_by_code": ["icon_baoshi (Smelting: btnSmelting.visible=false)", "icon_xiazaiweidu (DownloadClient)"],
+ "notes": "Nền đổi day_jpg/night_jpg theo giờ 6..18; displayBuildingByLocation: scrollH=480*(loc-1)"
+}

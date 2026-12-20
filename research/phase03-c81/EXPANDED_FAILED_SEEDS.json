@@ -1,0 +1,11 @@
+{
+  "schema": "ninja-village/phase03/expanded-failed-seeds/v1",
+  "generatedAt": "2026-12-19T10:29:48.571Z",
+  "count": 12000,
+  "seedRange": {
+    "from": 20260001,
+    "to": 20272000
+  },
+  "failedCount": 0,
+  "failures": []
+}

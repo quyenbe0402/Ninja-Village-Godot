@@ -1,0 +1,540 @@
+{"debt":false,"outcome":"allies_win","power":100,"rng":[],"events":[{"kind":"round.start","round":1,"seq":1},{"kind":"round.end","round":1,"startSeq":1,"endSeq":1,"outcome":"allies_win","seq":2},{"kind":"battle.end","round":1,"outcome":"allies_win","winnerSide":"allies","seq":3}]}
+{"debt":true,"outcome":"allies_win","power":100,"rng":[],"events":[{"kind":"round.start","round":1,"seq":1},{"kind":"unit.next_turn_debt","round":1,"target":"b","instanceId":"b","pct":100,"sourceSkillId":null,"sourceRound":null,"before":100,"after":0,"delta":-100,"applied":true,"seq":2},{"kind":"unit.death","round":1,"target":"b","targetUnitId":"b","targetInstanceId":"b","cause":"next_turn_debt","alive":false,"seq":3},{"kind":"round.end","round":1,"startSeq":1,"endSeq":3,"outcome":"allies_win","seq":4},{"kind":"battle.end","round":1,"outcome":"allies_win","winnerSide":"allies","seq":5}]}
+TAP version 13
+# Subtest: BOND-01 skill0 condition type counts and structure
+ok 1 - BOND-01 skill0 condition type counts and structure
+  ---
+  duration_ms: 4.174952
+  type: 'test'
+  ...
+# Subtest: BOND-02 strict mode never applies inferred bonds; supported inferred checks work with allowInferred
+ok 2 - BOND-02 strict mode never applies inferred bonds; supported inferred checks work with allowInferred
+  ---
+  duration_ms: 0.902342
+  type: 'test'
+  ...
+# Subtest: BOND-03 unsupported condition types never silently activate in experimental mode
+ok 3 - BOND-03 unsupported condition types never silently activate in experimental mode
+  ---
+  duration_ms: 0.301502
+  type: 'test'
+  ...
+# Subtest: UPD-01 updatedSkills: 17,456 tuples, 2,378 unique IDs, all in skill.enc, prefixes 21-25
+ok 4 - UPD-01 updatedSkills: 17,456 tuples, 2,378 unique IDs, all in skill.enc, prefixes 21-25
+  ---
+  duration_ms: 8.076223
+  type: 'test'
+  ...
+# Subtest: UPD-02 per-form updatedSkills sums 0..1.45 and 15143 candidates keep raw decimal weights
+ok 5 - UPD-02 per-form updatedSkills sums 0..1.45 and 15143 candidates keep raw decimal weights
+  ---
+  duration_ms: 1.552404
+  type: 'test'
+  ...
+# Subtest: DB-01 registry counts: 436 roots, 873 forms, 437 evolution steps, 498 direct skills, 26 types, 2378 updated IDs
+ok 6 - DB-01 registry counts: 436 roots, 873 forms, 437 evolution steps, 498 direct skills, 26 types, 2378 updated IDs
+  ---
+  duration_ms: 3.220352
+  type: 'test'
+  ...
+# Subtest: DB-02 direct skill types are the required 26 types
+ok 7 - DB-02 direct skill types are the required 26 types
+  ---
+  duration_ms: 0.136715
+  type: 'test'
+  ...
+# Subtest: DB-03 decimal params preserved in raw DB: 77 direct IDs / 125 fields; 1122 total IDs / 1487 fields
+ok 8 - DB-03 decimal params preserved in raw DB: 77 direct IDs / 125 fields; 1122 total IDs / 1487 fields
+  ---
+  duration_ms: 4.441949
+  type: 'test'
+  ...
+# Subtest: DB-04 no per-ninja skill hardcode in database: every form skill exists in skill.enc
+ok 9 - DB-04 no per-ninja skill hardcode in database: every form skill exists in skill.enc
+  ---
+  duration_ms: 6.424464
+  type: 'test'
+  ...
+# Subtest: DESC-01 normal Sasuke 21031 Susanoo: x=11,y=60,z=40 and exact display text
+ok 10 - DESC-01 normal Sasuke 21031 Susanoo: x=11,y=60,z=40 and exact display text
+  ---
+  duration_ms: 0.849303
+  type: 'test'
+  ...
+# Subtest: DESC-02 commemorative Sasuke 22348 Susanoo: x=16,y=80,z=50
+ok 11 - DESC-02 commemorative Sasuke 22348 Susanoo: x=16,y=80,z=50
+  ---
+  duration_ms: 0.189584
+  type: 'test'
+  ...
+# Subtest: DESC-03 all 498 direct skills resolve in VI without leftover placeholders or truncation loss
+ok 12 - DESC-03 all 498 direct skills resolve in VI without leftover placeholders or truncation loss
+  ---
+  duration_ms: 36.240569
+  type: 'test'
+  ...
+# Subtest: DESC-04 display mapping branches: type4 uses y, type32 uses y, type38 uses x+z, type13 uses x+y+y (client display bug)
+ok 13 - DESC-04 display mapping branches: type4 uses y, type32 uses y, type38 uses x+z, type13 uses x+y+y (client display bug)
+  ---
+  duration_ms: 2.889105
+  type: 'test'
+  ...
+# Subtest: DESC-05 decimal params: display truncates toward zero, raw values stay decimal
+ok 14 - DESC-05 decimal params: display truncates toward zero, raw values stay decimal
+  ---
+  duration_ms: 0.179985
+  type: 'test'
+  ...
+# Subtest: ID-01 duplicate same-team ids act independently under automatic scheduling
+ok 15 - ID-01 duplicate same-team ids act independently under automatic scheduling
+  ---
+  duration_ms: 34.064362
+  type: 'test'
+  ...
+# Subtest: ID-02 duplicate ids on opposing teams and during revival stay independent
+ok 16 - ID-02 duplicate ids on opposing teams and during revival stay independent
+  ---
+  duration_ms: 21.993533
+  type: 'test'
+  ...
+# Subtest: ID-03 duplicate characters: different evolution stages and passive triggers stay separate
+ok 17 - ID-03 duplicate characters: different evolution stages and passive triggers stay separate
+  ---
+  duration_ms: 20.871181
+  type: 'test'
+  ...
+# Subtest: ID-04 explicit duplicate instanceId and ambiguous schedule references are rejected
+ok 18 - ID-04 explicit duplicate instanceId and ambiguous schedule references are rejected
+  ---
+  duration_ms: 20.214327
+  type: 'test'
+  ...
+# Subtest: STATUS-01 copiedNinjutsu is preserved while sealed and consumed only when the copied skill executes
+ok 19 - STATUS-01 copiedNinjutsu is preserved while sealed and consumed only when the copied skill executes
+  ---
+  duration_ms: 32.560078
+  type: 'test'
+  ...
+# Subtest: STATUS-02 unsupported skill 21174 never consumes ninjutsuNegated, RNG, or state
+ok 20 - STATUS-02 unsupported skill 21174 never consumes ninjutsuNegated, RNG, or state
+  ---
+  duration_ms: 17.802412
+  type: 'test'
+  ...
+# Subtest: STATUS-03 wrong phase is rejected before blocking status consumption
+ok 21 - STATUS-03 wrong phase is rejected before blocking status consumption
+  ---
+  duration_ms: 8.30501
+  type: 'test'
+  ...
+# Subtest: STATUS-04 copiedNinjutsu is preserved on roll failure and missing required target
+ok 22 - STATUS-04 copiedNinjutsu is preserved on roll failure and missing required target
+  ---
+  duration_ms: 15.278337
+  type: 'test'
+  ...
+# Subtest: STATUS-05 eligible blocked attempt consumes only ninjutsuNegated; later action executes
+ok 23 - STATUS-05 eligible blocked attempt consumes only ninjutsuNegated; later action executes
+  ---
+  duration_ms: 8.871856
+  type: 'test'
+  ...
+# Subtest: COVER-01 corrected multi-turn coverage is honest and excludes trigger-only and battle-ending exceptions
+ok 24 - COVER-01 corrected multi-turn coverage is honest and excludes trigger-only and battle-ending exceptions
+  ---
+  duration_ms: 11.58863
+  type: 'test'
+  ...
+# Subtest: STRESS-01 deterministic stress report records at least 10,000 passed scenarios and no failed seeds
+ok 25 - STRESS-01 deterministic stress report records at least 10,000 passed scenarios and no failed seeds
+  ---
+  duration_ms: 0.322701
+  type: 'test'
+  ...
+# Subtest: HARD-01 explicit instance IDs are pre-reserved across both teams; implicit IDs never collide
+ok 26 - HARD-01 explicit instance IDs are pre-reserved across both teams; implicit IDs never collide
+  ---
+  duration_ms: 15.749976
+  type: 'test'
+  ...
+# Subtest: HARD-02 duplicate scheduled actions are rejected before execution; intentional extra actions are explicit
+ok 27 - HARD-02 duplicate scheduled actions are rejected before execution; intentional extra actions are explicit
+  ---
+  duration_ms: 10.685566
+  type: 'test'
+  ...
+# Subtest: HARD-03 malformed numeric, identifier, state and round input is rejected before side effects
+ok 28 - HARD-03 malformed numeric, identifier, state and round input is rejected before side effects
+  ---
+  duration_ms: 40.761215
+  type: 'test'
+  ...
+# Subtest: HARD-04 cross-round audit rejects same-round, wrong-target, wrong-source and out-of-order evidence
+ok 29 - HARD-04 cross-round audit rejects same-round, wrong-target, wrong-source and out-of-order evidence
+  ---
+  duration_ms: 1.638073
+  type: 'test'
+  ...
+# Subtest: HARD-04B cross-round evidence remains true for real multi-turn scenarios of each evidence type
+ok 30 - HARD-04B cross-round evidence remains true for real multi-turn scenarios of each evidence type
+  ---
+  duration_ms: 118.722276
+  type: 'test'
+  ...
+# Subtest: HARD-05 stress report covers the Phase 02.2 hardening categories with no failed seeds
+ok 31 - HARD-05 stress report covers the Phase 02.2 hardening categories with no failed seeds
+  ---
+  duration_ms: 0.401779
+  type: 'test'
+  ...
+# Subtest: AUDIT-01 SKILL_498_AUDIT records 6,477 STRICT rejections, 5,979 non-direct rejections, 498 direct rows and 0 original verified
+ok 32 - AUDIT-01 SKILL_498_AUDIT records 6,477 STRICT rejections, 5,979 non-direct rejections, 498 direct rows and 0 original verified
+  ---
+  duration_ms: 11.394718
+  type: 'test'
+  ...
+# Subtest: AUDIT-02 coverage and type matrix keep all 26 types experimental and 0 verified
+ok 33 - AUDIT-02 coverage and type matrix keep all 26 types experimental and 0 verified
+  ---
+  duration_ms: 1.173187
+  type: 'test'
+  ...
+# Subtest: AUDIT-03 interaction matrix and type 13 comparison data are present and not promoted
+ok 34 - AUDIT-03 interaction matrix and type 13 comparison data are present and not promoted
+  ---
+  duration_ms: 0.319986
+  type: 'test'
+  ...
+# Subtest: SIM-01 STRICT isolation and no mutation/RNG in multi-turn simulation
+ok 35 - SIM-01 STRICT isolation and no mutation/RNG in multi-turn simulation
+  ---
+  duration_ms: 7.749254
+  type: 'test'
+  ...
+# Subtest: SIM-02 deterministic results: same state + same seed => identical; different seed => different RNG
+ok 36 - SIM-02 deterministic results: same state + same seed => identical; different seed => different RNG
+  ---
+  duration_ms: 23.476697
+  type: 'test'
+  ...
+# Subtest: SIM-03 successful activation and failed activation observed separately
+ok 37 - SIM-03 successful activation and failed activation observed separately
+  ---
+  duration_ms: 14.912726
+  type: 'test'
+  ...
+# Subtest: SIM-04 missing targets are skipped before RNG/state mutation; invalid schedule references are rejected before execution
+ok 38 - SIM-04 missing targets are skipped before RNG/state mutation; invalid schedule references are rejected before execution
+  ---
+  duration_ms: 7.519705
+  type: 'test'
+  ...
+# Subtest: SIM-05 wrong trigger phase does not execute or consume RNG
+ok 39 - SIM-05 wrong trigger phase does not execute or consume RNG
+  ---
+  duration_ms: 13.387594
+  type: 'test'
+  ...
+# Subtest: SIM-06 silence blocks skill activation in application and next rounds, then expires
+ok 40 - SIM-06 silence blocks skill activation in application and next rounds, then expires
+  ---
+  duration_ms: 7.864128
+  type: 'test'
+  ...
+# Subtest: SIM-07 seal blocks activation, expires after two round ticks, and HP/damage stays in sync
+ok 41 - SIM-07 seal blocks activation, expires after two round ticks, and HP/damage stays in sync
+  ---
+  duration_ms: 7.835194
+  type: 'test'
+  ...
+# Subtest: SIM-08 poison stacks and blocks revival; dead target stays dead
+ok 42 - SIM-08 poison stacks and blocks revival; dead target stays dead
+  ---
+  duration_ms: 8.24629
+  type: 'test'
+  ...
+# Subtest: SIM-09 death trigger type30 disables enemy ninjutsu; type10 and non-poison revival sequences work
+ok 43 - SIM-09 death trigger type30 disables enemy ninjutsu; type10 and non-poison revival sequences work
+  ---
+  duration_ms: 24.877799
+  type: 'test'
+  ...
+# Subtest: SIM-10 type42 triggers only for marked Naruto, grants immunity, and blocks later hostile effects
+ok 44 - SIM-10 type42 triggers only for marked Naruto, grants immunity, and blocks later hostile effects
+  ---
+  duration_ms: 15.48887
+  type: 'test'
+  ...
+# Subtest: SIM-11 multiple simultaneous effects: type41 buffs allies and seals enemies
+ok 45 - SIM-11 multiple simultaneous effects: type41 buffs allies and seals enemies
+  ---
+  duration_ms: 7.42036
+  type: 'test'
+  ...
+# Subtest: SIM-12 next-turn debt applies at start of next round only once and clears
+ok 46 - SIM-12 next-turn debt applies at start of next round only once and clears
+  ---
+  duration_ms: 7.829142
+  type: 'test'
+  ...
+# Subtest: SIM-13 buff expiration snapshots and historical log stay immutable
+ok 47 - SIM-13 buff expiration snapshots and historical log stay immutable
+  ---
+  duration_ms: 15.145911
+  type: 'test'
+  ...
+# Subtest: SIM-14 zero BP is normalized to dead and damage keeps power/alive in sync
+ok 48 - SIM-14 zero BP is normalized to dead and damage keeps power/alive in sync
+  ---
+  duration_ms: 7.559641
+  type: 'test'
+  ...
+# Subtest: SIM-15 victory and after-battle triggers run once each with explicit outcomes
+ok 49 - SIM-15 victory and after-battle triggers run once each with explicit outcomes
+  ---
+  duration_ms: 8.232495
+  type: 'test'
+  ...
+# Subtest: SIM-16 copy skill lifecycle: copy is stored then consumed by next action
+ok 50 - SIM-16 copy skill lifecycle: copy is stored then consumed by next action
+  ---
+  duration_ms: 7.788707
+  type: 'test'
+  ...
+# Subtest: SIM-17 counter consumes one hostile effect and immunity blocks hostile effects
+ok 51 - SIM-17 counter consumes one hostile effect and immunity blocks hostile effects
+  ---
+  duration_ms: 15.459425
+  type: 'test'
+  ...
+# Subtest: SIM-18 reaction triggers do not recurse or duplicate and unsupported skills stay isolated
+ok 52 - SIM-18 reaction triggers do not recurse or duplicate and unsupported skills stay isolated
+  ---
+  duration_ms: 21.627722
+  type: 'test'
+  ...
+# Subtest: TYPE13-01 all 63 direct type 13 records have y>0, z=0 and display x,y,y
+ok 53 - TYPE13-01 all 63 direct type 13 records have y>0, z=0 and display x,y,y
+  ---
+  duration_ms: 0.218738
+  type: 'test'
+  ...
+# Subtest: TYPE13-02 isolated MODEL A (y) and MODEL B (z) for 21004 controlled scenarios
+ok 54 - TYPE13-02 isolated MODEL A (y) and MODEL B (z) for 21004 controlled scenarios
+  ---
+  duration_ms: 32.749452
+  type: 'test'
+  ...
+# Subtest: TYPE13-03 all 63 type 13 skills: MODEL A uses y, MODEL B default keeps z=0, neither is STRICT
+ok 55 - TYPE13-03 all 63 type 13 skills: MODEL A uses y, MODEL B default keeps z=0, neither is STRICT
+  ---
+  duration_ms: 33.022851
+  type: 'test'
+  ...
+# Subtest: TYPE13-04 default remains MODEL B; selecting MODEL A is explicit and never promoted
+ok 56 - TYPE13-04 default remains MODEL B; selecting MODEL A is explicit and never promoted
+  ---
+  duration_ms: 7.613491
+  type: 'test'
+  ...
+# Subtest: R01: STRICT rejects and logs all 6477 without mutation or RNG
+ok 57 - R01: STRICT rejects and logs all 6477 without mutation or RNG
+  ---
+  duration_ms: 36.762692
+  type: 'test'
+  ...
+# Subtest: R02: experimental boundary across the 5979 non-direct records
+ok 58 - R02: experimental boundary across the 5979 non-direct records
+  ---
+  duration_ms: 37.52387
+  type: 'test'
+  ...
+# Subtest: R03: object input cannot promote a non-direct ID
+ok 59 - R03: object input cannot promote a non-direct ID
+  ---
+  duration_ms: 7.826678
+  type: 'test'
+  ...
+# Subtest: R04: Tsunade is never a fallback Naruto target
+ok 60 - R04: Tsunade is never a fallback Naruto target
+  ---
+  duration_ms: 0.49906
+  type: 'test'
+  ...
+# Subtest: R05: type 42 does not grant Tsunade berserk or change enemy BP
+ok 61 - R05: type 42 does not grant Tsunade berserk or change enemy BP
+  ---
+  duration_ms: 8.306683
+  type: 'test'
+  ...
+# Subtest: R06: historical buff counts do not change after poison is reapplied
+ok 62 - R06: historical buff counts do not change after poison is reapplied
+  ---
+  duration_ms: 7.73088
+  type: 'test'
+  ...
+# Subtest: R07: expiry cannot rewrite duration in log
+ok 63 - R07: expiry cannot rewrite duration in log
+  ---
+  duration_ms: 7.379595
+  type: 'test'
+  ...
+# Subtest: R08: enemy fallback is usable for a team flag
+ok 64 - R08: enemy fallback is usable for a team flag
+  ---
+  duration_ms: 7.751197
+  type: 'test'
+  ...
+# Subtest: R09: invalid replay process is not accepted as an array
+ok 65 - R09: invalid replay process is not accepted as an array
+  ---
+  duration_ms: 7.326345
+  type: 'test'
+  ...
+# Subtest: R10: Vietnamese type 38 must retain both percentage signs
+ok 66 - R10: Vietnamese type 38 must retain both percentage signs
+  ---
+  duration_ms: 7.409902
+  type: 'test'
+  ...
+# Subtest: R11: explicit wrong phase must not execute a during-battle action
+ok 67 - R11: explicit wrong phase must not execute a during-battle action
+  ---
+  duration_ms: 7.807001
+  type: 'test'
+  ...
+# Subtest: R12: an absent skill is logged with no mutation
+ok 68 - R12: an absent skill is logged with no mutation
+  ---
+  duration_ms: 7.765975
+  type: 'test'
+  ...
+# Subtest: R13: all 63 type 13 plans expose unresolved y versus z
+ok 69 - R13: all 63 type 13 plans expose unresolved y versus z
+  ---
+  duration_ms: 10.32779
+  type: 'test'
+  ...
+# Subtest: R14: all 498 direct IDs can be resolved without promoting any to STRICT
+ok 70 - R14: all 498 direct IDs can be resolved without promoting any to STRICT
+  ---
+  duration_ms: 17.443763
+  type: 'test'
+  ...
+# Subtest: R15: registry rejects a form with a broken skill reference
+ok 71 - R15: registry rejects a form with a broken skill reference
+  ---
+  duration_ms: 46.355011
+  type: 'test'
+  ...
+# Subtest: R16: a scripted draw also enforces 32-bit generator limits
+ok 72 - R16: a scripted draw also enforces 32-bit generator limits
+  ---
+  duration_ms: 0.15585
+  type: 'test'
+  ...
+# Subtest: RNG-01 same seed gives same sequence; different seed differs; script is exact
+ok 73 - RNG-01 same seed gives same sequence; different seed differs; script is exact
+  ---
+  duration_ms: 0.229618
+  type: 'test'
+  ...
+# Subtest: ENGINE-01 STRICT returns UNSUPPORTED for battle skill and logs all params
+ok 74 - ENGINE-01 STRICT returns UNSUPPORTED for battle skill and logs all params
+  ---
+  duration_ms: 26.294761
+  type: 'test'
+  ...
+# Subtest: ENGINE-02 EXPERIMENTAL Susanoo 21031 uses raw x/y/z and applies documented experimental plan
+ok 75 - ENGINE-02 EXPERIMENTAL Susanoo 21031 uses raw x/y/z and applies documented experimental plan
+  ---
+  duration_ms: 25.649398
+  type: 'test'
+  ...
+# Subtest: ENGINE-03 EXPERIMENTAL 22348 (16,80,50) and decimal skill 22000: no decimal truncation
+ok 76 - ENGINE-03 EXPERIMENTAL 22348 (16,80,50) and decimal skill 22000: no decimal truncation
+  ---
+  duration_ms: 51.096879
+  type: 'test'
+  ...
+# Subtest: ENGINE-04 type13 display shows y twice but experimental raw rule uses z for enemy reduction
+ok 77 - ENGINE-04 type13 display shows y twice but experimental raw rule uses z for enemy reduction
+  ---
+  duration_ms: 37.280888
+  type: 'test'
+  ...
+# Subtest: INT-01 type4 duplicate enemy condition; type38 seal + BP difference only when self higher
+ok 78 - INT-01 type4 duplicate enemy condition; type38 seal + BP difference only when self higher
+  ---
+  duration_ms: 80.461602
+  type: 'test'
+  ...
+# Subtest: INT-02 poison blocks revival; type30 death trigger disables enemy ninjutsu only on death phase
+ok 79 - INT-02 poison blocks revival; type30 death trigger disables enemy ninjutsu only on death phase
+  ---
+  duration_ms: 65.473857
+  type: 'test'
+  ...
+# Subtest: INT-03 type42 berserk grants immunity to ninjutsu and sets enemy BP to 1; type16 negates after enemy ninjutsu
+ok 80 - INT-03 type42 berserk grants immunity to ninjutsu and sets enemy BP to 1; type16 negates after enemy ninjutsu
+  ---
+  duration_ms: 57.978235
+  type: 'test'
+  ...
+# Subtest: ENGINE-05 server replay record and buff tick/log behavior
+ok 81 - ENGINE-05 server replay record and buff tick/log behavior
+  ---
+  duration_ms: 26.022884
+  type: 'test'
+  ...
+# Subtest: elimination before ordinary action: initial KO
+ok 82 - elimination before ordinary action: initial KO
+  ---
+  duration_ms: 8.639032
+  type: 'test'
+  ...
+# Subtest: elimination before ordinary action: deferred debt
+ok 83 - elimination before ordinary action: deferred debt
+  ---
+  duration_ms: 7.770904
+  type: 'test'
+  ...
+# Subtest: STAT-01 level-1 displayed stats match source data for anchors
+ok 84 - STAT-01 level-1 displayed stats match source data for anchors
+  ---
+  duration_ms: 0.269131
+  type: 'test'
+  ...
+# Subtest: STAT-02 floor growth per level and rebirth coefficient from config.rebirth
+ok 85 - STAT-02 floor growth per level and rebirth coefficient from config.rebirth
+  ---
+  duration_ms: 0.175908
+  type: 'test'
+  ...
+# Subtest: EVO-01 Sakura commem chain 15143 -> 16143 -> 17143 with costs
+ok 86 - EVO-01 Sakura commem chain 15143 -> 16143 -> 17143 with costs
+  ---
+  duration_ms: 0.157393
+  type: 'test'
+  ...
+# Subtest: EVO-02 4★->5★ and 5★->6★ costs across the 437 steps
+ok 87 - EVO-02 4★->5★ and 5★->6★ costs across the 437 steps
+  ---
+  duration_ms: 0.18788
+  type: 'test'
+  ...
+# Subtest: ANCHOR-01 Sasuke 10117 / commem 15117 use Susanoo 21031 / 22348
+ok 88 - ANCHOR-01 Sasuke 10117 / commem 15117 use Susanoo 21031 / 22348
+  ---
+  duration_ms: 0.098012
+  type: 'test'
+  ...
+1..88
+# tests 88
+# suites 0
+# pass 88
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1708.856379

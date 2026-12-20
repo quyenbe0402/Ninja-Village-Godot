@@ -1,0 +1,219 @@
+[
+  {
+    "name": "type42_naruto_sasuke_death",
+    "mode": "EXPERIMENTAL",
+    "outcome": "max_rounds",
+    "allied": [
+      [
+        "sasuke",
+        0,
+        false,
+        []
+      ],
+      [
+        "naruto",
+        1000,
+        true,
+        [
+          "berserk",
+          "immuneNinjutsu"
+        ]
+      ]
+    ],
+    "enemy": [
+      [
+        "e",
+        1,
+        true,
+        []
+      ]
+    ],
+    "events": 31
+  },
+  {
+    "name": "poison_stacks_blocks_revival",
+    "mode": "EXPERIMENTAL",
+    "outcome": "max_rounds",
+    "allied": [
+      [
+        "a",
+        0,
+        false,
+        [
+          "poison"
+        ]
+      ],
+      [
+        "b",
+        1000,
+        true,
+        []
+      ]
+    ],
+    "enemy": [
+      [
+        "e",
+        1000,
+        true,
+        []
+      ]
+    ],
+    "events": 33
+  },
+  {
+    "name": "silence_blocks_then_expires",
+    "mode": "EXPERIMENTAL",
+    "outcome": "max_rounds",
+    "allied": [
+      [
+        "a",
+        1000,
+        true,
+        []
+      ]
+    ],
+    "enemy": [
+      [
+        "e",
+        1300,
+        true,
+        []
+      ]
+    ],
+    "events": 25
+  },
+  {
+    "name": "victory_and_after_battle",
+    "mode": "EXPERIMENTAL",
+    "outcome": "allies_win",
+    "allied": [
+      [
+        "a",
+        2830,
+        true,
+        []
+      ]
+    ],
+    "enemy": [
+      [
+        "e",
+        0,
+        false,
+        [
+          "seal"
+        ]
+      ]
+    ],
+    "events": 24
+  },
+  {
+    "name": "next_turn_debt",
+    "mode": "EXPERIMENTAL",
+    "outcome": "max_rounds",
+    "allied": [
+      [
+        "a",
+        960,
+        true,
+        []
+      ]
+    ],
+    "enemy": [
+      [
+        "e",
+        10000,
+        true,
+        []
+      ]
+    ],
+    "events": 13
+  },
+  {
+    "name": "enemy_ninjutsu_reaction_copy",
+    "mode": "EXPERIMENTAL",
+    "outcome": "max_rounds",
+    "allied": [
+      [
+        "a",
+        1300,
+        true,
+        []
+      ]
+    ],
+    "enemy": [
+      [
+        "e",
+        1300,
+        true,
+        []
+      ]
+    ],
+    "events": 23
+  },
+  {
+    "name": "type13_21004_model_A",
+    "mode": "EXPERIMENTAL",
+    "outcome": "max_rounds",
+    "allied": [
+      [
+        "a",
+        1150,
+        true,
+        []
+      ]
+    ],
+    "enemy": [
+      [
+        "e",
+        850,
+        true,
+        []
+      ]
+    ],
+    "events": 8
+  },
+  {
+    "name": "type13_21004_model_B_default",
+    "mode": "EXPERIMENTAL",
+    "outcome": "max_rounds",
+    "allied": [
+      [
+        "a",
+        1150,
+        true,
+        []
+      ]
+    ],
+    "enemy": [
+      [
+        "e",
+        1000,
+        true,
+        []
+      ]
+    ],
+    "events": 8
+  },
+  {
+    "name": "strict_simulation_rejected",
+    "mode": "STRICT",
+    "outcome": "unsupported",
+    "allied": [
+      [
+        "a",
+        1000,
+        null,
+        []
+      ]
+    ],
+    "enemy": [
+      [
+        "e",
+        1000,
+        null,
+        []
+      ]
+    ],
+    "events": 1
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "schema": "ninja-village/phase03/differential-fixtures",
+  "fixtures": 1200,
+  "directSkills": 498,
+  "coveredSkills": 498,
+  "missingSkills": [],
+  "types": 26,
+  "coveredTypes": 26,
+  "breakdown": {
+    "perSkill": 498,
+    "perType": 26,
+    "mixed": 676
+  }
+}

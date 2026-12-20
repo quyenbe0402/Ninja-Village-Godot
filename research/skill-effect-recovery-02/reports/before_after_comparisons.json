@@ -1,0 +1,1210 @@
+{
+  "schema": "skill-effect-recovery-02/before-after-comparisons/v1",
+  "generatedAt": "2026-12-19T05:30:27.117Z",
+  "patchComparison": [
+    {
+      "testGroup": "Original skill tests (Phase 01 copy)",
+      "before": "28/28 PASS (work/original_28.txt)",
+      "after": "28/28 PASS in combined 66 tests"
+    },
+    {
+      "testGroup": "GPT review tests before patch",
+      "before": "2/16 PASS, 14 FAIL (work/review01_before.txt)",
+      "after": "16/16 PASS (work/review01_after.txt)"
+    },
+    {
+      "testGroup": "Combined engine tests after patch + Phase 02 additions",
+      "before": "28 original + 2/16 review = 30/44 PASS",
+      "after": "66/66 PASS (44 existing + 18 multi-turn + 4 type13)"
+    },
+    {
+      "testGroup": "STRICT scan all 6,477 records",
+      "before": "Phase 01 boundary had 1,737 non-direct IDs entering EXPERIMENTAL branch (per REVIEW.md)",
+      "after": "6,477/6,477 UNSUPPORTED with 0 mutation and 0 RNG consumption"
+    },
+    {
+      "testGroup": "Non-direct IDs in EXPERIMENTAL",
+      "before": "1,737 non-direct IDs could enter experimental path (REVIEW.md)",
+      "after": "5,979/5,979 rejected before RNG/state mutation, including forged object input"
+    },
+    {
+      "testGroup": "Naruto target identification",
+      "before": "Tsunade 10106/15106 could be used as Naruto fallback (R04/R05)",
+      "after": "Only isNaruto === true is accepted; Tsunade tests are skipped safely"
+    },
+    {
+      "testGroup": "Historical log integrity",
+      "before": "Poison stack count and buff duration log values could mutate retroactively (R06/R07)",
+      "after": "structuredClone snapshots; regression R06/R07 and SIM-13 pass"
+    },
+    {
+      "testGroup": "Vietnamese type 38 percent display",
+      "before": "One percent sign missing in VN template (R10)",
+      "after": "Both percent signs retained; raw template kept"
+    },
+    {
+      "testGroup": "RNG bound validation",
+      "before": "Scripted draw could bypass 32-bit upper-bound validation (R16)",
+      "after": "Scripted and normal draw validate 1..2^32; R16 passes"
+    },
+    {
+      "testGroup": "Phase 03.1 regression",
+      "before": "Historical archived run: 42 core + 4 app + 273 hardening = 319/319 PASS",
+      "after": "Re-run in current workspace: 42/42 core, 4/4 app, 273/273 hardening = 319/319 PASS"
+    }
+  ],
+  "battleStateBeforeAfter": [
+    {
+      "name": "type42_naruto_sasuke_death",
+      "mode": "EXPERIMENTAL",
+      "outcome": "max_rounds",
+      "initial": {
+        "allies": [
+          {
+            "id": "sasuke",
+            "power": 100,
+            "alive": true
+          },
+          {
+            "id": "naruto",
+            "power": 1000,
+            "alive": true
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "alive": true
+          }
+        ]
+      },
+      "final": {
+        "allies": [
+          {
+            "id": "sasuke",
+            "power": 0,
+            "alive": false,
+            "statuses": {}
+          },
+          {
+            "id": "naruto",
+            "power": 1000,
+            "alive": true,
+            "statuses": {
+              "berserk": {
+                "sourceSkillId": 21410,
+                "duration": null,
+                "immunity": "ninjutsu"
+              },
+              "immuneNinjutsu": {
+                "sourceSkillId": 21410,
+                "duration": null
+              }
+            }
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1,
+            "alive": true,
+            "statuses": {}
+          }
+        ]
+      },
+      "keyEvents": [
+        {
+          "seq": 6,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21408,
+          "target": "sasuke",
+          "op": "flag",
+          "before": 100,
+          "after": 100,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": "seal"
+        },
+        {
+          "seq": 7,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21408,
+          "target": "sasuke",
+          "op": "subPct",
+          "before": 100,
+          "after": 0,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 8,
+          "round": 1,
+          "kind": "unit.death",
+          "skillId": 21408,
+          "target": "sasuke",
+          "op": null,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 9,
+          "round": 1,
+          "kind": "skill.action.result",
+          "skillId": 21408,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 10,
+          "round": 1,
+          "kind": "trigger.start",
+          "skillId": 21410,
+          "target": null,
+          "op": null,
+          "outcome": null,
+          "reason": "commem_sasuke_died",
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 16,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21410,
+          "target": "naruto",
+          "op": "flag",
+          "before": 1000,
+          "after": 1000,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": "berserk"
+        },
+        {
+          "seq": 17,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21410,
+          "target": "e",
+          "op": "set",
+          "before": 1000,
+          "after": 1,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 18,
+          "round": 1,
+          "kind": "skill.action.result",
+          "skillId": 21410,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 25,
+          "round": 2,
+          "kind": "effect.blocked_immunity",
+          "skillId": 21408,
+          "target": "naruto",
+          "op": null,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": "seal"
+        },
+        {
+          "seq": 27,
+          "round": 2,
+          "kind": "skill.action.result",
+          "skillId": 21408,
+          "target": null,
+          "op": null,
+          "outcome": "blocked",
+          "reason": "hostile effect blocked by immunity or counter",
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 29,
+          "kind": "buff.expire",
+          "skillId": null,
+          "target": null,
+          "op": null,
+          "before": {
+            "sourceSkillId": 21408,
+            "duration": 1
+          },
+          "after": null,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": "seal"
+        }
+      ]
+    },
+    {
+      "name": "poison_stacks_blocks_revival",
+      "mode": "EXPERIMENTAL",
+      "outcome": "max_rounds",
+      "initial": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 100,
+            "alive": true
+          },
+          {
+            "id": "b",
+            "power": 1000,
+            "alive": true
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "alive": true
+          }
+        ]
+      },
+      "final": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 0,
+            "alive": false,
+            "statuses": {
+              "poison": {
+                "sourceSkillId": 21336,
+                "count": 2
+              }
+            }
+          },
+          {
+            "id": "b",
+            "power": 1000,
+            "alive": true,
+            "statuses": {}
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "alive": true,
+            "statuses": {}
+          }
+        ]
+      },
+      "keyEvents": [
+        {
+          "seq": 6,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21336,
+          "target": "a",
+          "op": "flag",
+          "before": 100,
+          "after": 100,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": "poison"
+        },
+        {
+          "seq": 7,
+          "round": 1,
+          "kind": "skill.action.result",
+          "skillId": 21336,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 12,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21336,
+          "target": "a",
+          "op": "flag",
+          "before": 100,
+          "after": 100,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": "poison"
+        },
+        {
+          "seq": 13,
+          "round": 1,
+          "kind": "skill.action.result",
+          "skillId": 21336,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 18,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21408,
+          "target": "a",
+          "op": "flag",
+          "before": 100,
+          "after": 100,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": "seal"
+        },
+        {
+          "seq": 19,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21408,
+          "target": "a",
+          "op": "subPct",
+          "before": 100,
+          "after": 0,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 20,
+          "round": 1,
+          "kind": "unit.death",
+          "skillId": 21408,
+          "target": "a",
+          "op": null,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 21,
+          "round": 1,
+          "kind": "skill.action.result",
+          "skillId": 21408,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 29,
+          "round": 2,
+          "kind": "skill.action.result",
+          "skillId": 21006,
+          "target": null,
+          "op": null,
+          "outcome": "skipped",
+          "reason": "no effect applied",
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 31,
+          "kind": "buff.expire",
+          "skillId": null,
+          "target": null,
+          "op": null,
+          "before": {
+            "sourceSkillId": 21408,
+            "duration": 1
+          },
+          "after": null,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": "seal"
+        }
+      ]
+    },
+    {
+      "name": "silence_blocks_then_expires",
+      "mode": "EXPERIMENTAL",
+      "outcome": "max_rounds",
+      "initial": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "alive": true
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "alive": true
+          }
+        ]
+      },
+      "final": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "alive": true,
+            "statuses": {}
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1300,
+            "alive": true,
+            "statuses": {}
+          }
+        ]
+      },
+      "keyEvents": [
+        {
+          "seq": 6,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21229,
+          "target": "e",
+          "op": "flag",
+          "before": 1000,
+          "after": 1000,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": "silence"
+        },
+        {
+          "seq": 7,
+          "round": 1,
+          "kind": "skill.action.result",
+          "skillId": 21229,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 9,
+          "round": 1,
+          "kind": "skill.action.result",
+          "skillId": 21003,
+          "target": null,
+          "op": null,
+          "outcome": "blocked",
+          "reason": "blocked by status silence",
+          "blockedBy": "silence",
+          "status": null
+        },
+        {
+          "seq": 14,
+          "round": 2,
+          "kind": "skill.action.result",
+          "skillId": 21003,
+          "target": null,
+          "op": null,
+          "outcome": "blocked",
+          "reason": "blocked by status silence",
+          "blockedBy": "silence",
+          "status": null
+        },
+        {
+          "seq": 16,
+          "kind": "buff.expire",
+          "skillId": null,
+          "target": null,
+          "op": null,
+          "before": {
+            "sourceSkillId": 21229,
+            "duration": 1
+          },
+          "after": null,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": "silence"
+        },
+        {
+          "seq": 23,
+          "round": 3,
+          "kind": "skill.experimental.action",
+          "skillId": 21003,
+          "target": "e",
+          "op": "addPct",
+          "before": 1000,
+          "after": 1300,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 24,
+          "round": 3,
+          "kind": "skill.action.result",
+          "skillId": 21003,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        }
+      ]
+    },
+    {
+      "name": "victory_and_after_battle",
+      "mode": "EXPERIMENTAL",
+      "outcome": "allies_win",
+      "initial": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 2000,
+            "alive": true
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "alive": true
+          }
+        ]
+      },
+      "final": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 2830,
+            "alive": true,
+            "statuses": {}
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 0,
+            "alive": false,
+            "statuses": {
+              "seal": {
+                "sourceSkillId": 21408,
+                "duration": 1
+              }
+            }
+          }
+        ]
+      },
+      "keyEvents": [
+        {
+          "seq": 6,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21408,
+          "target": "e",
+          "op": "flag",
+          "before": 1000,
+          "after": 1000,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": "seal"
+        },
+        {
+          "seq": 7,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21408,
+          "target": "e",
+          "op": "subPct",
+          "before": 1000,
+          "after": 0,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 8,
+          "round": 1,
+          "kind": "unit.death",
+          "skillId": 21408,
+          "target": "e",
+          "op": null,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 9,
+          "round": 1,
+          "kind": "skill.action.result",
+          "skillId": 21408,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 13,
+          "round": 1,
+          "kind": "trigger.start",
+          "skillId": 21017,
+          "target": null,
+          "op": null,
+          "outcome": null,
+          "reason": "battle_won",
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 17,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21017,
+          "target": "a",
+          "op": "flag",
+          "before": 2000,
+          "after": 2000,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": "revivedAfterVictory"
+        },
+        {
+          "seq": 18,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21017,
+          "target": "a",
+          "op": "addPct",
+          "before": 2000,
+          "after": 2500,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 19,
+          "round": 1,
+          "kind": "skill.action.result",
+          "skillId": 21017,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 20,
+          "round": 1,
+          "kind": "trigger.start",
+          "skillId": 21333,
+          "target": null,
+          "op": null,
+          "outcome": null,
+          "reason": "battle_ended",
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 23,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21333,
+          "target": "a",
+          "op": "addPct",
+          "before": 2500,
+          "after": 2830,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 24,
+          "round": 1,
+          "kind": "skill.action.result",
+          "skillId": 21333,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        }
+      ]
+    },
+    {
+      "name": "next_turn_debt",
+      "mode": "EXPERIMENTAL",
+      "outcome": "max_rounds",
+      "initial": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "alive": true
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 10000,
+            "alive": true
+          }
+        ]
+      },
+      "final": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 960,
+            "alive": true,
+            "statuses": {}
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 10000,
+            "alive": true,
+            "statuses": {}
+          }
+        ]
+      },
+      "keyEvents": [
+        {
+          "seq": 5,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21031,
+          "target": "a",
+          "op": "addPct",
+          "before": 1000,
+          "after": 1600,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 6,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21031,
+          "target": "a",
+          "op": "flag",
+          "before": 1600,
+          "after": 1600,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": "nextTurnDebtPct"
+        },
+        {
+          "seq": 7,
+          "round": 1,
+          "kind": "skill.action.result",
+          "skillId": 21031,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 10,
+          "round": 2,
+          "kind": "unit.next_turn_debt",
+          "skillId": null,
+          "target": "a",
+          "op": null,
+          "before": 1600,
+          "after": 960,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        }
+      ]
+    },
+    {
+      "name": "enemy_ninjutsu_reaction_copy",
+      "mode": "EXPERIMENTAL",
+      "outcome": "max_rounds",
+      "initial": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "alive": true
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "alive": true
+          }
+        ]
+      },
+      "final": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1300,
+            "alive": true,
+            "statuses": {}
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1300,
+            "alive": true,
+            "statuses": {}
+          }
+        ]
+      },
+      "keyEvents": [
+        {
+          "seq": 5,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21003,
+          "target": "e",
+          "op": "addPct",
+          "before": 1000,
+          "after": 1300,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 6,
+          "round": 1,
+          "kind": "skill.action.result",
+          "skillId": 21003,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 7,
+          "round": 1,
+          "kind": "trigger.start",
+          "skillId": 21034,
+          "target": null,
+          "op": null,
+          "outcome": null,
+          "reason": "enemy_ninjutsu_triggered",
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 12,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21034,
+          "target": "a",
+          "op": "flag",
+          "before": 1000,
+          "after": 1000,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": "copiedNinjutsu"
+        },
+        {
+          "seq": 13,
+          "round": 1,
+          "kind": "skill.action.result",
+          "skillId": 21034,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 21,
+          "round": 2,
+          "kind": "skill.experimental.action",
+          "skillId": 21003,
+          "target": "a",
+          "op": "addPct",
+          "before": 1000,
+          "after": 1300,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 22,
+          "round": 2,
+          "kind": "skill.action.result",
+          "skillId": 21003,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        }
+      ]
+    },
+    {
+      "name": "type13_21004_model_A",
+      "mode": "EXPERIMENTAL",
+      "outcome": "max_rounds",
+      "initial": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "alive": true
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "alive": true
+          }
+        ]
+      },
+      "final": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1150,
+            "alive": true,
+            "statuses": {}
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 850,
+            "alive": true,
+            "statuses": {}
+          }
+        ]
+      },
+      "keyEvents": [
+        {
+          "seq": 5,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21004,
+          "target": "a",
+          "op": "addPct",
+          "before": 1000,
+          "after": 1150,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 6,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21004,
+          "target": "e",
+          "op": "subPct",
+          "before": 1000,
+          "after": 850,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 7,
+          "round": 1,
+          "kind": "skill.action.result",
+          "skillId": 21004,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        }
+      ]
+    },
+    {
+      "name": "type13_21004_model_B_default",
+      "mode": "EXPERIMENTAL",
+      "outcome": "max_rounds",
+      "initial": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "alive": true
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "alive": true
+          }
+        ]
+      },
+      "final": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1150,
+            "alive": true,
+            "statuses": {}
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "alive": true,
+            "statuses": {}
+          }
+        ]
+      },
+      "keyEvents": [
+        {
+          "seq": 5,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21004,
+          "target": "a",
+          "op": "addPct",
+          "before": 1000,
+          "after": 1150,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 6,
+          "round": 1,
+          "kind": "skill.experimental.action",
+          "skillId": 21004,
+          "target": "e",
+          "op": "subPct",
+          "before": 1000,
+          "after": 1000,
+          "outcome": null,
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        },
+        {
+          "seq": 7,
+          "round": 1,
+          "kind": "skill.action.result",
+          "skillId": 21004,
+          "target": null,
+          "op": null,
+          "outcome": "applied",
+          "reason": null,
+          "blockedBy": null,
+          "status": null
+        }
+      ]
+    },
+    {
+      "name": "strict_simulation_rejected",
+      "mode": "STRICT",
+      "outcome": "unsupported",
+      "initial": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "alive": true
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "alive": true
+          }
+        ]
+      },
+      "final": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000
+          }
+        ]
+      },
+      "keyEvents": [
+        {
+          "seq": 1,
+          "kind": "battle.sim.unsupported",
+          "skillId": null,
+          "target": null,
+          "op": null,
+          "outcome": null,
+          "reason": "multi-turn simulation is EXPERIMENTAL_ONLY",
+          "blockedBy": null,
+          "status": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"skin": "ToggleSwitchSkin", "elements": [{"tag": "Image", "id": "", "source": "on_png", "rect": [0.0, 0.0, 0.0, 0.0], "source_down": "off_png"}, {"tag": "Image", "id": "", "source": "handle_png", "rect": [0.0, 0.0, 0.0, 0.0]}]}

@@ -1,0 +1,1 @@
+{"skin": "HSliderSkin", "elements": [{"tag": "Image", "id": "track", "source": "track_sb_png", "rect": [0.0, 637.0, 0.0, 6.0]}, {"tag": "Image", "id": "thumb", "source": "thumb_png", "rect": [0.0, 0.0, 0.0, 0.0]}]}

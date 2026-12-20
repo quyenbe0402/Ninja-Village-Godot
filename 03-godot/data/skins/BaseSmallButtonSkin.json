@@ -1,0 +1,1 @@
+{"skin": "BaseSmallButtonSkin", "elements": [{"tag": "Image", "id": "", "source": "commonUI_json.basebuttonbg", "rect": [0.0, 0.0, 0.0, 0.0]}, {"tag": "Label", "id": "labelDisplay", "source": "", "rect": [8.0, 0.0, 704.0, 0.0]}, {"tag": "Image", "id": "iconDisplay", "source": "", "rect": [0.0, 0.0, 0.0, 0.0]}]}

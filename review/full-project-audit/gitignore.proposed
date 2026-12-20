@@ -1,0 +1,100 @@
+# --- Đề xuất .gitignore cho repository Ninja-Village-Godot ---
+# Không commit bản build, asset gốc bên thứ ba, work/evidence nặng, cache hoặc dữ liệu riêng tư.
+
+# Dependencies / cache / build caches
+node_modules/
+__pycache__/
+*.py[cod]
+.godot/
+*.uid.tmp
+*.tmp
+*.log.tmp
+
+# Third-party APK/assets (không phân phối lại)
+00-nguon/
+01-boc-tach/
+02-du-lieu/
+Ninja-C81-Recovery-02-verified/
+Ninja-C81-Recovery-02-verified.zip
+Bản tải về/
+*.apk
+*.apk.idsig
+*.aab
+*.obb
+*.dex
+*.so
+*.jar
+*.class
+
+# Build output / extracted atlas
+03-godot/build/
+03-godot/egret/
+03-godot/.godot/
+research/phase03-c81/godot/.godot/
+
+# Video / audio / ảnh bằng chứng lớn
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.ogg
+*.h264
+*.gbf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.ico
+*.ttf
+*.otf
+*.woff
+*.woff2
+06-tai-lieu/moc/
+06-tai-lieu/video-f1/
+06-tai-lieu/video-f2/
+
+# Review packages / archive cũ (tái tạo được hoặc quá nặng)
+*.zip
+*.zip.sha256
+
+# Work / evidence / raw capture / thư viện bên thứ ba
+research/work/
+research/decompiled/
+research/evidence/
+research/capture-*/
+research/**/work/
+research/**/evidence/
+research/**/raw/
+research/collection/images/
+research/collection/recovery02/
+research/phase02/prototypes/movie*.jsonl
+research/phase03-c81/logs/js_differential_results.jsonl
+research/android-client-check/work/
+
+# Dữ liệu nhạy cảm / riêng tư
+.env
+.env.*
+*.env
+*.keystore
+*.jks
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.p8
+*credential*
+*auth.json
+*secret*
+inspection.private.json
+hwMagicConfig.json
+research/capture-dgktqf2b/
+
+# Hệ điều hành / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

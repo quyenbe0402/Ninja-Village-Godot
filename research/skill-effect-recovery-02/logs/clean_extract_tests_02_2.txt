@@ -1,0 +1,281 @@
+BATTLE_FORMULA_RECOVERY.md: OK
+BOND_DATA.json: OK
+BOND_SYSTEM_REPORT.md: OK
+CHANGELOG.md: OK
+CLIENT_SERVER_RESPONSIBILITY.md: OK
+COVERAGE_CORRECTION_02_2.md: OK
+FAILED_SEEDS.json: OK
+GAMEPLAY_EVIDENCE_REPORT.md: OK
+IMPLEMENTATION_COVERAGE.json: OK
+INDEPENDENT_REVIEW_FINDINGS.md: OK
+MULTI_TURN_BATTLE_REPORT.md: OK
+MULTI_TURN_COVERAGE_CORRECTED.json: OK
+PHASE_02_1_REWORK_REPORT.md: OK
+PHASE_02_2_REPORT.md: OK
+REGRESSION_TEST_RESULTS.md: OK
+RESOURCE_INVENTORY.json: OK
+REVIEW_FIXES.md: OK
+SKILL_498_AUDIT.json: OK
+SKILL_DATABASE_C81.json: OK
+SKILL_EFFECT_RECOVERY_02_REPORT.md: OK
+SKILL_EFFECT_RECOVERY_REPORT.md: OK
+SKILL_EXECUTION_ORDER.md: OK
+SKILL_PARAMETER_MAPPING.json: OK
+SKILL_TYPE_26_MATRIX.json: OK
+STATUS_CONSUMPTION_REPORT.md: OK
+STATUS_EFFECT_INTERACTION_MATRIX.json: OK
+STRESS_TEST_RESULTS.json: OK
+TEST_RESULTS.md: OK
+TRIGGER_PRIORITY_REPORT.md: OK
+TYPE_13_INVESTIGATION.md: OK
+UNIT_IDENTITY_REPORT.md: OK
+UNKNOWN_MECHANICS.md: OK
+UPDATED_SKILLS_REPORT.md: OK
+VIETNAMESE_LOCALIZATION_REPORT.md: OK
+data/analysis_stats.json: OK
+data/decimal_params.json: OK
+data/decoded_EN/base_skill_desc.json: OK
+data/decoded_EN/bodyskill.json: OK
+data/decoded_EN/config.json: OK
+data/decoded_EN/exp.json: OK
+data/decoded_EN/hero.json: OK
+data/decoded_EN/item.json: OK
+data/decoded_EN/pet.json: OK
+data/decoded_EN/randomskill_desc.json: OK
+data/decoded_EN/skill.json: OK
+data/decoded_EN/skill_desc.json: OK
+data/decoded_EN/tip.json: OK
+data/decoded_EN/user.json: OK
+data/decoded_ID/base_skill_desc.json: OK
+data/decoded_ID/config.json: OK
+data/decoded_ID/hero.json: OK
+data/decoded_ID/randomskill_desc.json: OK
+data/decoded_ID/skill.json: OK
+data/decoded_ID/skill_desc.json: OK
+data/decoded_VN/base_skill_desc.json: OK
+data/decoded_VN/config.json: OK
+data/decoded_VN/hero.json: OK
+data/decoded_VN/randomskill_desc.json: OK
+data/decoded_VN/skill.json: OK
+data/decoded_VN/skill_desc.json: OK
+data/evolution_steps_437.json: OK
+data/hero_forms_873.json: OK
+data/localization_stats.json: OK
+data/skill_types_26_summary.json: OK
+data/updated_skills_summary.json: OK
+engine/battle_sim.mjs: OK
+engine/bonds.mjs: OK
+engine/buffs.mjs: OK
+engine/database.mjs: OK
+engine/description.mjs: OK
+engine/index.mjs: OK
+engine/rng.mjs: OK
+engine/skill_engine.mjs: OK
+engine/stats.mjs: OK
+engine/targeting.mjs: OK
+engine/triggers.mjs: OK
+evidence/arm64_key_disassembly.txt: OK
+evidence/pseudo_c/0050aa50_ReturnBaseData_performHeroSkillOnSquad.c: OK
+evidence/pseudo_c/0050c9ec_ReturnBaseData_isHeroSkillActivated_full.c: OK
+evidence/pseudo_c/0050da94_ReturnBaseData_isArmedHeroSkillActivated.c: OK
+evidence/pseudo_c/0050dc58_ReturnBaseData_isTeamHeroSkillActivated_full.c: OK
+evidence/pseudo_c/0050ec68_ReturnBaseData_isTeamHeroSkillActivated.c: OK
+evidence/pseudo_c/005299dc_NJStatic_getCardJsonByInt.c: OK
+evidence/pseudo_c/0052a558_NJStatic_getBodySkillByLevel.c: OK
+evidence/pseudo_c/0052a7b0_NJStatic_getHeroStaticAttackAndDefenseByLevel.c: OK
+evidence/pseudo_c/0052accc_NJStatic_toughByLevel.c: OK
+evidence/pseudo_c/0052b644_NJStatic_getSkillMeta.c: OK
+evidence/pseudo_c/0052b660_NJStatic_isDefendBeforeAttack.c: OK
+evidence/pseudo_c/0052bdd4_NJStatic_isDefendBeforeAttack_int.c: OK
+evidence/pseudo_c/0052c5bc_ReturnBaseData_isHeroSkillActivated.c: OK
+evidence/pseudo_c/007396b4_NinjaWarsProcessLayer_delaySkillState_1.c: OK
+evidence/pseudo_c/00739fd8_NinjaWarsProcessLayer_delaySkillState_3.c: OK
+evidence/pseudo_c/0073b580_NinjaWarsProcessLayer_showSkillTimes.c: OK
+evidence/pseudo_c/0073c480_NinjaWarsProcessLayer_afterSkillFightState.c: OK
+evidence/pseudo_c/0073c768_NinjaWarsProcessLayer_delaySkillState_2.c: OK
+evidence/pseudo_c/0073c76c_NinjaWarsProcessLayer_delaySkillState_4.c: OK
+evidence/pseudo_c/007577f8_NinjaWarsProcessLayer_defenderAfterFight.c: OK
+evidence/pseudo_c/007579a4_NinjaWarsProcessLayer_attackerAfterFight.c: OK
+evidence/pseudo_c/00757b38_NinjaWarsProcessLayer_showAfterSkills.c: OK
+evidence/pseudo_c/0075e844_NinjaWarsProcessLayer_skillFightState.c: OK
+evidence/pseudo_c/0075ef00_NinjaWarsProcessLayer_defenderFight.c: OK
+evidence/pseudo_c/0075f148_NinjaWarsProcessLayer_attackerFight.c: OK
+evidence/pseudo_c/007692f0_NinjaWarsProcessLayer_delaySkillState_0.c: OK
+evidence/pseudo_c/0076d0b4_ReturnWarsProcessData_getWarsProcessData.c: OK
+evidence/pseudo_c/0077acd0_ReturnWarsProcessData_playWars.c: OK
+evidence/pseudo_c/0077ce90_ReturnWarsProcessData_getProcessUseful.c: OK
+evidence/pseudo_c/0077dae8_ReturnWarsProcessData_setNextHeroBuffStatusForSelf.c: OK
+evidence/pseudo_c/0077dc8c_ReturnWarsProcessData_setNextHeroBuffStatusForEnemy.c: OK
+evidence/pseudo_c/0077e1cc_ReturnWarsProcessData_getOneBuffStatus.c: OK
+evidence/pseudo_c/0077e2c4_ReturnWarsProcessData_setOneBuffStatus.c: OK
+evidence/pseudo_c/0077f6bc_ReturnWarsProcessData_checkWriteGroupBuff.c: OK
+evidence/pseudo_c/00780114_ReturnWarsProcessData_returnWarsProcessDataSuccess.c: OK
+evidence/pseudo_c/00858804_ScreenSkillIntroduce_getSkill.c: OK
+evidence/pseudo_c/0086bbd8_ThingSkillDescribe_init.c: OK
+logs/clean_extract_tests.txt: OK
+logs/clean_extract_tests_02_1.txt: OK
+logs/manifest_check_02_1.txt: OK
+logs/original_28.txt: OK
+logs/phase02_1_all_tests.txt: OK
+logs/phase02_1_audit_summary.json: OK
+logs/phase02_1_phase03_1_app.txt: OK
+logs/phase02_1_phase03_1_core.txt: OK
+logs/phase02_1_phase03_1_hardening.txt: OK
+logs/phase02_1_reproduce_stdout.txt: OK
+logs/phase02_1_reproduce_summary.json: OK
+logs/phase02_1_stress_stderr.log: OK
+logs/phase02_1_stress_stdout.json: OK
+logs/phase02_2_all_tests.txt: OK
+logs/phase02_2_audit_stderr.log: OK
+logs/phase02_2_audit_stdout.log: OK
+logs/phase02_2_phase03_1_app.txt: OK
+logs/phase02_2_phase03_1_core.txt: OK
+logs/phase02_2_phase03_1_hardening.txt: OK
+logs/phase02_2_reproduce_stdout.txt: OK
+logs/phase02_2_stress_stderr.log: OK
+logs/phase02_2_stress_stdout.json: OK
+logs/phase02_all_tests.txt: OK
+logs/phase02_audit_stdout.log: OK
+logs/phase02_audit_summary.json: OK
+logs/phase02_examples_summary.json: OK
+logs/phase02_multiturn.txt: OK
+logs/phase02_type13.txt: OK
+logs/phase02_type13_comparison.json: OK
+logs/phase03_1_app.txt: OK
+logs/phase03_1_core.txt: OK
+logs/phase03_1_hardening.txt: OK
+logs/review01_after.txt: OK
+logs/review01_before.txt: OK
+reports/PHASE_02_1_REPRODUCTIONS.json: OK
+reports/PHASE_02_2_REPRODUCTIONS.json: OK
+reports/TYPE_13_MODEL_COMPARISON.json: OK
+reports/before_after_comparisons.json: OK
+reports/phase02_1_representative_battle_logs.json: OK
+reports/sample_battle_logs.json: OK
+scripts/build_reports.py: OK
+scripts/export_data.py: OK
+scripts/ghidra/DecompileList.java: OK
+scripts/ghidra/PhaseC.java: OK
+scripts/ghidra/PhaseC2.java: OK
+scripts/ghidra/decompile_list.txt: OK
+scripts/ghidra/decompile_list_extra.txt: OK
+scripts/localization_scan.py: OK
+scripts/package.py: OK
+scripts/package_phase02.py: OK
+scripts/package_phase02_1.py: OK
+scripts/package_phase02_2.py: OK
+scripts/phase02_1_reproduce.mjs: OK
+scripts/phase02_1_scenarios.mjs: OK
+scripts/phase02_1_stress.mjs: OK
+scripts/phase02_2_reproduce.mjs: OK
+scripts/phase02_2_stress.mjs: OK
+scripts/phase02_audit.mjs: OK
+scripts/phase02_examples.mjs: OK
+scripts/phase02_type13.mjs: OK
+tests/bonds_updated.test.mjs: OK
+tests/database.test.mjs: OK
+tests/description.test.mjs: OK
+tests/phase02_1_regression.test.mjs: OK
+tests/phase02_2_hardening.test.mjs: OK
+tests/phase02_coverage.test.mjs: OK
+tests/phase02_multiturn.test.mjs: OK
+tests/phase02_type13.test.mjs: OK
+tests/review01.test.mjs: OK
+tests/rng_engine.test.mjs: OK
+tests/stats_evolution.test.mjs: OK
+MANIFEST_CLEAN_EXIT:0
+✔ BOND-01 skill0 condition type counts and structure (7.607842ms)
+✔ BOND-02 strict mode never applies inferred bonds; supported inferred checks work with allowInferred (1.892345ms)
+✔ BOND-03 unsupported condition types never silently activate in experimental mode (0.449948ms)
+✔ UPD-01 updatedSkills: 17,456 tuples, 2,378 unique IDs, all in skill.enc, prefixes 21-25 (11.19255ms)
+✔ UPD-02 per-form updatedSkills sums 0..1.45 and 15143 candidates keep raw decimal weights (1.784785ms)
+✔ DB-01 registry counts: 436 roots, 873 forms, 437 evolution steps, 498 direct skills, 26 types, 2378 updated IDs (12.764769ms)
+✔ DB-02 direct skill types are the required 26 types (0.32731ms)
+✔ DB-03 decimal params preserved in raw DB: 77 direct IDs / 125 fields; 1122 total IDs / 1487 fields (5.606544ms)
+✔ DB-04 no per-ninja skill hardcode in database: every form skill exists in skill.enc (12.867009ms)
+✔ DESC-01 normal Sasuke 21031 Susanoo: x=11,y=60,z=40 and exact display text (2.425569ms)
+✔ DESC-02 commemorative Sasuke 22348 Susanoo: x=16,y=80,z=50 (0.296031ms)
+✔ DESC-03 all 498 direct skills resolve in VI without leftover placeholders or truncation loss (57.59482ms)
+✔ DESC-04 display mapping branches: type4 uses y, type32 uses y, type38 uses x+z, type13 uses x+y+y (client display bug) (3.171488ms)
+✔ DESC-05 decimal params: display truncates toward zero, raw values stay decimal (0.27917ms)
+✔ ID-01 duplicate same-team ids act independently under automatic scheduling (31.38229ms)
+✔ ID-02 duplicate ids on opposing teams and during revival stay independent (32.384698ms)
+✔ ID-03 duplicate characters: different evolution stages and passive triggers stay separate (23.097366ms)
+✔ ID-04 explicit duplicate instanceId and ambiguous schedule references are rejected (23.117554ms)
+✔ STATUS-01 copiedNinjutsu is preserved while sealed and consumed only when the copied skill executes (20.760473ms)
+✔ STATUS-02 unsupported skill 21174 never consumes ninjutsuNegated, RNG, or state (23.239041ms)
+✔ STATUS-03 wrong phase is rejected before blocking status consumption (9.903138ms)
+✔ STATUS-04 copiedNinjutsu is preserved on roll failure and missing required target (18.692281ms)
+✔ STATUS-05 eligible blocked attempt consumes only ninjutsuNegated; later action executes (8.879031ms)
+✔ COVER-01 corrected multi-turn coverage is honest and excludes trigger-only and battle-ending exceptions (17.571513ms)
+✔ STRESS-01 deterministic stress report records at least 10,000 passed scenarios and no failed seeds (0.390688ms)
+✔ HARD-01 explicit instance IDs are pre-reserved across both teams; implicit IDs never collide (49.112288ms)
+✔ HARD-02 duplicate scheduled actions are rejected before execution; intentional extra actions are explicit (13.791922ms)
+✔ HARD-03 malformed numeric, identifier, state and round input is rejected before side effects (60.478892ms)
+✔ HARD-04 cross-round audit rejects same-round, wrong-target, wrong-source and out-of-order evidence (2.333617ms)
+✔ HARD-04B cross-round evidence remains true for real multi-turn scenarios of each evidence type (146.369634ms)
+✔ HARD-05 stress report covers the Phase 02.2 hardening categories with no failed seeds (0.5099ms)
+✔ AUDIT-01 SKILL_498_AUDIT records 6,477 STRICT rejections, 5,979 non-direct rejections, 498 direct rows and 0 original verified (29.144863ms)
+✔ AUDIT-02 coverage and type matrix keep all 26 types experimental and 0 verified (3.230027ms)
+✔ AUDIT-03 interaction matrix and type 13 comparison data are present and not promoted (0.824606ms)
+✔ SIM-01 STRICT isolation and no mutation/RNG in multi-turn simulation (26.26639ms)
+✔ SIM-02 deterministic results: same state + same seed => identical; different seed => different RNG (40.272612ms)
+✔ SIM-03 successful activation and failed activation observed separately (22.196859ms)
+✔ SIM-04 missing targets are skipped before RNG/state mutation; invalid schedule references are rejected before execution (12.014301ms)
+✔ SIM-05 wrong trigger phase does not execute or consume RNG (9.198205ms)
+✔ SIM-06 silence blocks skill activation in application and next rounds, then expires (11.463735ms)
+✔ SIM-07 seal blocks activation, expires after two round ticks, and HP/damage stays in sync (11.496787ms)
+✔ SIM-08 poison stacks and blocks revival; dead target stays dead (12.757996ms)
+✔ SIM-09 death trigger type30 disables enemy ninjutsu; type10 and non-poison revival sequences work (28.604756ms)
+✔ SIM-10 type42 triggers only for marked Naruto, grants immunity, and blocks later hostile effects (22.861127ms)
+✔ SIM-11 multiple simultaneous effects: type41 buffs allies and seals enemies (9.148192ms)
+✔ SIM-12 next-turn debt applies at start of next round only once and clears (9.263056ms)
+✔ SIM-13 buff expiration snapshots and historical log stay immutable (20.570701ms)
+✔ SIM-14 zero BP is normalized to dead and damage keeps power/alive in sync (8.964159ms)
+✔ SIM-15 victory and after-battle triggers run once each with explicit outcomes (8.873991ms)
+✔ SIM-16 copy skill lifecycle: copy is stored then consumed by next action (9.446307ms)
+✔ SIM-17 counter consumes one hostile effect and immunity blocks hostile effects (20.366219ms)
+✔ SIM-18 reaction triggers do not recurse or duplicate and unsupported skills stay isolated (17.263609ms)
+✔ TYPE13-01 all 63 direct type 13 records have y>0, z=0 and display x,y,y (1.41188ms)
+✔ TYPE13-02 isolated MODEL A (y) and MODEL B (z) for 21004 controlled scenarios (68.949732ms)
+✔ TYPE13-03 all 63 type 13 skills: MODEL A uses y, MODEL B default keeps z=0, neither is STRICT (47.778694ms)
+✔ TYPE13-04 default remains MODEL B; selecting MODEL A is explicit and never promoted (11.486317ms)
+✔ R01: STRICT rejects and logs all 6477 without mutation or RNG (77.193039ms)
+✔ R02: experimental boundary across the 5979 non-direct records (46.17099ms)
+✔ R03: object input cannot promote a non-direct ID (9.567012ms)
+✔ R04: Tsunade is never a fallback Naruto target (0.422737ms)
+✔ R05: type 42 does not grant Tsunade berserk or change enemy BP (9.543889ms)
+✔ R06: historical buff counts do not change after poison is reapplied (9.468659ms)
+✔ R07: expiry cannot rewrite duration in log (8.822024ms)
+✔ R08: enemy fallback is usable for a team flag (11.757031ms)
+✔ R09: invalid replay process is not accepted as an array (9.586428ms)
+✔ R10: Vietnamese type 38 must retain both percentage signs (8.861438ms)
+✔ R11: explicit wrong phase must not execute a during-battle action (8.732287ms)
+✔ R12: an absent skill is logged with no mutation (10.986106ms)
+✔ R13: all 63 type 13 plans expose unresolved y versus z (10.978121ms)
+✔ R14: all 498 direct IDs can be resolved without promoting any to STRICT (21.411666ms)
+✔ R15: registry rejects a form with a broken skill reference (51.141418ms)
+✔ R16: a scripted draw also enforces 32-bit generator limits (0.312472ms)
+✔ RNG-01 same seed gives same sequence; different seed differs; script is exact (2.030673ms)
+✔ ENGINE-01 STRICT returns UNSUPPORTED for battle skill and logs all params (50.207739ms)
+✔ ENGINE-02 EXPERIMENTAL Susanoo 21031 uses raw x/y/z and applies documented experimental plan (41.394241ms)
+✔ ENGINE-03 EXPERIMENTAL 22348 (16,80,50) and decimal skill 22000: no decimal truncation (74.752031ms)
+✔ ENGINE-04 type13 display shows y twice but experimental raw rule uses z for enemy reduction (36.730673ms)
+✔ INT-01 type4 duplicate enemy condition; type38 seal + BP difference only when self higher (97.283054ms)
+✔ INT-02 poison blocks revival; type30 death trigger disables enemy ninjutsu only on death phase (73.808664ms)
+✔ INT-03 type42 berserk grants immunity to ninjutsu and sets enemy BP to 1; type16 negates after enemy ninjutsu (68.807087ms)
+✔ ENGINE-05 server replay record and buff tick/log behavior (29.251541ms)
+✔ STAT-01 level-1 displayed stats match source data for anchors (7.079147ms)
+✔ STAT-02 floor growth per level and rebirth coefficient from config.rebirth (0.878617ms)
+✔ EVO-01 Sakura commem chain 15143 -> 16143 -> 17143 with costs (0.353769ms)
+✔ EVO-02 4★->5★ and 5★->6★ costs across the 437 steps (0.34893ms)
+✔ ANCHOR-01 Sasuke 10117 / commem 15117 use Susanoo 21031 / 22348 (0.230439ms)
+ℹ tests 86
+ℹ suites 0
+ℹ pass 86
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 664.369907
+NODE_TEST_EXIT:0

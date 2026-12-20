@@ -1,0 +1,3287 @@
+{
+  "summary": {
+    "unsupported": 323,
+    "supported": 22,
+    "experimental": 1
+  },
+  "rows": [
+    {
+      "owner": 6,
+      "id": 50149,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/6/50149",
+      "name": "Capture and Arrest",
+      "description": "In battle has a 15% chance to reduce opponent's ATK/DEF by 30% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 7,
+      "id": 50055,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/7/50055",
+      "name": "Healing Jutsu",
+      "description": "In battle if defeats other ninjas, the user has a 22% chance to recover ATK/DEF by 20% of initial points."
+    },
+    {
+      "owner": 8,
+      "id": 50126,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/8/50126",
+      "name": "Wolf Fang Over Fang",
+      "description": "In battle has a 20% chance to reduce opponent's ATK/DEF by 40%."
+    },
+    {
+      "owner": 9,
+      "id": 50150,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/9/50150",
+      "name": "Pillar Encirclement",
+      "description": "In battle if opponent releases ninjutsu (ninja techniques) in current round, the user has a 16% chance to be immune from the ninjutsu."
+    },
+    {
+      "owner": 10,
+      "id": 50126,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/10/50126",
+      "name": "Wolf Fang Over Fang",
+      "description": "In battle has a 12% chance to reduce opponent's ATK/DEF by 12%."
+    },
+    {
+      "owner": 11,
+      "id": 50151,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/11/50151",
+      "name": "Animal Cursed Seal",
+      "description": "In battle has a 6% chance to increase the user's ATK/DEF by 35%, next round ATK/DEF will drop to 25% of residual points."
+    },
+    {
+      "owner": 12,
+      "id": 50043,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/12/50043",
+      "name": "Silent Killing",
+      "description": "In battle has a 12% chance to reduce opponent's ATK/DEF by 12%."
+    },
+    {
+      "owner": 13,
+      "id": 50043,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/13/50043",
+      "name": "Silent Killing",
+      "description": "In battle has a 12% chance to reduce opponent's ATK/DEF by 12%."
+    },
+    {
+      "owner": 15,
+      "id": 50024,
+      "status": "supported",
+      "rule": {
+        "owner": 15,
+        "id": 50024,
+        "chance": 9,
+        "effect": "residual",
+        "percent": 60,
+        "remaining": 35,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/15/50024",
+      "name": "Susanoo",
+      "description": "In battle has a 9% chance to increase the user's ATK/DEF by 60%, next round ATK/DEF will drop to 35% residual points."
+    },
+    {
+      "owner": 15,
+      "id": 50109,
+      "status": "supported",
+      "rule": {
+        "owner": 15,
+        "id": 50109,
+        "chance": 18,
+        "effect": "copyPower",
+        "percent": 16,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/15/50109",
+      "name": "Flame Control",
+      "description": "In battle has a 18% chance to copy 16% of opponent's ATK/DEF points to user's own."
+    },
+    {
+      "owner": 16,
+      "id": 50110,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/16/50110",
+      "name": "Demon Fish",
+      "description": "In battle has a 20% chance to increase the user's ATK/DEF by 40% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 17,
+      "id": 50111,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/17/50111",
+      "name": "Piston Fist",
+      "description": "In battle has a 25% chance to increase the user's ATK/DEF by 25%."
+    },
+    {
+      "owner": 18,
+      "id": 50112,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/18/50112",
+      "name": "Tree Binding Death",
+      "description": "In battle has a 16% chance to reduce opponent's ATK/DEF by 16%."
+    },
+    {
+      "owner": 19,
+      "id": 50113,
+      "status": "supported",
+      "rule": {
+        "owner": 19,
+        "id": 50113,
+        "chance": 33,
+        "effect": "immune",
+        "percent": 0,
+        "trigger": "reaction"
+      },
+      "source": "NinjiaSkillInfo_En.json#/19/50113",
+      "name": "Giant Sand Burial",
+      "description": "In battle if opponent releases ninjutsu (ninja techniques) in current round, the user has a 33% chance to be immune from the ninjutsu."
+    },
+    {
+      "owner": 19,
+      "id": 50114,
+      "status": "supported",
+      "rule": {
+        "owner": 19,
+        "id": 50114,
+        "chance": 16,
+        "effect": "reduce",
+        "percent": 19,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/19/50114",
+      "name": "Sky Sand Defensive Wall",
+      "description": "In battle has a 16% chance to reduce opponent's ATK/DEF by 19%."
+    },
+    {
+      "owner": 20,
+      "id": 50115,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/20/50115",
+      "name": "White Eye",
+      "description": "In battle has a 16% chance to reduce opponent's ATK/DEF by 18%."
+    },
+    {
+      "owner": 21,
+      "id": 50032,
+      "status": "supported",
+      "rule": {
+        "owner": 21,
+        "id": 50032,
+        "chance": 9,
+        "effect": "residual",
+        "percent": 65,
+        "remaining": 40,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/21/50032",
+      "name": "Nine-Tails Chakra Mode",
+      "description": "In battle has a 9% chance to increase the user's ATK/DEF by 65%, next round ATK/DEF will drop to 40% of residual points."
+    },
+    {
+      "owner": 21,
+      "id": 50116,
+      "status": "supported",
+      "rule": {
+        "owner": 21,
+        "id": 50116,
+        "chance": 25,
+        "effect": "gearBoost",
+        "percent": 52,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/21/50116",
+      "name": "Rasen Shuriken",
+      "description": "In battle has a 25% chance to increase the user's ATK/DEF by 52% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 22,
+      "id": 50012,
+      "status": "supported",
+      "rule": {
+        "owner": 22,
+        "id": 50012,
+        "chance": 100,
+        "effect": "duplicate",
+        "percent": 28,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/22/50012",
+      "name": "Chakra Enhanced Strength",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases ATK/DEF by 28%."
+    },
+    {
+      "owner": 22,
+      "id": 50055,
+      "status": "supported",
+      "rule": {
+        "owner": 22,
+        "id": 50055,
+        "chance": 22,
+        "effect": "restore",
+        "percent": 20,
+        "trigger": "victory"
+      },
+      "source": "NinjiaSkillInfo_En.json#/22/50055",
+      "name": "Healing Jutsu",
+      "description": "In battle if defeats other ninjas, the user has a 22% chance to recover ATK/DEF by 20% of initial points."
+    },
+    {
+      "owner": 23,
+      "id": 50055,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/23/50055",
+      "name": "Healing Jutsu",
+      "description": "In battle if defeats other ninjas, the user has a 22% chance to recover ATK/DEF by 20% of initial points."
+    },
+    {
+      "owner": 24,
+      "id": 50117,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/24/50117",
+      "name": "Ink Clone Jutsu",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 16% chance to seize 52% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 25,
+      "id": 50118,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/25/50118",
+      "name": "Puppet Master",
+      "description": "In battle if opponent releases ninjutsu (ninja techniques) in current round, the user has a 22% chance to be immune from the ninjutsu."
+    },
+    {
+      "owner": 26,
+      "id": 50115,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/26/50115",
+      "name": "White Eye",
+      "description": "In battle has a 16% chance to reduce opponent's ATK/DEF by 18% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 27,
+      "id": 50119,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/27/50119",
+      "name": "Double Black Panthers",
+      "description": "In battle has a 15% chance to reduce opponent's ATK/DEF by 16%."
+    },
+    {
+      "owner": 28,
+      "id": 50120,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/28/50120",
+      "name": "Striking Shadow Snakes",
+      "description": "In battle has a 19% chance to increase the user's ATK/DEF by 38% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 29,
+      "id": 50121,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/29/50121",
+      "name": "Mystical Palm",
+      "description": "In battle has a 22% chance to recover ATK/DEF by 20% of initial points."
+    },
+    {
+      "owner": 30,
+      "id": 50122,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/30/50122",
+      "name": "Water Dragon Bullet",
+      "description": "In battle has a 16% chance to increase the user's ATK/DEF by 7%, and reduce opponent's ATK/DEF by 7%."
+    },
+    {
+      "owner": 31,
+      "id": 50123,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/31/50123",
+      "name": "Impersonation Jutsu",
+      "description": "In battle has a 15% chance to reduce opponent's ATK/DEF by 16%."
+    },
+    {
+      "owner": 32,
+      "id": 50124,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/32/50124",
+      "name": "Blade Dance",
+      "description": "In battle has a 19% chance to increase the user's ATK/DEF by 9%, and reduce opponent's ATK/DEF by 9%."
+    },
+    {
+      "owner": 33,
+      "id": 50125,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/33/50125",
+      "name": "Shadow Imitation",
+      "description": "In battle has a 17% chance to increase user's ATK/DEF by 8%, and reduce opponent's ATK/DEF by 8%."
+    },
+    {
+      "owner": 34,
+      "id": 50135,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/34/50135",
+      "name": "Expansion Jutsu",
+      "description": "In battle has a 17% chance to increase the user's ATK/DEF by 16%."
+    },
+    {
+      "owner": 35,
+      "id": 50126,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/35/50126",
+      "name": "Wolf Fang Over Fang",
+      "description": "In battle has a 17% chance to increase the user's ATK/DEF by 5%."
+    },
+    {
+      "owner": 36,
+      "id": 50115,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/36/50115",
+      "name": "White Eye",
+      "description": "In battle has a 16% chance to reduce opponent's ATK/DEF by 19%."
+    },
+    {
+      "owner": 37,
+      "id": 50127,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/37/50127",
+      "name": "Loopy Fist",
+      "description": "In battle has a 7% chance to increase the user's ATK/DEF by 40%, next round ATK/DEF will drop to 30% of residual points."
+    },
+    {
+      "owner": 38,
+      "id": 50128,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/38/50128",
+      "name": "Parasitic Insects",
+      "description": "In battle has a 15% chance to reduce opponent's ATK/DEF by 16%."
+    },
+    {
+      "owner": 39,
+      "id": 50129,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/39/50129",
+      "name": "Crystal Ice Mirrors",
+      "description": "In battle has a 16% chance to reduce opponent's ATK/DEF by 32% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 40,
+      "id": 50130,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/40/50130",
+      "name": "Dragon Bomb",
+      "description": "In battle has a 13% chance to increase the user's ATK/DEF by 11%."
+    },
+    {
+      "owner": 41,
+      "id": 50131,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/41/50131",
+      "name": "Phoenix Flower",
+      "description": "In battle has a 16% chance to increase the user's ATK/DEF by 32% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 42,
+      "id": 50115,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/42/50115",
+      "name": "White Eye",
+      "description": "In battle has a 16% chance to reduce opponent's ATK/DEF by 18%."
+    },
+    {
+      "owner": 43,
+      "id": 50132,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/43/50132",
+      "name": "Suicide Blast",
+      "description": "If failed in battle, has a 8% chance to inflict opponent serious damage, not exceeding 50% of initial ATK/DEF points."
+    },
+    {
+      "owner": 44,
+      "id": 50121,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/44/50121",
+      "name": "Mystical Palm",
+      "description": "In battle if defeats other ninjas, the user has a 22% chance to recover ATK/DEF by 20% of initial points."
+    },
+    {
+      "owner": 45,
+      "id": 50133,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/45/50133",
+      "name": "Mind Destruction",
+      "description": "In battle has a 17% chance to increase the user's ATK/DEF by 8%, and reduce opponent's ATK/DEF by 8%."
+    },
+    {
+      "owner": 46,
+      "id": 50134,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/46/50134",
+      "name": "Shadow Strangle",
+      "description": "In battle has a 15% chance to reduce opponent's ATK/DEF by 19%."
+    },
+    {
+      "owner": 47,
+      "id": 50135,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/47/50135",
+      "name": "Expansion Jutsu",
+      "description": "In battle has a 17% chance to increase the user's ATK/DEF by 16%."
+    },
+    {
+      "owner": 48,
+      "id": 50136,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/48/50136",
+      "name": "Sharingan",
+      "description": "In battle has a 15% chance to copy 16% of opponent's ATK/DEF points to user's own."
+    },
+    {
+      "owner": 49,
+      "id": 50137,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/49/50137",
+      "name": "Great Fireball",
+      "description": "In battle has a 17% chance to increase the user's ATK/DEF by 8%."
+    },
+    {
+      "owner": 50,
+      "id": 50115,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/50/50115",
+      "name": "White Eye",
+      "description": "In battle has a 16% chance to reduce opponent's ATK/DEF by 18."
+    },
+    {
+      "owner": 51,
+      "id": 50138,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/51/50138",
+      "name": "Spirit Transformation",
+      "description": "In battle has a 9% chance to increase the user's ATK/DEF by 55%."
+    },
+    {
+      "owner": 52,
+      "id": 50139,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/52/50139",
+      "name": "Shadow Bind",
+      "description": "In battle has a 17% chance to increase the user's ATK/DEF by 8%, and reduce opponent's ATK/DEF by 8%."
+    },
+    {
+      "owner": 53,
+      "id": 50140,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/53/50140",
+      "name": "Fang Rotating Fang",
+      "description": "In battle has a 20% chance to reduce opponent's ATK/DEF by 40% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 54,
+      "id": 50126,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/54/50126",
+      "name": "Wolf Fang Over Fang",
+      "description": "In battle has a 15% chance to reduce opponent's ATK/DEF by 16%."
+    },
+    {
+      "owner": 55,
+      "id": 50141,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/55/50141",
+      "name": "Lava Eruption",
+      "description": "In battle has a 18% chance to increase the user's ATK/DEF by 14%."
+    },
+    {
+      "owner": 56,
+      "id": 50142,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/56/50142",
+      "name": "Assassination Jutsu",
+      "description": "In battle has a 8% chance to inflict opponent serious damage, not exceeding 50% of initial ATK/DEF points."
+    },
+    {
+      "owner": 57,
+      "id": 50143,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/57/50143",
+      "name": "Thousand Stingers",
+      "description": "In battle has a 17% chance to increase the user's ATK/DEF by 16%."
+    },
+    {
+      "owner": 58,
+      "id": 50144,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/58/50144",
+      "name": "Shadow Clone",
+      "description": "In battle has a 16% chance to increase the user's ATK/DEF by 15%."
+    },
+    {
+      "owner": 59,
+      "id": 50145,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/59/50145",
+      "name": "Spider War Bow",
+      "description": "In battle has a 13% chance to increase the user's ATK/DEF by 11%."
+    },
+    {
+      "owner": 60,
+      "id": 50146,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/60/50146",
+      "name": "Demon Parasite",
+      "description": "If failed in battle, has a 9% chance to inflict opponent serious damage, not exceeding 65% of initial ATK/DEF points."
+    },
+    {
+      "owner": 61,
+      "id": 50147,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/61/50147",
+      "name": "Phantom Sound Chains",
+      "description": "In battle has a 17% chance to increase the user's ATK/DEF by 17%."
+    },
+    {
+      "owner": 62,
+      "id": 50148,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/62/50148",
+      "name": "Gushing Rock Cannonball",
+      "description": "In battle has a 17% chance to increase the user's ATK/DEF by 9%. and reduce opponent's ATK/DEF by 9%."
+    },
+    {
+      "owner": 69,
+      "id": 50034,
+      "status": "supported",
+      "rule": {
+        "owner": 69,
+        "id": 50034,
+        "chance": 22,
+        "effect": "increase",
+        "percent": 20,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/69/50034",
+      "name": "Lightning Beast Running",
+      "description": "In battle has a 22% chance to increase the user's ATK/DEF by 20%."
+    },
+    {
+      "owner": 69,
+      "id": 50035,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/69/50035",
+      "name": "Copy Ninja",
+      "description": "Copy Ninjutsu(ninja techniques) Technique, In battle has a 35% chance to copy opponent's ninjutsu which has been released."
+    },
+    {
+      "owner": 70,
+      "id": 50036,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/70/50036",
+      "name": "Flying Swallow",
+      "description": "In battle has a 23% chance to increase the user's ATK/DEF by 10%, and reduce opponent's ATK/DEF by 10%."
+    },
+    {
+      "owner": 70,
+      "id": 50037,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/70/50037",
+      "name": "Thousand Hand Strike",
+      "description": "In battle has a 26% chance to increase the user's ATK/DEF by 54% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 71,
+      "id": 50038,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/71/50038",
+      "name": "Thousand Feeding Sharks",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 18% chance to seize 63% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 71,
+      "id": 50039,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/71/50039",
+      "name": "Water Prison Shark Dance",
+      "description": "In battle has a 22% chance to reduce opponent's ATK/DEF by 20%."
+    },
+    {
+      "owner": 72,
+      "id": 50040,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/72/50040",
+      "name": "Daytime Tiger",
+      "description": "In battle has a 9% chance to increase the user's ATK/DEF by 55%, next round ATK/DEF will drop to 35% of residual points."
+    },
+    {
+      "owner": 72,
+      "id": 50041,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/72/50041",
+      "name": "Morning Peacock",
+      "description": "In battle has a 21% chance to increase the user's ATK/DEF by 21%."
+    },
+    {
+      "owner": 73,
+      "id": 50042,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/73/50042",
+      "name": "Great Waterfall",
+      "description": "In battle has a 18% chance to reduce opponent's ATK/DEF by 23%."
+    },
+    {
+      "owner": 73,
+      "id": 50043,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/73/50043",
+      "name": "Silent Killing",
+      "description": "In battle has a 20% chance to reduce opponent's ATK/DEF by 40% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 74,
+      "id": 50044,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/74/50044",
+      "name": "Universal Pull",
+      "description": "In battle has a 20% chance to reduce opponent's ATK/DEF by 25%."
+    },
+    {
+      "owner": 74,
+      "id": 50045,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/74/50045",
+      "name": "Almighty Push",
+      "description": "In battle if opponent releases ninjutsu (ninja techniques) in current round, the user has a 30% chance to be immune from the ninjutsu."
+    },
+    {
+      "owner": 75,
+      "id": 50046,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/75/50046",
+      "name": "Sacred Paper Emissary",
+      "description": "In battle has a 19% chance to reduce opponent's ATK/DEF by 24%."
+    },
+    {
+      "owner": 75,
+      "id": 50047,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/75/50047",
+      "name": "Paper Clone",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 18% chance to seize 60% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 76,
+      "id": 50048,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/76/50048",
+      "name": "Mayfly Jutsu",
+      "description": "In battle has a 23% chance to increase the user's ATK/DEF by 10%, and reduce opponent's ATK/DEF by 10%."
+    },
+    {
+      "owner": 76,
+      "id": 50049,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/76/50049",
+      "name": "Sporulation Jutsu",
+      "description": "In battle has a 22% chance to copy 18% of opponent's ATK/DEF points to user's own."
+    },
+    {
+      "owner": 77,
+      "id": 50050,
+      "status": "supported",
+      "rule": {
+        "owner": 77,
+        "id": 50050,
+        "chance": 19,
+        "effect": "increase",
+        "percent": 25,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/77/50050",
+      "name": "Great Forest",
+      "description": "In battle has a 19% chance to increase the user's ATK/DEF by 25%."
+    },
+    {
+      "owner": 77,
+      "id": 50051,
+      "status": "supported",
+      "rule": {
+        "owner": 77,
+        "id": 50051,
+        "chance": 17,
+        "effect": "reduce",
+        "percent": 19,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/77/50051",
+      "name": "Deep Forest Creation",
+      "description": "In battle has a 17% chance to reduce opponent's ATK/DEF by 19%."
+    },
+    {
+      "owner": 78,
+      "id": 50052,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/78/50052",
+      "name": "Wind Sword",
+      "description": "In battle has a 25% chance to increase the user's ATK/DEF by 50% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 78,
+      "id": 50053,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/78/50053",
+      "name": "Wind Surround Kill",
+      "description": "In battle has a 24% chance to increase the user's ATK/DEF by 11%, and reduce opponent's ATK/DEF by 11%."
+    },
+    {
+      "owner": 79,
+      "id": 50054,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/79/50054",
+      "name": "Esematsu's Ten Puppets",
+      "description": "In battle has a 20% chance to increase the user's ATK/DEF by 40% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 79,
+      "id": 50055,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/79/50055",
+      "name": "Healing Jutsu",
+      "description": "In battle if defeats other ninjas, the user has a 22% chance to recover ATK/DEF by 20% of initial points."
+    },
+    {
+      "owner": 80,
+      "id": 50056,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/80/50056",
+      "name": "Twinsword Release",
+      "description": "In battle has a 24% chance to increase the user's ATK/DEF by 9%, and reduce opponent's ATK/DEF by 9%."
+    },
+    {
+      "owner": 80,
+      "id": 50057,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/80/50057",
+      "name": "Lightning Strike",
+      "description": "In battle has a 16% chance to reduce opponent's ATK/DEF by 18%."
+    },
+    {
+      "owner": 81,
+      "id": 50058,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/81/50058",
+      "name": "Guillotine Drop",
+      "description": "In battle has a 9% chance to increase the user's ATK/DEF by 55%, next round ATK/DEF will drop to 35% of residual points."
+    },
+    {
+      "owner": 81,
+      "id": 50059,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/81/50059",
+      "name": "Double Lariat",
+      "description": "In battle has a 20% chance to copy 18% of opponent's ATK/DEF points to user's own."
+    },
+    {
+      "owner": 82,
+      "id": 50060,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/82/50060",
+      "name": "Beast Bomb Barrage",
+      "description": "In battle has a 22% chance to increase the user's ATK/DEF by 11%, and reduce opponent's ATK/DEF by 11%."
+    },
+    {
+      "owner": 82,
+      "id": 50061,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/82/50061",
+      "name": "Seven Swords Dance",
+      "description": "In battle has a 22% chance to increase the user's ATK/DEF by 21%."
+    },
+    {
+      "owner": 83,
+      "id": 50010,
+      "status": "supported",
+      "rule": {
+        "owner": 83,
+        "id": 50010,
+        "chance": 10,
+        "effect": "revive",
+        "percent": 90,
+        "trigger": "revival"
+      },
+      "source": "NinjiaSkillInfo_En.json#/83/50010",
+      "name": "Worldly Resurrection",
+      "description": "In battle has a 10% chance to randomly revive one of dead teammates, the revived ninja comes back with 90% of initial ATK/DEF points."
+    },
+    {
+      "owner": 83,
+      "id": 50062,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/83/50062",
+      "name": "White Extreme Attack",
+      "description": "In battle has a 17% chance to increase the user's ATK/DEF by 15%."
+    },
+    {
+      "owner": 84,
+      "id": 50063,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/84/50063",
+      "name": "Digital Shrapnel",
+      "description": "In battle has a 17% chance to increase the user's ATK/DEF by 9%, and reduce opponent's ATK/DEF by 9%."
+    },
+    {
+      "owner": 84,
+      "id": 50064,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/84/50064",
+      "name": "Camellia Dance",
+      "description": "In battle has a 15% chance to reduce opponent's ATK/DEF by 18%."
+    },
+    {
+      "owner": 85,
+      "id": 50065,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/85/50065",
+      "name": "Hundred-Puppets Performance",
+      "description": "In battle has a 9% chance to increase the user's ATK/DEF by 55%, next round ATK/DEF will drop to 35%  of residual points."
+    },
+    {
+      "owner": 85,
+      "id": 50066,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/85/50066",
+      "name": "Eight Needle Waves",
+      "description": "In battle has a 17% chance to increase the user's ATK/DEF by 15%."
+    },
+    {
+      "owner": 86,
+      "id": 50067,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/86/50067",
+      "name": "Ultimate Art C0",
+      "description": "If failed in battle, has a 9% chance to inflict opponent serious damage, not exceeding 70% of initial ATK/DEF points."
+    },
+    {
+      "owner": 86,
+      "id": 50068,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/86/50068",
+      "name": "C4 Karura",
+      "description": "In battle has a 26% chance to increase the user's ATK/DEF by 52% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 87,
+      "id": 50069,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/87/50069",
+      "name": "Death Possession Blood",
+      "description": "In battle has a 24% chance to increase the user's ATK/DEF by 15%, and reduce opponent's ATK/DEF by 15%."
+    },
+    {
+      "owner": 87,
+      "id": 50070,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/87/50070",
+      "name": "Immortal Body",
+      "description": "In battle if defeats other ninjas, the user has a 28% chance to recover ATK/DEF by 20% of initial points."
+    },
+    {
+      "owner": 88,
+      "id": 50071,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/88/50071",
+      "name": "Life Eternal",
+      "description": "In battle if defeats other ninjas, the user has a 28% chance to recover ATK/DEF by 25% of initial points."
+    },
+    {
+      "owner": 88,
+      "id": 50072,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/88/50072",
+      "name": "False Darkness",
+      "description": "In battle has a 25% chance to reduce opponent's ATK/DEF by 50% of Arms and Armors bonus."
+    },
+    {
+      "owner": 89,
+      "id": 50012,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/89/50012",
+      "name": "Chakra Enhanced Strength",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases ATK/DEF by 28%."
+    },
+    {
+      "owner": 89,
+      "id": 50055,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/89/50055",
+      "name": "Healing Jutsu",
+      "description": "In battle if defeats other ninjas, the user has a 28% chance to recover ATK/DEF by 25% of initial points."
+    },
+    {
+      "owner": 90,
+      "id": 50074,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/90/50074",
+      "name": "Atomic Dismantling",
+      "description": "In battle has a 24% chance to increase the user's ATK/DEF by 10%, and reduce opponent's ATK/DEF by 10%."
+    },
+    {
+      "owner": 90,
+      "id": 50075,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/90/50075",
+      "name": "Fission Jutsu",
+      "description": "In battle has a 18% chance to copy 15% of opponent's ATK/DEF points to user's own."
+    },
+    {
+      "owner": 91,
+      "id": 50076,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/91/50076",
+      "name": "Steaming Danger Tyranny",
+      "description": "If failed in battle, has a 9% chance to inflict opponent serious damage, not exceeding 70% of initial ATK/DEF points."
+    },
+    {
+      "owner": 91,
+      "id": 50077,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/91/50077",
+      "name": "Mirage Illusion",
+      "description": "In battle if opponent releases ninjutsu (ninja techniques) in current round, the user has a 28% chance to be immune from the ninjutsu."
+    },
+    {
+      "owner": 92,
+      "id": 50078,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/92/50078",
+      "name": "Gold Dust",
+      "description": "In battle has a 23% chance to increase the user's ATK/DEF by 10%, and reduce opponent's ATK/DEF by 10%."
+    },
+    {
+      "owner": 92,
+      "id": 50079,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/92/50079",
+      "name": "Giant Sand Burial",
+      "description": "In battle if opponent releases ninjutsu (ninja techniques) in current round, the user has a 33% chance to be immune from the ninjutsu."
+    },
+    {
+      "owner": 93,
+      "id": 50074,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/93/50074",
+      "name": "Atomic Dismantling",
+      "description": "In battle has a 24% chance to increase the user's ATK/DEF by 10%, and reduce opponent's ATK/DEF by 10%."
+    },
+    {
+      "owner": 93,
+      "id": 50080,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/93/50080",
+      "name": "Light-Weight Rock",
+      "description": "In battle has a 24% chance to copy 20% of opponent's ATK/DEF points to user's own."
+    },
+    {
+      "owner": 94,
+      "id": 50081,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/94/50081",
+      "name": "Mouse Hairball",
+      "description": "In battle has a 26% chance to increase the user's ATK/DEF by 52% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 94,
+      "id": 50082,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/94/50082",
+      "name": "Cat Claw",
+      "description": "In battle has a 20% chance to increase the user's ATK/DEF by 20%."
+    },
+    {
+      "owner": 95,
+      "id": 50083,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/95/50083",
+      "name": "Coral Palm",
+      "description": "In battle has a 17% chance to increase the user's ATK/DEF by 9%, and reduce opponent's ATK/DEF by 9%."
+    },
+    {
+      "owner": 95,
+      "id": 50084,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/95/50084",
+      "name": "Water Mirror",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 13% chance to seize 50% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 96,
+      "id": 50085,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/96/50085",
+      "name": "Lava Release Armour",
+      "description": "In battle has a 17% chance to increase the user's ATK/DEF by 15%."
+    },
+    {
+      "owner": 96,
+      "id": 50086,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/96/50086",
+      "name": "Scorching Stream Rock",
+      "description": "In battle has a 26% chance to increase the user's ATK/DEF by 52% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 97,
+      "id": 50087,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/97/50087",
+      "name": "Beast Chakra Arms",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases ATK/DEF by 22%."
+    },
+    {
+      "owner": 97,
+      "id": 50088,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/97/50088",
+      "name": "Erupting Propulsion Fist",
+      "description": "In battle has a 16% chance to reduce opponent's ATK/DEF by 18%."
+    },
+    {
+      "owner": 98,
+      "id": 50089,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/98/50089",
+      "name": "Explosive Bubble",
+      "description": "In battle has a 7% chance to increase the user's ATK/DEF by 40%, next round ATK/DEF will drop to 30% of residual points."
+    },
+    {
+      "owner": 98,
+      "id": 50090,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/98/50090",
+      "name": "Wild Water Wave",
+      "description": "In battle has a 16% chance to increase the user's ATK/DEF by 17%."
+    },
+    {
+      "owner": 99,
+      "id": 50091,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/99/50091",
+      "name": "Hiding in Scale Powder",
+      "description": "In battle if opponent releases ninjutsu (ninja techniques) in current round, the user 30% chance to be immune from the ninjutsu."
+    },
+    {
+      "owner": 99,
+      "id": 50092,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/99/50092",
+      "name": "Bugs Bite",
+      "description": "In battle has a 18% chance to reduce opponent's ATK/DEF by 21%."
+    },
+    {
+      "owner": 100,
+      "id": 50093,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/100/50093",
+      "name": "Thousands of Birds",
+      "description": "In battle has a 23% chance to increase the user's ATK/DEF by 21%."
+    },
+    {
+      "owner": 100,
+      "id": 50094,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/100/50094",
+      "name": "Lightning Cutter",
+      "description": "In battle has a 23% chance to increase the user's ATK/DEF by 11%, and reduce opponent's ATK/DEF by 11%."
+    },
+    {
+      "owner": 101,
+      "id": 50055,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/101/50055",
+      "name": "Healing Jutsu",
+      "description": "In battle if defeats other ninjas, the user has a 22% chance to recover ATK/DEF by 20% of initial points."
+    },
+    {
+      "owner": 101,
+      "id": 50095,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/101/50095",
+      "name": "Beetle Sphere",
+      "description": "In battle has a 19% chance to increase the user's ATK/DEF by 9%, and reduce opponent's ATK/DEF by 9%."
+    },
+    {
+      "owner": 102,
+      "id": 50096,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/102/50096",
+      "name": "Thunderbolt",
+      "description": "In battle has a 27% chance to increase the user's ATK/DEF by 54% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 102,
+      "id": 50097,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/102/50097",
+      "name": "Thunder Gate",
+      "description": "In battle has a 18% to copy 15% of opponent's ATK/DEF points to user's own."
+    },
+    {
+      "owner": 103,
+      "id": 50098,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/103/50098",
+      "name": "Water Body Flicker",
+      "description": "In battle has a 18% chance to reduce opponent's ATK/DEF by 26%."
+    },
+    {
+      "owner": 103,
+      "id": 50099,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/103/50099",
+      "name": "Stitching Spider",
+      "description": "In battle has a 28% chance to increase the user's ATK/DEF by 54% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 104,
+      "id": 50100,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/104/50100",
+      "name": "Water Transformation",
+      "description": "In battle has a 9% chance to increase the user's ATK/DEF by 55%, next round ATK/DEF will drop to 35% of residual points."
+    },
+    {
+      "owner": 104,
+      "id": 50101,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/104/50101",
+      "name": "Flying Turn Slash",
+      "description": "In battle has a 18% chance to reduce opponent's ATK/DEF by 22%."
+    },
+    {
+      "owner": 105,
+      "id": 50102,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/105/50102",
+      "name": "Multiple Explosions of Death",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases ATK/DEF by 28%."
+    },
+    {
+      "owner": 105,
+      "id": 50103,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/105/50103",
+      "name": "Great Water Arm",
+      "description": "In battle has a 27% chance to increase the user's ATK/DEF by 54% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 106,
+      "id": 50104,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/106/50104",
+      "name": "Needle Senbon",
+      "description": "In battle has a 22% chance to increase the user's ATK/DEF by 9%, and reduce opponent's ATK/DEF by 9%."
+    },
+    {
+      "owner": 106,
+      "id": 50105,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/106/50105",
+      "name": "Black Rain",
+      "description": "In battle has a 25% chance to increase the user's ATK/DEF by 50% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 107,
+      "id": 50106,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/107/50106",
+      "name": "Bluntsword Blast",
+      "description": "In battle has a 20% chance to reduce opponent's ATK/DEF by 40% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 107,
+      "id": 50107,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/107/50107",
+      "name": "Water Slicing Blade",
+      "description": "In battle has a 19% chance to copy 18% of opponent's ATK/DEF points to user's own."
+    },
+    {
+      "owner": 108,
+      "id": 50001,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/108/50001",
+      "name": "Flowering Trees Advent",
+      "description": "In battle has a 30% chance to reduce opponent's ATK/DEF by 36%."
+    },
+    {
+      "owner": 108,
+      "id": 50002,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/108/50002",
+      "name": "Several Thousand Hands",
+      "description": "In battle has a 35% chance to increase the user's ATK/DEF by 30%."
+    },
+    {
+      "owner": 109,
+      "id": 50004,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/109/50004",
+      "name": "Flying Raijin",
+      "description": "In battle has a 15% chance to increase the user's ATK/DEF by 85%, next round ATK/DEF will drop to 50% by residual points."
+    },
+    {
+      "owner": 109,
+      "id": 50122,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/109/50122",
+      "name": "Water Dragon Bullet",
+      "description": "In battle has a 32% chance to increase the user's ATK/DEF by 15%, and reduce opponent's ATK/DEF by 15%."
+    },
+    {
+      "owner": 110,
+      "id": 50004,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/110/50004",
+      "name": "Flying Raijin",
+      "description": "In battle has a 11% chance to increase the user's ATK/DEF by 70%, next round ATK/DEF will drop to 42% by residual points."
+    },
+    {
+      "owner": 110,
+      "id": 50005,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/110/50005",
+      "name": "Dead Demon Consuming Seal",
+      "description": "If failed in battle, has a 10% chance to inflict opponent serious damage, not exceeding 100% of initial ATK/DEF points."
+    },
+    {
+      "owner": 111,
+      "id": 50006,
+      "status": "supported",
+      "rule": {
+        "owner": 111,
+        "id": 50006,
+        "chance": 25,
+        "effect": "reduce",
+        "percent": 28,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/111/50006",
+      "name": "Big Ball Rasengan",
+      "description": "In battle has a 25% chance to reduce opponent's ATK/DEF by 28%."
+    },
+    {
+      "owner": 111,
+      "id": 50007,
+      "status": "supported",
+      "rule": {
+        "owner": 111,
+        "id": 50007,
+        "chance": 32,
+        "effect": "gearLoss",
+        "percent": 64,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/111/50007",
+      "name": "Bath of Boiling Oil",
+      "description": "In battle has a 32% chance to reduce opponent's ATK/DEF by 64% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 112,
+      "id": 50008,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/112/50008",
+      "name": "Heavenly Illumination",
+      "description": "If failed in battle, has a 11% chance to inflict opponent serious damage, not exceeding 100% of initial ATK/DEF points."
+    },
+    {
+      "owner": 112,
+      "id": 50009,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/112/50009",
+      "name": "Koto Amatsukami",
+      "description": "In battle has a 29% chance to copy 25% of opponent's ATK/DEF points to user's own."
+    },
+    {
+      "owner": 113,
+      "id": 50010,
+      "status": "supported",
+      "rule": {
+        "owner": 113,
+        "id": 50010,
+        "chance": 13,
+        "effect": "revive",
+        "percent": 120,
+        "trigger": "revival"
+      },
+      "source": "NinjiaSkillInfo_En.json#/113/50010",
+      "name": "Worldly Resurrection",
+      "description": "In battle has a 13% chance to randomly revive one of dead teammates, the revived ninja comes back with 120% of initial ATK/DEF points."
+    },
+    {
+      "owner": 113,
+      "id": 50011,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/113/50011",
+      "name": "Living Corpse Reincarnation",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 25% chance to seize 75% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 114,
+      "id": 50012,
+      "status": "supported",
+      "rule": {
+        "owner": 114,
+        "id": 50012,
+        "chance": 100,
+        "effect": "duplicate",
+        "percent": 40,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/114/50012",
+      "name": "Chakra Enhanced Strength",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases ATK/DEF by 40%."
+    },
+    {
+      "owner": 114,
+      "id": 50013,
+      "status": "supported",
+      "rule": {
+        "owner": 114,
+        "id": 50013,
+        "chance": 35,
+        "effect": "restore",
+        "percent": 25,
+        "trigger": "victory"
+      },
+      "source": "NinjiaSkillInfo_En.json#/114/50013",
+      "name": "Hundreds of Healings",
+      "description": "In battle if defeats other ninjas, the user has a 35% chance to recover ATK/DEF by 25% of initial points."
+    },
+    {
+      "owner": 115,
+      "id": 50005,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/115/50005",
+      "name": "Dead Demon Consuming Seal",
+      "description": "If failed in battle, has a 10% chance to inflict opponent serious damage, not exceeding 95% of initial ATK/DEF points."
+    },
+    {
+      "owner": 115,
+      "id": 50014,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/115/50014",
+      "name": "Earth Flow River",
+      "description": "In battle has a 13% chance to increase the user's ATK/DEF by 70%, next round ATK/DEF will drop to 42% of residual points."
+    },
+    {
+      "owner": 116,
+      "id": 50015,
+      "status": "supported",
+      "rule": {
+        "owner": 116,
+        "id": 50015,
+        "chance": 27,
+        "effect": "dual",
+        "percent": 12,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/116/50015",
+      "name": "Izanagi",
+      "description": "In battle has a 27% chance to increase the user's ATK/DEF by 12%, and reduce opponent's ATK/DEF by 12%."
+    },
+    {
+      "owner": 116,
+      "id": 50016,
+      "status": "supported",
+      "rule": {
+        "owner": 116,
+        "id": 50016,
+        "chance": 28,
+        "effect": "transfer",
+        "percent": 80,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/116/50016",
+      "name": "Gods Authority",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 28% chance to seize 80% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 117,
+      "id": 50017,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/117/50017",
+      "name": "Art of Rinne Rebirth",
+      "description": "In battle has a 11% chance to revive all dead teammates (the more is the number of death, the lower is the chance), the revived ninjas come back with 100% of initial ATK/DEF points."
+    },
+    {
+      "owner": 117,
+      "id": 50018,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/117/50018",
+      "name": "Planetary Devastation",
+      "description": "In battle has a 30% chance to increase the user's ATK/DEF by 13%, and reduce opponent's ATK/DEF by 13%."
+    },
+    {
+      "owner": 118,
+      "id": 50015,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/118/50015",
+      "name": "Izanagi",
+      "description": "In battle has a 28% chance to increase the user's ATK/DEF by 13%, and reduce opponent's ATK/DEF by 13%."
+    },
+    {
+      "owner": 118,
+      "id": 50019,
+      "status": "experimental",
+      "rule": {
+        "owner": 118,
+        "id": 50019,
+        "chance": 9,
+        "effect": "revenge",
+        "percent": 80,
+        "trigger": "defeat",
+        "experimental": true
+      },
+      "source": "NinjiaSkillInfo_En.json#/118/50019",
+      "name": "Reverse Tetragram Sealing",
+      "description": "If failed in battle, has a 9% chance to inflict opponent serious damage, not exceeding 80% of initial ATK/DEF points."
+    },
+    {
+      "owner": 119,
+      "id": 50020,
+      "status": "supported",
+      "rule": {
+        "owner": 119,
+        "id": 50020,
+        "chance": 30,
+        "effect": "gearLoss",
+        "percent": 60,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/119/50020",
+      "name": "Lava Monster",
+      "description": "In battle has a 30% chance to reduce opponent's ATK/DEF by 60% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 119,
+      "id": 50021,
+      "status": "supported",
+      "rule": {
+        "owner": 119,
+        "id": 50021,
+        "chance": 25,
+        "effect": "transfer",
+        "percent": 65,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/119/50021",
+      "name": "Skilled Mist",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 25% chance to seize 65% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 120,
+      "id": 50022,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/120/50022",
+      "name": "Psychic Ibuse",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases ATK/DEF by 34%."
+    },
+    {
+      "owner": 120,
+      "id": 50023,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/120/50023",
+      "name": "Body Flicker",
+      "description": "In battle if opponent releases ninjutsu (ninja techniques) in current round, the user has a 34% chance to be immune from the ninjutsu."
+    },
+    {
+      "owner": 121,
+      "id": 50017,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/121/50017",
+      "name": "Art of Rinne Rebirth",
+      "description": "In battle has a 11% chance to revive all dead teammates (the more is the number of death, the lower is the chance), the revived ninjas come back with 100% of initial ATK/DEF points."
+    },
+    {
+      "owner": 121,
+      "id": 50025,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/121/50025",
+      "name": "Eternal Mangekyo",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 30% chance to seize 90% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 122,
+      "id": 50026,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/122/50026",
+      "name": "Hell Stab",
+      "description": "In battle has a 12% chance to increase the user's ATK/DEF by 70%, next round ATK/DEF will drop to 42% of residual points."
+    },
+    {
+      "owner": 122,
+      "id": 50027,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/122/50027",
+      "name": "Lightning Style Armor",
+      "description": "In battle if opponent releases ninjutsu (ninja techniques) in current round, the user has a 34% chance to be immune from the ninjutsu."
+    },
+    {
+      "owner": 123,
+      "id": 50028,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/123/50028",
+      "name": "Sage Mode",
+      "description": "In battle has a 35% chance to increase the user's ATK/DEF by 30%."
+    },
+    {
+      "owner": 123,
+      "id": 50029,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/123/50029",
+      "name": "Inorganic Reincarnation",
+      "description": "In battle has a 40% chance to increase the user's ATK/DEF by 80% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 124,
+      "id": 50016,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/124/50016",
+      "name": "Gods Authority",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 30% chance to seize 100% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 124,
+      "id": 50017,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/124/50017",
+      "name": "Art of Rinne Rebirth",
+      "description": "In battle has a 15% chance to revive all dead teammates (the more is the number of death, the lower is the chance), the revived ninjas come back with 120% of initial ATK/DEF points."
+    },
+    {
+      "owner": 125,
+      "id": 50030,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/125/50030",
+      "name": "Six Red Ray Formation",
+      "description": "In battle if opponent releases ninjutsu (ninja techniques) in current round, the user has a 40% chance to be immune from the ninjutsu."
+    },
+    {
+      "owner": 125,
+      "id": 50031,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/125/50031",
+      "name": "Infinite Moon Reader",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 30% chance to seize 100% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 126,
+      "id": 50032,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/126/50032",
+      "name": "Nine-Tails Chakra Mode",
+      "description": "In battle has a 15% chance to increase the user's ATK/DEF by 90%, next round ATK/DEF will drop to 50% of residual points."
+    },
+    {
+      "owner": 126,
+      "id": 50033,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/126/50033",
+      "name": "Ultimate Beast Ball",
+      "description": "In battle has a 30% chance to reduce opponent's ATK/DEF by 36%."
+    },
+    {
+      "owner": 127,
+      "id": 50152,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/127/50152",
+      "name": "Seven-Star Sword",
+      "description": "S-Ranked Technique, In battle has a 40% chance to increase user's ATK/DEF by 50% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 127,
+      "id": 50153,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/127/50153",
+      "name": "Nine-Tails Chakra",
+      "description": "S-Ranked Technique, In battle has a 15% chance to increase the user's ATK/DEF by 90%, next round ATK/DEF will drop to 50% of residual points."
+    },
+    {
+      "owner": 128,
+      "id": 50153,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/128/50153",
+      "name": "Nine-Tails Chakra",
+      "description": "S-Ranked Technique, In battle has a 15% chance to increase the user's ATK/DEF by 90%, next round ATK/DEF will drop to 50% of residual points."
+    },
+    {
+      "owner": 128,
+      "id": 50154,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/128/50154",
+      "name": "Crimson Gourd",
+      "description": "S-Ranked Technique, In battle has a 40% chance to increase the user's ATK/DEF by 50% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 129,
+      "id": 50025,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/129/50025",
+      "name": "Eternal Mangekyo",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 30% chance to seize 100% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 129,
+      "id": 50155,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/129/50155",
+      "name": "Susanoo Flame Control",
+      "description": "In battle has a 15% chance to increase the user's ATK/DEF by 90%, next round ATK/DEF will drop to 50% of residual points."
+    },
+    {
+      "owner": 130,
+      "id": 50013,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/130/50013",
+      "name": "Hundreds of Healings",
+      "description": "In battle if defeats other ninjas, the user has a 30% chance to recover ATK/DEF by 36% of initial points."
+    },
+    {
+      "owner": 130,
+      "id": 60013,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/130/60013",
+      "name": "Top Transformed Buddha",
+      "description": "In battle has a 30% chance to reduce opponent's ATK/DEF by 36%."
+    },
+    {
+      "owner": 131,
+      "id": 60011,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/131/60011",
+      "name": "Super Flying Raijin",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 30% chance to seize 100% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 131,
+      "id": 60012,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/131/60012",
+      "name": "Tailed Beast Rasengan",
+      "description": "If failed in battle, has a 10% chance to inflict opponent serious damage, not exceeding 120% of initial ATK/DEF points."
+    },
+    {
+      "owner": 132,
+      "id": 50006,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/132/50006",
+      "name": "Big Ball Rasengan",
+      "description": "In battle has a 30% chance to reduce opponent's ATK/DEF by 36%."
+    },
+    {
+      "owner": 132,
+      "id": 50007,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/132/50007",
+      "name": "Bath of Boiling Oil",
+      "description": "In battle has a 40% chance to reduce opponent's ATK/DEF by 80% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 133,
+      "id": 50024,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/133/50024",
+      "name": "Susanoo",
+      "description": "In battle has a 15% chance to increase the user's ATK/DEF by 90%, next round ATK/DEF will drop to 50% residual points."
+    },
+    {
+      "owner": 133,
+      "id": 60015,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/133/60015",
+      "name": "Izanami",
+      "description": "If failed in battle, has a 10% chance to inflict opponent serious damage, not exceeding 110% of initial ATK/DEF points."
+    },
+    {
+      "owner": 134,
+      "id": 60019,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/134/60019",
+      "name": "Chidori Sharp Spear",
+      "description": "In battle has a 35% chance to increase the user's ATK/DEF by 18%, and reduce opponent's ATK/DEF by 18%."
+    },
+    {
+      "owner": 134,
+      "id": 60020,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/134/60020",
+      "name": "Kirin",
+      "description": "In battle has a 35% chance to increase the user's ATK/DEF by 33%."
+    },
+    {
+      "owner": 135,
+      "id": 50031,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/135/50031",
+      "name": "Infinite Moon Reader",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 30% chance to seize 100% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 135,
+      "id": 60018,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/135/60018",
+      "name": "Wood Dragon Technique",
+      "description": "In battle has a 35% chance to increase the user's ATK/DEF by 15%, and reduce opponent's ATK/DEF by 15%."
+    },
+    {
+      "owner": 136,
+      "id": 60040,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/136/60040",
+      "name": "Evening Elephant",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 30% chance to seize 100% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 136,
+      "id": 60041,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/136/60041",
+      "name": "Night Guy",
+      "description": "If failed in battle, has a 20% chance to inflict opponent serious damage, not exceeding 120% of initial ATK/DEF points."
+    },
+    {
+      "owner": 137,
+      "id": 60042,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/137/60042",
+      "name": "Eight-Headed Serpent",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 30% chance to seize 100% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 137,
+      "id": 60043,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/137/60043",
+      "name": "Ten Thousand Snakes Wave",
+      "description": "In battle has a 35% chance to increase the user's ATK/DEF by 18%."
+    },
+    {
+      "owner": 138,
+      "id": 50016,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/138/50016",
+      "name": "Gods Authority",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 30% chance to seize 100% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 138,
+      "id": 60044,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/138/60044",
+      "name": "Yin–Yang Release",
+      "description": "In battle has a 20% chance to randomly revive one of dead teammates, the revived ninja comes back with 100% of initial ATK/DEF points."
+    },
+    {
+      "owner": 139,
+      "id": 50016,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/139/50016",
+      "name": "Gods Authority",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 30% chance to seize 100% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 139,
+      "id": 60062,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/139/60062",
+      "name": "Susanoo",
+      "description": "In battle has a 30% chance to reduce opponent's ATK/DEF by 36%."
+    },
+    {
+      "owner": 140,
+      "id": 50123,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/140/50123",
+      "name": "Impersonation Jutsu",
+      "description": "In battle has a 30% chance to reduce opponent's ATK/DEF by 36%."
+    },
+    {
+      "owner": 140,
+      "id": 60045,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/140/60045",
+      "name": "Jutsu Absorption",
+      "description": "In battle has a 35% chance to obtain the ATK/DEF from one of dead ninja of user's own side, 30% ATK/DEF of the dead ninja can be obtained."
+    },
+    {
+      "owner": 141,
+      "id": 60046,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/141/60046",
+      "name": "Rinne Healing",
+      "description": "In battle has a 30% chance to recover ATK/DEF by 36% of initial points."
+    },
+    {
+      "owner": 141,
+      "id": 60047,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/141/60047",
+      "name": "Demonic Statue of Outer Path",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 30% chance to seize 100% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 142,
+      "id": 60048,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/142/60048",
+      "name": "Scorch Style Nimbus Tempest",
+      "description": "In battle has a 30% chance to reduce opponent's ATK/DEF by 38%."
+    },
+    {
+      "owner": 142,
+      "id": 60049,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/142/60049",
+      "name": "Rinne Sharingan",
+      "description": "In battle if defeats other ninjas, the user recovers ATK/DEF by 22% of colliding injury."
+    },
+    {
+      "owner": 143,
+      "id": 60044,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/143/60044",
+      "name": "Yin–Yang Release",
+      "description": "In battle has a 20% chance to randomly revive one of dead teammates, the revived ninja comes back with 100% of initial ATK/DEF points."
+    },
+    {
+      "owner": 143,
+      "id": 60048,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/143/60048",
+      "name": "Scorch Style Nimbus Tempest",
+      "description": "In battle has a 30% chance to reduce opponent's ATK/DEF by 38%."
+    },
+    {
+      "owner": 144,
+      "id": 60044,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/144/60044",
+      "name": "Yin–Yang Release",
+      "description": "In battle has a 20% chance to randomly revive one of dead teammates, the revived ninja comes back with 100% of initial ATK/DEF points."
+    },
+    {
+      "owner": 144,
+      "id": 60049,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/144/60049",
+      "name": "Rinne Sharingan",
+      "description": "In battle if defeats other ninjas, the user recovers ATK/DEF by 22% of colliding injury."
+    },
+    {
+      "owner": 145,
+      "id": 60050,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/145/60050",
+      "name": "Heavenly Governing Inside",
+      "description": "In battle has a 35% chance to increase the user's ATK/DEF by 19%, and reduce opponent's ATK/DEF by 19%."
+    },
+    {
+      "owner": 145,
+      "id": 60051,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/145/60051",
+      "name": "Deep Forest Emergence",
+      "description": "In battle has a 25% chance to reduce opponent's ATK/DEF to 1."
+    },
+    {
+      "owner": 146,
+      "id": 50024,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/146/50024",
+      "name": "Susanoo",
+      "description": "In battle has a 19% chance to increase the user's ATK/DEF by 90%, next round ATK/DEF will drop to 60% residual points."
+    },
+    {
+      "owner": 146,
+      "id": 50025,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/146/50025",
+      "name": "Eternal Mangekyo",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 30% chance to seize 100% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 147,
+      "id": 60053,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/147/60053",
+      "name": "Beast Ball of Sage Art",
+      "description": "In battle has a 30% chance to reduce opponent's ATK/DEF by 38%."
+    },
+    {
+      "owner": 147,
+      "id": 60054,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/147/60054",
+      "name": "The Sage Body",
+      "description": "In battle if defeats other ninjas, the user has a 30% chance to recover ATK/DEF by 36% of initial points."
+    },
+    {
+      "owner": 148,
+      "id": 60047,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/148/60047",
+      "name": "Demonic Statue of Outer Path",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 30% chance to seize 100% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 148,
+      "id": 60063,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/148/60063",
+      "name": "Six Paths:Planetary Devastation",
+      "description": "In battle has a 35% chance to increase the user's ATK/DEF by 18%, and reduce opponent's ATK/DEF by 18%."
+    },
+    {
+      "owner": 149,
+      "id": 60064,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/149/60064",
+      "name": "Reincarnation Eye",
+      "description": "This ninjutsu is triggered before the user died , for making the opponent cannot release ninjutsu any more till the opponent dies."
+    },
+    {
+      "owner": 149,
+      "id": 60065,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/149/60065",
+      "name": "Golden Wheel Rebirth Explosion",
+      "description": "In battle has a 33% chance to copy 32% of opponent's ATK/DEF points to user's own."
+    },
+    {
+      "owner": 150,
+      "id": 60001,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/150/60001",
+      "name": "Ultimate One-Tail Shield",
+      "description": "In battle if opponent releases ninjutsu (ninja techniques) in current round, the user has a 36% chance to be immune from the ninjutsu."
+    },
+    {
+      "owner": 150,
+      "id": 60002,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/150/60002",
+      "name": "Giant Sand Burial",
+      "description": "In battle has a 25% chance to reduce opponent's ATK/DEF by 30%."
+    },
+    {
+      "owner": 151,
+      "id": 60003,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/151/60003",
+      "name": "Healing Jutsu",
+      "description": "In Battle if defeats other ninjas, the user has a 30% chance to recover ATK/DEF by 35% of initial points."
+    },
+    {
+      "owner": 151,
+      "id": 60004,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/151/60004",
+      "name": "Chakra Enhanced Strength",
+      "description": "In battle if opponent have reduplicated ninjas in array, the user increases ATK/DEF by 36%."
+    },
+    {
+      "owner": 152,
+      "id": 60005,
+      "status": "supported",
+      "rule": {
+        "owner": 152,
+        "id": 60005,
+        "chance": 25,
+        "effect": "reduce",
+        "percent": 30,
+        "trigger": "before"
+      },
+      "source": "NinjiaSkillInfo_En.json#/152/60005",
+      "name": "Great Waterfall",
+      "description": "In battle has a 25% chance to reduce opponent's ATK/DEF by 30%."
+    },
+    {
+      "owner": 152,
+      "id": 60006,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/152/60006",
+      "name": "Silent Killing",
+      "description": "In battle has a 33% chance to reduce opponent's ATK/DEF by 60% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 153,
+      "id": 60007,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/153/60007",
+      "name": "Thousand Feeding Sharks",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 25% chance to seize 83% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 153,
+      "id": 60008,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/153/60008",
+      "name": "Water Prison Shark Dance",
+      "description": "In battle has a 30% chance to increase the user's ATK/DEF by 25%."
+    },
+    {
+      "owner": 154,
+      "id": 60009,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/154/60009",
+      "name": "The Soul of FIFA",
+      "description": "In battle has a 15%的幾率復活我方任意壹名陣亡忍者, the revived ninja comes back with戰場初始攻防值的120%."
+    },
+    {
+      "owner": 154,
+      "id": 60010,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/154/60010",
+      "name": "The Star of Team",
+      "description": "In battle has a 15%的幾率復活我方全部陣亡忍者, 復活的人數越多幾率越低, the revived ninja comes back with戰場初始攻防值的100%."
+    },
+    {
+      "owner": 155,
+      "id": 50017,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/155/50017",
+      "name": "Art of Rinne Rebirth",
+      "description": "In battle has a 15% chance to revive all dead teammates (the more is the number of death, the lower is the chance), the revived ninjas come back with 100% of initial ATK/DEF points."
+    },
+    {
+      "owner": 155,
+      "id": 60016,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/155/60016",
+      "name": "Christmas Release",
+      "description": "In battle has a 15% chance to randomly revive one of dead teammates, the revived ninja comes back with 120% of initial ATK/DEF points."
+    },
+    {
+      "owner": 156,
+      "id": 50009,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/156/50009",
+      "name": "Koto Amatsukami",
+      "description": "In battle has a 30% chance to copy 25% of opponent's ATK/DEF points to user's own."
+    },
+    {
+      "owner": 156,
+      "id": 60017,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/156/60017",
+      "name": "Moon Reader",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 28% chance to seize 95% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 157,
+      "id": 50024,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/157/50024",
+      "name": "Susanoo",
+      "description": "In battle has a 15% chance to increase the user's ATK/DEF by 90%, next round ATK/DEF will drop to 50% residual points."
+    },
+    {
+      "owner": 157,
+      "id": 60014,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/157/60014",
+      "name": "Mangekyo Sharingan",
+      "description": "In battle has a 32% chance to increase the user's ATK/DEF by 14%. and reduce opponent's ATK/DEF by 14%."
+    },
+    {
+      "owner": 158,
+      "id": 50015,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/158/50015",
+      "name": "Izanagi",
+      "description": "In battle has a 30% chance to increase the user's ATK/DEF by 12%, and reduce opponent's ATK/DEF by 12%."
+    },
+    {
+      "owner": 158,
+      "id": 50136,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/158/50136",
+      "name": "Sharingan",
+      "description": "In battle has a 25% chance to copy 21% of opponent's ATK/DEF points to user's own."
+    },
+    {
+      "owner": 159,
+      "id": 50002,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/159/50002",
+      "name": "Several Thousand Hands",
+      "description": "In battle has a 35% chance to increase the user's ATK/DEF by 30%."
+    },
+    {
+      "owner": 159,
+      "id": 60018,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/159/60018",
+      "name": "Wood Dragon Technique",
+      "description": "In battle has a 29% chance to increase the user's ATK/DEF by 12%, and reduce opponent's ATK/DEF by 12%."
+    },
+    {
+      "owner": 160,
+      "id": 60021,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/160/60021",
+      "name": "Five-Layer Rashomon",
+      "description": "In battle has a 35% chance to increase the user's ATK/DEF by 15%, and reduce opponent's ATK/DEF by 15%."
+    },
+    {
+      "owner": 160,
+      "id": 60022,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/160/60022",
+      "name": "Gracious Deity Gates",
+      "description": "In battle has a 33% chance to obtain the ATK/DEF from one of dead ninja of user's own side, 30% ATK/DEF of the dead ninja can be obtained."
+    },
+    {
+      "owner": 161,
+      "id": 50010,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/161/50010",
+      "name": "Worldly Resurrection",
+      "description": "In battle has a 15% chance to randomly revive one of dead teammates, the revived ninja comes back with 120% of initial ATK/DEF points."
+    },
+    {
+      "owner": 161,
+      "id": 60023,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/161/60023",
+      "name": "Infinite Darkness",
+      "description": "In battle has a 25% chance to trigger this ninjutsu, for making the opponent cannot release ninjutsu any more till the opponent dies."
+    },
+    {
+      "owner": 162,
+      "id": 60025,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/162/60025",
+      "name": "Three Directions Seal",
+      "description": "If failed in battle, has a 10% chance to inflict opponent serious damage, not exceeding 120% of initial ATK/DEF points."
+    },
+    {
+      "owner": 162,
+      "id": 60026,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/162/60026",
+      "name": "Mud Wall",
+      "description": "In battle has a 35% chance to increase the user's ATK/DEF by 30%."
+    },
+    {
+      "owner": 163,
+      "id": 50005,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/163/50005",
+      "name": "Dead Demon Consuming Seal",
+      "description": "If failed in battle, has a 10% chance to inflict opponent serious damage, not exceeding 120% of initial ATK/DEF points."
+    },
+    {
+      "owner": 163,
+      "id": 60027,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/163/60027",
+      "name": "Parent and Child Rasengan",
+      "description": "In battle has a 30% chance to reduce opponent's ATK/DEF by 36%."
+    },
+    {
+      "owner": 164,
+      "id": 50065,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/164/50065",
+      "name": "Hundred-Puppets Performance",
+      "description": "In battle has a 15% chance to increase the user's ATK/DEF by 90%, next round ATK/DEF will drop to 50%  of residual points."
+    },
+    {
+      "owner": 164,
+      "id": 60028,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/164/60028",
+      "name": "Human Dance",
+      "description": "In battle has a 29% chance to obtain the ATK/DEF from one of dead ninja of user's own side, 25% ATK/DEF of the dead ninja can be obtained."
+    },
+    {
+      "owner": 165,
+      "id": 60029,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/165/60029",
+      "name": "Self-Destruct Technique",
+      "description": "In battle has a 13% chance to randomly revive one of dead teammates, the revived ninja comes back with 120% of initial ATK/DEF points."
+    },
+    {
+      "owner": 165,
+      "id": 60030,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/165/60030",
+      "name": "Army of Illusions",
+      "description": "In battle has a 40% chance to increase the user's ATK/DEF by 80% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 166,
+      "id": 60031,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/166/60031",
+      "name": "Chakra Blades",
+      "description": "In battle has a 25% chance to reduce opponent's ATK/DEF by 30%."
+    },
+    {
+      "owner": 166,
+      "id": 60032,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/166/60032",
+      "name": "Wolf Fang Punishing Drill",
+      "description": "In battle has a 35% chance to increase the user's ATK/DEF by 30%."
+    },
+    {
+      "owner": 167,
+      "id": 60033,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/167/60033",
+      "name": "Sage Art Juin",
+      "description": "In battle has a 15% chance to increase the user's ATK/DEF by 75%, next round ATK/DEF will drop to 50%  of residual points."
+    },
+    {
+      "owner": 167,
+      "id": 60034,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/167/60034",
+      "name": "Bracken Dance",
+      "description": "In battle has a 22% chance to reduce opponent's ATK/DEF by 28%."
+    },
+    {
+      "owner": 168,
+      "id": 60033,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/168/60033",
+      "name": "Sage Art Juin",
+      "description": "In battle has a 15% chance to increase the user's ATK/DEF by 75%, next round ATK/DEF will drop to 50%  of residual points."
+    },
+    {
+      "owner": 168,
+      "id": 60035,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/168/60035",
+      "name": "Piston Fist",
+      "description": "In battle has a 32% chance to increase the user's ATK/DEF by 64% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 169,
+      "id": 60036,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/169/60036",
+      "name": "Water Tongue Battle Slash",
+      "description": "In battle has a 33% chance to increase the user's ATK/DEF by 14%, and reduce opponent's ATK/DEF by 14%."
+    },
+    {
+      "owner": 169,
+      "id": 60037,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/169/60037",
+      "name": "Severing Wave",
+      "description": "In battle has a 13% chance to increase the user's ATK/DEF by 75%, next round ATK/DEF will drop to 50%  of residual points."
+    },
+    {
+      "owner": 170,
+      "id": 60038,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/170/60038",
+      "name": "Creature Detection Jutsu",
+      "description": "In battle has a 13% chance to increase the user's ATK/DEF by 75%, next round ATK/DEF will drop to 50%  of residual points."
+    },
+    {
+      "owner": 170,
+      "id": 60039,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/170/60039",
+      "name": "Dust Cloud",
+      "description": "In battle has a 32% chance to increase the user's ATK/DEF by 64% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 171,
+      "id": 60056,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/171/60056",
+      "name": "Ecdysis",
+      "description": "In battle has a 33% chance to copy 28% of opponent's ATK/DEF points to user's own."
+    },
+    {
+      "owner": 171,
+      "id": 60057,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/171/60057",
+      "name": "Snake Venom",
+      "description": "In battle has a 38% chance to reduce opponent's ATK/DEF by 75% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 172,
+      "id": 60058,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/172/60058",
+      "name": "Acid Slime",
+      "description": "In battle has a 26% chance to reduce opponent's ATK/DEF by 53% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 172,
+      "id": 60059,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/172/60059",
+      "name": "Slug Great Jutsu",
+      "description": "In battle if defeats other ninjas, the user has a 23% chance to recover ATK/DEF by 28% of initial points."
+    },
+    {
+      "owner": 173,
+      "id": 60060,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/173/60060",
+      "name": "Transformation Jutsu",
+      "description": "In battle has a 38% chance to increase the user's ATK/DEF by 75% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 173,
+      "id": 60061,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/173/60061",
+      "name": "Great Fireball",
+      "description": "In battle has a 28% chance to increase the user's ATK/DEF by 24%."
+    },
+    {
+      "owner": 174,
+      "id": 60066,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/174/60066",
+      "name": "Toad Oil Flame Bullet",
+      "description": "In battle has a 19% chance to reduce opponent's ATK/DEF by 23%."
+    },
+    {
+      "owner": 174,
+      "id": 60067,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/174/60067",
+      "name": "Toad Sword Beheading",
+      "description": "In battle has a 32% chance to increase the user's ATK/DEF by 64% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 175,
+      "id": 60068,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/175/60068",
+      "name": "Wind Release: Toad Gun",
+      "description": "In battle has a 23% chance to reduce opponent's ATK/DEF by 28%."
+    },
+    {
+      "owner": 175,
+      "id": 60069,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/175/60069",
+      "name": "Chop Evildoer Blade",
+      "description": "In battle has a 28% chance to increase the user's ATK/DEF by 55% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 176,
+      "id": 60070,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/176/60070",
+      "name": "Gama Flying Sasumata",
+      "description": "In battle has a 32% chance to reduce opponent's ATK/DEF by 64% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 176,
+      "id": 60071,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/176/60071",
+      "name": "Exploding Sasumata Attack",
+      "description": "In battle has a 26% chance to increase the user's ATK/DEF by 53% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 200,
+      "id": 60054,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/200/60054",
+      "name": "Sage Body",
+      "description": "In battle if defeats other ninjas, the user has a 25% chance to recover ATK/DEF by 36% of initial points."
+    },
+    {
+      "owner": 200,
+      "id": 60055,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/200/60055",
+      "name": "Sage Prophecy",
+      "description": "If failed in battle, has a 20% chance to inflict opponent serious damage, not exceeding 80% of initial ATK/DEF points."
+    },
+    {
+      "owner": 201,
+      "id": 60027,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/201/60027",
+      "name": "Parent and Child Rasengan",
+      "description": "In battle has a 30% chance to reduce opponent's ATK/DEF by 36%."
+    },
+    {
+      "owner": 201,
+      "id": 60052,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/201/60052",
+      "name": "Mouth Release",
+      "description": "In battle has a 25 chance to release it. If the opponent's ATK/DEF and Star level are both lower than the user's, reduce opponent's ATK/DEF to 1 point. If not, reduce opponent's ATK/DEF by 40%."
+    },
+    {
+      "owner": 202,
+      "id": 60072,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/202/60072",
+      "name": "Sealing Jutsu",
+      "description": "In battle has a 25% chance to trigger this ninjutsu, for making the opponent cannot release ninjutsu any more till the opponent dies."
+    },
+    {
+      "owner": 202,
+      "id": 60073,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/202/60073",
+      "name": "Creation Rebirth",
+      "description": "In battle if defeats other ninjas, the user has a 30% chance to recover ATK/DEF by 36% of initial points."
+    },
+    {
+      "owner": 203,
+      "id": 50028,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/203/50028",
+      "name": "Sage Mode",
+      "description": "In battle has a 35% chance to increase the user's ATK/DEF by 30%."
+    },
+    {
+      "owner": 203,
+      "id": 60027,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/203/60027",
+      "name": "Parent and Child Rasengan",
+      "description": "In battle has a 30% chance to reduce opponent's ATK/DEF by 36%."
+    },
+    {
+      "owner": 204,
+      "id": 50012,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/204/50012",
+      "name": "Chakra Enhanced Strength",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases ATK/DEF by 45%."
+    },
+    {
+      "owner": 204,
+      "id": 50013,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/204/50013",
+      "name": "Hundreds of Healings",
+      "description": "In battle if defeats other ninjas, the user has a 30% chance to recover ATK/DEF by 36% of initial points."
+    },
+    {
+      "owner": 205,
+      "id": 50024,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/205/50024",
+      "name": "Susanoo",
+      "description": "In battle has a 19% chance to increase the user's ATK/DEF by 90%, next round ATK/DEF will drop to 60% residual points."
+    },
+    {
+      "owner": 205,
+      "id": 60044,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/205/60044",
+      "name": "Yin–Yang Release",
+      "description": "In battle has a 20% chance to randomly revive one of dead teammates, the revived ninja comes back with 100% of initial ATK/DEF points."
+    },
+    {
+      "owner": 206,
+      "id": 50016,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/206/50016",
+      "name": "Gods Authority",
+      "description": "In battle if opponent's ATK/DEF is higher than user's own, the user has a 28% chance to seize 80% of ATK/DEF differentials from opponent's to user's own."
+    },
+    {
+      "owner": 206,
+      "id": 50035,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/206/50035",
+      "name": "Copy Ninja",
+      "description": "Copy Ninjutsu(ninja techniques) Technique, In battle has a 45% chance to copy opponent's ninjutsu which has been released."
+    },
+    {
+      "owner": 207,
+      "id": 60074,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/207/60074",
+      "name": "Set Off Firecrackers",
+      "description": "In battle has a 30% chance to copy 38% of opponent's ATK/DEF points to user's own."
+    },
+    {
+      "owner": 207,
+      "id": 60075,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/207/60075",
+      "name": "Send Lucky Money",
+      "description": "In battle has a 30% chance to reduce opponent's ATK/DEF by 39%."
+    },
+    {
+      "owner": 208,
+      "id": 50024,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/208/50024",
+      "name": "Susanoo",
+      "description": "In battle has a 19% chance to increase the user's ATK/DEF by 90%, next round ATK/DEF will drop to 60% residual points."
+    },
+    {
+      "owner": 208,
+      "id": 60076,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/208/60076",
+      "name": "Crow Clone Jutsu",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases ATK/DEF by 40%."
+    },
+    {
+      "owner": 209,
+      "id": 60079,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/209/60079",
+      "name": "Meteorolite Strike",
+      "description": "In battle has a 25 chance to release it. If the opponent's ATK/DEF and Star level are both lower than the user's, reduce opponent's ATK/DEF to 1 point. If not, reduce opponent's ATK/DEF by 40%."
+    },
+    {
+      "owner": 209,
+      "id": 60080,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/209/60080",
+      "name": "Majestic Demolisher Flame",
+      "description": "In battle has a 30% chance to reduce opponent's ATK/DEF by 40%."
+    },
+    {
+      "owner": 301,
+      "id": 50032,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/301/50032",
+      "name": "Nine-Tails Chakra Mode",
+      "description": "In battle has a 16% chance to increase the user's ATK/DEF by 80%, next round ATK/DEF will drop to 50% of residual points."
+    },
+    {
+      "owner": 301,
+      "id": 60077,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/301/60077",
+      "name": "Lava Style Rasen Shuriken",
+      "description": "In battle has a 34% chance to increase the user's ATK/DEF by 68% of Arms and Armors' bonus."
+    },
+    {
+      "owner": 302,
+      "id": 50024,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/302/50024",
+      "name": "Susanoo",
+      "description": "In battle has a 16% chance to increase the user's ATK/DEF by 80%, next round ATK/DEF will drop to 50% residual points."
+    },
+    {
+      "owner": 302,
+      "id": 50109,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/302/50109",
+      "name": "Flame Control",
+      "description": "In battle has a 28% chance to copy 26% of opponent's ATK/DEF points to user's own."
+    },
+    {
+      "owner": 303,
+      "id": 50012,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/303/50012",
+      "name": "Chakra Enhanced Strength",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases ATK/DEF by 36%."
+    },
+    {
+      "owner": 303,
+      "id": 50013,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/303/50013",
+      "name": "Hundreds of Healings",
+      "description": "In battle if defeats other ninjas, the user has a 35% chance to recover ATK/DEF by 25% of initial points."
+    },
+    {
+      "owner": 304,
+      "id": 50114,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/304/50114",
+      "name": "Sky Sand Defensive Wall",
+      "description": "In battle has a 24% chance to reduce opponent's ATK/DEF by 28%."
+    },
+    {
+      "owner": 304,
+      "id": 60078,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/304/60078",
+      "name": "Karura's Shield",
+      "description": "In battle if opponent releases ninjutsu (ninja techniques) in current round, the user has a 36% chance to be immune from the ninjutsu."
+    },
+    {
+      "owner": 800,
+      "id": 80001,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/800/80001",
+      "name": "Toad Oil Flame Bullet",
+      "description": "In battle has a chance to reduce part of the opponent's ATK/DEF points."
+    },
+    {
+      "owner": 800,
+      "id": 80002,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/800/80002",
+      "name": "Wind Release: Toad Gun",
+      "description": "In battle the user has a chance to increase part of ATK/DEF points, and reduce part of the opponent's ATK/DEF points."
+    },
+    {
+      "owner": 801,
+      "id": 80001,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/801/80001",
+      "name": "Toad Oil Flame Bullet",
+      "description": "In battle has a chance to reduce part of the opponent's ATK/DEF points."
+    },
+    {
+      "owner": 801,
+      "id": 80002,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/801/80002",
+      "name": "Wind Release: Toad Gun",
+      "description": "In battle the user has a chance to increase part of ATK/DEF points, and reduce part of the opponent's ATK/DEF points."
+    },
+    {
+      "owner": 802,
+      "id": 80001,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/802/80001",
+      "name": "Toad Oil Flame Bullet",
+      "description": "In battle has a chance to reduce part of the opponent's ATK/DEF points."
+    },
+    {
+      "owner": 802,
+      "id": 80002,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/802/80002",
+      "name": "Wind Release: Toad Gun",
+      "description": "In battle the user has a chance to increase part of ATK/DEF points, and reduce part of the opponent's ATK/DEF points."
+    },
+    {
+      "owner": 803,
+      "id": 80001,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/803/80001",
+      "name": "Toad Oil Flame Bullet",
+      "description": "In battle has a chance to reduce part of the opponent's ATK/DEF points."
+    },
+    {
+      "owner": 803,
+      "id": 80002,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/803/80002",
+      "name": "Wind Release: Toad Gun",
+      "description": "In battle the user has a chance to increase part of ATK/DEF points, and reduce part of the opponent's ATK/DEF points."
+    },
+    {
+      "owner": 804,
+      "id": 80001,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/804/80001",
+      "name": "Toad Oil Flame Bullet",
+      "description": "In battle has a chance to reduce part of the opponent's ATK/DEF points."
+    },
+    {
+      "owner": 804,
+      "id": 80002,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/804/80002",
+      "name": "Wind Release: Toad Gun",
+      "description": "In battle the user has a chance to increase part of ATK/DEF points, and reduce part of the opponent's ATK/DEF points."
+    },
+    {
+      "owner": 805,
+      "id": 80001,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/805/80001",
+      "name": "Toad Oil Flame Bullet",
+      "description": "In battle has a chance to reduce part of the opponent's ATK/DEF points."
+    },
+    {
+      "owner": 805,
+      "id": 80002,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/805/80002",
+      "name": "Wind Release: Toad Gun",
+      "description": "In battle the user has a chance to increase part of ATK/DEF points, and reduce part of the opponent's ATK/DEF points."
+    },
+    {
+      "owner": 806,
+      "id": 80001,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/806/80001",
+      "name": "Toad Oil Flame Bullet",
+      "description": "In battle has a chance to reduce part of the opponent's ATK/DEF points."
+    },
+    {
+      "owner": 806,
+      "id": 80002,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/806/80002",
+      "name": "Wind Release: Toad Gun",
+      "description": "In battle the user has a chance to increase part of ATK/DEF points, and reduce part of the opponent's ATK/DEF points."
+    },
+    {
+      "owner": 807,
+      "id": 80003,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/807/80003",
+      "name": "Striking Shadow Snakes",
+      "description": "In battle has a chance to increase part of points to Arms and Armors' bonus."
+    },
+    {
+      "owner": 807,
+      "id": 80004,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/807/80004",
+      "name": "Ten Thousand Snakes Wave",
+      "description": "In battle the user has a chance to increase part of ATK/DEF points."
+    },
+    {
+      "owner": 808,
+      "id": 80003,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/808/80003",
+      "name": "Striking Shadow Snakes",
+      "description": "In battle has a chance to increase part of points to Arms and Armors' bonus."
+    },
+    {
+      "owner": 808,
+      "id": 80004,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/808/80004",
+      "name": "Ten Thousand Snakes Wave",
+      "description": "In battle the user has a chance to increase part of ATK/DEF points."
+    },
+    {
+      "owner": 809,
+      "id": 80003,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/809/80003",
+      "name": "Striking Shadow Snakes",
+      "description": "In battle has a chance to increase part of points to Arms and Armors' bonus."
+    },
+    {
+      "owner": 809,
+      "id": 80004,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/809/80004",
+      "name": "Ten Thousand Snakes Wave",
+      "description": "In battle the user has a chance to increase part of ATK/DEF points."
+    },
+    {
+      "owner": 810,
+      "id": 80003,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/810/80003",
+      "name": "Striking Shadow Snakes",
+      "description": "In battle has a chance to increase part of points to Arms and Armors' bonus."
+    },
+    {
+      "owner": 810,
+      "id": 80004,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/810/80004",
+      "name": "Ten Thousand Snakes Wave",
+      "description": "In battle the user has a chance to increase part of ATK/DEF points."
+    },
+    {
+      "owner": 811,
+      "id": 80003,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/811/80003",
+      "name": "Striking Shadow Snakes",
+      "description": "In battle has a chance to increase part of points to Arms and Armors' bonus."
+    },
+    {
+      "owner": 811,
+      "id": 80004,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/811/80004",
+      "name": "Ten Thousand Snakes Wave",
+      "description": "In battle the user has a chance to increase part of ATK/DEF points."
+    },
+    {
+      "owner": 812,
+      "id": 80003,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/812/80003",
+      "name": "Striking Shadow Snakes",
+      "description": "In battle has a chance to increase part of points to Arms and Armors' bonus."
+    },
+    {
+      "owner": 812,
+      "id": 80004,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/812/80004",
+      "name": "Ten Thousand Snakes Wave",
+      "description": "In battle the user has a chance to increase part of ATK/DEF points."
+    },
+    {
+      "owner": 813,
+      "id": 80003,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/813/80003",
+      "name": "Striking Shadow Snakes",
+      "description": "In battle has a chance to increase part of points to Arms and Armors' bonus."
+    },
+    {
+      "owner": 813,
+      "id": 80004,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/813/80004",
+      "name": "Ten Thousand Snakes Wave",
+      "description": "In battle the user has a chance to increase part of ATK/DEF points."
+    },
+    {
+      "owner": 814,
+      "id": 80005,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/814/80005",
+      "name": "Slug Great Division",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases part of ATK/DEF points."
+    },
+    {
+      "owner": 814,
+      "id": 80006,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/814/80006",
+      "name": "Slug Great Jutsu",
+      "description": "In battle if defeats other ninjas, the user has a chance to recover part of initial ATK/DEF points."
+    },
+    {
+      "owner": 815,
+      "id": 80005,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/815/80005",
+      "name": "Slug Great Division",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases part of ATK/DEF points."
+    },
+    {
+      "owner": 815,
+      "id": 80006,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/815/80006",
+      "name": "Slug Great Jutsu",
+      "description": "In battle if defeats other ninjas, the user has a chance to recover part of initial ATK/DEF points."
+    },
+    {
+      "owner": 816,
+      "id": 80005,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/816/80005",
+      "name": "Slug Great Division",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases part of ATK/DEF points."
+    },
+    {
+      "owner": 816,
+      "id": 80006,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/816/80006",
+      "name": "Slug Great Jutsu",
+      "description": "In battle if defeats other ninjas, the user has a chance to recover part of initial ATK/DEF points."
+    },
+    {
+      "owner": 817,
+      "id": 80005,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/817/80005",
+      "name": "Slug Great Division",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases part of ATK/DEF points."
+    },
+    {
+      "owner": 817,
+      "id": 80006,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/817/80006",
+      "name": "Slug Great Jutsu",
+      "description": "In battle if defeats other ninjas, the user has a chance to recover part of initial ATK/DEF points."
+    },
+    {
+      "owner": 818,
+      "id": 80005,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/818/80005",
+      "name": "Slug Great Division",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases part of ATK/DEF points."
+    },
+    {
+      "owner": 818,
+      "id": 80006,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/818/80006",
+      "name": "Slug Great Jutsu",
+      "description": "In battle if defeats other ninjas, the user has a chance to recover part of initial ATK/DEF points."
+    },
+    {
+      "owner": 819,
+      "id": 80005,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/819/80005",
+      "name": "Slug Great Division",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases part of ATK/DEF points."
+    },
+    {
+      "owner": 819,
+      "id": 80006,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/819/80006",
+      "name": "Slug Great Jutsu",
+      "description": "In battle if defeats other ninjas, the user has a chance to recover part of initial ATK/DEF points."
+    },
+    {
+      "owner": 820,
+      "id": 80005,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/820/80005",
+      "name": "Slug Great Division",
+      "description": "In battle if opponent has reduplicate ninjas in array, the user increases part of ATK/DEF points."
+    },
+    {
+      "owner": 820,
+      "id": 80006,
+      "status": "unsupported",
+      "rule": null,
+      "source": "NinjiaSkillInfo_En.json#/820/80006",
+      "name": "Slug Great Jutsu",
+      "description": "In battle if defeats other ninjas, the user has a chance to recover part of initial ATK/DEF points."
+    }
+  ]
+}

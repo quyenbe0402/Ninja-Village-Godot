@@ -1,0 +1,151 @@
+# ============================================================
+# .gitignore — Ninja-Village-Godot
+# Mục tiêu: chỉ commit mã nguồn dự án, dữ liệu C 8.1 cần thiết,
+# fixtures, test, tài liệu/báo cáo. Không commit APK/asset bên thứ ba,
+# build output, video/evidence nặng, cache, network capture riêng tư.
+# ============================================================
+
+# --- Cache / dependencies / IDE / OS ---
+node_modules/
+__pycache__/
+*.py[cod]
+.godot/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# --- APK / asset bên thứ ba (không phân phối lại) ---
+00-nguon/
+01-boc-tach/
+02-du-lieu/
+Ninja-C81-Recovery-02-verified/
+*.apk
+*.apk.idsig
+*.idsig
+*.aab
+*.obb
+*.dex
+*.so
+*.jar
+*.class
+
+# --- Build output / extracted atlas ---
+03-godot/build/
+03-godot/egret/
+
+# --- Gói review / archive cũ (tái tạo được) ---
+*.zip
+*.zip.sha256
+
+# --- Video / ảnh / media / font nặng ---
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.ogg
+*.h264
+*.gbf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.ico
+*.ttf
+*.otf
+*.woff
+*.woff2
+06-tai-lieu/moc/
+06-tai-lieu/video-f1/
+06-tai-lieu/video-f2/
+
+# --- Thư mục bằng chứng / scratch / dữ liệu giải dịch / capture ---
+*.jsonl
+research/work/
+research/decompiled/
+research/evidence/
+research/capture-*/
+research/collection/work/
+research/collection/images/
+research/collection/recovery02/*
+research/collection/__pycache__/
+research/phase01/evidence/
+research/phase01/work/
+research/phase02/evidence/
+research/phase02/work/
+research/phase02/prototypes/assets/
+research/phase03/evidence/
+research/phase03/app/assets/
+research/phase03.1/evidence/
+research/phase03.1/app/assets/
+research/phase03-android/results/
+research/gameplay-runtime/evidence/
+research/gameplay-runtime/work/
+research/gameplay-reference/work/
+research/skill-effect-recovery-01/evidence/
+research/skill-effect-recovery-01/work/
+research/skill-effect-recovery-02/evidence/
+research/skill-effect-recovery-02/work/
+research/live-server/evidence/
+research/live-server/raw/
+research/live-server-02/raw/
+research/live-server-02-verified/raw/
+research/android-client-check/review/evidence/
+research/android-client-check/work/*
+research/phase03-c81/godot/.godot/
+research/phase03-c81/scripts/ghidra/*
+research/tools/all/*
+research/gameplay-reference/evidence/*
+
+# --- Giữ lại file nguồn dự án nằm trong các thư mục trên (đã có trong SOURCE_CODE_INDEX) ---
+!research/android-client-check/work/launch.sh
+!research/android-client-check/work/restart.sh
+!research/android-client-check/work/start11.sh
+
+!research/gameplay-reference/evidence/baseline/
+research/gameplay-reference/evidence/baseline/*
+!research/gameplay-reference/evidence/baseline/verify.py
+
+!research/gameplay-reference/evidence/tests/
+research/gameplay-reference/evidence/tests/*
+!research/gameplay-reference/evidence/tests/profile.mjs
+!research/gameplay-reference/evidence/tests/reference-A.mjs
+
+!research/gameplay-reference/evidence/ui/
+research/gameplay-reference/evidence/ui/*
+!research/gameplay-reference/evidence/ui/build.py
+
+!research/phase03-c81/scripts/ghidra/DecompileList.java
+!research/phase03-c81/scripts/ghidra/PhaseC.java
+!research/phase03-c81/scripts/ghidra/PhaseC2.java
+
+!research/tools/all/Phase.java
+
+!research/collection/recovery02/scripts/
+research/collection/recovery02/scripts/*
+!research/collection/recovery02/scripts/ann.py
+!research/collection/recovery02/scripts/build_outputs.py
+!research/collection/recovery02/scripts/decode_static.py
+!research/collection/recovery02/scripts/ocr_all_pages.py
+
+# --- Bí mật / dữ liệu riêng tư ---
+.env
+.env.*
+*.env
+*.keystore
+*.jks
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.p8
+*credential*
+*auth.json
+*secret*
+inspection.private.json
+hwMagicConfig.json

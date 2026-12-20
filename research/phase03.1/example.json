@@ -1,0 +1,73 @@
+{
+  "seed": 106,
+  "mode": "strict",
+  "altar": false,
+  "a": {
+    "members": [
+      {
+        "instance": 1,
+        "template": 21,
+        "level": 30,
+        "nature": 2,
+        "super": false,
+        "gear": []
+      },
+      {
+        "instance": 2,
+        "template": 22,
+        "level": 30,
+        "nature": 3,
+        "super": false,
+        "gear": []
+      },
+      {
+        "instance": 3,
+        "template": 15,
+        "level": 30,
+        "nature": 1,
+        "super": false,
+        "gear": []
+      }
+    ],
+    "beasts": [
+      {
+        "id": 9,
+        "level": 2
+      }
+    ]
+  },
+  "d": {
+    "members": [
+      {
+        "instance": 100,
+        "template": 19,
+        "level": 30,
+        "nature": 5,
+        "super": false,
+        "gear": []
+      },
+      {
+        "instance": 101,
+        "template": 111,
+        "level": 30,
+        "nature": 2,
+        "super": false,
+        "gear": []
+      },
+      {
+        "instance": 102,
+        "template": 114,
+        "level": 30,
+        "nature": 5,
+        "super": false,
+        "gear": []
+      }
+    ],
+    "beasts": [
+      {
+        "id": 1,
+        "level": 2
+      }
+    ]
+  }
+}

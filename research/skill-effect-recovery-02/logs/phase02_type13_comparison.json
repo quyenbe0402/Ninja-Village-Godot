@@ -1,0 +1,129 @@
+{
+  "stats": {
+    "directType13Count": 63,
+    "allYPositive": true,
+    "allZZero": true,
+    "x": {
+      "min": 16,
+      "max": 35
+    },
+    "y": {
+      "min": 7,
+      "max": 19
+    },
+    "z": {
+      "min": 0,
+      "max": 0
+    },
+    "displayArgs": [
+      "x",
+      "y",
+      "y"
+    ],
+    "modelA": {
+      "enemyReductionSource": "y",
+      "all63UseY": true,
+      "equalScenarioEnemyMinusSelfTotal": -7433.700000000002
+    },
+    "modelB": {
+      "enemyReductionSource": "z (current default)",
+      "all63UseZ": true,
+      "equalScenarioEnemyDeltaTotal": 0
+    }
+  },
+  "mandatory": {
+    "skillId": 21004,
+    "x": 35,
+    "y": 15,
+    "z": 0,
+    "scenarios": [
+      {
+        "name": "equal_1000_1000",
+        "self": 1000,
+        "enemy": 1000,
+        "modelA": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 1150,
+          "enemyAfter": 850,
+          "selfDelta": 150,
+          "enemyDelta": -150,
+          "reductionPct": 15,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        },
+        "modelB": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 1150,
+          "enemyAfter": 1000,
+          "selfDelta": 150,
+          "enemyDelta": 0,
+          "reductionPct": 0,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        }
+      },
+      {
+        "name": "self_lower_500_1500",
+        "self": 500,
+        "enemy": 1500,
+        "modelA": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 575,
+          "enemyAfter": 1275,
+          "selfDelta": 75,
+          "enemyDelta": -225,
+          "reductionPct": 15,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        },
+        "modelB": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 575,
+          "enemyAfter": 1500,
+          "selfDelta": 75,
+          "enemyDelta": 0,
+          "reductionPct": 0,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        }
+      },
+      {
+        "name": "self_higher_1500_500",
+        "self": 1500,
+        "enemy": 500,
+        "modelA": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 1725,
+          "enemyAfter": 425,
+          "selfDelta": 225,
+          "enemyDelta": -75,
+          "reductionPct": 15,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        },
+        "modelB": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 1725,
+          "enemyAfter": 500,
+          "selfDelta": 225,
+          "enemyDelta": 0,
+          "reductionPct": 0,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        }
+      }
+    ]
+  }
+}

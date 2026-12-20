@@ -1,0 +1,110 @@
+{
+  "url": "https://hyhw-online-config.oss-ap-southeast-1.aliyuncs.com/hwMagicConfig.json",
+  "start": "2026-12-17T09:49:53.011163+00:00",
+  "end": "2026-12-17T09:49:53.620072+00:00",
+  "status": "200",
+  "sha256": "1cd4427b6ab0d8fa4bb7520c3328a089e86c5544c3b183be7eb0435c95d0dbbf",
+  "headers_sha256": "b811db2bb63ae730ccde3fb6bcd470d9e6640cf3634dbb8da168a2734caf47c5",
+  "bytes": 4608,
+  "Content-Type": "application/json",
+  "Content-Length": "4608",
+  "ETag": "\"6DDEFA2A35327029A852DD050AAF4F2F\"",
+  "Last-Modified": "Mon, 09 Nov 2026 02:19:50 GMT",
+  "json_check": "pass",
+  "length_match": true,
+  "receipt_sha256": "dd5bea4ef557940ba984597ec2f231d08dfab0ab412b1c5d50b213b8e98f1d73",
+  "root_fields": 22,
+  "types": {
+    "7-3-status": "str",
+    "7-4-status": "str",
+    "7-5-status": "str",
+    "7-6-status": "str",
+    "7-7-status": "str",
+    "7-8-status": "str",
+    "7-9-status": "str",
+    "8-0-status": "str",
+    "8-1-status": "str",
+    "8-2-status": "str",
+    "isSnowy": "str",
+    "curVersion": "str",
+    "andDownloadUrl": "str",
+    "iosDownloadUrl": "str",
+    "andDownloadUrlFP": "str",
+    "iosDownloadUrlFP": "str",
+    "andDownloadUrlGP": "str",
+    "webCharge": "str",
+    "bbsUrl": "str",
+    "showFcm": "str",
+    "goodsInfo": "dict",
+    "languages": "dict"
+  },
+  "leaf_types": {
+    "str": 130
+  },
+  "public_values": {
+    "7-3-status": "public",
+    "7-4-status": "public",
+    "7-5-status": "public",
+    "7-6-status": "public",
+    "7-7-status": "public",
+    "7-8-status": "public",
+    "7-9-status": "public",
+    "8-0-status": "public",
+    "8-1-status": "public",
+    "8-2-status": "test",
+    "isSnowy": "false",
+    "curVersion": "8.1",
+    "showFcm": "off",
+    "languages": {
+      "1": {
+        "label": "English",
+        "filePrefix": "localization_EN"
+      },
+      "2": {
+        "label": "Indonesia",
+        "filePrefix": "localization_ID"
+      },
+      "3": {
+        "label": "Vietnamese",
+        "filePrefix": "localization_VN"
+      }
+    }
+  },
+  "goods_shapes": [
+    {
+      "count": 6,
+      "fields": {
+        "-1": {
+          "goodsId": "str",
+          "price": "str"
+        },
+        "7": {
+          "goodsId": "str",
+          "price": "str"
+        },
+        "goodsName": "str",
+        "goodsNameFp": "str"
+      }
+    },
+    {
+      "count": 17,
+      "fields": {
+        "goodsId": "str",
+        "goodsName": "str",
+        "goodsNameFp": "str",
+        "price": "str"
+      }
+    }
+  ],
+  "url_schemes": {
+    "http": 2,
+    "https": 4
+  },
+  "resource_host_matches": 0,
+  "resource_literal_counts": {
+    "resource_remote.ver": 0,
+    "resource_remote.lst": 0,
+    "staticEnc": 0,
+    ".enc": 0
+  }
+}

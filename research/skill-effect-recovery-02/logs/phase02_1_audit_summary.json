@@ -1,0 +1,48 @@
+{
+  "all": 6477,
+  "direct": 498,
+  "nonDirect": 5979,
+  "strictFails": 0,
+  "nonDirectFails": 0,
+  "totals": {
+    "dataAvailable": 498,
+    "descriptionResolved": 498,
+    "executionPlanAvailable": 498,
+    "effectSimulated": 498,
+    "singleTurnExecutionTested": 498,
+    "multiTurnTested": 498,
+    "multiTurnApplied": 498,
+    "multiRoundsCompleted": 498,
+    "threeOrMoreRoundsCompleted": 466,
+    "crossRoundInteractionVerified": 99,
+    "effectBlockedApplicable": 408,
+    "effectBlockedTested": 408,
+    "effectExpiredApplicable": 36,
+    "effectExpiredTested": 36,
+    "originalGameplayIndependentlyVerified": 0
+  },
+  "executionFailures": [],
+  "multiTurnFailures": [],
+  "multiTurnAppliedFailures": [],
+  "correctedBreakdown": {
+    "totalDirectSkills": 498,
+    "singleTurnExecutionTested": 498,
+    "multiRoundsCompleted": 498,
+    "threeOrMoreRoundsCompleted": 466,
+    "multiTurnTested": 498,
+    "effectSuccessfullyApplied": 498,
+    "crossRoundInteractionVerified": 99,
+    "effectBlocked": {
+      "applicable": 408,
+      "tested": 408,
+      "notApplicable": 90
+    },
+    "effectExpired": {
+      "applicable": 36,
+      "tested": 36,
+      "notApplicable": 462
+    },
+    "originalGameplayIndependentlyVerified": 0,
+    "triggerStartAloneCountsAsApplication": false
+  }
+}

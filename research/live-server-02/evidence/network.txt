@@ -1,0 +1,9 @@
+2026-12-17 UTC | Research 02 | selected observations
+Scope: HTTPS GET https://hyhw-online-config.oss-ap-southeast-1.aliyuncs.com/hwMagicConfig.json
+Codex escalation: reject command, sandbox_approval: false. Command did not run.
+Web open: URL is not accessible via this tool. No HTTP evidence.
+2026-12-17 09:34:12 UTC | sandbox curl -q, HTTPS only, no redirect, max 20 s, 2097152 B
+curl: (6) Could not resolve host: hyhw-online-config.oss-ap-southeast-1.aliyuncs.com
+status=000
+exit=6
+No response body or HTTP headers received. No manifest requests.

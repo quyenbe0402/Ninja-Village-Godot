@@ -1,0 +1,911 @@
+{
+  "schema": "skill-effect-recovery-01/resource-inventory",
+  "generatedAt": "2026-12-19",
+  "sources": {
+    "apkC": {
+      "path": "/home/hieu/Bản tải về/com.pn.web-8.1.apk",
+      "exists": true,
+      "sha256": "34ecc9fc70b5e9ef615f3df67ebe72457796ab1b22db457566bff4b30983d85b",
+      "note": "read-only; never modified"
+    },
+    "libgame": {
+      "path": "work/libgame.so",
+      "sha256": "cdd88080fa3680c243db9353b4906e82a8a9a3f2ac56564cb09821b6e9191de0",
+      "note": "extracted from APK C lib/arm64-v8a/libgame.so; not included in review zip"
+    },
+    "decoder": "research/collection/recovery02/scripts/decode_static.py (XOR seed 0x213f0c9)",
+    "priorPackage": {
+      "path": "research/collection/HERO_COLLECTION_RECOVERY_02.zip",
+      "sha256": "450d9c5c816d9a892f39c5feeaf71ded177debdaf5db4958c30dca4f5d6b7082"
+    }
+  },
+  "counts": {
+    "forms": 873,
+    "roots": 436,
+    "evolved": 437,
+    "edges": 437,
+    "direct": 498,
+    "used_types": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      10,
+      13,
+      14,
+      15,
+      16,
+      19,
+      20,
+      21,
+      22,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      37,
+      38,
+      41,
+      42
+    ],
+    "upd_total": 17456,
+    "upd_ids": 2378,
+    "upd_dec": 17456,
+    "dec_ids": [
+      21037,
+      21057,
+      21109,
+      21224,
+      21237,
+      22000,
+      22035,
+      22036,
+      22037,
+      22041,
+      22042,
+      22043,
+      22044,
+      22045,
+      22046,
+      22047,
+      22048,
+      22049,
+      22050,
+      22051,
+      22052,
+      22053,
+      22054,
+      22055,
+      22056,
+      22057,
+      22059,
+      22061,
+      22062,
+      22064,
+      22074,
+      22092,
+      22098,
+      22119,
+      22120,
+      22121,
+      22122,
+      22123,
+      22124,
+      22125,
+      22126,
+      22127,
+      22128,
+      22129,
+      22130,
+      22131,
+      22132,
+      22134,
+      22137,
+      22138,
+      22140,
+      22141,
+      22142,
+      22143,
+      22144,
+      22145,
+      22146,
+      22154,
+      22155,
+      22156,
+      22157,
+      22158,
+      22159,
+      22160,
+      22161,
+      22207,
+      22211,
+      22213,
+      22215,
+      23003,
+      23060,
+      23063,
+      23075,
+      23149,
+      23217,
+      23221,
+      24144
+    ],
+    "bond_counts": {
+      "0": 1738,
+      "1": 504,
+      "2": 145,
+      "3": 27,
+      "4": 79,
+      "5": 117,
+      "7": 71,
+      "8": 1,
+      "9": 733
+    },
+    "edges_target_ok": true,
+    "sk_missing": [],
+    "upd_missing": []
+  },
+  "localizationHighlights": {
+    "VN": {
+      "key_sets_match_skill": true,
+      "key_sets_match_hero": true,
+      "skill_rows": 6477,
+      "skill_text_diff_rows": 6401,
+      "skill_nontext_diff_count": 1,
+      "hero_nontext_diff_field_counts": {},
+      "bond_skill0_label_only_diff_heroes": 791,
+      "bond_skill0_structural_diff_heroes": 0,
+      "skill_desc_rows": 161,
+      "placeholder_token_sequence_same": 156,
+      "placeholder_index_set_same": 157,
+      "placeholder_index_mismatch_types": [
+        44,
+        46,
+        52,
+        91
+      ],
+      "skill_desc_exact_diff_rows": 155,
+      "base_skill_desc_rows": 10
+    },
+    "ID": {
+      "key_sets_match_skill": true,
+      "key_sets_match_hero": true,
+      "skill_rows": 6477,
+      "skill_text_diff_rows": 6477,
+      "skill_nontext_diff_count": 1,
+      "hero_nontext_diff_field_counts": {},
+      "bond_skill0_label_only_diff_heroes": 753,
+      "bond_skill0_structural_diff_heroes": 0,
+      "skill_desc_rows": 161,
+      "placeholder_token_sequence_same": 159,
+      "placeholder_index_set_same": 160,
+      "placeholder_index_mismatch_types": [
+        6
+      ],
+      "skill_desc_exact_diff_rows": 155,
+      "base_skill_desc_rows": 10
+    }
+  },
+  "decodedTables": [
+    {
+      "lang": "EN",
+      "table": "base_skill_desc",
+      "size": 1049,
+      "sha256": "fe33f3e8d7b1e023a267d6786e6942b0041aaa85ecb7f071c6cb466cdd86f0e5"
+    },
+    {
+      "lang": "EN",
+      "table": "bodyskill",
+      "size": 405,
+      "sha256": "a1920898a89829d347ceb8b32d47f4fa0b22db7eddad2d9611db08fe44b5ec37"
+    },
+    {
+      "lang": "EN",
+      "table": "config",
+      "size": 26664,
+      "sha256": "83c46b238ba25bb3db04d3d5501347f34e4f6a46ca8bbc6f7b8200caeaa44e38"
+    },
+    {
+      "lang": "EN",
+      "table": "exp",
+      "size": 1637,
+      "sha256": "0d3a09fdd35e7249fa2f8eac0ce9fe00571764d9b457cc5e100cdc76a584aed7"
+    },
+    {
+      "lang": "EN",
+      "table": "hero",
+      "size": 1030604,
+      "sha256": "b32be0a56b356d43f7a87de739d356d304eb5a55948f4ea61510cd762b6c9a47"
+    },
+    {
+      "lang": "EN",
+      "table": "item",
+      "size": 405823,
+      "sha256": "dae49d5190752eb689a1ce4dc3d7de89527edd13c341b2dba740034f3e4e13a1"
+    },
+    {
+      "lang": "EN",
+      "table": "pet",
+      "size": 50421,
+      "sha256": "ec4956799b050a4f1ec311419c429835a1ab28ee5fa278dae0e38b67b7e58a3e"
+    },
+    {
+      "lang": "EN",
+      "table": "randomskill_desc",
+      "size": 36785,
+      "sha256": "ea82b4586e06d064e1b49b0263c357bccaecc7e8423a196df87601975039521c"
+    },
+    {
+      "lang": "EN",
+      "table": "skill",
+      "size": 1264662,
+      "sha256": "6ed51f10a94af756a8a007f8feb5de23ba8a95e9aada25463e441a5e750ddb26"
+    },
+    {
+      "lang": "EN",
+      "table": "skill_desc",
+      "size": 39576,
+      "sha256": "f0708473d8ab8a871f9c5db95e6e2714ce19e909a4327c4df1e2b222041be579"
+    },
+    {
+      "lang": "EN",
+      "table": "tip",
+      "size": 108045,
+      "sha256": "663100d2e645ff791f8699b5d88fcf38534fc397c7a5d56b7cc995b971180d1f"
+    },
+    {
+      "lang": "EN",
+      "table": "user",
+      "size": 36242,
+      "sha256": "f545802f668f395568ce34f65887762818e00ecbeba614b06125f5705aa51cfb"
+    },
+    {
+      "lang": "ID",
+      "table": "base_skill_desc",
+      "size": 1067,
+      "sha256": "997f592825470848f341efc7ba1e53181acce21f02d6c4455e92594d40851f71"
+    },
+    {
+      "lang": "ID",
+      "table": "config",
+      "size": 26664,
+      "sha256": "83c46b238ba25bb3db04d3d5501347f34e4f6a46ca8bbc6f7b8200caeaa44e38"
+    },
+    {
+      "lang": "ID",
+      "table": "hero",
+      "size": 1089429,
+      "sha256": "fb926fb2180cc5270f3ae9feaab17c0059dd14705042d562e1d5c53a5469284c"
+    },
+    {
+      "lang": "ID",
+      "table": "randomskill_desc",
+      "size": 35809,
+      "sha256": "308ee7442b77b67cfb478039957bcc78e69fa1cdd908dfd2d5d31acc1741d5e4"
+    },
+    {
+      "lang": "ID",
+      "table": "skill",
+      "size": 1794227,
+      "sha256": "bdc2064b6d016e7edf4ed79d6062d0ea215e5ea7921868e8c4d9bda4848d761d"
+    },
+    {
+      "lang": "ID",
+      "table": "skill_desc",
+      "size": 43921,
+      "sha256": "910560f9995a1ee110493b57e9d0dc1bbfffbdeb99cbedfb2ae1fcd44d57ef02"
+    },
+    {
+      "lang": "VN",
+      "table": "base_skill_desc",
+      "size": 1045,
+      "sha256": "9cdb7d704163ef2408c5bf9ccc6ce78b954a9f1889b3570cb314b0f5b0ab9080"
+    },
+    {
+      "lang": "VN",
+      "table": "config",
+      "size": 26664,
+      "sha256": "83c46b238ba25bb3db04d3d5501347f34e4f6a46ca8bbc6f7b8200caeaa44e38"
+    },
+    {
+      "lang": "VN",
+      "table": "hero",
+      "size": 1062791,
+      "sha256": "d3ae920962e03e2250ea07a46517a188a5752e3641c6c43cdbafd310c4a54d4b"
+    },
+    {
+      "lang": "VN",
+      "table": "randomskill_desc",
+      "size": 49916,
+      "sha256": "f10304dfbf2c4cb038e5715ae94a8e2a3ba6017b7524fd1b570f31956fac087a"
+    },
+    {
+      "lang": "VN",
+      "table": "skill",
+      "size": 1885165,
+      "sha256": "e7decb2f336a6853da98dce20d34d62da5a65ce7943e61aa52ec033502111f65"
+    },
+    {
+      "lang": "VN",
+      "table": "skill_desc",
+      "size": 52672,
+      "sha256": "a89c2951f9d415cfbab740973f2ad7ce67d53e22024ad76f14e77b1af338050b"
+    }
+  ],
+  "evidence": {
+    "pseudoC": {
+      "path": "evidence/pseudo_c",
+      "fileCount": 37
+    },
+    "disassembly": {
+      "path": "evidence/arm64_key_disassembly.txt",
+      "lines": 1410
+    },
+    "ghidraScripts": [
+      "scripts/ghidra/DecompileList.java",
+      "scripts/ghidra/PhaseC.java",
+      "scripts/ghidra/PhaseC2.java"
+    ]
+  },
+  "engine": [
+    "engine/index.mjs",
+    "engine/database.mjs",
+    "engine/description.mjs",
+    "engine/stats.mjs",
+    "engine/bonds.mjs",
+    "engine/rng.mjs",
+    "engine/targeting.mjs",
+    "engine/buffs.mjs",
+    "engine/triggers.mjs",
+    "engine/skill_engine.mjs"
+  ],
+  "tests": [
+    "tests/database.test.mjs",
+    "tests/description.test.mjs",
+    "tests/stats_evolution.test.mjs",
+    "tests/bonds_updated.test.mjs",
+    "tests/rng_engine.test.mjs"
+  ],
+  "files": [
+    {
+      "path": "BATTLE_FORMULA_RECOVERY.md",
+      "size": 4327,
+      "sha256": "386f2965ad108a7e4ad09d0d40f0c32a5bb8092df2504960221fdcd5667673ee"
+    },
+    {
+      "path": "BOND_DATA.json",
+      "size": 272850,
+      "sha256": "a2fd3ceaac8364ce8c20a58d983ad1aba1c9dbd43525ddfeb3f18fc67646a9c7"
+    },
+    {
+      "path": "BOND_SYSTEM_REPORT.md",
+      "size": 4574,
+      "sha256": "8b2c84524dc97aa3c862cc9f3132ae6f6642fca4d0a65834499a6e26bee11c05"
+    },
+    {
+      "path": "CLIENT_SERVER_RESPONSIBILITY.md",
+      "size": 4293,
+      "sha256": "12f6b1c0dec61caee3fe56ee69a8774ca5f1835d6d0ba963e4c7f64cab62d5bf"
+    },
+    {
+      "path": "IMPLEMENTATION_COVERAGE.json",
+      "size": 10875,
+      "sha256": "e485082cbc96f41542ecf22576d0abd3b2e44b119b48a2db8b9d0d8c7607db62"
+    },
+    {
+      "path": "SKILL_DATABASE_C81.json",
+      "size": 2786367,
+      "sha256": "3c61fac9031e34397cdd291587138d405770f670ce7169e655af2d34a18bfc97"
+    },
+    {
+      "path": "SKILL_EFFECT_RECOVERY_REPORT.md",
+      "size": 15570,
+      "sha256": "aab22fd6215943b8bef5e83136d0754539036a5abfc6668fc25075398af31d50"
+    },
+    {
+      "path": "SKILL_EXECUTION_ORDER.md",
+      "size": 3490,
+      "sha256": "85ca39fce141ed7fc9000fa4defd332cadf9246e644cfc9e2155cac28c56f392"
+    },
+    {
+      "path": "SKILL_PARAMETER_MAPPING.json",
+      "size": 183940,
+      "sha256": "543866bd9bc13dd9b936418de78b277389a837a48b3da29a7ca8d2bf565caf85"
+    },
+    {
+      "path": "SKILL_TYPE_26_MATRIX.json",
+      "size": 137692,
+      "sha256": "7d12a052ab5d59d5f3af1477365e441fa63df486c98e6a90b4b1e8b489c6cc8c"
+    },
+    {
+      "path": "TEST_RESULTS.md",
+      "size": 5539,
+      "sha256": "101c888e030abc8730734e61395d18c107a51e04749fa0a5adce13a9f16aac59"
+    },
+    {
+      "path": "UNKNOWN_MECHANICS.md",
+      "size": 5172,
+      "sha256": "f7cef39027f0b392f5930039ab4f8c8ac6f284685c487ce9a6c3b94955e9ef9e"
+    },
+    {
+      "path": "UPDATED_SKILLS_REPORT.md",
+      "size": 3931,
+      "sha256": "6d385d1f5d2a541ea3ca318cce3c832d26c9c38d888e54762188aa1b1078e7e6"
+    },
+    {
+      "path": "VIETNAMESE_LOCALIZATION_REPORT.md",
+      "size": 4166,
+      "sha256": "a7d01fd3135c3d341677a463554e4a2cca5b6f9a57d65a4fe104257622a62bd0"
+    },
+    {
+      "path": "data/analysis_stats.json",
+      "size": 1448,
+      "sha256": "82fcf47e5b6b0648d65614b9e1714016ab6856deb010307fa3c7157237642f07"
+    },
+    {
+      "path": "data/decimal_params.json",
+      "size": 16284,
+      "sha256": "6c2e5938fe8364b229ddacb15c808334068bfe39cb12da689acecbc2b4f98345"
+    },
+    {
+      "path": "data/decoded_EN/base_skill_desc.json",
+      "size": 1049,
+      "sha256": "fe33f3e8d7b1e023a267d6786e6942b0041aaa85ecb7f071c6cb466cdd86f0e5"
+    },
+    {
+      "path": "data/decoded_EN/bodyskill.json",
+      "size": 405,
+      "sha256": "a1920898a89829d347ceb8b32d47f4fa0b22db7eddad2d9611db08fe44b5ec37"
+    },
+    {
+      "path": "data/decoded_EN/config.json",
+      "size": 26664,
+      "sha256": "83c46b238ba25bb3db04d3d5501347f34e4f6a46ca8bbc6f7b8200caeaa44e38"
+    },
+    {
+      "path": "data/decoded_EN/exp.json",
+      "size": 1637,
+      "sha256": "0d3a09fdd35e7249fa2f8eac0ce9fe00571764d9b457cc5e100cdc76a584aed7"
+    },
+    {
+      "path": "data/decoded_EN/hero.json",
+      "size": 1030604,
+      "sha256": "b32be0a56b356d43f7a87de739d356d304eb5a55948f4ea61510cd762b6c9a47"
+    },
+    {
+      "path": "data/decoded_EN/item.json",
+      "size": 405823,
+      "sha256": "dae49d5190752eb689a1ce4dc3d7de89527edd13c341b2dba740034f3e4e13a1"
+    },
+    {
+      "path": "data/decoded_EN/pet.json",
+      "size": 50421,
+      "sha256": "ec4956799b050a4f1ec311419c429835a1ab28ee5fa278dae0e38b67b7e58a3e"
+    },
+    {
+      "path": "data/decoded_EN/randomskill_desc.json",
+      "size": 36785,
+      "sha256": "ea82b4586e06d064e1b49b0263c357bccaecc7e8423a196df87601975039521c"
+    },
+    {
+      "path": "data/decoded_EN/skill.json",
+      "size": 1264662,
+      "sha256": "6ed51f10a94af756a8a007f8feb5de23ba8a95e9aada25463e441a5e750ddb26"
+    },
+    {
+      "path": "data/decoded_EN/skill_desc.json",
+      "size": 39576,
+      "sha256": "f0708473d8ab8a871f9c5db95e6e2714ce19e909a4327c4df1e2b222041be579"
+    },
+    {
+      "path": "data/decoded_EN/tip.json",
+      "size": 108045,
+      "sha256": "663100d2e645ff791f8699b5d88fcf38534fc397c7a5d56b7cc995b971180d1f"
+    },
+    {
+      "path": "data/decoded_EN/user.json",
+      "size": 36242,
+      "sha256": "f545802f668f395568ce34f65887762818e00ecbeba614b06125f5705aa51cfb"
+    },
+    {
+      "path": "data/decoded_ID/base_skill_desc.json",
+      "size": 1067,
+      "sha256": "997f592825470848f341efc7ba1e53181acce21f02d6c4455e92594d40851f71"
+    },
+    {
+      "path": "data/decoded_ID/config.json",
+      "size": 26664,
+      "sha256": "83c46b238ba25bb3db04d3d5501347f34e4f6a46ca8bbc6f7b8200caeaa44e38"
+    },
+    {
+      "path": "data/decoded_ID/hero.json",
+      "size": 1089429,
+      "sha256": "fb926fb2180cc5270f3ae9feaab17c0059dd14705042d562e1d5c53a5469284c"
+    },
+    {
+      "path": "data/decoded_ID/randomskill_desc.json",
+      "size": 35809,
+      "sha256": "308ee7442b77b67cfb478039957bcc78e69fa1cdd908dfd2d5d31acc1741d5e4"
+    },
+    {
+      "path": "data/decoded_ID/skill.json",
+      "size": 1794227,
+      "sha256": "bdc2064b6d016e7edf4ed79d6062d0ea215e5ea7921868e8c4d9bda4848d761d"
+    },
+    {
+      "path": "data/decoded_ID/skill_desc.json",
+      "size": 43921,
+      "sha256": "910560f9995a1ee110493b57e9d0dc1bbfffbdeb99cbedfb2ae1fcd44d57ef02"
+    },
+    {
+      "path": "data/decoded_VN/base_skill_desc.json",
+      "size": 1045,
+      "sha256": "9cdb7d704163ef2408c5bf9ccc6ce78b954a9f1889b3570cb314b0f5b0ab9080"
+    },
+    {
+      "path": "data/decoded_VN/config.json",
+      "size": 26664,
+      "sha256": "83c46b238ba25bb3db04d3d5501347f34e4f6a46ca8bbc6f7b8200caeaa44e38"
+    },
+    {
+      "path": "data/decoded_VN/hero.json",
+      "size": 1062791,
+      "sha256": "d3ae920962e03e2250ea07a46517a188a5752e3641c6c43cdbafd310c4a54d4b"
+    },
+    {
+      "path": "data/decoded_VN/randomskill_desc.json",
+      "size": 49916,
+      "sha256": "f10304dfbf2c4cb038e5715ae94a8e2a3ba6017b7524fd1b570f31956fac087a"
+    },
+    {
+      "path": "data/decoded_VN/skill.json",
+      "size": 1885165,
+      "sha256": "e7decb2f336a6853da98dce20d34d62da5a65ce7943e61aa52ec033502111f65"
+    },
+    {
+      "path": "data/decoded_VN/skill_desc.json",
+      "size": 52672,
+      "sha256": "a89c2951f9d415cfbab740973f2ad7ce67d53e22024ad76f14e77b1af338050b"
+    },
+    {
+      "path": "data/evolution_steps_437.json",
+      "size": 112243,
+      "sha256": "a0949b1eca8fca3d055d7e0e795e2797a0b5c30e2c24cdc401aa80134f21c394"
+    },
+    {
+      "path": "data/hero_forms_873.json",
+      "size": 1136417,
+      "sha256": "3ae1579e11e906d455d21c1540326aab51cc4aee29e1098873dcac960ce25c54"
+    },
+    {
+      "path": "data/localization_stats.json",
+      "size": 4459,
+      "sha256": "844f002ce3872135776cc2849a01da265e3d665a1876d219daf586f7a9ff0a3e"
+    },
+    {
+      "path": "data/skill_types_26_summary.json",
+      "size": 137647,
+      "sha256": "750c38704322141f364d76534392a8c87a86c889e884e16d7c78cfdbafe26dbe"
+    },
+    {
+      "path": "data/updated_skills_summary.json",
+      "size": 26354,
+      "sha256": "887a22ce79c12bfa7b553f1ecd33c5c7fb9dddfd55d6bacba2f9b13a58903395"
+    },
+    {
+      "path": "engine/bonds.mjs",
+      "size": 3863,
+      "sha256": "d747a040eb9c6c95cb024ffd87683046b516c62ac0d794264f3022047d74fd14"
+    },
+    {
+      "path": "engine/buffs.mjs",
+      "size": 1568,
+      "sha256": "905a7748d8b80b7cc63510f116534f537d485aedf8d0845e22a4b0858a2e4d88"
+    },
+    {
+      "path": "engine/database.mjs",
+      "size": 3436,
+      "sha256": "abedef71d421d51761a2181dc32ee632616a38a0a857e0a71cabbd281c2a5f51"
+    },
+    {
+      "path": "engine/description.mjs",
+      "size": 1826,
+      "sha256": "118d2686c4f0fb00324be8c6dca96a8faa34e991eae94a95479f04ee6ffc4510"
+    },
+    {
+      "path": "engine/index.mjs",
+      "size": 1320,
+      "sha256": "f32c4c02e86dbed99389e39fbc9b32f1ca731377df6b5dfa0d921b7db65f38dd"
+    },
+    {
+      "path": "engine/rng.mjs",
+      "size": 1301,
+      "sha256": "ff823f3c4f4c8c082361144e609ff89400d3676ad9d9695825afb3227d9d183d"
+    },
+    {
+      "path": "engine/skill_engine.mjs",
+      "size": 18441,
+      "sha256": "8b35a4660e2046fba6c155cb17e93a000f5975ffe9331200efbbd6412ca4414e"
+    },
+    {
+      "path": "engine/stats.mjs",
+      "size": 1312,
+      "sha256": "18ae93f59ed64810f0eef9eeaf2cdfa51af3447734a775180ddf304532a78bea"
+    },
+    {
+      "path": "engine/targeting.mjs",
+      "size": 1158,
+      "sha256": "abd14688aa062098f087eb2f5d53de30145e2459fc5016285759a549975bf0cd"
+    },
+    {
+      "path": "engine/triggers.mjs",
+      "size": 1224,
+      "sha256": "472bd9f0b0ce20ce807a463701701d491f541ab6e7bc30c7926b0f976b65a315"
+    },
+    {
+      "path": "evidence/arm64_key_disassembly.txt",
+      "size": 418653,
+      "sha256": "88beca97153f7345b4990e84018a398b25389dc9310f6e6ffcebf810a281bf5e"
+    },
+    {
+      "path": "evidence/pseudo_c/0050aa50_ReturnBaseData_performHeroSkillOnSquad.c",
+      "size": 22254,
+      "sha256": "df3551c5d4c9344c61e025e3b076ed8a62cf11d007ecc5ab50d20ae38f66747d"
+    },
+    {
+      "path": "evidence/pseudo_c/0050c9ec_ReturnBaseData_isHeroSkillActivated_full.c",
+      "size": 23494,
+      "sha256": "65bd5a7d17db903c745d8913999aed36dca3e3fac130f67507cb05bf40170997"
+    },
+    {
+      "path": "evidence/pseudo_c/0050da94_ReturnBaseData_isArmedHeroSkillActivated.c",
+      "size": 22500,
+      "sha256": "ec5599c90f3febdf65baa933ef39964154acf4472646073800b8cb30dd8c193c"
+    },
+    {
+      "path": "evidence/pseudo_c/0050dc58_ReturnBaseData_isTeamHeroSkillActivated_full.c",
+      "size": 20868,
+      "sha256": "786cadb9fd4ef6e98ee1f2a1dac166c109ed7b0d9054682bee4d1ddd4453f98b"
+    },
+    {
+      "path": "evidence/pseudo_c/0050ec68_ReturnBaseData_isTeamHeroSkillActivated.c",
+      "size": 13075,
+      "sha256": "72375f03d913b1610f7fda316bc2c10d0469db541e0ca8481bb35d87fce9f7a1"
+    },
+    {
+      "path": "evidence/pseudo_c/005299dc_NJStatic_getCardJsonByInt.c",
+      "size": 1686,
+      "sha256": "f9ab989a08b5d568a9ec9e92ad46e356be87006440b6f76562f9c2866fd6d5b3"
+    },
+    {
+      "path": "evidence/pseudo_c/0052a558_NJStatic_getBodySkillByLevel.c",
+      "size": 2357,
+      "sha256": "ffdac2e548da0101e12c38fdb54bc2d5ae2130bb2e4168584485c0f3ab864752"
+    },
+    {
+      "path": "evidence/pseudo_c/0052a7b0_NJStatic_getHeroStaticAttackAndDefenseByLevel.c",
+      "size": 1748,
+      "sha256": "1fca237f3f3af99d1927ab5d4d84c51de4808c0bec6ced9ad87e524fe5053b84"
+    },
+    {
+      "path": "evidence/pseudo_c/0052accc_NJStatic_toughByLevel.c",
+      "size": 597,
+      "sha256": "e263cf0bc104051ea2d22df87296b13f5f27acb6fcc5020bca60e9868b35dc41"
+    },
+    {
+      "path": "evidence/pseudo_c/0052b644_NJStatic_getSkillMeta.c",
+      "size": 2009,
+      "sha256": "02e3ba8cf9304137b78f250548db3ff270bbca34a51e18c5253c378e61839c93"
+    },
+    {
+      "path": "evidence/pseudo_c/0052b660_NJStatic_isDefendBeforeAttack.c",
+      "size": 1930,
+      "sha256": "578b0ffb26ca7463ebc02af96ef82db707fb70722c08864f2e7d71e1c7586f1c"
+    },
+    {
+      "path": "evidence/pseudo_c/0052bdd4_NJStatic_isDefendBeforeAttack_int.c",
+      "size": 1303,
+      "sha256": "4844f5fa83e7d5f64cb8b61ea65d247e67e856cf7830e208dcddae072f932519"
+    },
+    {
+      "path": "evidence/pseudo_c/0052c5bc_ReturnBaseData_isHeroSkillActivated.c",
+      "size": 4565,
+      "sha256": "bf9765cf18978d099dbb155cbf7f4b17fc3c516bfef0ddcc576213c3be986085"
+    },
+    {
+      "path": "evidence/pseudo_c/007396b4_NinjaWarsProcessLayer_delaySkillState_1.c",
+      "size": 815,
+      "sha256": "5dbe2add6c42fbe1844a87661e16fd2b54570f09bdd5ff228ee1aa9117ac8f25"
+    },
+    {
+      "path": "evidence/pseudo_c/00739fd8_NinjaWarsProcessLayer_delaySkillState_3.c",
+      "size": 1031,
+      "sha256": "2c361341f17b546890420c68479ddcef3a22455442591bba8e079305ba089e9d"
+    },
+    {
+      "path": "evidence/pseudo_c/0073b580_NinjaWarsProcessLayer_showSkillTimes.c",
+      "size": 2727,
+      "sha256": "608e5e5eca14ef2c4da60e93f6cb22f76fc7f862cd62570fa89c26cb290d12f7"
+    },
+    {
+      "path": "evidence/pseudo_c/0073c480_NinjaWarsProcessLayer_afterSkillFightState.c",
+      "size": 2362,
+      "sha256": "978eeca65c7ffe2daf3ee622d7bbb3a130108e83b135710645f7386f51692247"
+    },
+    {
+      "path": "evidence/pseudo_c/0073c768_NinjaWarsProcessLayer_delaySkillState_2.c",
+      "size": 227,
+      "sha256": "6176b29bab356a0ced5bc7c0b24f220d8c448137b61001530ea1a7d9bf07e7e4"
+    },
+    {
+      "path": "evidence/pseudo_c/0073c76c_NinjaWarsProcessLayer_delaySkillState_4.c",
+      "size": 227,
+      "sha256": "f797fde4f70004b65657a87711f125f005ee865203b1240da3a84fca5ecde62b"
+    },
+    {
+      "path": "evidence/pseudo_c/007577f8_NinjaWarsProcessLayer_defenderAfterFight.c",
+      "size": 55771,
+      "sha256": "98262c311e0480cf603dc14938e20927476a3de9198c63c5e8934fbade2e569e"
+    },
+    {
+      "path": "evidence/pseudo_c/007579a4_NinjaWarsProcessLayer_attackerAfterFight.c",
+      "size": 57830,
+      "sha256": "3118ebbbbf7f4f73db43d5671e3cd3099a1c78b0d4e6c9f1a0046555e98b430c"
+    },
+    {
+      "path": "evidence/pseudo_c/00757b38_NinjaWarsProcessLayer_showAfterSkills.c",
+      "size": 11487,
+      "sha256": "cb1d4f93317f674e1ef430b088fcdf9679ac33da17689caa9ac9a6f841210269"
+    },
+    {
+      "path": "evidence/pseudo_c/0075e844_NinjaWarsProcessLayer_skillFightState.c",
+      "size": 10579,
+      "sha256": "373142049d4a603f1bcc3f3bb9da07373b4e80154c57830e1488d8c269ce13e9"
+    },
+    {
+      "path": "evidence/pseudo_c/0075ef00_NinjaWarsProcessLayer_defenderFight.c",
+      "size": 15323,
+      "sha256": "92c9a044461a1f0f1516fc15d340ba0fc6cfae444a4567e27acf014de15754ad"
+    },
+    {
+      "path": "evidence/pseudo_c/0075f148_NinjaWarsProcessLayer_attackerFight.c",
+      "size": 21558,
+      "sha256": "56c88b0ebba4650b7f6c5411106e8c54f20922b287fa2f1f74356ec9769a1bf5"
+    },
+    {
+      "path": "evidence/pseudo_c/007692f0_NinjaWarsProcessLayer_delaySkillState_0.c",
+      "size": 214084,
+      "sha256": "2d011e898ecceb497577de26a5099e9631ed3afd4fa5b56d3e60596b80bc20fd"
+    },
+    {
+      "path": "evidence/pseudo_c/0076d0b4_ReturnWarsProcessData_getWarsProcessData.c",
+      "size": 19344,
+      "sha256": "9bc8d57c484567038f7ebd24f402df10f7c3f13084f21a00f77d8d2312612498"
+    },
+    {
+      "path": "evidence/pseudo_c/0077acd0_ReturnWarsProcessData_playWars.c",
+      "size": 1030,
+      "sha256": "4d4eaaa64f17a034dcbdc124be7e5394b9f7be00dfbd495fdf8973367b87df5d"
+    },
+    {
+      "path": "evidence/pseudo_c/0077ce90_ReturnWarsProcessData_getProcessUseful.c",
+      "size": 11851,
+      "sha256": "9fc9e1e5138eb4f0683c39d4e59cc12ac6e740a2706dc753337334eacd764940"
+    },
+    {
+      "path": "evidence/pseudo_c/0077dae8_ReturnWarsProcessData_setNextHeroBuffStatusForSelf.c",
+      "size": 11006,
+      "sha256": "abe354b5d3c6b15c40263f4e08c709b0af8a2b37ce249b510944a9fdbeb646a8"
+    },
+    {
+      "path": "evidence/pseudo_c/0077dc8c_ReturnWarsProcessData_setNextHeroBuffStatusForEnemy.c",
+      "size": 8221,
+      "sha256": "9e192022224b82284cd5411c2ba1fe3d8900e017bbe77b526a8e82d2c7ade54c"
+    },
+    {
+      "path": "evidence/pseudo_c/0077e1cc_ReturnWarsProcessData_getOneBuffStatus.c",
+      "size": 1710,
+      "sha256": "23afd4ae9cd194d3c84fa4cfd7a6ed345469d8a2d2f415514b7e695a79fb9c30"
+    },
+    {
+      "path": "evidence/pseudo_c/0077e2c4_ReturnWarsProcessData_setOneBuffStatus.c",
+      "size": 4140,
+      "sha256": "e3d37fa44b3e7233c4295928b88230dc3ed80c487e7abf239004ba3126e78303"
+    },
+    {
+      "path": "evidence/pseudo_c/0077f6bc_ReturnWarsProcessData_checkWriteGroupBuff.c",
+      "size": 3409,
+      "sha256": "7d1f56340710f1a26665259b6f329c03694e140da90b245643f767adc2e0814f"
+    },
+    {
+      "path": "evidence/pseudo_c/00780114_ReturnWarsProcessData_returnWarsProcessDataSuccess.c",
+      "size": 22930,
+      "sha256": "3eb66c58b423663184462a6609b877474ce86d08c72229471952fbbd22e79754"
+    },
+    {
+      "path": "evidence/pseudo_c/00858804_ScreenSkillIntroduce_getSkill.c",
+      "size": 10158,
+      "sha256": "701a27012e7e9bb277a7a6c100006c6cfc13ccda8641d3714988b30a20cb5d08"
+    },
+    {
+      "path": "evidence/pseudo_c/0086bbd8_ThingSkillDescribe_init.c",
+      "size": 47785,
+      "sha256": "6076f5de19853178b6b3542d19d9cfee8a91c47f4b498ec683471a39d7cda660"
+    },
+    {
+      "path": "scripts/build_reports.py",
+      "size": 37458,
+      "sha256": "347f4a24dd3425871b93adb02b1baffec2a0d62ddf8147d596e915d88fc0f16a"
+    },
+    {
+      "path": "scripts/export_data.py",
+      "size": 17075,
+      "sha256": "5d956495b6f7256832632f8900f4259f140cd2707d453d98526e6ab20de819dd"
+    },
+    {
+      "path": "scripts/ghidra/DecompileList.java",
+      "size": 1976,
+      "sha256": "383e8c00f54daf07d2520bc26859ddbf10f11ba2d5f0124acccee6e375a4b676"
+    },
+    {
+      "path": "scripts/ghidra/PhaseC.java",
+      "size": 1586,
+      "sha256": "8fbc033cee3eadeba9d840d321fa37e8a8d462f83f0f289df40ea3a4f4359049"
+    },
+    {
+      "path": "scripts/ghidra/PhaseC2.java",
+      "size": 1519,
+      "sha256": "d46093c65e14fb266519db0c16b6318037d1fd1a7ba51a4f4c851063c4f9c179"
+    },
+    {
+      "path": "scripts/ghidra/decompile_list.txt",
+      "size": 1611,
+      "sha256": "c2eea1bbe8f980d80d69d1dac2ab10ab6470543269567be977ead145247110f9"
+    },
+    {
+      "path": "scripts/ghidra/decompile_list_extra.txt",
+      "size": 365,
+      "sha256": "662ffae1edafe69d28bb4290398df03dbf871ca7501d9cc294eb78a2d49f0fe3"
+    },
+    {
+      "path": "scripts/localization_scan.py",
+      "size": 4021,
+      "sha256": "b510ade05312140a65ba6a593f5f7d24509dda20b54ee2120d195f04f3ec7e8f"
+    },
+    {
+      "path": "scripts/package.py",
+      "size": 7733,
+      "sha256": "a7cd02e0d080d5fbf77bb50eb13235396fa681b0b5451dc4d1104f3b916d4bf4"
+    },
+    {
+      "path": "tests/bonds_updated.test.mjs",
+      "size": 3683,
+      "sha256": "912659e126b0d8edd1cb5f890c094e59ba4bdfb50d35e727315e62643e6cf8b6"
+    },
+    {
+      "path": "tests/database.test.mjs",
+      "size": 2476,
+      "sha256": "3ad6e0c0b6fae1b2d5597900f6fd67a38b0846ea074bccfa3720c6864bed1a01"
+    },
+    {
+      "path": "tests/description.test.mjs",
+      "size": 3381,
+      "sha256": "f8da05234310ac655fbb4ccff2aef83e65a2675f346664d3291fae9dcff9f2c8"
+    },
+    {
+      "path": "tests/rng_engine.test.mjs",
+      "size": 9060,
+      "sha256": "55de11dd4e0cc20df9fe229ac2c0f41606429667f0053d24824a60cd0c4ad000"
+    },
+    {
+      "path": "tests/stats_evolution.test.mjs",
+      "size": 3625,
+      "sha256": "2a83bcf0a8fda28f12c577867d4e47a262c02c9bd5b24ec85cee64ff9bac5992"
+    }
+  ]
+}

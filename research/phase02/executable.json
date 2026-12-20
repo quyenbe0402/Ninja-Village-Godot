@@ -1,0 +1,110 @@
+[
+  {
+    "key": "ninja/77/50051",
+    "trigger": {
+      "value": "before_contact",
+      "label": "REMAKE_DECISION",
+      "source": "Phase02 test policy"
+    },
+    "condition": {
+      "value": "both_alive",
+      "label": "REMAKE_DECISION",
+      "source": "Phase02 test policy"
+    },
+    "probability": {
+      "value": 17,
+      "label": "VERIFIED_DATA",
+      "source": "evidence/A/NinjiaSkillInfo_En.json#/77/50051/seffect (printed only)"
+    },
+    "target": {
+      "value": "opponent",
+      "label": "VERIFIED_DATA",
+      "source": "evidence/A/NinjiaSkillInfo_En.json#/77/50051/seffect"
+    },
+    "effect": {
+      "value": {
+        "op": "reduce_current_floor",
+        "percent": 19
+      },
+      "label": "INFERRED",
+      "source": "evidence/A/NinjiaSkillInfo_En.json#/77/50051/seffect + r6.1"
+    },
+    "duration": {
+      "value": "instant",
+      "label": "REMAKE_DECISION",
+      "source": "Phase02 test policy"
+    },
+    "stacking": {
+      "value": "once_per_key_per_round",
+      "label": "REMAKE_DECISION",
+      "source": "Phase02 test policy"
+    },
+    "priority": {
+      "value": 10,
+      "label": "REMAKE_DECISION",
+      "source": "Phase02 test policy"
+    },
+    "evidence": {
+      "value": [
+        "evidence/A/NinjiaSkillInfo_En.json#/77/50051/seffect",
+        "battleSample.json#/bce/r6 (step 1)"
+      ],
+      "label": "VERIFIED_DATA",
+      "source": "A 1.0.6"
+    }
+  },
+  {
+    "key": "ninja/152/60005",
+    "trigger": {
+      "value": "before_contact",
+      "label": "REMAKE_DECISION",
+      "source": "Phase02 test policy"
+    },
+    "condition": {
+      "value": "both_alive",
+      "label": "REMAKE_DECISION",
+      "source": "Phase02 test policy"
+    },
+    "probability": {
+      "value": 25,
+      "label": "VERIFIED_DATA",
+      "source": "evidence/A/NinjiaSkillInfo_En.json#/152/60005/seffect (printed only)"
+    },
+    "target": {
+      "value": "opponent",
+      "label": "VERIFIED_DATA",
+      "source": "evidence/A/NinjiaSkillInfo_En.json#/152/60005/seffect"
+    },
+    "effect": {
+      "value": {
+        "op": "reduce_current_floor",
+        "percent": 30
+      },
+      "label": "INFERRED",
+      "source": "evidence/A/NinjiaSkillInfo_En.json#/152/60005/seffect + r2.2"
+    },
+    "duration": {
+      "value": "instant",
+      "label": "REMAKE_DECISION",
+      "source": "Phase02 test policy"
+    },
+    "stacking": {
+      "value": "once_per_key_per_round",
+      "label": "REMAKE_DECISION",
+      "source": "Phase02 test policy"
+    },
+    "priority": {
+      "value": 10,
+      "label": "REMAKE_DECISION",
+      "source": "Phase02 test policy"
+    },
+    "evidence": {
+      "value": [
+        "evidence/A/NinjiaSkillInfo_En.json#/152/60005/seffect",
+        "battleSample.json#/bce/r2 (step 2)"
+      ],
+      "label": "VERIFIED_DATA",
+      "source": "A 1.0.6"
+    }
+  }
+]

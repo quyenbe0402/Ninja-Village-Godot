@@ -1,0 +1,4298 @@
+{
+  "source": [
+    "APK C 8.1 libgame.so ScreenSkillIntroduce::getSkill 0x858804",
+    "jump table at 0xd97c88 (161 signed halfwords relative to 0x8589f4)",
+    "skill_desc.enc (161 entries)"
+  ],
+  "client_display_behavior": {
+    "argument_fetch": "getCardJsonByInt(7, skillId, field) at 0x5299dc; JSON real cast to int (trunc toward zero) then CCString format \"%i\"",
+    "font_size_replace": "BSStringReplace replaces \"9\" with \"14\" in template before labelTTFWithText",
+    "branch_semantics": {
+      "0x8589f4": [
+        "x",
+        "y"
+      ],
+      "0x858ad8": [
+        "x",
+        "y",
+        "y"
+      ],
+      "0x858a3c": [],
+      "0x858b28": [
+        "x",
+        "y",
+        "z"
+      ],
+      "0x858b58": [
+        "x",
+        "y",
+        "z",
+        "y"
+      ],
+      "0x858bac": [
+        "y",
+        "z"
+      ],
+      "0x858bf8": [],
+      "0x858c3c": [
+        "x",
+        "z"
+      ],
+      "0x858c54": [
+        "y"
+      ],
+      "0x858a90": [
+        "x"
+      ]
+    }
+  },
+  "types": {
+    "0": {
+      "type": 0,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to increase own BP by {@2|ORANGE|Bold|9}％",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để tăng Sức mạnh Chiến đấu của chính mình lên {@2|ORANGE |Bold|9}％",
+      "direct_skill_count": 52,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "1": {
+      "type": 1,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to increase own BP by {@2|ORANGE|Bold|9}％ of the current enemy",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để tăng Sức mạnh Chiến đấu của chính mình lên {@2|ORANGE|Bold|9}％ của kẻ thù hiện tại",
+      "direct_skill_count": 27,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "2": {
+      "type": 2,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to increase own BP by {@2|ORANGE|Bold|9}％ of Weapon and Armor stat",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9} ％ cơ hội để tăng Sức chiến đấu của chính mình bằng {@2|ORANGE|Bold|9}％ của Vũ khí và Áo giáp",
+      "direct_skill_count": 48,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "3": {
+      "type": 3,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to increase own BP by {@2|ORANGE|Bold|9}％ of a dead ally",
+      "template_vn": "Trong trận chiến, có{@1|ORANGE|Bold|9}％ cơ hội để tăng Sức mạnh Chiến đấu của riêng mình by {@2|ORANGE|Bold|9}％ của một đồng minh đã chết",
+      "direct_skill_count": 3,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "4": {
+      "type": 4,
+      "branch_va": "0x858c54",
+      "display_args": [
+        "y"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "If there is any repeat Ninja in enemy's team during battle, increases own BP by {@1|ORANGE|Bold|9}％",
+      "template_vn": "Nếu có bất kỳ Ninja nào lặp lại trong đội của kẻ thù trong trận chiến, hãy tăng Sức mạnh Chiến đấu của chính mình bằng{@1|ORANGE|Bold|9}％",
+      "direct_skill_count": 17,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "5": {
+      "type": 5,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to increase own BP by {@2|ORANGE|Bold|9}％. Reduces BP by {@3|ORANGE|Bold|9}％ of remainder next turn",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để tăng Sức mạnh Chiến đấu của riêng mình by {@2|ORANGE|Bold|9}％. Giảm sức mạnh chiến đấu xuống {@3|ORANGE|Bold|9}％ phần còn lại lượt tiếp theo",
+      "direct_skill_count": 42,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "6": {
+      "type": 6,
+      "branch_va": "0x858b58",
+      "display_args": [
+        "x",
+        "y",
+        "z",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to increase own BP by {@2|ORANGE|Bold|9}％, and increase the BP of {@3|ORANGE|Bold|9} allies in array by {@4|ORANGE|Bold|9}％",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để tăng Sức mạnh Chiến đấu của riêng mình bằng {@2|ORANGE|Bold|9}％, và tăng sức mạnh chiến đấu của {@3|ORANGE|Bold|9}những đồng minh chưa được cử vào trận chiến {@4|ORANGE|Bold|9}％",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "7": {
+      "type": 7,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to decrease current enemy's BP by {@2|ORANGE|Bold|9}％",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để giảm Sức mạnh Chiến đấu của kẻ thù hiện tại bằng{@2|ORANGE|Bold|9}％",
+      "direct_skill_count": 75,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "8": {
+      "type": 8,
+      "branch_va": "0x858b58",
+      "display_args": [
+        "x",
+        "y",
+        "z",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to decrease current enemy's BP by {@2|ORANGE|Bold|9}％, and decrease the BP of {@3|ORANGE|Bold|9} enemy Ninjas in array by {@4|ORANGE|Bold|9}％",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để giảm Sức mạnh Chiến đấu của kẻ thù hiện tại bằng {@2|ORANGE|Bold|9}％, và giảm Sức mạnh Chiến đấu của {@3|ORANGE|Bold|9} Ninjas kẻ thù chưa được cử vào trận chiến{@4|ORANGE|Bold|9}％",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "9": {
+      "type": 9,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to decrease enemy's Bijū bonus effects by {@2|ORANGE|Bold|9}％",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội giảm hiệu ứng cộng thêm Bijū của Ninja đối phương bằng {@2|ORANGE|Bold|9}％",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "10": {
+      "type": 10,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "If Ninja dies in battle, has {@1|ORANGE|Bold|9}％ to deal huge DMG to current enemy Ninja, DMG capped at {@2|ORANGE|Bold|9}％ of initial BP",
+      "template_vn": "Nếu Ninja chết trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội gây sát thương lớn lên Ninja đối phương hiện tại, giới hạn sát thương {@2|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu",
+      "direct_skill_count": 24,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "11": {
+      "type": 11,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "If Ninja dies in battle, has {@1|ORANGE|Bold|9}％ to deal huge DMG to current enemy Ninja, DMG capped at {@2|ORANGE|Bold|9}％ of initial BP (Effective during ATK Battle)",
+      "template_vn": "Nếu Ninja chết trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội gây sát thương lớn lên Ninja đối phương hiện tại, giới hạn sát thương {@2|ORANGE|Bold|9}％ của Sức mạnh Chiến đấu ban đầu (Hiệu quả trong Trận chiến ATK)",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "12": {
+      "type": 12,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "If Ninja dies in battle, has {@1|ORANGE|Bold|9}％ to deal huge DMG to current enemy Ninja, DMG capped at {@2|ORANGE|Bold|9}％ of initial BP (Effective during DEF Battle)",
+      "template_vn": "Nếu Ninja chết trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội gây sát thương lớn lên Ninja đối phương hiện tại, giới hạn sát thương {@2|ORANGE|Bold|9}％ của Sức mạnh Chiến đấu ban đầu (Hiệu quả trong Trận chiến DEF)",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "13": {
+      "type": 13,
+      "branch_va": "0x858ad8",
+      "display_args": [
+        "x",
+        "y",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to increase own BP by {@2|ORANGE|Bold|9}％, and decrease current enemy's BP by {@3|ORANGE|Bold|9}％",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để tăng Sức mạnh Chiến đấu của riêng mình bằng {@2|ORANGE|Bold|9}％, và giảm Sức mạnh Chiến đấu của kẻ thù hiện tại bằng {@3|ORANGE|Bold|9}％",
+      "direct_skill_count": 63,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "14": {
+      "type": 14,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "If current enemy's BP stats is higher than this Ninja, has {@1|ORANGE|Bold|9}％ to add {@2|ORANGE|Bold|9}％ of the difference in stats to yourself.",
+      "template_vn": "Nếu chỉ số Sức mạnh Chiến đấu của Ninja đối phương hiện tại cao hơn Ninja này, có {@1|ORANGE|Bold|9}％ cơ hội để thêm {@2|ORANGE|Bold|9}％ sự khác biệt về số liệu thống kê đối với bản thân bạn.",
+      "direct_skill_count": 29,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "15": {
+      "type": 15,
+      "branch_va": "0x858a90",
+      "display_args": [
+        "x"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "Copy Ninjutsu, has {@1|ORANGE|Bold|9}％ to copy current enemy's activated Ninjutsu",
+      "template_vn": "Copy Ninja, có {@1|ORANGE|Bold|9}％ cơ hội sao chép Ninja hiện tại của đối phương đã kích hoạt Ninja",
+      "direct_skill_count": 3,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "16": {
+      "type": 16,
+      "branch_va": "0x858a90",
+      "display_args": [
+        "x"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "If the current enemy Ninja activates Ninjutsu, has {@1|ORANGE|Bold|9}％ to negate all other Ninjutsus.",
+      "template_vn": "Nếu Ninja của kẻ thù hiện tại kích hoạt Ninja, có {@1|ORANGE|Bold|9}％ cơ hội để phủ nhận tất cả các Ninja khác.",
+      "direct_skill_count": 29,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "17": {
+      "type": 17,
+      "branch_va": "0x858b58",
+      "display_args": [
+        "x",
+        "y",
+        "z",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to decrease current enemy's Ninjutsu activation rate by {@2|ORANGE|Bold|9}％, and {@3|ORANGE|Bold|9} enemy Ninjas in array by {@4|ORANGE|Bold|9}％",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội giảm tỷ lệ kích hoạt Ninja của Ninja đối phương hiện tại bằng {@2|ORANGE|Bold|9}％, và giảm cơ hội kích hoạt Ninja của {@3|ORANGE|Bold|9} Ninjas kẻ thù chưa được cử vào trận chiến {@4|ORANGE|Bold|9}％",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "18": {
+      "type": 18,
+      "branch_va": "0x858b58",
+      "display_args": [
+        "x",
+        "y",
+        "z",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to increase own Ninjutsu activation rate by {@2|ORANGE|Bold|9}％, and {@3|ORANGE|Bold|9} allies in array by {@4|ORANGE|Bold|9}％",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để tăng tỷ lệ kích hoạt Ninja của chính mình bằng cách {@2|ORANGE|Bold|9}％, và tăng tỷ lệ kích hoạt Ninja của {@3|ORANGE|Bold|9} allies who hasn't been sent into battle by {@4|ORANGE|Bold|9}％",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "19": {
+      "type": 19,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to revive all dead allies. The more people to revive, the lower the activation chance. The revived Ninjas has {@2|ORANGE|Bold|9}％ of initial BP",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội hồi sinh tất cả các đồng minh đã chết. Càng nhiều người hồi sinh, cơ hội kích hoạt càng thấp. Ninjas hồi sinh đã {@2|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu",
+      "direct_skill_count": 6,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "20": {
+      "type": 20,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to revive a dead ally. The revived Ninja has {@2|ORANGE|Bold|9}％ of initial BP",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để hồi sinh một đồng minh đã chết. Ninja hồi sinh đã {@2|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu",
+      "direct_skill_count": 9,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "21": {
+      "type": 21,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "After winning the battle, has {@1|ORANGE|Bold|9}％ to recover the Ninja by {@2|ORANGE|Bold|9}％ of initial BP",
+      "template_vn": "Sau khi thắng trận, đã {@1|ORANGE|Bold|9}％ cơ hội để phục hồi Ninja bằng cách {@2|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu",
+      "direct_skill_count": 31,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "22": {
+      "type": 22,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to decrease current enemy's BP by {@2|ORANGE|Bold|9}％ of Weapon and Armor stat",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để giảm Sức mạnh Chiến đấu của kẻ thù hiện tại bằng{@2|ORANGE|Bold|9}％ chỉ số Vũ khí và Áo giáp",
+      "direct_skill_count": 23,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "23": {
+      "type": 23,
+      "branch_va": "0x858a3c",
+      "display_args": [],
+      "placeholders": [],
+      "placeholder_count_matches": true,
+      "template_en": "",
+      "template_vn": "",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "24": {
+      "type": 24,
+      "branch_va": "0x858a3c",
+      "display_args": [],
+      "placeholders": [],
+      "placeholder_count_matches": true,
+      "template_en": "",
+      "template_vn": "",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "25": {
+      "type": 25,
+      "branch_va": "0x858a3c",
+      "display_args": [],
+      "placeholders": [],
+      "placeholder_count_matches": true,
+      "template_en": "",
+      "template_vn": "",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "26": {
+      "type": 26,
+      "branch_va": "0x858a3c",
+      "display_args": [],
+      "placeholders": [],
+      "placeholder_count_matches": true,
+      "template_en": "",
+      "template_vn": "",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "27": {
+      "type": 27,
+      "branch_va": "0x858a3c",
+      "display_args": [],
+      "placeholders": [],
+      "placeholder_count_matches": true,
+      "template_en": "",
+      "template_vn": "",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "28": {
+      "type": 28,
+      "branch_va": "0x858a90",
+      "display_args": [
+        "x"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "Activates Jukai Kōtan During battle, has {@1|ORANGE|Bold|9}％ to insta-kill the current enemy Ninja, ignoring any immunity or sealing techniques. Insta-killed Ninja cannot unleash any Ninjutsu after death.",
+      "template_vn": "Kích hoạt Jukai Kōtan Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội tiêu diệt Ninja đối phương hiện tại, bỏ qua bất kỳ kỹ thuật miễn nhiễm hoặc phong ấn nào. Ninja bị giết ngay lập tức không thể giải phóng bất kỳ Nhẫn thuật nào sau khi chết.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "29": {
+      "type": 29,
+      "branch_va": "0x858bac",
+      "display_args": [
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "After winning the battle, if BP was reduced to {@1|ORANGE|Bold|9}％ or lesser of the initial BP, restores it to {@2|ORANGE|Bold|9}％ of the initial BP",
+      "template_vn": "Sau khi thắng trận, nếu Sức chiến đấu giảm xuống còn {@1|ORANGE|Boldl9}％ hoặc thấp hơn Sức mạnh chiến đấu ban đầu, hãy khôi phục nó thành {@2|ORANGE|Bold|9}％ của Sức mạnh chiến đấu ban đầu",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "30": {
+      "type": 30,
+      "branch_va": "0x858bf8",
+      "display_args": [],
+      "placeholders": [],
+      "placeholder_count_matches": true,
+      "template_en": "If this Ninja dies during battle, enemy Ninja cannot activate any Ninjutsu",
+      "template_vn": "Nếu Ninja này chết trong trận chiến, Ninja đối phương không thể kích hoạt bất kỳ Nhẫn thuật nào",
+      "direct_skill_count": 1,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "31": {
+      "type": 31,
+      "branch_va": "0x858a90",
+      "display_args": [
+        "x"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to poison the enemy Ninja. Poisoned Ninjas cannot be revived after death.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để đầu độc Ninja đối phương. Ninjas bị nhiễm độc không thể hồi sinh sau khi chết.",
+      "direct_skill_count": 1,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "32": {
+      "type": 32,
+      "branch_va": "0x858c54",
+      "display_args": [
+        "y"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "After battle, heals according to amount of DMG dealt's {@1|ORANGE|Bold|9}％ of BP.",
+      "template_vn": "Sau trận chiến, hồi máu tùy theo lượng sát thương gây ra {@1|ORANGE|Bold|9}％ Sức mạnh Chiến đấu.",
+      "direct_skill_count": 1,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "33": {
+      "type": 33,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. When enemy's BP is lower than yours, reduces their BP to 1 or reduces it to {@2|ORANGE|Bold|9}％ of initial BP.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để kích hoạt. Khi Sức mạnh Chiến đấu của Ninja đối phương thấp hơn của bạn, hãy giảm Sức mạnh Chiến đấu của chúng xuống 1 hoặc giảm xuống {@2|ORANGE|Bold|9}％ Sức mạnh Chiến đấu ban đầu.",
+      "direct_skill_count": 4,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "34": {
+      "type": 34,
+      "branch_va": "0x858a90",
+      "display_args": [
+        "x"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate this Ninjutsu, preventing enemy Ninja from using Ninjutsu.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt Ninjutsu này, ngăn chặn Ninja của đối phương sử dụng Ninjutsu.",
+      "direct_skill_count": 5,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "35": {
+      "type": 35,
+      "branch_va": "0x858a90",
+      "display_args": [
+        "x"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to reduce enemy's BP to 1.",
+      "template_vn": "Trong trận chiến, có {@1|ORA％NGE|Bold|9} cơ hội giảm Sức chiến đấu của Ninja đối phương xuống 1.",
+      "direct_skill_count": 1,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "36": {
+      "type": 36,
+      "branch_va": "0x858c54",
+      "display_args": [
+        "y"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, if current enemy Ninja is female, increases own BP by {@1|ORANGE|Bold|9}％",
+      "template_vn": "Trong trận chiến, nếu Ninja của đối phương hiện tại là nữ, hãy tăng Sức chiến đấu của chính họ lên {@1|ORANGE|Bold|9}％",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "37": {
+      "type": 37,
+      "branch_va": "0x858c54",
+      "display_args": [
+        "y"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, if current enemy Ninja is male, increases own BP by {@1|ORANGE|Bold|9}％",
+      "template_vn": "Trong trận chiến, nếu Ninja của kẻ thù hiện tại là nam, hãy tăng Sức chiến đấu của chính họ lên {@1|ORANGElBold|9}％",
+      "direct_skill_count": 1,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "38": {
+      "type": 38,
+      "branch_va": "0x858c3c",
+      "display_args": [
+        "x",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to seal enemy Ninja. If own BP is higher than enemy's, inflicts {@2|ORANGE|Bold|9}％ of the difference to the enemy.",
+      "template_vn": "Trong trận chiến, có {@1|ORA％NGE|Bold|9} cơ hội để phong ấn Ninja của đối phương. Nếu Lực chiến của chính mình cao hơn Ninja của đối phương, sẽ gây ra {@2|ORA％NGE|Bold|9} chênh lệch cho kẻ thù.",
+      "direct_skill_count": 1,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "39": {
+      "type": 39,
+      "branch_va": "0x858a3c",
+      "display_args": [],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": false,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to summon a powerful Tailed Beast into battle.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội triệu hồi Vĩ thú mạnh mẽ vào trận chiến.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "40": {
+      "type": 40,
+      "branch_va": "0x858a3c",
+      "display_args": [],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": false,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to enter berserk state.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để vào trạng thái điên cuồng.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "41": {
+      "type": 41,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, when ally Ninjas has lower BP than the enemy Ninjas, has {@1|ORANGE|Bold|9}％ to increase ally Ninjas BP by {@2|ORANGE|Bold|9}％ of the initial amount and seals the enemy. If BP is higher, seals the enemy only.",
+      "template_vn": "Trong trận chiến, khi Ninjas đồng minh có Sức chiến đấu thấp hơn Ninjas đối phương, có {@1|ORANGE|Bold|9}％ cơ hội tăng Sức mạnh chiến đấu của đồng minh lên {@2|ORANGE|Bold|9}％ số tiền ban đầu và phong ấn kẻ thù. Nếu Battle Power cao hơn, chỉ phong ấn kẻ thù.",
+      "direct_skill_count": 1,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "42": {
+      "type": 42,
+      "branch_va": "0x858a90",
+      "display_args": [
+        "x"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, if Commemoration Susanoo Sasuke dies before Naruto, has {@1|ORANGE|Bold|9}％ chance for Naruto to enter berserk state, granting immunity to Ninjutsu and reducing enemy's BP to 1.",
+      "template_vn": "Trong trận, nếu Comm Susanoo Sasuke chết trước Naruto, có {@1|ORANGE|Bold|9}％ Naruto kích hoạt trạng thái cuồng chiến, kháng Ninjutsu và giảm sức tấn công của địch về 1.",
+      "direct_skill_count": 1,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "43": {
+      "type": 43,
+      "branch_va": "0x858a3c",
+      "display_args": [],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": false,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to unleash Dark Chakra, increasing current Ninja's HP by {@2|ORANGE|Bold|9}％ of the initial amount.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội giải phóng Dark Chakra, tăng HP hiện tại của Ninja lên {@2|ORANGE|Bold|9}％ số tiền ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "44": {
+      "type": 44,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to revive multiple dead ally Ninjas. Revived Ninjas has {@2|ORANGE|Bold|9}％ of their initial BP, revives {@3|ORANGE|Bold|9} Ninjas.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội hồi sinh nhiều Ninjas đồng minh đã chết. Các Ninjas hồi sinh có {@2|ORANGE|Bold|9}％ Sức mạnh chiến đấu ban đầu của họ, hồi sinh {@ 3 | ORANGE | Bold | 9} Ninjas.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "45": {
+      "type": 45,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, if current enemy Ninja activates Ninjutsu, has {@1|ORANGE|Bold|9}％ to negate the effects of the Ninjutsu. If the battle is won, recovers {@2|ORANGE|Bold|9}％ of initial BP.",
+      "template_vn": "Trong trận chiến, nếu Ninja của đối phương hiện tại kích hoạt Ninja, có {@1|ORANGE|Bold|9}％ cơ hội để vô hiệu hóa tác dụng của Ninja. Nếu trận chiến thắng, thu hồi {@2|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "46": {
+      "type": 46,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "If enemy's BP is lower than yours, has {@1|ORANGE|Bold|9}％ to reduce their HP to 1 or deal {@2|ORANGE|Bold|9}％ DMG. If ally Ninja dies, deals DMG equal to {@3|ORANGE|Bold|9}％ of initial BP.",
+      "template_vn": "Trong trận chiến, nếu Ninja của đối phương hiện tại kích hoạt Ninja, có {@1|ORANGE|Bold|9}％ cơ hội để vô hiệu hóa tác dụng của Ninja. Nếu trận chiến thắng, thu hồi {@2|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "47": {
+      "type": 47,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to trigger this Ninjutsu, preventing enemy Ninja from activating any Ninjutsu and dealing {@2|ORANGE|Bold|9}％ of initial BP as DMG.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để kích hoạt Ninja này, ngăn chặn Ninja của đối phương kích hoạt bất kỳ Nhẫn thuật nào và gây sát thương bằng {@2|ORANGE|Bold|9}％ Sức mạnh Chiến đấu ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "48": {
+      "type": 48,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "If enemy's BP is higher than yours, has {@1|ORANGE|Bold|9}％ to revive dead ally Ninjas and increases own BP by {@2|ORANGE|Bold|9}％ of the difference. Revived Ninja has {@3|ORANGE|Bold|9}％ of initial BP.",
+      "template_vn": "Nếu Lực chiến của Ninja đối phương cao hơn của bạn, có {@1|ORANGE|Bold|9}％ cơ hội hồi sinh các Ninjas đồng minh đã chết và tăng Sức chiến đấu của chính mình lên {@2|ORANGE|Bold|9}％ chênh lệch. Ninja hồi sinh có {@3|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "49": {
+      "type": 49,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "When there are dead allies, has {@1|ORANGE|Bold|9}％ to activate. If enemy's BP is lower than yours, it becomes 1. Else it will deal {@2|ORANGE|Bold|9}％ DMG. Skill activation will revive 1 ally Ninja with {@3|ORANGE|Bold|9}％ of initial BP.",
+      "template_vn": "Khi có đồng minh chết, có {@1|ORANGE|Bold|9}％ cơ hội để kích hoạt. Nếu Sức mạnh Chiến đấu của kẻ địch thấp hơn của bạn, nó sẽ trở thành 1. Nếu không, nó sẽ gây ra {@2|ORANGE|Bold|9}％ sát thương. Kích hoạt kỹ năng sẽ hồi sinh 1 đồng minh Ninja với {@3|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "50": {
+      "type": 50,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to increase own BP by {@2|ORANGE|Bold|9}％ of a dead ally's BP. Also revives the ally Ninja with {@3|ORANGE|Bold|9}％ of initial BP.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội tăng Sức mạnh chiến đấu của chính mình bằng {@2|ORANGE|Bold|9}％ Sức mạnh chiến đấu của đồng minh đã chết. Đồng thời hồi sinh Ninja đồng minh với {@3|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "51": {
+      "type": 51,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, if there is any repeat Ninjas in enemy team, increases own BP by {@2|ORANGE|Bold|9}％. After winning, has {@1|ORANGE|Bold|9}％ to heal ownself by {@3|ORANGE|Bold|9}％ of initial BP.",
+      "template_vn": "Trong trận chiến, nếu có bất kỳ Ninjas nào lặp lại trong đội đối phương, hãy tăng Sức mạnh Chiến đấu của chính họ lên {@1|ORANGE|Bold|9}％. Sau khi chiến thắng, có {@2|ORANGE|Bold|9}％ cơ hội tự chữa lành cho bản thân bằng {@3|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "52": {
+      "type": 52,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, if current enemy Ninja activated Ninjutsu, has {@1|ORANGE|Bold|9}％ to negate the effects of the Ninjutsu, and randomly revives 1 dead ally. Revived Ninja has {@2|ORANGE|Bold|9}％ of initial BP.",
+      "template_vn": "Trong trận chiến, nếu Ninja của đối phương hiện tại kích hoạt Ninjutsu, có {@2|ORANGE|Bold|9％} cơ hội để vô hiệu hóa hiệu ứng của Ninja và hồi sinh ngẫu nhiên 1 đồng minh đã chết. Ninja hồi sinh có {@2|ORANGE|Bold|9％} sức mạnh chiến đấu ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "53": {
+      "type": 53,
+      "branch_va": "0x858a90",
+      "display_args": [
+        "x"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, if current enemy Ninja activated Ninjutsu, has {@1|ORANGE|Bold|9}％ to negate the effects of the Ninjutsu. When ally Ninja dies, seals the Ninjutsu of current enemy Ninja.",
+      "template_vn": "Trong trận chiến, nếu Ninja của đối phương hiện tại đã kích hoạt Ninja, có {@1|ORANGE|Bold|9}％ cơ hội để vô hiệu hóa hiệu ứng của Ninja. Khi Ninja đồng minh chết, phong ấn Ninja của Ninja đối phương hiện tại.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "54": {
+      "type": 54,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "When Ninja dies during battle, has {@1|ORANGE|Bold|9}％ to deal huge DMG to current enemy Ninja, DMG capped at {@2|ORANGE|Bold|9}％. Also seals the enemy's Ninjutsu.",
+      "template_vn": "Khi Ninja chết trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội gây sát thương lớn lên Ninja đối phương hiện tại, sát thương giới hạn ở {@2|ORANGE|Bold|9}％. Đồng thời phong ấn Ninja của kẻ thù.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "55": {
+      "type": 55,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to revive all dead allies. The more people to revive, the lower the activation chance. The revived Ninjas has {@2|ORANGE|Bold|9}％ of initial BP. Also seals the enemy's Ninjutsu.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội hồi sinh tất cả đồng minh đã chết. Càng nhiều người hồi sinh, cơ hội kích hoạt càng thấp. Các Ninjas hồi sinh có {@2|ORANGE|Bold|9}％ Sức mạnh Chiến đấu ban đầu. Đồng thời phong ấn Ninja của kẻ thù.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "56": {
+      "type": 56,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to revive a dead ally. Revived Ninja has {@2|ORANGE|Bold|9}％ of initial BP. After clashing, if the Ninja is still alive, heals the {@3|ORANGE|Bold|9}％ of the DMG dealt to HP.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để hồi sinh một đồng minh đã chết. Ninja hồi sinh có {@2|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu. Sau khi đụng độ, nếu Ninja vẫn còn sống, chữa lành {@3|ORANGE|Bold|9}％ sát thương gây ra cho HP.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "57": {
+      "type": 57,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to trigger Comrade Aura, increasing current Ninja's and ally Ninja's BP by {@2|ORANGE|Bold|9}％. Except for the current Ninja, this effect does not stack.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để kích hoạt Đồng chí Aura, tăng Sức mạnh chiến đấu của Ninja hiện tại và đồng minh lên {@2|ORANGE|Bold|9}％ Ngoại trừ Ninja hiện tại, hiệu ứng này không cộng dồn.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "58": {
+      "type": 58,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to increase own BP by {@2|ORANGE|Bold|9}％ of a dead ally's BP. When the Ninja dies, deals DMG equal to {@3|ORANGE|Bold|9}％ of initial BP.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội tăng Sức mạnh chiến đấu của chính mình bằng {@2|ORANGE|Bold|9}％ Sức mạnh chiến đấu của đồng minh đã chết. Khi Ninja chết, gây sát thương bằng {@3|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "59": {
+      "type": 59,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "If enemy's BP is higher than yours, has {@1|ORANGE|Bold|9}％ to add {@2|ORANGE|Bold|9}％ of the difference in stats to yourself. If ally is still alive after impact, heals the {@3|ORANGE|Bold|9}％ of the DMG dealt to HP.",
+      "template_vn": "Nếu Sức chiến đấu của Ninja đối phương cao hơn của bạn, có {@1|ORANGE|Bold|9}％ cơ hội để thêm {@2|ORANGE|Bold|9}％ sự khác biệt về chỉ số cho bản thân. Sau khi đụng độ, nếu Ninja vẫn còn sống, chữa lành {@3|ORANGE|Bold|9}％ sát thương gây ra cho HP.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "60": {
+      "type": 60,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, if enemy has lower HP, has {@1|ORANGE|Bold|9}％ to reduce it to 1, or deal {@2|ORANGE|Bold|9}％ DMG. If enemy Ninja activates Ninjutsu, negates the effect of it.",
+      "template_vn": "Trong trận chiến, nếu kẻ địch có HP thấp hơn, có {@1|ORANGE|Bold |9}％ cơ hội giảm nó xuống 1 hoặc gây ra {@2|ORANGE|Bold |9}％ sát thương. Nếu Ninja của đối phương kích hoạt Ninja, sẽ vô hiệu hóa tác dụng của nó.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "61": {
+      "type": 61,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "After winning a battle, has {@1|ORANGE|Bold|9}％ to heal ownself by {@2|ORANGE|Bold|9}％ of initial BP. If current enemy Ninja activates Ninjutsu, negates the effect of it.",
+      "template_vn": "Sau khi thắng một trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội tự chữa lành cho bản thân bằng {@2|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu. Nếu Ninja của kẻ thù hiện tại kích hoạt Ninja, sẽ vô hiệu hóa tác dụng của nó.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "62": {
+      "type": 62,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, if current enemy's BP is higher than yours, has {@1|ORANGE|Bold|9}％ to add {@2|ORANGE|Bold|9}％ of the difference in stats to yourself. After winning, heals yourself by {@3|ORANGE|Bold|9}％ of initial BP.",
+      "template_vn": "Trong trận chiến, nếu Sức mạnh Chiến đấu của đối phương hiện tại cao hơn của bạn, có {@1|ORANGE|Bold|9}％ cơ hội để thêm {@2|ORANGE|Bold|9}％ sự khác biệt về chỉ số cho bản thân. Sau khi chiến thắng, tự hồi phục bằng {@3|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "63": {
+      "type": 63,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate, reducing enemy's BP to 1 or reducing their BP by {@2|ORANGE|Bold|9}％. After winning, heals yourself by {@3|ORANGE|Bold|9}％ of initial BP.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để kích hoạt, giảm Sức mạnh chiến đấu của kẻ địch xuống 1 hoặc giảm Sức mạnh chiến đấu của chúng đi {@2|ORANGE|Bold|9}％. Sau khi chiến thắng, tự hồi phục bằng {@3|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "64": {
+      "type": 64,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "After winning a battle, has {@1|ORANGE|Bold|9}％ to heal yourself by {@2|ORANGE|Bold|9}％ of initial BP or deals DMG to current enemy Ninja equal to {@3|ORANGE|Bold|9}％ of initial BP.",
+      "template_vn": "Sau khi thắng một trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội tự hồi phục bằng {@2|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu hoặc gây sát thương cho Ninja đối phương hiện tại bằng {@3|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "65": {
+      "type": 65,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "If Susanoo Sasuke dies before you, has {@1|ORANGE|Bold|9}％ to reduce enemy's BP to 1. Also grants immunity to yourself. After clashing with the enemy, increases own BP by {@2|ORANGE|Bold|9}％ of initial BP.",
+      "template_vn": "Nếu Susanoo Sasuke chết trước bạn, có {@1|ORANGE|Bold|9}％ cơ hội giảm Sức mạnh Chiến đấu của kẻ thù xuống còn 1. Đồng thời tăng khả năng miễn nhiễm cho bản thân. Sau khi đụng độ với kẻ thù, tăng Sức chiến đấu của chính mình lên {@2|ORANGE|Bold|9}％ Sức mạnh chiến đấu ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "66": {
+      "type": 66,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "After winning a battle, has {@1|ORANGE|Bold|9}％ to heal yourself by {@2|ORANGE|Bold|9}％ of initial BP, and heals HP equal to {@3|ORANGE|Bold|9}％ of DMG dealt.",
+      "template_vn": "Sau khi chiến thắng một trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội tự hồi phục bằng {@2|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu và hồi HP bằng {@3|ORANGE|Bold|9}％ sát thương gây ra.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "67": {
+      "type": 67,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to seal enemy's Ninjutsu. If enemy's BP is lower than yours, enemy's initial BP becomes 1, or reduces enemy's BP by {@2|ORANGE|Bold|9}％.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội phong ấn Ninjutsu của đối phương. Nếu Sức chiến đấu của Ninja đối phương thấp hơn của bạn, Sức mạnh chiến đấu ban đầu của kẻ thù sẽ trở thành 1 hoặc giảm Sức mạnh chiến đấu của kẻ thù đi {@2|ORANGE|Bold|9}％.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "68": {
+      "type": 68,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to reduce enemy's BP to 1. After winning, heals yourself by {@2|ORANGE|Bold|9}％ of initial BP.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội giảm Sức mạnh Chiến đấu của đối phương xuống còn 1. Sau khi chiến thắng, tự hồi phục bằng {@2|ORANGE|Bold|9}％ Sức mạnh Chiến đấu ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "69": {
+      "type": 69,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to increase own BP by {@2|ORANGE|Bold|9}％. If you die after battle, triggers self destruction to deal {@3|ORANGE|Bold|9}％ DMG.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội tăng Sức mạnh Chiến đấu của chính mình lên {@2|ORANGE|Bold|9}％. Nếu bạn chết sau trận chiến, hãy kích hoạt bản thân tự hủy để gây sát thương {@3|ORANGE|Bold|9}％.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "70": {
+      "type": 70,
+      "branch_va": "0x858c3c",
+      "display_args": [
+        "x",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ chance to revive {@2|ORANGE|Bold|9} allied Tailed Beasts.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ khả năng hồi sinh {@2|ORANGE|Bold|9} vĩ thú của đồng minh.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "71": {
+      "type": 71,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ chance to reflect {@2|ORANGE|Bold|9}％ of the DMG received to enemies. Lasts for {@3|ORANGE|Bold|9} turns.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ khả năng phản lại {@2|ORANGE|Bold|9} sát thương nhận phải lên kẻ địch. Tồn tại trong {@3|ORANGE|Bold|9} lượt.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "72": {
+      "type": 72,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to release a ninjutsu of the previous ninja. If it fails, it will reduce the enemy's BP by {@2|ORANGE|Bold|9}％.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ khả năng sử dụng nhẫn thuật của ninja trước đó. Nếu thất bại sẽ giảm Sức mạnh chiến đấu của kẻ địch đi {@2|ORANGE|Bold|9}％.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "73": {
+      "type": 73,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to release, causing DMG equal to {@2|ORANGE|Bold|9}％ of the initial BP on the current ninja. Also shuffles the enemy's Tailed Beasts order.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ khả năng sử dụng, gây 1 lượng sát thương tương đương với {@2|ORANGE|Bold|9}％ Sức mạnh chiến đấu ban đầu của ninja hiện tại. Xáo trộn thứ tự vĩ thú của kẻ địch.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "74": {
+      "type": 74,
+      "branch_va": "0x858a90",
+      "display_args": [
+        "x"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, if Mitsuki is defeated in front of Kinshiki Otsutsuki, has {@1|ORANGE|Bold|9}％ to cause Kinshiki to go into a rage, reducing enemy's BP to 1, voiding all Ninjutsu.",
+      "template_vn": "Trong trận đấu, nếu Mitsuki bị đánh bại trước mặt Kinshiki Otsutsuki, có {@1|ORANGE|Bold|9}％ khiến cho Kinshiki bước vào trạng thái cuồng nộ, giảm Sức mạnh chiến đấu của kẻ địch về 1, tránh hết tất cả nhẫn thuật.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "75": {
+      "type": 75,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to summon a beast and ignore seals, increasing own BP by {@2|ORANGE|Bold|9}％. After victory, remaining BP will be reduced by {@3|ORANGE|Bold|9}％.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ khả năng triệu hồi 1 quái thú và bỏ qua phong ấn, tự tăng Sức mạnh chiến đấu lên {@2|ORANGE|Bold|9}％. Sau khi chiến thắng, Sức mạnh chiến đấu sẽ giảm đi {@3|ORANGE|Bold|9}％.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "76": {
+      "type": 76,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to release bombs, causing DMG to {@3|ORANGE|Bold|9} Ninjas equal to {@2|ORANGE|Bold|9}％ of BP.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ khả năng phóng ra nhiều quả bom, gây sát thương lên {@3|ORANGE|Bold|9} Ninja bằng với  {@2|ORANGE|Bold|9}％ Sức mạnh chiến đấu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "77": {
+      "type": 77,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, if the enemy has repeated Ninjas in battle, increases own BP by {@2|ORANGE|Bold|9}％. There is {@1|ORANGE|Bold|9}％ to seal the enemy and revive yourself, restoring {@3|ORANGE|Bold|9}％ of BP. Can only activate once.",
+      "template_vn": "Trong trận đấu, nếu kẻ địch có nhiều Ninja lặp lại, tự tăng Sức mạnh chiến đấu lên {@2|ORANGE|Bold|9}％. Có {@1|ORANGE|Bold|9}％ phong ấn Sức mạnh chiến đấu của kẻ địch và tự hồi sinh bản thân, hồi phục {@3|ORANGE|Bold|9}％ Sức mạnh chiến đấu. Chỉ có thể kích hoạt 1 lần.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "78": {
+      "type": 78,
+      "branch_va": "0x858a90",
+      "display_args": [
+        "x"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. If BP is lower than the enemy, reduce the enemy's BP to 1 and grants immunity. If BP is higher, only grants immunity.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ khả năng kích hoạt. Nếu Sức mạnh chiến đấu thấp hơn kẻ địch, giảm Sức mạnh chiến đấu của kẻ địch về 1 và cho khả năng miễn nhiễm sát thương. Nếu Sức mạnh chiến đấu cao hơn kẻ địch thì chỉ cho khả năng miễn nhiễm sát thương.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "79": {
+      "type": 79,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate, every Tailed Beast that is alive will cause DMG equal to {@2|ORANGE|Bold|9}％ of the enemy's BP.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ khả năng kích hoạt, mỗi vĩ thú còn sống sẽ gây một lượng sát thương bằng  {@2|ORANGE|Bold|9}％ Sức mạnh chiến đấu của kẻ địch.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "80": {
+      "type": 80,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Lowers {@3|ORANGE|Bold|9} God Ninjas on the enemy's squad to Kage Ninjas and deals DMG equal to {@2|ORANGE|Bold|9}％ of BP to current enemy Ninja.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ khả năng kích hoạt. Giảm cấp {@3|ORANGE|Bold|9} Ninja bậc God trong đội hình đối thủ về bậc Kage và gây 1 lượng sát thương bằng {@2|ORANGE|Bold|9}％ Sức mạnh chiến đấu của Ninja đối phương hiện tại.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "81": {
+      "type": 81,
+      "branch_va": "0x858a3c",
+      "display_args": [],
+      "placeholders": [],
+      "placeholder_count_matches": true,
+      "template_en": "",
+      "template_vn": "",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "82": {
+      "type": 82,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "If Mitsuki is defeated before, has {@1|ORANGE|Bold|9}％ to reduce enemy's BP to 1 and grants immunity; Increases BP by {@2|ORANGE|Bold|9}％ of initial after clashing.",
+      "template_vn": "Nếu Mitsuki đã từng bị đánh bại trước đó, có {@1|ORANGE|Bold|9}％ khả năng giảm Sức mạnh chiến đấu của kẻ địch về 1 và cho khả năng miễn nhiễm sát thương; Tăng sức mạnh chiến đấu lên {@2|ORANGE|Bold|9}％ của ban đầu sau khi bắt đầu giao tranh.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "83": {
+      "type": 83,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％chance of imprisoning the enemy. DMG dealt by an imprisoned enemy will affect themselves, at the same time reducing any BP increasing effects by {@2|ORANGE|Bold|9}％.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ cơ hội giam cầm đối thủ. Sát thương do kẻ địch bị giam cầm gây ra sẽ ảnh hưởng lên chính chúng, cùng lúc đó các hiệu ứng tăng sức mạnh chiến đấu sẽ bị giảm 1 lượng {@2|ORANGE|Bold|9}％.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "84": {
+      "type": 84,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Upon death, summons a copy of themselves which has {@2|ORANGE|Bold|9}％ of the original BP to continue battling. Upon victory, your BP will be transferred to the next Ninja and you will disappear.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ khả năng kích hoạt. Khi chết, triệu hồi 1 bản sao với {@2|ORANGE|Bold|9}％ chỉ số gốc và tiếp tục chiến đấu. Nếu thắng, Sức mạnh chiến đấu sẽ được chuyển cho ninja tiếp theo và bản sao sẽ biến mất.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "85": {
+      "type": 85,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Upon death, grants {@2|ORANGE|Bold|9}％ of this Ninja's original BP to the next {@3|ORANGE|Bold|9} Ninjas.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ khả năng kích hoạt. Khi chết sẽ cho  {@2|ORANGE|Bold|9}％ Sức mạnh chiến đấu gốc của Ninja này cho {@3|ORANGE|Bold|9} Ninja kế tiếp.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "86": {
+      "type": 86,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate, every Tailed Beast that has released a skill or is sealed can deal DMG equal to {@2|ORANGE|Bold|9}％ of their BP to the enemy.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt, mỗi vĩ thú đã sử dụng kỹ năng hoặc bị phong ấn có thể gây 1 lượng sát thương lên kẻ địch tương đương với {@2|ORANGE|Bold|9}％ Sức mạnh chiến đấu của chúng.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "87": {
+      "type": 87,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate, increasing own BP by {@2|ORANGE|Bold|9}％ of the initial BP and nullifies enemy's Ninjutsu.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt,  tự tăng Sức mạnh chiến đấu thêm {@2|ORANGE|Bold|9}％ của Sức mạnh ban đầu và vô hiệu hóa nhẫn thuật của đối thủ.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "88": {
+      "type": 88,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate, randomly reviving a dead Ninja and seals the enemy at the same time. The revived Ninja has BP equal to {@2|ORANGE|Bold|9}％ of their initial BP.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt, hồi sinh ngẫu nhiên 1 ninja đã chết và đồng thời phong ấn đối phương. Ninja được hồi sinh có  {@2|ORANGE|Bold|9}％ Sức mạnh chiến đấu ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "89": {
+      "type": 89,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate, deals DMG equal to {@2|ORANGE|Bold|9}％ of BP and increases the next allied Ninja's Ninjutsu effect by {@3|ORANGE|Bold|9}％.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt, gây 1 lượng sát thương bằng {@2|ORANGE|Bold|9}％ của Sức mạnh chiến đấu và tăng hiệu quả nhẫn thuật của Ninja tiếp theo lên  {@3|ORANGE|Bold|9}％.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "90": {
+      "type": 90,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Copies {@2|ORANGE|Bold|9}％ of the enemy's initial BP and adds to ownself, at the same time deals DMG equal to {@3|ORANGE|Bold|9}％ of enemy's initial BP.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt. Sao chép {@2|ORANGE|Bold|9}％ Sức mạnh chiến đấu của đối thủ và thêm vào Sức mạnh của bản thân, đồng thời gây 1 lượng sát thương tương đương {@3|ORANGE|Bold|9}％ Sức mạnh công kích ban đầu của đối thủ.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "91": {
+      "type": 91,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate, nullifying enemy's Ninjutsu. If battle is won, restores own BP by {@2|ORANGE|Bold|9}％ of initial value. If battle is lost, deals DMG to enemy Ninja equal to {@3|ORANGE|Bold|9}％ of initial BP.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt. Vô hiệu hóa nhẫn thuật của đối thủ. Nếu thắng trận sẽ từ hồi phục Sức mạnh chiến đấu lên 1 lượng tương đương {@2|ORANGE|Bold|9}％ Sức mạnh ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "92": {
+      "type": 92,
+      "branch_va": "0x858a90",
+      "display_args": [
+        "x"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "After battle, has {@1|ORANGE|Bold|9}％ to revive a random Tailed Beast.",
+      "template_vn": "Sau trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để hồi sinh một Vĩ thú ngẫu nhiên.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "93": {
+      "type": 93,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "After battle, has {@1|ORANGE|Bold|9}％ to revive previous dead Ninja and recovers by {@2|ORANGE|Bold|9}％of BP",
+      "template_vn": "Sau trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội hồi sinh các Ninja đã chết trước đó và hồi phục bằng {@2|ORANGE|Bold|9}％ Battle Power",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "94": {
+      "type": 94,
+      "branch_va": "0x858a90",
+      "display_args": [
+        "x"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "After battle, has {@1|ORANGE|Bold|9}％ to activate a shield. Grants immunity to Tailed Beast and Ninjutsu effects next turn.",
+      "template_vn": "Sau trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để kích hoạt khiên. Cho phép miễn nhiễm với các hiệu ứng Vĩ thú và NinjA ở lượt tiếp theo.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "95": {
+      "type": 95,
+      "branch_va": "0x858a90",
+      "display_args": [
+        "x"
+      ],
+      "placeholders": [
+        1
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "After battle, has {@1|ORANGE|Bold|9}％ to seal enemy's next Tailed Beast",
+      "template_vn": "Sau trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để phong ấn Vĩ thú tiếp theo của kẻ thù",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "96": {
+      "type": 96,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "After battle, has {@1|ORANGE|Bold|9}％ to activate consecutive attacks, attacking at most 3 enemy Ninjas, dealing {@2|ORANGE|Bold|9}％ DMG.",
+      "template_vn": "Sau trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội để kích hoạt các cuộc tấn công liên tiếp, tấn công tối đa 3 Ninjas đối phương, gây ra {@2|ORANGE|Bold|9}％ sát thương.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "97": {
+      "type": 97,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "After battle, has {@1|ORANGE|Bold|9}％ to absorb {@2|ORANGE|Bold|9}％ BP of the Ninja you defeated.",
+      "template_vn": "Sau trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội hấp thụ {@2|ORANGE|Bold|9}％ Battle Power của Ninja bạn đã đánh bại.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "98": {
+      "type": 98,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "After battle, has {@1|ORANGE|Bold|9}％ to activate self destruction, dealing {@2|ORANGE|Bold|9}％ DMG to enemy.",
+      "template_vn": "Sau trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt tự hủy, gây {@2|ORANGE|Bold|9}％ sát thương lên kẻ thù.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "99": {
+      "type": 99,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "After battle, has {@1|ORANGE|Bold|9}％ to revive yourself, recovering yourself equal to {@2|ORANGE|Bold|9}％ of BP",
+      "template_vn": "Sau trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội tự hồi sinh, tự phục hồi bằng {@2|ORANGE|Bold|9}％ Battle Power",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "100": {
+      "type": 100,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate, dealing DMG equal to {@2|ORANGE|Bold|9}％ of initial BP, at the same time sealing the enemy's next {@3|ORANGE|Bold|9} Ninjas.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt, gây 1 lượng sát thương bằng {@2|ORANGE|Bold|9}％ của Sức mạnh chiến đấu ban đầu, đồng thời phong ấn {@3|ORANGE|Bold|9} Ninja tiếp theo của đối thủ.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "101": {
+      "type": 101,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Inflicts DMG on enemy by {@2|ORANGE|Bold|9}％ of their initial ATK&DEF. Also reduces the next 2 enemies' effectiveness by {@3|ORANGE|Bold|9}％.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Gây thiệt hại cho kẻ địch bằng {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu của chúng. Đồng thời giảm hiệu quả của 2 kẻ địch tiếp theo đi {@3|ORANGE|Bold|9}％.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "102": {
+      "type": 102,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Inflicts DMG on enemy by {@2|ORANGE|Bold|9}％ of their initial ATK&DEF. Also has {@3|ORANGE|Bold|9}％ chance to double the DMG.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Gây thiệt hại cho kẻ địch bằng {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu của chúng. Đồng thời có {@3|ORANGE|Bold|9}％ cơ hội tăng gấp đôi thiệt hại.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "103": {
+      "type": 103,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Inflicts DMG on enemy by {@2|ORANGE|Bold|9}％ of their initial ATK&DEF. Also has the ability to seal the opponent's {@3|ORANGE|Bold|9} Tailed Beasts.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Gây thiệt hại cho kẻ địch bằng {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu của chúng. Ngoài ra còn có khả năng phong ấn Vĩ thú {@3|ORANGE|Bold|9} của đối thủ.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "104": {
+      "type": 104,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Increase your ATK&DEF by {@2|ORANGE|Bold|9}％ and transfers the same boost to yourself and the subsequent {@3|ORANGE|Bold|9} ninjas of your team.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Tăng ATK&DEF của bạn thêm {@2|ORANGE|Bold|9}％ và chuyển mức tăng tương tự cho chính bạn và các ninja {@3|ORANGE|Bold|9} tiếp theo trong đội của bạn.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "105": {
+      "type": 105,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate, deals DMG equal to {@2|ORANGE|Bold|9}％ of the enemy's initial ATK&DEF, as well as the next 3 ninjas in array. The DMG also increases by {@3|ORANGE|Bold|9}％ after each rebirth",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt, gây thiệt hại bằng {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu của kẻ địch, cũng như 3 ninja tiếp theo trong đội hình. DMG cũng tăng {@3|ORANGE|Bold|9}％ sau mỗi lần tái sinh",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "106": {
+      "type": 106,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. If enemy's ATK&DEF is lower than ours, reduce them to 1, otherwise causes DMG by its own {@2|ORANGE|Bold|9}％ initial ATK&DEF DMG, and prevents enemy and the next {@3|ORANGE|Bold|9} ninja from being revived.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Nếu ATK&DEF của kẻ địch thấp hơn của chúng ta, hãy giảm chúng xuống 1, nếu không sẽ gây thiệt hại bằng {@2|ORANGE|Bold|9}％ thiệt hại ATK&DEF ban đầu của chính nó, đồng thời ngăn chặn kẻ địch và {@3|ORANGE|Bold|9} tiếp theo ninja được hồi sinh.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "107": {
+      "type": 107,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate.Inflicts DMG by {@2|ORANGE|Bold|9}％ of initial ATK&DEF. Also reduces enemies's physic skill DMG by 45％. If ally dies after battle, causes DMG equal to {@3|ORANGE|Bold|9}％ of our initial ATK&DEF",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Gây thiệt hại bằng {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu. Đồng thời giảm 45％ DMG kỹ năng vật lý của kẻ thù. Nếu đồng minh chết sau trận chiến, gây thiệt hại bằng {@3|ORANGE|Bold|9}％ ATK&DEF ban đầu của chúng ta",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "108": {
+      "type": 108,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. If our ATK&DEF surpass the opponent, it will not decrease after impact. On the contrary, the ninja will revive itself upon death and restore {@2|ORANGE|Bold|9}％ of its initial ATK&DEF.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Nếu ATK&DEF của chúng ta vượt qua đối thủ thì sẽ không giảm sau khi va chạm. Ngược lại, ninja sẽ tự hồi sinh sau khi chết và khôi phục {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "109": {
+      "type": 109,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Creates a shield for itself and next ninja, immune to skills for one round. It also inflicts DMG equal to {@2|ORANGE|Bold|9}％ of its initial ATK&DEF, The DMG increases by {@3|ORANGE|Bold|9}％ after each rebirth",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Tạo lá chắn cho chính mình và ninja tiếp theo, miễn nhiễm với các kỹ năng trong một hiệp. Nó cũng gây thiệt hại bằng {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu của nó, DMG tăng thêm {@3|ORANGE|Bold|9}％ sau mỗi lần tái sinh",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "110": {
+      "type": 110,
+      "branch_va": "0x858bac",
+      "display_args": [
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, when encountering duplicate ninjas, your ATK&DEFs will increase by {@1|ORANGE|Bold|9}％ of your initial values. This effect will increase by {@2|ORANGE|Bold|9}％ after each rebirth. Physic DMG of the current enemy and the next one will be reduced by 35％.",
+      "template_vn": "Trong trận chiến, khi gặp các ninja trùng lặp, ATK&DEF của bạn sẽ tăng {@1|ORANGE|Bold|9}％ giá trị ban đầu. Hiệu ứng này sẽ tăng {@2|ORANGE|Bold|9}％ sau mỗi lần tái sinh. Thiệt hại vật lý của kẻ thù hiện tại và kẻ địch tiếp theo sẽ giảm 35％.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "111": {
+      "type": 111,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Inflicts DMG on enemy by {@2|ORANGE|Bold|9}％ of their initial ATK&DEF. After a win match, has 100％ success rate to active (this effect only occurs once, but can be triggered again after revival).",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Gây thiệt hại cho kẻ địch bằng {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu của chúng. Sau một trận thắng, có 100％ tỷ lệ kích hoạt thành công (hiệu ứng này chỉ xảy ra một lần, nhưng có thể được kích hoạt lại sau khi hồi sinh).",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "112": {
+      "type": 112,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Inflicts DMG on enemy by {@2|ORANGE|Bold|9}％ of their initial ATK&DEF and immune to the opponent's ninjutsu. It also doubles the suit effect of the subsequent ninja on our side.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Gây thiệt hại cho kẻ địch bằng {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu của chúng và miễn nhiễm với nhẫn thuật của đối thủ. Nó cũng tăng gấp đôi hiệu ứng phù hợp của ninja tiếp theo về phía chúng tôi.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "113": {
+      "type": 113,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. If the enemy ninja triggers the skill, the opponent's ATK&DEF will be reduced to 1. Otherwise it will cause its own initial ATK&DEF to the enemy ninja{@2|ORANGE|Bold|9}％ DMG.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Nếu ninja đối phương kích hoạt kỹ năng, ATK&DEF của đối thủ sẽ giảm xuống 1. Nếu không, nó sẽ gây ATK&DEF ban đầu của chính mình cho ninja đối phương{@2|ORANGE|Bold|9}％ DMG.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "114": {
+      "type": 114,
+      "branch_va": "0x858c3c",
+      "display_args": [
+        "x",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Imprison enemy and the netx {@2|ORANGE|Bold|9} ninjas. If the imprisoned ninja increase ATK&DEF, inflict the same amount of DMG to its team. However, if the DMG skill is released, the DMG will be halved.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Bỏ tù kẻ thù và các ninja netx {@2|ORANGE|Bold|9}. Nếu ninja bị giam giữ tăng ATK&DEF, gây ra lượng thiệt hại tương đương cho đội của họ. Tuy nhiên, nếu kỹ năng DMG được giải phóng thì DMG sẽ giảm đi một nửa.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "115": {
+      "type": 115,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Inflicts DMG on enemy by {@2|ORANGE|Bold|9}％ of their initial ATK&DEF, Increase physic DMG of our next 2 ninjas by {@3|ORANGE|Bold|9}％. Furthermore, the physic DMG will increase by 10％ after each rebirth.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Gây DMG cho kẻ địch bằng {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu của chúng, Tăng DMG vật lý của 2 ninja tiếp theo của chúng ta thêm {@3|ORANGE|Bold|9}％. Hơn nữa, DMG vật lý sẽ tăng 10％ sau mỗi lần tái sinh.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "116": {
+      "type": 116,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate, immune to enemy's ninjutsu. After death, the ninja will resurrect and restore {@2|ORANGE|Bold|9}％ of its initial ATK&DEF. It also causes DMG equal to {@3|ORANGE|Bold|9}％ of the initial ATK&DEF of our side to enemy",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt, miễn nhiễm với nhẫn thuật của kẻ thù. Sau khi chết, ninja sẽ hồi sinh và khôi phục {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu. Nó cũng gây thiệt hại bằng {@3|ORANGE|Bold|9}％ ATK&DEF ban đầu của phe ta lên kẻ địch",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "117": {
+      "type": 117,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Inflicts DMG on enemy by {@2|ORANGE|Bold|9}％ of their initial ATK&DEF. The DMG will increase by 10％ after each rebirth. Each ninja of the same force on our side will increase the DMG by {@3|ORANGE|Bold|9}％.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Gây thiệt hại cho kẻ địch bằng {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu của chúng. DMG sẽ tăng 10％ sau mỗi lần tái sinh. Mỗi ninja của cùng lực lượng về phía chúng tôi sẽ tăng DMG thêm {@3|ORANGE|Bold|9}％.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "118": {
+      "type": 118,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Inflicts DMG on enemy by {@2|ORANGE|Bold|9}％ of their initial ATK&DEF. It also increases the forbidden skill value of the current and following ninja by {@3|ORANGE|Bold|9}％ in battle.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Gây thiệt hại cho kẻ địch bằng {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu của chúng. Nó cũng tăng giá trị kỹ năng bị cấm của ninja hiện tại và ninja theo sau lên {@3|ORANGE|Bold|9}％ trong trận chiến.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "119": {
+      "type": 119,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Inflicts DMG on enemy by {@2|ORANGE|Bold|9}％ of their initial ATK&DEF to ignore the seal. If team hit by sealing skill, the DMG will be doubled and will increase by {@3|ORANGE|Bold|9}％ after each respawn.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Gây thiệt hại cho kẻ địch bằng {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu của chúng để bỏ qua phong ấn. Nếu đội bị trúng kỹ năng phong ấn, thiệt hại sẽ tăng gấp đôi và tăng {@3|ORANGE|Bold|9}％ sau mỗi lần hồi sinh.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "120": {
+      "type": 120,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Seals and causes DMG equal to {@2|ORANGE|Bold|9}％ of the enemy's initial ATK&DEF. The DMG will increased by 10％ after each respawn. If our ATK&DEF is lower, it will first seize {@3|ORANGE|Bold|9}％ of the difference.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Niêm phong và gây thiệt hại bằng {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu của kẻ địch. DMG sẽ tăng 10％ sau mỗi lần hồi sinh. Nếu ATK&DEF của chúng tôi thấp hơn, trước tiên nó sẽ chiếm {@3|ORANGE|Bold|9}％ chênh lệch.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "121": {
+      "type": 121,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Inflicts DMG on enemy and the next one by {@2|ORANGE|Bold|9}％ of their initial ATK&DEF. After each rebirth, the DMG will increase by 10％, and restores {@3|ORANGE|Bold|9}％ of battle DMG after won the match.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Gây thiệt hại lên kẻ địch và kẻ tiếp theo bằng {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu của chúng. Sau mỗi lần tái sinh, DMG sẽ tăng thêm 10％ và khôi phục {@3|ORANGE|Bold|9}％ DMG chiến đấu sau khi thắng trận.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "122": {
+      "type": 122,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has {@1|ORANGE|Bold|9}％ to activate. Revive a dead ally, restore {@2|ORANGE|Bold|9}％ of its initial ATK&DEF. Each rebirth increases 15％ of the ATK&DEF, and seal the next enemy's beast. If there is no tailed beast that can be sealed, trigger self-destruction after the battle and cause the initial ATK&DEF of our side {@3|ORANGE|Bold|9 }％ DMG.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ để kích hoạt. Hồi sinh một đồng minh đã chết, khôi phục {@2|ORANGE|Bold|9}％ ATK&DEF ban đầu. Mỗi lần tái sinh tăng 15％ ATK&DEF và phong ấn quái thú của kẻ địch tiếp theo. Nếu không có vĩ thú nào có thể bị phong ấn, hãy kích hoạt chế độ tự hủy sau trận chiến và gây ra ATK&DEF ban đầu cho phe chúng ta {@3|ORANGE|Bold|9 }％ DMG.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "123": {
+      "type": 123,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}％ probability of activating this ability. The ability inflicts damage on the enemy ninja that is equivalent to {@2|ORANGE|Bold|9}％ of their initial attack and defense value, while the damage will increase by 10％ after each revival. At the same time, a random fallen ninja from our side will be revived, and the revived ninja will be restored to {@3|ORANGE|Bold|9}％ of their initial attack and defense values on the battlefield.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ kích hoạt. Gây DMG tương đương với {@2|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của địch, đồng thời sát thương sẽ tăng 10％ sau mỗi lần hồi sinh. Đồng thời, ngẫu nhiên một ninja đồng minh bị hạ gục sẽ được hồi sinh và ninja được hồi sinh sẽ được khôi phục về {@3|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "124": {
+      "type": 124,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}％ probability of activating this ability. The ability inflicts damage on the enemy ninja that is equivalent to {@2|ORANGE|Bold|9}％ of their initial attack and defense value, while the damage will increase by 10％ after each revival. Additionally, it reduces the next enemy ninja's ninjutsu activation probability by 10％ (can be stacked). If defeated in battle, it will trigger a self-destruct, causing damage to the enemy ninja based on our initial attack and defense values on the battlefield, which is {@3|ORANGE|Bold|9}％ of those values.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ kích hoạt. Gây DMG tương đương với {@2|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của địch, đồng thời sát thương sẽ tăng 10％ sau mỗi lần hồi sinh. Ngoài ra, giảm 10％ khả năng kích hoạt nhẫn thuật của địch tiếp theo (có thể cộng dồn). Nếu bị đánh bại trong trận chiến, kích hoạt quá trình tự hủy, gây sát thương cho địch dựa trên giá trị tấn công và phòng thủ ban đầu của chúng ta trên chiến trường, bằng {@3|ORANGE|Bold|9}％.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "125": {
+      "type": 125,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}％ probability of activating this ability. The ability inflicts damage on the enemy ninja that is equivalent to {@2|ORANGE|Bold|9}％ of their initial attack and defense value, while the damage will increase by 10％ after each revival. At the same time, it adds {@3|ORANGE|Bold|9}％ of its own initial attack and defense values to the next two appearing ninjas.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ kích hoạt. Gây DMG tương đương với {@2|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của họ, đồng thời sát thương sẽ tăng 10％ sau mỗi lần hồi sinh. Đồng thời, nó bổ sung thêm {@3|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của chính nó cho hai ninja xuất hiện tiếp theo.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "126": {
+      "type": 126,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle has {@1|ORANGE|Bold|9}％ chance to activate, immune to enemy ninjutsu, increase {@2|ORANGE|Bold|9}％ of your initial attack and defense value to yourself. The effect will be increased by 10％ after each rebirth. At the same time cause damage equal to half of the increased attack and defense value to the next enemy ninja, and reduce the effect of its ninjutsu by {@3|ORANGE|Bold|9}％.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ kích hoạt, miễn nhiễm với nhẫn thuật của kẻ thù, tăng {@2|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu cho chính bạn. Hiệu ứng sẽ tăng thêm 10％ sau mỗi lần tái sinh. Đồng thời gây sát thương bằng một nửa giá trị tấn công và phòng thủ tăng lên cho ninja đối phương tiếp theo, đồng thời giảm tác dụng của nhẫn thuật của kẻ địch đó đi {@3|ORANGE|Bold|9}％.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "127": {
+      "type": 127,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "There is a {@1|ORANGE|Bold|9}％ chance of triggering in battle. It randomly resurrects one of our tailed beasts. If the enemy has an unrevealed tailed beast, it seals one and inflicts damage equal to {@2|ORANGE|Bold|9}％ of its own initial attack and defense values on the enemy ninja. Otherwise, it reduces the enemy ninja's attack and defense values to 1.",
+      "template_vn": "Trong trận có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt, ngẫu nhiên hồi sinh một trong những vĩ thú. Nếu kẻ địch có một vĩ thú chưa lộ diện, nó sẽ phong ấn một vĩ thú và gây sát thương bằng {@2|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu lên địch. Ngược lại, sẽ giảm giá trị tấn công và phòng thủ của địch xuống 1.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "128": {
+      "type": 128,
+      "branch_va": "0x858c3c",
+      "display_args": [
+        "x",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "There is a {@1|ORANGE|Bold|9}％ chance of triggering in battle, it troubles the current and next enemy ninja (if the troubled ninja releases a damaging skill, it will hit itself; if it releases a skill that increases attack and defense values, it will inflict equivalent damage on itself). After winning the battle, it restores {@2|ORANGE|Bold|9}％ of its initial attack and defense values on the battlefield.",
+      "template_vn": "Trong trận có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt, gây hoảng loạn cho địch hiện tại và tiếp theo (nếu ninja gặp hoảng loạn tung ra một kỹ năng gây sát thương, nó sẽ tự đánh mình; nếu nó tung ra một kỹ năng làm tăng giá trị tấn công và phòng thủ, nó sẽ gây sát thương tương đương cho chính nó). Sau khi chiến thắng trận chiến, khôi phục {@2|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu trên chiến trường.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "129": {
+      "type": 129,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "There is a {@1|ORANGE|Bold|9}％ chance of triggering in battle, increasing its own initial attack and defense values by {@2|ORANGE|Bold|9}％. This effect enhances by 10％ with each resurrection. It randomly resurrects a fallen ally, restoring {@3|ORANGE|Bold|9}％ of their initial attack and defense values. Additionally, upon death, it resurrects itself, restoring {@3|ORANGE|Bold|9}％ of its own initial attack and defense values.",
+      "template_vn": "Trong trận có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt, tăng giá trị tấn công và phòng thủ ban đầu  {@2|ORANGE|Bold|9}％. Hiệu ứng này tăng thêm 10％ sau mỗi lần hồi sinh. Hồi sinh ngẫu nhiên một đồng minh đã ngã xuống, khôi phục {@3|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của họ. Ngoài ra, khi chết, sẽ tự hồi sinh, khôi phục {@3|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "130": {
+      "type": 130,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "There is a {@1|ORANGE|Bold|9}％ chance of triggering in battle, sealing the current enemy ninja. It increases its own initial attack and defense values by {@2|ORANGE|Bold|9}％ and applies the same increase to our next ninja. If the current enemy ninja is male, it also inflicts damage equal to {@3|ORANGE|Bold|9}％ of its own initial attack and defense values on the enemy ninja.",
+      "template_vn": "Trong trận có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt, phong ấn ninja địch hiện tại. Tăng giá trị tấn công và phòng thủ ban đầu của chính mình lên {@2|ORANGE|Bold|9}％ và áp dụng mức tăng tương tự cho ninja tiếp theo. Nếu ninja của đối phương hiện tại là nam, nó cũng gây sát thương bằng {@3|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu lên ninja đối phương.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "131": {
+      "type": 131,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "In battle, there is a {@1|ORANGE|Bold|9}％ chance to release a skill that increases {@2|ORANGE|Bold|9}％ of one's initial attack and defense values on oneself. Each time after resurrection, the effect is enhanced by 10％ and provides a shield for oneself and the next ninja on our side (reduces skill damage received by 50％ for 2 turns). Upon death in battle, it transfers {@3|ORANGE|Bold|9}％ of one's initial attack and defense values to the next two ninjas from our side to enter the battlefield.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội tung ra một kỹ năng tăng {@2|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu lên bản thân. Mỗi lần hồi sinh, hiệu ứng được tăng cường 10％ và cung cấp một lá chắn cho bản thân và ninja tiếp theo bên phe ta (giảm 50％ sát thương kỹ năng phải nhận trong 2 lượt). Khi chết trong trận chiến, nó sẽ chuyển {@3|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu cho hai ninja tiếp theo từ phe ta vào chiến trường.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "132": {
+      "type": 132,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "In battle, there is a {@1|ORANGE|Bold|9}％ chance to release a skill that deals damage to the current enemy ninja and the next enemy ninja equal to {@2|ORANGE|Bold|9}％ of the current enemy ninja's initial attack and defense values (damage to the next ninja is halved). This skill prevents them from being resurrected. Each time the skill is triggered, the damage increases by 10％. If the battle is won, it restores {@3|ORANGE|Bold|9}％ of one's initial attack and defense values. Otherwise, it triggers a self-destruction, dealing damage to the enemy ninja equal to {@3|ORANGE|Bold|9}％ of our initial attack and defense values. This jutsu cannot be immunized.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội tung ra một kỹ năng gây sát thương cho ninja địch hiện tại và ninja địch tiếp theo bằng {@2|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của ninja địch hiện tại (sát thương cho ninja tiếp theo giảm một nửa). Kỹ năng này ngăn không cho chúng được hồi sinh. Mỗi lần kỹ năng được kích hoạt, sát thương tăng thêm 10％. Nếu chiến thắng, nó sẽ phục hồi {@3|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của một người. Nếu không, nó sẽ kích hoạt tự hủy, gây sát thương cho ninja địch bằng {@3|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu. Không thể miễn nhiễm với thuật này.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "133": {
+      "type": 133,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "In battle, there is a {@1|ORANGE|Bold|9}％ chance to release a skill that, if the enemy ninja's attack and defense values are lower than ours, reduces the enemy's attack and defense values to 1. Otherwise, it deals damage to the enemy ninja equal to {@2|ORANGE|Bold|9}％ of their initial attack and defense values. Each time this skill is triggered, the damage increases by 10％. Additionally, it demotes both the current enemy ninja and the next enemy ninja to Super Ninja status.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội tung ra một kỹ năng, nếu giá trị tấn công và phòng thủ của ninja địch thấp hơn của chúng ta, thì sẽ giảm giá trị tấn công và phòng thủ của kẻ địch xuống còn 1. Nếu không, nó sẽ gây sát thương cho ninja địch bằng {@2|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của chúng. Mỗi lần kỹ năng này được kích hoạt, sát thương tăng thêm 10％. Ngoài ra, nó sẽ giáng cấp cả ninja địch hiện tại và ninja địch tiếp theo xuống trạng thái Super Ninja.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "134": {
+      "type": 134,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "In battle, there is a {@1|ORANGE|Bold|9}％ chance to release a skill that increases one's initial attack and defense values by {@2|ORANGE|Bold|9}％ and deals damage to the enemy ninja equal to {@2|ORANGE|Bold|9}％ of their initial attack and defense values. Upon death in battle, it triggers a self-destruction, dealing damage to the enemy ninja equal to {@3|ORANGE|Bold|9}％ of our initial attack and defense values. (If the previously fallen ninja was Twin Lion Hinata, the skill ignores seals and increases its effect by 30％.)",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội tung ra một kỹ năng tăng giá trị tấn công và phòng thủ ban đầu {@2|ORANGE|Bold|9}％ và gây sát thương lên ninja địch bằng {@2|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của họ. Khi chết trong trận chiến, nó kích hoạt tự hủy, gây sát thương lên ninja địch bằng {@3|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của chúng ta. (Nếu ninja đã ngã xuống trước đó là Twin Lion Hinata, kỹ năng này bỏ qua phong ấn và tăng hiệu ứng của nó lên 30％.)",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "135": {
+      "type": 135,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "In battle, there is a {@1|ORANGE|Bold|9}％ chance to release a skill, becoming immune to enemy ninjutsu, causing {@2|ORANGE|Bold|9}％ damage to enemy ninjas, and reducing the current ninja's and the next ninja's their initial ATK and DEF value by {@3|ORANGE|Bold|9}％; after winning the battle, if the current ATK is lower than 20％ of the initial ATK, it will be increased up to the initial ATK.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội tung ra một kỹ năng, trở nên miễn nhiễm với nhẫn thuật của kẻ địch, gây {@2|ORANGE|Bold|9}％ sát thương cho ninja địch và giảm giá trị ATK và DEF ban đầu của ninja hiện tại và ninja tiếp theo đi {@3|ORANGE|Bold|9}％; sau khi chiến thắng trận chiến, nếu ATK hiện tại thấp hơn 20％ ATK ban đầu, nó sẽ được tăng lên đến ATK ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "136": {
+      "type": 136,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "In battle, if the enemy has duplicate ninjas, {@2|ORANGE|Bold|9}％ of own initial ATK and DEF will be added. After death, there is a {@1|ORANGE|Bold|9}％ chance of triggering a self-explosion, causing damage based on {@3|ORANGE|Bold|9}％ of own initial ATK and DEF to the enemy ninja and preventing it from being resurrected.",
+      "template_vn": "Trong trận chiến, nếu kẻ địch có ninja trùng lặp, {@2|ORANGE|Bold|9}％ ATK và DEF ban đầu của bản thân sẽ được cộng thêm. Sau khi chết, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt tự nổ, gây sát thương dựa trên {@3|ORANGE|Bold|9}％ ATK và DEF ban đầu của bản thân lên ninja địch và ngăn không cho hắn hồi sinh.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "137": {
+      "type": 137,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "In battle, there is a {@1|ORANGE|Bold|9}％ chance to release a skill, when our ATK and DEF ​​are lower than those of the enemy ninja, the opponent's ATK and DEF values ​​will be reduced to 1. Otherwise, the current enemy ninja and the next ninja will be damaged by {@2|ORANGE|Bold|9}％ of the enemy's initial ATK and DEF. Each resurrection will increase the damage by 10％. (In both cases, {@3|ORANGE|Bold|9}％ of the skill damage value will be added to the player)",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội thi triển kỹ năng, khi ATK và DEF của chúng ta thấp hơn ninja địch, giá trị ATK và DEF của đối thủ sẽ giảm xuống còn 1. Nếu không, ninja địch hiện tại và ninja tiếp theo sẽ chịu sát thương bằng {@2|ORANGE|Bold|9}％ ATK và DEF ban đầu của đối thủ. Mỗi lần hồi sinh sẽ tăng sát thương thêm 10％. (Trong cả hai trường hợp, {@3|ORANGE|Bold|9}％ giá trị sát thương kỹ năng sẽ được cộng vào người chơi)",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "138": {
+      "type": 138,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "In battle, there is a {@1|ORANGE|Bold|9}％ chance to release a skill, dealing {@2|ORANGE|Bold|9}％ of the enemy's initial ATK and DEF value to the enemy ninja. The damage is increased by 10％ each time it is resurrected. At the same time, it randomly revives 2 of our tailed beasts. When damaged by the enemy's skills this round, it will add {@3|ORANGE|Bold|9}％ of its initial ATK and DEF value to itself.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội tung ra một kỹ năng, gây {@2|ORANGE|Bold|9}％ giá trị ATK và DEF ban đầu của kẻ địch lên ninja địch. Sát thương tăng 10％ mỗi lần hồi sinh. Đồng thời, nó hồi sinh ngẫu nhiên 2 trong số các vĩ thú của chúng ta. Khi bị sát thương bởi các kỹ năng của kẻ địch trong lượt này, nó sẽ tự cộng {@3|ORANGE|Bold|9}％ giá trị ATK và DEF ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "139": {
+      "type": 139,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}％ chance to be released, causing {@2|ORANGE|Bold|9}％ damage to the enemy ninja equal to the current ninja's initial attack and defense value. The damage is increased by 10％ each time it is reborn, and the effect of the ninjutsu is reduced by 50％. At the same time, the chance of the enemy's next ninja triggering ninjutsu is reduced by 20％. If the battle is won, the initial attack and defense value of the battlefield is restored to {@3|ORANGE|Bold|9}％, and the chance of triggering ninjutsu by 20％ and the effect of ninjutsu by 20％ are increased (both can be stacked). Otherwise, the self-explosion is triggered, causing {@3|ORANGE|Bold|9}％ damage to the enemy ninja equal to the initial attack and defense value of the enemy.",
+      "template_vn": "Trong trận, có {@1|ORANGE|Bold|9}％ kích hoạt, gây {@2|ORANGE|Bold|9}％ sát thương cho ninja địch bằng với giá trị tấn công và phòng thủ ban đầu của ninja hiện tại. Sát thương tăng 10％ mỗi lần tái sinh và hiệu ứng của nhẫn thuật giảm 50％. Đồng thời, cơ hội ninja tiếp theo của địch kích hoạt nhẫn thuật giảm 20％. Nếu thắng trận, giá trị tấn công và phòng thủ ban đầu của chiến trường được khôi phục thành {@3|ORANGE|Bold|9}％ và cơ hội kích hoạt nhẫn thuật tăng 20％ ​​và hiệu ứng của nhẫn thuật tăng 20％ ​​(cả hai đều có thể cộng dồn). Nếu không, tự nổ sẽ được kích hoạt, gây {@3|ORANGE|Bold|9}％ sát thương cho ninja địch bằng với giá trị tấn công và phòng thủ ban đầu của địch.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "140": {
+      "type": 140,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}％ chance to be released, causing {@2|ORANGE|Bold|9}％ of the initial attack and defense value of the current ninja to the enemy ninja, and the damage increases by 10％ each time it is reborn, and it cannot be resurrected. After the battle is killed, the current enemy ninja is sealed and resurrected. It can only be resurrected once, and its own {@3|ORANGE|Bold|9}％ initial attack and defense value is restored. (Bond: Every Twin Lion Hinata or Baryon Naruto, after death, will pass on 15％ of its initial attack and defense value to the first young Boruto who has not appeared. The young Boruto can be passed on up to 50％ of its initial attack and defense value)",
+      "template_vn": "Trong trận, có {@1|ORANGE|Bold|9}％ kích hoạt, gây ra {@2|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của ninja hiện tại cho ninja địch, và sát thương tăng 10％ mỗi lần tái sinh, và không thể hồi sinh. Sau khi trận chiến bị giết, ninja địch hiện tại sẽ bị phong ấn và hồi sinh. Nó chỉ có thể được hồi sinh một lần và giá trị tấn công và phòng thủ ban đầu {@3|ORANGE|Bold|9}％ của chính nó được phục hồi. (Liên kết: Mỗi Song Tử Hinata hoặc Naruto Hạt Nặng, sau khi chết, sẽ truyền 15％ giá trị tấn công và phòng thủ ban đầu của mình cho Boruto trẻ đầu tiên chưa xuất hiện. Boruto trẻ có thể được truyền tối đa 50％ giá trị tấn công và phòng thủ ban đầu của mình)",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "141": {
+      "type": 141,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}％ chance to be released, randomly reviving a fallen ninja on your side, restoring {@2|ORANGE|Bold|9}％ of their initial attack and defense values. Each rebirth increases the ninja's attack and defense values ​​by 20％. If the ninja is damaged by skills this round, all damage will be rebounded to the enemy. Otherwise, the enemy ninja will be damaged by {@3|ORANGE|Bold|9}％ of the initial attack and defense values ​​of the current ninja. At the same time, the enemy's next tailed beast will be sealed. If there is no tailed beast to seal, {@3|ORANGE|Bold|9}％ of its initial attack and defense values ​​will be added to itself.",
+      "template_vn": "Trong trận, có {@1|ORANGE|Bold|9}％ kích hoạt, hồi sinh ngẫu nhiên một ninja đã ngã xuống ở phía bạn, khôi phục {@2|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của họ. Mỗi lần tái sinh sẽ tăng giá trị tấn công và phòng thủ của ninja thêm 20％. Nếu ninja bị sát thương bởi các kỹ năng trong vòng này, tất cả sát thương sẽ được phản lại cho kẻ thù. Nếu không, ninja địch sẽ bị sát thương bằng {@3|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của ninja hiện tại. Đồng thời, vĩ thú tiếp theo của kẻ thù sẽ bị phong ấn. Nếu không có vĩ thú để phong ấn, {@3|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của nó sẽ được cộng vào chính nó.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "142": {
+      "type": 142,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}％ chance to be released, ignoring the seal, forming a shield for the next ninja on our side, making them immune to skills for one round, and causing {@2|ORANGE|Bold|9}％ of our current ninja's initial attack and defense value to the current and next ninjas on the enemy side. If the current ninja on the enemy side is male, the damage to him is doubled. After winning the battle, you will recover {@3|ORANGE|Bold|9}％ of your initial attack and defense value on the battlefield.",
+      "template_vn": "Trong trận, có {@1|ORANGE|Bold|9}％ kích hoạt, bỏ qua phong ấn, tạo thành lá chắn cho ninja tiếp theo ở phe ta, khiến họ miễn nhiễm với các kỹ năng trong một hiệp và gây ra {@2|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của ninja hiện tại của ta cho ninja hiện tại và ninja tiếp theo ở phe địch. Nếu ninja hiện tại ở phe địch là nam, sát thương gây ra cho anh ta sẽ tăng gấp đôi. Sau khi chiến thắng trong trận chiến, bạn sẽ phục hồi {@3|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của mình trên chiến trường.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "143": {
+      "type": 143,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}％ chance to be released, sealing the enemy's current ninja and causing damage to it equal to {@2|ORANGE|Bold|9}％ of the initial attack and defense value of the current ninja. The damage is increased by 10％ each resurrection (Every time skill is released, summon a Shadow clone. Each Shadow clone add {@3|ORANGE|Bold|9}％ of the skill damage to itself and reduce {@3|ORANGE|Bold|9}％ of the skill damage received. The Shadow effect can be stacked).",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ kích hoạt, phong ấn ninja hiện tại của kẻ địch và gây sát thương lên ninja đó bằng {@2|ORANGE|Bold|9}％ giá trị tấn công và phòng thủ ban đầu của ninja hiện tại. Sát thương tăng 10％ mỗi lần được tái sinh(Mỗi lần giải phóng kỹ năng, triệu hồi một bản sao bóng tối. Mỗi bản sao bóng tối cộng thêm {@3|ORANGE|Bold|9}％ sát thương của kỹ năng và giảm {@3|ORANGE|Bold|9}％ sát thương của kỹ năng phải nhận. Hiệu ứng bóng tối có thể được cộng dồn).",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "144": {
+      "type": 144,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}％ chance to be released, randomly reviving a fallen ninja on your side, doubling the effect of their suit and restoring them to their initial state on the battlefield; at the same time, they deal {@2|ORANGE|Bold|9}％ of your current ninja's initial attack and defense value damage to the current ninja and the next ninja on the enemy side, with damage increased by 10％ each resurrection.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ kích hoat, hồi sinh ngẫu nhiên một ninja đã ngã xuống ở phe bạn, tăng gấp đôi hiệu ứng SUIT của họ và khôi phục họ về trạng thái ban đầu trên chiến trường; đồng thời, gây {@2|ORANGE|Bold|9}％ sát thương bằng giá trị tấn công và phòng thủ ban đầu của ninja hiện tại của bạn cho ninja hiện tại và ninja tiếp theo ở phe địch, với sát thương tăng 10％ mỗi lần hồi sinh.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "145": {
+      "type": 145,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}％ chance to be released, increasing {@2|ORANGE|Bold|9}％ of the initial attack and defense of the player and the next ninja on the team (ignoring Kotoamatsukami Sharingan and Great Fireball Technique), the effect increases by 10％ after each rebirth, and increases the effect of the next ninjutsu on the team by {@3|ORANGE|Bold|9}％. (Kagura's Eye: After releasing the skill, if the enemy ninja releases a skill that increases the attack and defense value in this round, the attack and defense value increase will be invalid; if the team is damaged by a skill in this round, the attack and defense value equal to the damage received will be restored first)",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ kích hoat, tăng {@2|ORANGE|Bold|9}％ tấn công và phòng thủ ban đầu của người chơi và ninja tiếp theo trong đội (bỏ qua Kotoamatsukami Sharingan và Great Fireball Technique), hiệu ứng tăng 10％ sau mỗi lần tái sinh và tăng hiệu ứng của ninjutsu tiếp theo trong đội lên {@3|ORANGE|Bold|9}％. (Mắt Kagura: Sau khi giải phóng kỹ năng, nếu ninja đối phương giải phóng một kỹ năng làm tăng giá trị tấn công và phòng thủ trong vòng này, thì giá trị tấn công và phòng thủ tăng lên sẽ bi vô hiêu; nếu đội bị sát thương bởi một kỹ năng trong vòng này, thì giá trị tấn công và phòng thủ bằng với sát thương nhận được sẽ được phục hồi trước)",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "146": {
+      "type": 146,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, if a duplicate ninja is deployed, {@2|ORANGE|Bold|9}％ of the player's initial attack and defense will be added to the player's own, and the attack and defense value of the current ninja will be reduced by 35％. Upon death, there is a {@1|ORANGE|Bold|9}％ chance of triggering a self-destruction, causing {@3|ORANGE|Bold|9}％ of the player's initial attack and defense value to damage the enemy ninja and seal the next enemy ninja.",
+      "template_vn": "Trong trận chiến, nếu một ninja trùng lặp được triển khai, tăng {@2|ORANGE|Bold|9}％ tấn công và phòng thủ ban đầu của người chơi, và giá trị tấn công và phòng thủ của ninja hiện tại sẽ giảm 35％. Khi chết, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt tự hủy, khiến {@3|ORANGE|Bold|9}％ tấn công và phòng thủ ban đầu của người chơi gây sát thương cho ninja địch và phong ấn ninja địch tiếp theo.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "147": {
+      "type": 147,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "In battle, there is a {@1|ORANGE|Bold|9}％ chance to activate: increase your own and the next ninja’s Taijutsu Power by 50％. Add {@2|ORANGE|Bold|9}％ of your initial ATK/DEF to yourself, while also dealing damage to the enemy equal to {@2|ORANGE|Bold|9}％ of the current ninja’s initial ATK/DEF. (Lightning Release: Regardless of activation, if the battle is won, restore {@3|ORANGE|Bold|9}％ of your initial ATK/DEF. Otherwise, trigger self-detonation to deal {@3|ORANGE|Bold|9}％ of your initial ATK/DEF as damage to the enemy.)",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt: tăng Sức mạnh Thể Thuật của bản thân và ninja kế tiếp thêm 50％. Tự cộng thêm {@2|ORANGE|Bold|9}％ ATK/DEF ban đầu, đồng thời gây sát thương lên kẻ địch bằng {@2|ORANGE|Bold|9}％ ATK/DEF ban đầu của ninja hiện tại. Lôi Độn: Nếu thắng trận, hồi phục {@3|ORANGE|Bold|9}％ ATK/DEF ban đầu. Ngược lại, kích hoạt tự hủy để gây sát thương bằng {@3|ORANGE|Bold|9}％ ATK/DEF ban đầu lên kẻ địch.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "148": {
+      "type": 148,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "In battle, there is a {@1|ORANGE|Bold|9}％ chance to activate: deal damage to the enemy’s current ninja and the next ninja equal to {@2|ORANGE|Bold|9}％ of your current ninja’s initial ATK/DEF (damage to the next ninja is halved). Each revival increases damage by 10％. (If your ATK/DEF is lower than the enemy’s, absorb {@3|ORANGE|Bold|9}％ of the difference and add it to yourself; otherwise, damage is doubled.) Upon death, transfer {@2|ORANGE|Bold|9}％ of your initial ATK/DEF to your team’s next ninja.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt: gây sát thương lên ninja hiện tại và ninja kế tiếp của kẻ địch bằng {@2|ORANGE|Bold|9}％ ATK/DEF ban đầu của ninja hiện tại (sát thương lên ninja kế tiếp bị giảm một nửa). Mỗi lần hồi sinh tăng sát thương thêm 10％. Nếu ATK/DEF của bạn thấp hơn kẻ địch, hút {@3|ORANGE|Bold|9}％ mức chênh lệch và cộng thêm vào bản thân; ngược lại, sát thương được nhân đôi. Khi tử vong, chuyển {@2|ORANGE|Bold|9}％ ATK/DEF ban đầu của bạn cho ninja kế tiếp trong đội.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "149": {
+      "type": 149,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "In battle, there is a {@1|ORANGE|Bold|9}％ chance to activate: add {@2|ORANGE|Bold|9}％ of your initial ATK/DEF to yourself. Each revival increases this effect by 10％, and ensures your team’s next ninja will trigger their skill with 100％ chance (effective for one turn only). Upon death, trigger self-detonation to deal {@3|ORANGE|Bold|9}％ of your initial ATK/DEF as damage to the enemy ninja.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt: tự cộng thêm {@2|ORANGE|Bold|9}％ ATK/DEF ban đầu. Mỗi lần hồi sinh tăng hiệu ứng này 10％, và đảm bảo ninja kế tiếp sẽ kích hoạt kỹ năng với 100％ cơ hội (hiệu quả trong một lượt). Khi tử vong, kích hoạt tự hủy để gây sát thương bằng {@3|ORANGE|Bold|9}％ ATK/DEF ban đầu lên ninja kẻ địch.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "150": {
+      "type": 150,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "In battle, there is a {@1|ORANGE|Bold|9}％ chance to activate: if the most recent fallen ally was Kakuzu of Earth Grudge Fear, reduce the enemy’s ATK/DEF to 1 and revive Kakuzu, restoring him to his initial battle state. Otherwise, deal damage to the enemy’s current ninja and the next ninja equal to {@2|ORANGE|Bold|9}％ of your current ninja’s initial ATK/DEF, with damage increasing by 10％ for each revival. After victory, restore {@3|ORANGE|Bold|9}％ of your initial ATK/DEF.",
+      "template_vn": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt: nếu đồng minh gần nhất gục ngã là Kakuzu Oán Thổ, giảm ATK/DEF của kẻ địch xuống 1 và hồi sinh Kakuzu về trạng thái ban đầu. Ngược lại, gây sát thương lên ninja hiện tại và ninja kế tiếp của kẻ địch bằng {@2|ORANGE|Bold|9}％ ATK/DEF ban đầu của ninja hiện tại, với sát thương tăng thêm 10％ cho mỗi lần hồi sinh. Sau chiến thắng, hồi phục {@3|ORANGE|Bold|9}％ ATK/DEF ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "151": {
+      "type": 151,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}％ chance to trigger. By fusing the Five Elements hidden arts, if the user is God Attribute, they evolve into Supreme Attribute (Strong against all other attributes). Simultaneously deals {@2|ORANGE|Bold|9}％ of the user's initial ATK/DEF as damage to the enemy. Damage increases by 10％ for each rebirth and prevents the current and next enemy ninja from reviving. Upon victory, restores {@3|ORANGE|Bold|9}％ of the user's initial ATK/DEF and randomly revives one fallen ally, restoring them to their initial state.",
+      "template_vn": "Trong chiến đấu, có {@1|ORANGE|Bold|9}％ tỷ lệ kích hoạt. Kết hợp ngũ hành bí thuật, nếu bản thân thuộc thuộc tính Thần, sẽ tiến hóa thành thuộc tính Bá (Khắc chế tất cả thuộc tính khác). Đồng thời gây sát thương bằng {@2|ORANGE|Bold|9}％ chỉ số Công/Thủ ban đầu của bản thân lên kẻ địch. Mỗi lần hồi sinh, sát thương tăng thêm 10％, đồng thời khiến nhẫn giả hiện tại và kế tiếp của đối phương không thể hồi sinh. Sau khi thắng lợi, hồi phục {@3|ORANGE|Bold|9}％ chỉ số Công/Thủ ban đầu và hồi sinh ngẫu nhiên một đồng đội đã tử trận về trạng thái ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "152": {
+      "type": 152,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}％ chance to trigger. If the user's ATK/DEF is higher than the enemy's, the target's ATK/DEF is reduced to 1. Otherwise, adds {@2|ORANGE|Bold|9}％ of the user's initial ATK/DEF to self and the next ally; this effect increases by 10％ after each rebirth. Upon death, triggers self-destruct, dealing {@3|ORANGE|Bold|9}％ of initial ATK/DEF as damage. This jutsu cannot be neutralized. (Outfit Style: Each skill cast grants 1 stack of \"Fashion Aura.\" At 2 stacks, the user will revive to their initial state after self-destructing.)",
+      "template_vn": "Trong chiến đấu, có {@1|ORANGE|Bold|9}％ tỷ lệ kích hoạt. Nếu chỉ số Công/Thủ của bản thân cao hơn đối thủ, giảm Công/Thủ của đối phương xuống còn 1. Nếu thấp hơn, cộng thêm {@2|ORANGE|Bold|9}％ chỉ số Công/Thủ ban đầu cho bản thân và nhẫn giả kế tiếp; hiệu quả tăng thêm 10％ sau mỗi lần hồi sinh. Khi tử trận, kích hoạt tự bạo gây sát thương bằng {@3|ORANGE|Bold|9}％ chỉ số Công/Thủ ban đầu lên kẻ địch. Nhẫn thuật này không thể bị miễn nhiễm. (Trang Độn: Mỗi lần thi triển kỹ năng sẽ tích lũy 1 tầng \"Trang Khí\". Khi đạt 2 tầng, sau khi tự bạo sẽ hồi sinh bản thân về trạng thái ban đầu.)",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "153": {
+      "type": 153,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}％ chance to trigger. Seals the current enemy ninja and adds {@2|ORANGE|Bold|9}％ of the user's initial ATK/DEF to self. Simultaneously deals damage equal to {@2|ORANGE|Bold|9}％ of the user's initial ATK/DEF to the enemy. (For every ally of the same faction who has not yet entered the battlefield, the current ninja gains 10％ Jutsu Effect and 2％ Jutsu Trigger Chance.)",
+      "template_vn": "Trong chiến đấu, có {@1|ORANGE|Bold|9}％ tỷ lệ kích hoạt. Phong ấn nhẫn giả hiện tại của đối phương, đồng thời cộng thêm {@2|ORANGE|Bold|9}％ chỉ số Công/Thủ ban đầu vào bản thân. Cùng lúc đó, gây sát thương bằng {@2|ORANGE|Bold|9}％ chỉ số Công/Thủ ban đầu lên kẻ địch. (Với mỗi đồng đội cùng phe chưa xuất trận, nhẫn giả đang chiến đấu sẽ được tăng thêm 10％ hiệu quả nhẫn thuật và 2％ tỷ lệ kích hoạt nhẫn thuật.)",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "154": {
+      "type": 154,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}％ chance to trigger. If the user's ATK/DEF is lower than the enemy's, steals {@2|ORANGE|Bold|9}％ of the difference and adds it to self (this theft is unaffected by any bonuses or enemy Taijutsu). Simultaneously doubles the Suit Effects of the next ally. If the user's ATK/DEF is higher than the enemy's during a collision, the user's ATK/DEF will not decrease after the clash.",
+      "template_vn": "Trong chiến đấu, có {@1|ORANGE|Bold|9}％ tỷ lệ kích hoạt. Nếu chỉ số Công/Thủ thấp hơn đối phương, đoạt lấy {@2|ORANGE|Bold|9}％ phần chênh lệch cộng vào bản thân (hiệu quả đoạt lấy không chịu ảnh hưởng bởi bất kỳ buff nào hay Thể thuật của địch). Đồng thời gấp đôi thuộc tính Bộ Trang Bị (Suit) cho nhẫn giả kế tiếp. Nếu khi va chạm chỉ số Công/Thủ cao hơn đối phương, chỉ số của bản thân sẽ không bị giảm sau va chạm.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "155": {
+      "type": 155,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has a {@1|ORANGE|Bold|9}% chance to trigger: Increases own stats by {@2|ORANGE|Bold|9}% of own initial ATK/DEF, while dealing enemy damage equal to {@2|ORANGE|Bold|9}% of our current ninja's initial ATK/DEF. Concurrently, grants a shield to self and our next ninja (reduces skill damage taken by 50% and increases Forbidden Technique chance by 40%). Upon victory, if current ATK/DEF is lower than initial values, restores them to initial ATK/DEF.",
+      "template_vn": "Trong chiến đấu, có {@1|ORANGE|Bold|9}% tỷ lệ kích hoạt: Tăng cho bản thân {@2|ORANGE|Bold|9}% chỉ số Công-Thủ ban đầu, đồng thời gây sát thương lên địch bằng {@2|ORANGE|Bold|9}% Công-Thủ ban đầu của nhẫn giả phe ta hiện tại. Đồng thời, tạo lá chắn cho bản thân và nhẫn giả tiếp theo của phe ta (giảm 50% sát thương kỹ năng gánh chịu và tăng 40% tỷ lệ Cấm Thuật). Khi chiến thắng, nếu Công-Thủ hiện tại thấp hơn ban đầu, hồi phục về chỉ số ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "156": {
+      "type": 156,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has a {@1|ORANGE|Bold|9}% chance to trigger: Revives 2 random allied Tailed Beasts and deals enemy damage equal to {@2|ORANGE|Bold|9}% of our current ninja's initial ATK/DEF with a moonlight crit (if our dead Tailed Beasts > 2, crit multiplier is randomized between 2 and that total; otherwise, multiplier = 2). Concurrently, each surviving allied Tailed Beast adds 20% of this skill damage to its own stats. Upon defeat, self-destructs to deal enemy damage equal to {@3|ORANGE|Bold|9}% of our initial ATK/DEF.",
+      "template_vn": "Trong chiến đấu, có {@1|ORANGE|Bold|9}% tỷ lệ kích hoạt: Hồi sinh ngẫu nhiên 2 Vĩ Thú phe ta và gây sát thương lên địch bằng {@2|ORANGE|Bold|9}% Công-Thủ ban đầu của nhẫn giả hiện tại kèm bạo kích Ánh Trăng (nếu số Vĩ Thú tử trận > 2, bội số bạo kích ngẫu nhiên từ 2 đến tổng số đó; nếu không, bội số = 2). Đồng thời, mỗi Vĩ Thú còn sống cộng 20% sát thương kỹ năng này vào thuộc tính bản thân. Khi tử trận, tự bạo gây sát thương lên địch bằng {@3|ORANGE|Bold|9}% Công-Thủ ban đầu.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "157": {
+      "type": 157,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has a {@1|ORANGE|Bold|9}% chance to trigger: Deals enemy damage equal to {@2|ORANGE|Bold|9}% of current ninja's initial ATK/DEF (+10% damage per rebirth) and cuts next enemy's Ninjutsu chance by 20%. If hit by a skill this round, restores ATK/DEF equal to damage taken and reflects all damage. (Black Zetsu Power: On defeat, regardless of trigger, grants {@3|ORANGE|Bold|9}% initial ATK/DEF to our next ninja, blocks 1 fatal hit, and resets them to initial state).",
+      "template_vn": "Trong chiến đấu, có {@1|ORANGE|Bold|9}% tỷ lệ kích hoạt: Gây sát thương lên địch bằng {@2|ORANGE|Bold|9}% Công-Thủ ban đầu của nhẫn giả hiện tại (mỗi lần hồi sinh tăng 10% sát thương), giảm 20% tỷ lệ Nhẫn Thuật của nhẫn giả địch tiếp theo. Nếu chịu sát thương kỹ năng lượt này, hồi Công-Thủ bằng sát thương nhận và phản lại toàn bộ. (Sức Mạnh Hắc Tuyệt: Khi tử trận, bất luận kích hoạt hay không, tăng {@3|ORANGE|Bold|9}% Công-Thủ ban đầu cho nhẫn giả tiếp theo, đỡ 1 đòn chí tử và khôi phục họ về trạng thái ra trận).",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "158": {
+      "type": 158,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, has a {@1|ORANGE|Bold|9}% chance to trigger: Immune to enemy Ninjutsu. Gains own stats by {@2|ORANGE|Bold|9}% of own initial ATK/DEF (+10% effect per rebirth; doubles if own ATK/DEF is lower than enemy's). Concurrently, revives 1 random dead allied ninja to their initial state with a Samehada Shield, granting skill immunity for 1 round.",
+      "template_vn": "Trong chiến đấu, có {@1|ORANGE|Bold|9}% tỷ lệ kích hoạt: Miễn nhiễm Nhẫn Thuật địch. Tăng cho bản thân {@2|ORANGE|Bold|9}% Công-Thủ ban đầu (mỗi lần hồi sinh hiệu quả tăng 10%; nhân đôi nếu Công-Thủ thấp hơn địch). Đồng thời, hồi sinh ngẫu nhiên 1 nhẫn giả phe ta về trạng thái ra trận kèm Lá Chắn Samehada, miễn nhiễm kỹ năng trong 1 lượt.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "159": {
+      "type": 159,
+      "branch_va": "0x8589f4",
+      "display_args": [
+        "x",
+        "y"
+      ],
+      "placeholders": [
+        1,
+        2
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}% chance to activate (100% at max Taijutsu level), boosting Taijutsu by 50% and dealing {@2|ORANGE|Bold|9}% of initial ATK/DEF as damage (+10% per rebirth). Near death, triggers True Hidden Lotus, restoring initial battlefield stats for 1 turn, ignoring Sealing, gaining 100% Taijutsu and doubling skill damage. Disappears after the turn; if victorious, transfers remaining ATK/DEF to the next ally.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}% tỷ lệ kích hoạt (100% khi tối đa cấp Thể Thuật), tăng 50% Thể Thuật và gây {@2|ORANGE|Bold|9}% công/thủ ban đầu thành sát thương (+10% mỗi lần chuyển sinh). Khi sắp tử trận, kích hoạt Tuyệt Kỹ Bát Môn Dunjia (True Hidden Lotus), phục hồi toàn bộ chỉ số ban đầu trong 1 lượt, miễn nhiễm Phong Ấn, tăng 100% Thể Thuật và nhân đôi sát thương skill. Biến mất sau lượt đó; nếu chiến thắng, chuyển toàn bộ công/thủ còn lại cho đồng đội tiếp theo.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    },
+    "160": {
+      "type": 160,
+      "branch_va": "0x858b28",
+      "display_args": [
+        "x",
+        "y",
+        "z"
+      ],
+      "placeholders": [
+        1,
+        2,
+        3
+      ],
+      "placeholder_count_matches": true,
+      "template_en": "During battle, there is a {@1|ORANGE|Bold|9}% chance to activate, boosting own ATK/DEF by {@2|ORANGE|Bold|9}% of initial stats (next ally gains half). Effects double if current ATK/DEF is below initial values, downgrading the current and next enemies to Super Ninja. On victory, restores {@3|ORANGE|Bold|9}% of initial ATK/DEF; otherwise, self-destructs, dealing {@3|ORANGE|Bold|9}% of initial ATK/DEF as damage.",
+      "template_vn": "Trong trận đấu, có {@1|ORANGE|Bold|9}% tỷ lệ kích hoạt, tăng công/thủ bản thân thêm {@2|ORANGE|Bold|9}% chỉ số ban đầu (đồng đội tiếp theo nhận một nửa). Hiệu ứng gấp đôi nếu công/thủ hiện tại thấp hơn chỉ số ban đầu, đồng thời hạ cấp kẻ địch hiện tại và kẻ địch tiếp theo thành Siêu Ninja. Khi chiến thắng, hồi phục {@3|ORANGE|Bold|9}% công/thủ ban đầu; nếu thất bại sẽ tự sát, gây {@3|ORANGE|Bold|9}% công/thủ ban đầu thành sát thương.",
+      "direct_skill_count": 0,
+      "evidence": [
+        "VERIFIED_CODE: ScreenSkillIntroduce::getSkill 0x858804 jump table 0xd97c88",
+        "VERIFIED_DATA: skill_desc.enc[type]"
+      ]
+    }
+  },
+  "direct_decimal_skill_ids": [
+    21037,
+    21057,
+    21109,
+    21224,
+    21237,
+    22000,
+    22035,
+    22036,
+    22037,
+    22041,
+    22042,
+    22043,
+    22044,
+    22045,
+    22046,
+    22047,
+    22048,
+    22049,
+    22050,
+    22051,
+    22052,
+    22053,
+    22054,
+    22055,
+    22056,
+    22057,
+    22059,
+    22061,
+    22062,
+    22064,
+    22074,
+    22092,
+    22098,
+    22119,
+    22120,
+    22121,
+    22122,
+    22123,
+    22124,
+    22125,
+    22126,
+    22127,
+    22128,
+    22129,
+    22130,
+    22131,
+    22132,
+    22134,
+    22137,
+    22138,
+    22140,
+    22141,
+    22142,
+    22143,
+    22144,
+    22145,
+    22146,
+    22154,
+    22155,
+    22156,
+    22157,
+    22158,
+    22159,
+    22160,
+    22161,
+    22207,
+    22211,
+    22213,
+    22215,
+    23003,
+    23060,
+    23063,
+    23075,
+    23149,
+    23217,
+    23221,
+    24144
+  ],
+  "direct_decimal_fields": [
+    {
+      "skillId": 21037,
+      "field": "x",
+      "value": 9.5,
+      "type": 5,
+      "name": "Hirudora"
+    },
+    {
+      "skillId": 21057,
+      "field": "x",
+      "value": 9.5,
+      "type": 5,
+      "name": "Suika n. J."
+    },
+    {
+      "skillId": 21109,
+      "field": "x",
+      "value": 7.5,
+      "type": 10,
+      "name": "Kisei K. n."
+    },
+    {
+      "skillId": 21224,
+      "field": "x",
+      "value": 12.5,
+      "type": 5,
+      "name": "Kaido S."
+    },
+    {
+      "skillId": 21237,
+      "field": "y",
+      "value": 25.71,
+      "type": 1,
+      "name": "Kotoamatsukami"
+    },
+    {
+      "skillId": 22000,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Jukai K."
+    },
+    {
+      "skillId": 22000,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Jukai K."
+    },
+    {
+      "skillId": 22035,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Flying S."
+    },
+    {
+      "skillId": 22035,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Flying S."
+    },
+    {
+      "skillId": 22036,
+      "field": "x",
+      "value": 21.25,
+      "type": 14,
+      "name": "Suikodan n. J."
+    },
+    {
+      "skillId": 22036,
+      "field": "y",
+      "value": 76.5,
+      "type": 14,
+      "name": "Suikodan n. J."
+    },
+    {
+      "skillId": 22037,
+      "field": "z",
+      "value": 42.5,
+      "type": 5,
+      "name": "Hirudora"
+    },
+    {
+      "skillId": 22041,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Kami n. S."
+    },
+    {
+      "skillId": 22041,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Kami n. S."
+    },
+    {
+      "skillId": 22042,
+      "field": "x",
+      "value": 25.5,
+      "type": 1,
+      "name": "Spore J."
+    },
+    {
+      "skillId": 22042,
+      "field": "y",
+      "value": 21.86,
+      "type": 1,
+      "name": "Spore J."
+    },
+    {
+      "skillId": 22043,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Kaze n. Y."
+    },
+    {
+      "skillId": 22043,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Kaze n. Y."
+    },
+    {
+      "skillId": 22044,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Hiramekarei K."
+    },
+    {
+      "skillId": 22044,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Hiramekarei K."
+    },
+    {
+      "skillId": 22045,
+      "field": "z",
+      "value": 42.5,
+      "type": 5,
+      "name": "Guillotine D."
+    },
+    {
+      "skillId": 22046,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Renzoku B."
+    },
+    {
+      "skillId": 22046,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Renzoku B."
+    },
+    {
+      "skillId": 22047,
+      "field": "z",
+      "value": 42.5,
+      "type": 5,
+      "name": "Hyakki n. S."
+    },
+    {
+      "skillId": 22048,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Genkai H."
+    },
+    {
+      "skillId": 22048,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Genkai H."
+    },
+    {
+      "skillId": 22049,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Genkai H."
+    },
+    {
+      "skillId": 22049,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Genkai H."
+    },
+    {
+      "skillId": 22050,
+      "field": "x",
+      "value": 7.5,
+      "type": 10,
+      "name": "Joki B."
+    },
+    {
+      "skillId": 22051,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Gold D."
+    },
+    {
+      "skillId": 22051,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Gold D."
+    },
+    {
+      "skillId": 22052,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Nezumi K."
+    },
+    {
+      "skillId": 22052,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Nezumi K."
+    },
+    {
+      "skillId": 22053,
+      "field": "x",
+      "value": 29.75,
+      "type": 16,
+      "name": "Rinpungakure"
+    },
+    {
+      "skillId": 22054,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Raikiri"
+    },
+    {
+      "skillId": 22054,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Raikiri"
+    },
+    {
+      "skillId": 22055,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Rakurai"
+    },
+    {
+      "skillId": 22055,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Rakurai"
+    },
+    {
+      "skillId": 22056,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "E. S. S."
+    },
+    {
+      "skillId": 22056,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "E. S. S."
+    },
+    {
+      "skillId": 22057,
+      "field": "z",
+      "value": 42.5,
+      "type": 5,
+      "name": "Suika n. J."
+    },
+    {
+      "skillId": 22059,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "H. N. S."
+    },
+    {
+      "skillId": 22059,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "H. N. S."
+    },
+    {
+      "skillId": 22061,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Shiji H."
+    },
+    {
+      "skillId": 22062,
+      "field": "y",
+      "value": 25.5,
+      "type": 21,
+      "name": "Heart T."
+    },
+    {
+      "skillId": 22064,
+      "field": "x",
+      "value": 7.5,
+      "type": 10,
+      "name": "C0·Ultimate A."
+    },
+    {
+      "skillId": 22074,
+      "field": "y",
+      "value": 25.5,
+      "type": 21,
+      "name": "Healing J."
+    },
+    {
+      "skillId": 22092,
+      "field": "y",
+      "value": 25.5,
+      "type": 21,
+      "name": "Healing J."
+    },
+    {
+      "skillId": 22098,
+      "field": "x",
+      "value": 25.5,
+      "type": 1,
+      "name": "Sharingan"
+    },
+    {
+      "skillId": 22098,
+      "field": "y",
+      "value": 21.9,
+      "type": 1,
+      "name": "Sharingan"
+    },
+    {
+      "skillId": 22119,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Raiju T."
+    },
+    {
+      "skillId": 22119,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "Raiju T."
+    },
+    {
+      "skillId": 22120,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Raigo: S."
+    },
+    {
+      "skillId": 22120,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Raigo: S."
+    },
+    {
+      "skillId": 22121,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Suiro S."
+    },
+    {
+      "skillId": 22121,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Suiro S."
+    },
+    {
+      "skillId": 22122,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Asa K."
+    },
+    {
+      "skillId": 22122,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "Asa K."
+    },
+    {
+      "skillId": 22123,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Great W."
+    },
+    {
+      "skillId": 22123,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Great W."
+    },
+    {
+      "skillId": 22124,
+      "field": "x",
+      "value": 21.25,
+      "type": 14,
+      "name": "Paper C."
+    },
+    {
+      "skillId": 22124,
+      "field": "y",
+      "value": 76.5,
+      "type": 14,
+      "name": "Paper C."
+    },
+    {
+      "skillId": 22125,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Mayfly"
+    },
+    {
+      "skillId": 22126,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Daijurin n. J."
+    },
+    {
+      "skillId": 22127,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Deadly W. B."
+    },
+    {
+      "skillId": 22127,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Deadly W. B."
+    },
+    {
+      "skillId": 22128,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Heavy a."
+    },
+    {
+      "skillId": 22128,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Heavy a."
+    },
+    {
+      "skillId": 22129,
+      "field": "x",
+      "value": 25.5,
+      "type": 1,
+      "name": "Double L."
+    },
+    {
+      "skillId": 22129,
+      "field": "y",
+      "value": 21.9,
+      "type": 1,
+      "name": "Double L."
+    },
+    {
+      "skillId": 22130,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "8-Sword S."
+    },
+    {
+      "skillId": 22130,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "8-Sword S."
+    },
+    {
+      "skillId": 22131,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Hakugeki"
+    },
+    {
+      "skillId": 22131,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "Hakugeki"
+    },
+    {
+      "skillId": 22132,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Kaen H."
+    },
+    {
+      "skillId": 22132,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "Kaen H."
+    },
+    {
+      "skillId": 22134,
+      "field": "x",
+      "value": 25.5,
+      "type": 1,
+      "name": "Keijugan n. J."
+    },
+    {
+      "skillId": 22134,
+      "field": "y",
+      "value": 21.86,
+      "type": 1,
+      "name": "Keijugan n. J."
+    },
+    {
+      "skillId": 22137,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Bug B."
+    },
+    {
+      "skillId": 22137,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Bug B."
+    },
+    {
+      "skillId": 22138,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Chidori"
+    },
+    {
+      "skillId": 22140,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Water S."
+    },
+    {
+      "skillId": 22141,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "T. A. S."
+    },
+    {
+      "skillId": 22141,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "T. A. S."
+    },
+    {
+      "skillId": 22142,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Gosuiwan n. J."
+    },
+    {
+      "skillId": 22143,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Kokuu n. J."
+    },
+    {
+      "skillId": 22143,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Kokuu n. J."
+    },
+    {
+      "skillId": 22144,
+      "field": "x",
+      "value": 25.5,
+      "type": 1,
+      "name": "Suizetsusan"
+    },
+    {
+      "skillId": 22144,
+      "field": "y",
+      "value": 21.86,
+      "type": 1,
+      "name": "Suizetsusan"
+    },
+    {
+      "skillId": 22145,
+      "field": "y",
+      "value": 25.5,
+      "type": 21,
+      "name": "Immortally"
+    },
+    {
+      "skillId": 22146,
+      "field": "x",
+      "value": 29.75,
+      "type": 22,
+      "name": "FALSE D."
+    },
+    {
+      "skillId": 22146,
+      "field": "y",
+      "value": 59.5,
+      "type": 22,
+      "name": "FALSE D."
+    },
+    {
+      "skillId": 22154,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "C4·Karura"
+    },
+    {
+      "skillId": 22154,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "C4·Karura"
+    },
+    {
+      "skillId": 22155,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Rasenshuriken"
+    },
+    {
+      "skillId": 22155,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Rasenshuriken"
+    },
+    {
+      "skillId": 22156,
+      "field": "x",
+      "value": 25.5,
+      "type": 1,
+      "name": "Kagutsuchi"
+    },
+    {
+      "skillId": 22156,
+      "field": "y",
+      "value": 21.86,
+      "type": 1,
+      "name": "Kagutsuchi"
+    },
+    {
+      "skillId": 22157,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Kusa B."
+    },
+    {
+      "skillId": 22157,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Kusa B."
+    },
+    {
+      "skillId": 22158,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Sawarabi n. M."
+    },
+    {
+      "skillId": 22158,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Sawarabi n. M."
+    },
+    {
+      "skillId": 22159,
+      "field": "x",
+      "value": 21.25,
+      "type": 14,
+      "name": "Water M."
+    },
+    {
+      "skillId": 22159,
+      "field": "y",
+      "value": 76.5,
+      "type": 14,
+      "name": "Water M."
+    },
+    {
+      "skillId": 22160,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Shakugaryugan"
+    },
+    {
+      "skillId": 22160,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Shakugaryugan"
+    },
+    {
+      "skillId": 22161,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Mizurappa"
+    },
+    {
+      "skillId": 22161,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "Mizurappa"
+    },
+    {
+      "skillId": 22207,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Ice S."
+    },
+    {
+      "skillId": 22207,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Ice S."
+    },
+    {
+      "skillId": 22211,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Ikkaku H."
+    },
+    {
+      "skillId": 22211,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "Ikkaku H."
+    },
+    {
+      "skillId": 22213,
+      "field": "x",
+      "value": 29.75,
+      "type": 16,
+      "name": "Ice L."
+    },
+    {
+      "skillId": 22215,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Haryu M."
+    },
+    {
+      "skillId": 23003,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Shin S."
+    },
+    {
+      "skillId": 23003,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "Shin S."
+    },
+    {
+      "skillId": 23060,
+      "field": "x",
+      "value": 24.5,
+      "type": 22,
+      "name": "Bluntsword S."
+    },
+    {
+      "skillId": 23063,
+      "field": "x",
+      "value": 24.5,
+      "type": 2,
+      "name": "10 P. C."
+    },
+    {
+      "skillId": 23075,
+      "field": "x",
+      "value": 17.5,
+      "type": 21,
+      "name": "Healing J."
+    },
+    {
+      "skillId": 23149,
+      "field": "x",
+      "value": 24.5,
+      "type": 22,
+      "name": "Silent K."
+    },
+    {
+      "skillId": 23217,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Lariat"
+    },
+    {
+      "skillId": 23217,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Lariat"
+    },
+    {
+      "skillId": 23221,
+      "field": "x",
+      "value": 21.25,
+      "type": 14,
+      "name": "Kajugan n. J."
+    },
+    {
+      "skillId": 23221,
+      "field": "y",
+      "value": 76.5,
+      "type": 14,
+      "name": "Kajugan n. J."
+    },
+    {
+      "skillId": 24144,
+      "field": "y",
+      "value": 25.71,
+      "type": 1,
+      "name": "Suizetsusan"
+    }
+  ]
+}

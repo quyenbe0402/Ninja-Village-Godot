@@ -1,0 +1,4421 @@
+{
+  "schema": "skill-effect-recovery-02.1/representative-battle-logs/v1",
+  "generatedAt": "2026-12-19T09:30:55.744Z",
+  "evidencePolicy": "EXPERIMENTAL_ONLY simulations; original battle formulas remain UNKNOWN",
+  "scenarios": [
+    {
+      "name": "seal-blocks-then-expires-and-repeats",
+      "scenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 5000,
+            "skills": [
+              21408
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 4000,
+            "skills": [
+              21003
+            ]
+          }
+        ],
+        "schedule": [
+          {
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "skillId": 21408
+          },
+          {
+            "round": 2,
+            "side": "enemies",
+            "unitId": "e",
+            "skillId": 21003
+          },
+          {
+            "round": 3,
+            "side": "enemies",
+            "unitId": "e",
+            "skillId": 21003
+          }
+        ],
+        "maxRounds": 3
+      },
+      "result": {
+        "status": "EXPERIMENTAL_ONLY",
+        "outcome": "max_rounds",
+        "seed": 1,
+        "summary": {
+          "roundsPlayed": 3,
+          "actionsAttempted": 3,
+          "actionsTriggered": 2,
+          "actionsApplied": 2,
+          "actionsBlocked": 1,
+          "actionsSkipped": 0,
+          "actionsUnsupported": 0,
+          "triggerAttempts": 0,
+          "duplicateTriggersSkipped": 0,
+          "totalDamageDealt": 3000
+        },
+        "rounds": [
+          {
+            "round": 1,
+            "outcomeAfterRound": null
+          },
+          {
+            "round": 2,
+            "outcomeAfterRound": null
+          },
+          {
+            "round": 3,
+            "outcomeAfterRound": null
+          }
+        ],
+        "finalState": {
+          "allies": [
+            {
+              "id": "a",
+              "power": 5000,
+              "skills": [
+                21408
+              ],
+              "heroId": "a",
+              "instanceId": "a",
+              "side": "allies",
+              "rootId": "a",
+              "initialPower": 5000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 0,
+              "damageDealt": 3000
+            }
+          ],
+          "enemies": [
+            {
+              "id": "e",
+              "power": 1300,
+              "skills": [
+                21003
+              ],
+              "heroId": "e",
+              "instanceId": "e",
+              "side": "enemies",
+              "rootId": "e",
+              "initialPower": 4000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 0,
+              "damageDealt": 0
+            }
+          ]
+        },
+        "rngLogLength": 2,
+        "events": [
+          {
+            "kind": "round.start",
+            "round": 1,
+            "seq": 1
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21408,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 2
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21408,
+            "type": 38,
+            "trigger": "during_battle",
+            "params": {
+              "x": 35,
+              "y": 100,
+              "z": 300
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "seal occurs on activation and blocks during-battle activation for two end-of-round ticks; BP difference inflicted only when own BP higher"
+            ],
+            "ambiguity": [],
+            "seq": 3
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21408,
+            "round": 1,
+            "chancePct": 35,
+            "success": true,
+            "seq": 4
+          },
+          {
+            "kind": "buff.apply",
+            "unit": "e",
+            "skillId": 21408,
+            "status": "seal",
+            "sourceSkillId": 21408,
+            "duration": 2,
+            "before": null,
+            "after": {
+              "sourceSkillId": 21408,
+              "duration": 2
+            },
+            "seq": 5
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21408,
+            "round": 1,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "flag",
+            "basis": null,
+            "pct": null,
+            "status": "seal",
+            "before": 4000,
+            "after": 4000,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 0,
+            "statusesBefore": {},
+            "statusesAfter": {
+              "seal": {
+                "sourceSkillId": 21408,
+                "duration": 2
+              }
+            },
+            "seq": 6
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21408,
+            "round": 1,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "subPct",
+            "basis": "difference_self_enemy_for_enemy",
+            "pct": 300,
+            "status": null,
+            "before": 4000,
+            "after": 1000,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": -3000,
+            "statusesBefore": {
+              "seal": {
+                "sourceSkillId": 21408,
+                "duration": 2
+              }
+            },
+            "statusesAfter": {
+              "seal": {
+                "sourceSkillId": 21408,
+                "duration": 2
+              }
+            },
+            "seq": 7
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21408,
+            "type": 38,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 35,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 8
+          },
+          {
+            "kind": "buff.tick",
+            "unit": "e",
+            "status": "seal",
+            "sourceSkillId": 21408,
+            "before": {
+              "sourceSkillId": 21408,
+              "duration": 2
+            },
+            "after": {
+              "sourceSkillId": 21408,
+              "duration": 1
+            },
+            "expired": false,
+            "seq": 9
+          },
+          {
+            "kind": "round.end",
+            "round": 1,
+            "startSeq": 1,
+            "endSeq": 9,
+            "outcome": null,
+            "seq": 10
+          },
+          {
+            "kind": "round.start",
+            "round": 2,
+            "seq": 11
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 2,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 12
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 2,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "type": 0,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": false,
+            "applied": false,
+            "executed": false,
+            "outcome": "blocked",
+            "reason": "blocked by status seal",
+            "roll": null,
+            "blockedBy": "seal",
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 13
+          },
+          {
+            "kind": "buff.tick",
+            "unit": "e",
+            "status": "seal",
+            "sourceSkillId": 21408,
+            "before": {
+              "sourceSkillId": 21408,
+              "duration": 1
+            },
+            "after": {
+              "sourceSkillId": 21408,
+              "duration": 0
+            },
+            "expired": true,
+            "seq": 14
+          },
+          {
+            "kind": "buff.expire",
+            "unit": "e",
+            "status": "seal",
+            "sourceSkillId": 21408,
+            "before": {
+              "sourceSkillId": 21408,
+              "duration": 1
+            },
+            "after": null,
+            "seq": 15
+          },
+          {
+            "kind": "unit.status_expired",
+            "round": 2,
+            "unitId": "e",
+            "expired": [
+              "seal"
+            ],
+            "seq": 16
+          },
+          {
+            "kind": "round.end",
+            "round": 2,
+            "startSeq": 11,
+            "endSeq": 16,
+            "outcome": null,
+            "seq": 17
+          },
+          {
+            "kind": "round.start",
+            "round": 3,
+            "seq": 18
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 3,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 19
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21003,
+            "type": 0,
+            "trigger": "during_battle",
+            "params": {
+              "x": 35,
+              "y": 30,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only"
+            ],
+            "ambiguity": [],
+            "seq": 20
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21003,
+            "round": 3,
+            "chancePct": 35,
+            "success": true,
+            "seq": 21
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21003,
+            "round": 3,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "addPct",
+            "basis": "own_current",
+            "pct": 30,
+            "status": null,
+            "before": 1000,
+            "after": 1300,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 300,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 22
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 3,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "type": 0,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 35,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 23
+          },
+          {
+            "kind": "round.end",
+            "round": 3,
+            "startSeq": 18,
+            "endSeq": 23,
+            "outcome": null,
+            "seq": 24
+          }
+        ]
+      }
+    },
+    {
+      "name": "silence-blocks-two-rounds",
+      "scenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "skills": [
+              21229
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 10000,
+            "skills": [
+              21003
+            ]
+          }
+        ],
+        "schedule": [
+          {
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "skillId": 21229
+          },
+          {
+            "round": 2,
+            "side": "enemies",
+            "unitId": "e",
+            "skillId": 21003
+          },
+          {
+            "round": 3,
+            "side": "enemies",
+            "unitId": "e",
+            "skillId": 21003
+          }
+        ],
+        "maxRounds": 3
+      },
+      "result": {
+        "status": "EXPERIMENTAL_ONLY",
+        "outcome": "max_rounds",
+        "seed": 1,
+        "summary": {
+          "roundsPlayed": 3,
+          "actionsAttempted": 3,
+          "actionsTriggered": 2,
+          "actionsApplied": 2,
+          "actionsBlocked": 1,
+          "actionsSkipped": 0,
+          "actionsUnsupported": 0,
+          "triggerAttempts": 0,
+          "duplicateTriggersSkipped": 0,
+          "totalDamageDealt": 0
+        },
+        "rounds": [
+          {
+            "round": 1,
+            "outcomeAfterRound": null
+          },
+          {
+            "round": 2,
+            "outcomeAfterRound": null
+          },
+          {
+            "round": 3,
+            "outcomeAfterRound": null
+          }
+        ],
+        "finalState": {
+          "allies": [
+            {
+              "id": "a",
+              "power": 1000,
+              "skills": [
+                21229
+              ],
+              "heroId": "a",
+              "instanceId": "a",
+              "side": "allies",
+              "rootId": "a",
+              "initialPower": 1000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 0,
+              "damageDealt": 0
+            }
+          ],
+          "enemies": [
+            {
+              "id": "e",
+              "power": 13000,
+              "skills": [
+                21003
+              ],
+              "heroId": "e",
+              "instanceId": "e",
+              "side": "enemies",
+              "rootId": "e",
+              "initialPower": 10000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 0,
+              "damageDealt": 0
+            }
+          ]
+        },
+        "rngLogLength": 2,
+        "events": [
+          {
+            "kind": "round.start",
+            "round": 1,
+            "seq": 1
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21229,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 2
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21229,
+            "type": 34,
+            "trigger": "during_battle",
+            "params": {
+              "x": 25,
+              "y": 0,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "silence blocks during-battle activation for the application round and next round"
+            ],
+            "ambiguity": [],
+            "seq": 3
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21229,
+            "round": 1,
+            "chancePct": 25,
+            "success": true,
+            "seq": 4
+          },
+          {
+            "kind": "buff.apply",
+            "unit": "e",
+            "skillId": 21229,
+            "status": "silence",
+            "sourceSkillId": 21229,
+            "duration": 2,
+            "before": null,
+            "after": {
+              "sourceSkillId": 21229,
+              "duration": 2
+            },
+            "seq": 5
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21229,
+            "round": 1,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "flag",
+            "basis": null,
+            "pct": null,
+            "status": "silence",
+            "before": 10000,
+            "after": 10000,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 0,
+            "statusesBefore": {},
+            "statusesAfter": {
+              "silence": {
+                "sourceSkillId": 21229,
+                "duration": 2
+              }
+            },
+            "seq": 6
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21229,
+            "type": 34,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 25,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 7
+          },
+          {
+            "kind": "buff.tick",
+            "unit": "e",
+            "status": "silence",
+            "sourceSkillId": 21229,
+            "before": {
+              "sourceSkillId": 21229,
+              "duration": 2
+            },
+            "after": {
+              "sourceSkillId": 21229,
+              "duration": 1
+            },
+            "expired": false,
+            "seq": 8
+          },
+          {
+            "kind": "round.end",
+            "round": 1,
+            "startSeq": 1,
+            "endSeq": 8,
+            "outcome": null,
+            "seq": 9
+          },
+          {
+            "kind": "round.start",
+            "round": 2,
+            "seq": 10
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 2,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 11
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 2,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "type": 0,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": false,
+            "applied": false,
+            "executed": false,
+            "outcome": "blocked",
+            "reason": "blocked by status silence",
+            "roll": null,
+            "blockedBy": "silence",
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 12
+          },
+          {
+            "kind": "buff.tick",
+            "unit": "e",
+            "status": "silence",
+            "sourceSkillId": 21229,
+            "before": {
+              "sourceSkillId": 21229,
+              "duration": 1
+            },
+            "after": {
+              "sourceSkillId": 21229,
+              "duration": 0
+            },
+            "expired": true,
+            "seq": 13
+          },
+          {
+            "kind": "buff.expire",
+            "unit": "e",
+            "status": "silence",
+            "sourceSkillId": 21229,
+            "before": {
+              "sourceSkillId": 21229,
+              "duration": 1
+            },
+            "after": null,
+            "seq": 14
+          },
+          {
+            "kind": "unit.status_expired",
+            "round": 2,
+            "unitId": "e",
+            "expired": [
+              "silence"
+            ],
+            "seq": 15
+          },
+          {
+            "kind": "round.end",
+            "round": 2,
+            "startSeq": 10,
+            "endSeq": 15,
+            "outcome": null,
+            "seq": 16
+          },
+          {
+            "kind": "round.start",
+            "round": 3,
+            "seq": 17
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 3,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 18
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21003,
+            "type": 0,
+            "trigger": "during_battle",
+            "params": {
+              "x": 35,
+              "y": 30,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only"
+            ],
+            "ambiguity": [],
+            "seq": 19
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21003,
+            "round": 3,
+            "chancePct": 35,
+            "success": true,
+            "seq": 20
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21003,
+            "round": 3,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "addPct",
+            "basis": "own_current",
+            "pct": 30,
+            "status": null,
+            "before": 10000,
+            "after": 13000,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 3000,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 21
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 3,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "type": 0,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 35,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 22
+          },
+          {
+            "kind": "round.end",
+            "round": 3,
+            "startSeq": 17,
+            "endSeq": 22,
+            "outcome": null,
+            "seq": 23
+          }
+        ]
+      }
+    },
+    {
+      "name": "copy-skill-then-use-next-round",
+      "scenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "skills": [
+              21034,
+              21003
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "skills": [
+              21003
+            ]
+          }
+        ],
+        "schedule": [
+          {
+            "round": 1,
+            "side": "enemies",
+            "unitId": "e",
+            "skillId": 21003
+          },
+          {
+            "round": 2,
+            "side": "allies",
+            "unitId": "a",
+            "skillId": 21003
+          },
+          {
+            "round": 3,
+            "side": "enemies",
+            "unitId": "e",
+            "skillId": 21003
+          }
+        ],
+        "maxRounds": 3
+      },
+      "result": {
+        "status": "EXPERIMENTAL_ONLY",
+        "outcome": "max_rounds",
+        "seed": 1,
+        "summary": {
+          "roundsPlayed": 3,
+          "actionsAttempted": 5,
+          "actionsTriggered": 5,
+          "actionsApplied": 5,
+          "actionsBlocked": 0,
+          "actionsSkipped": 0,
+          "actionsUnsupported": 0,
+          "triggerAttempts": 2,
+          "duplicateTriggersSkipped": 0,
+          "totalDamageDealt": 0
+        },
+        "rounds": [
+          {
+            "round": 1,
+            "outcomeAfterRound": null
+          },
+          {
+            "round": 2,
+            "outcomeAfterRound": null
+          },
+          {
+            "round": 3,
+            "outcomeAfterRound": null
+          }
+        ],
+        "finalState": {
+          "allies": [
+            {
+              "id": "a",
+              "power": 1300,
+              "skills": [
+                21034,
+                21003
+              ],
+              "heroId": "a",
+              "instanceId": "a",
+              "side": "allies",
+              "rootId": "a",
+              "initialPower": 1000,
+              "alive": true,
+              "statuses": {
+                "copiedNinjutsu": {
+                  "sourceSkillId": 21034,
+                  "duration": null,
+                  "skillId": 21003
+                }
+              },
+              "autoSkillIndex": 0,
+              "damageDealt": 0,
+              "copiedNinjutsu": 21003
+            }
+          ],
+          "enemies": [
+            {
+              "id": "e",
+              "power": 1690,
+              "skills": [
+                21003
+              ],
+              "heroId": "e",
+              "instanceId": "e",
+              "side": "enemies",
+              "rootId": "e",
+              "initialPower": 1000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 0,
+              "damageDealt": 0
+            }
+          ]
+        },
+        "rngLogLength": 5,
+        "events": [
+          {
+            "kind": "round.start",
+            "round": 1,
+            "seq": 1
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 1,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 2
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21003,
+            "type": 0,
+            "trigger": "during_battle",
+            "params": {
+              "x": 35,
+              "y": 30,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only"
+            ],
+            "ambiguity": [],
+            "seq": 3
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21003,
+            "round": 1,
+            "chancePct": 35,
+            "success": true,
+            "seq": 4
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21003,
+            "round": 1,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "addPct",
+            "basis": "own_current",
+            "pct": 30,
+            "status": null,
+            "before": 1000,
+            "after": 1300,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 300,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 5
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "type": 0,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 35,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 6
+          },
+          {
+            "kind": "trigger.start",
+            "round": 1,
+            "phase": "passive",
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21034,
+            "sourceSeq": 6,
+            "reason": "enemy_ninjutsu_triggered",
+            "depth": 1,
+            "seq": 7
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21034,
+            "phase": "passive",
+            "isTrigger": true,
+            "depth": 1,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 8
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21034,
+            "type": 15,
+            "trigger": "passive",
+            "params": {
+              "x": 35,
+              "y": 0,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "copy target = last enemy activated Ninjutsu; copy persists until used or overwritten"
+            ],
+            "ambiguity": [],
+            "seq": 9
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21034,
+            "round": 1,
+            "chancePct": 35,
+            "success": true,
+            "seq": 10
+          },
+          {
+            "kind": "buff.apply",
+            "unit": "a",
+            "skillId": 21034,
+            "status": "copiedNinjutsu",
+            "sourceSkillId": 21034,
+            "duration": null,
+            "before": null,
+            "after": {
+              "sourceSkillId": 21034,
+              "duration": null,
+              "skillId": 21003
+            },
+            "seq": 11
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21034,
+            "round": 1,
+            "target": "a",
+            "targetInstanceId": "a",
+            "op": "flag",
+            "basis": null,
+            "pct": null,
+            "status": "copiedNinjutsu",
+            "before": 1000,
+            "after": 1000,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 0,
+            "statusesBefore": {},
+            "statusesAfter": {
+              "copiedNinjutsu": {
+                "sourceSkillId": 21034,
+                "duration": null,
+                "skillId": 21003
+              }
+            },
+            "seq": 12
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21034,
+            "type": 15,
+            "phase": "passive",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 35,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": true,
+            "depth": 1,
+            "seq": 13
+          },
+          {
+            "kind": "round.end",
+            "round": 1,
+            "startSeq": 1,
+            "endSeq": 13,
+            "outcome": null,
+            "seq": 14
+          },
+          {
+            "kind": "round.start",
+            "round": 2,
+            "seq": 15
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 2,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21003,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": true,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 16
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21003,
+            "type": 0,
+            "trigger": "during_battle",
+            "params": {
+              "x": 35,
+              "y": 30,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only"
+            ],
+            "ambiguity": [],
+            "seq": 17
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21003,
+            "round": 2,
+            "chancePct": 35,
+            "success": true,
+            "seq": 18
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21003,
+            "round": 2,
+            "target": "a",
+            "targetInstanceId": "a",
+            "op": "addPct",
+            "basis": "own_current",
+            "pct": 30,
+            "status": null,
+            "before": 1000,
+            "after": 1300,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 300,
+            "statusesBefore": {
+              "copiedNinjutsu": {
+                "sourceSkillId": 21034,
+                "duration": null,
+                "skillId": 21003
+              }
+            },
+            "statusesAfter": {
+              "copiedNinjutsu": {
+                "sourceSkillId": 21034,
+                "duration": null,
+                "skillId": 21003
+              }
+            },
+            "seq": 19
+          },
+          {
+            "kind": "buff.remove",
+            "unit": "a",
+            "skillId": 21003,
+            "status": "copiedNinjutsu",
+            "sourceSkillId": 21003,
+            "reason": "copied_skill_used",
+            "before": {
+              "sourceSkillId": 21034,
+              "duration": null,
+              "skillId": 21003
+            },
+            "after": null,
+            "seq": 20
+          },
+          {
+            "kind": "copied_skill.use",
+            "round": 2,
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21003,
+            "sourceSkillId": 21034,
+            "seq": 21
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 2,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21003,
+            "type": 0,
+            "phase": "during_battle",
+            "copied": true,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 35,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 22
+          },
+          {
+            "kind": "round.end",
+            "round": 2,
+            "startSeq": 15,
+            "endSeq": 22,
+            "outcome": null,
+            "seq": 23
+          },
+          {
+            "kind": "round.start",
+            "round": 3,
+            "seq": 24
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 3,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 25
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21003,
+            "type": 0,
+            "trigger": "during_battle",
+            "params": {
+              "x": 35,
+              "y": 30,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only"
+            ],
+            "ambiguity": [],
+            "seq": 26
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21003,
+            "round": 3,
+            "chancePct": 35,
+            "success": true,
+            "seq": 27
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21003,
+            "round": 3,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "addPct",
+            "basis": "own_current",
+            "pct": 30,
+            "status": null,
+            "before": 1300,
+            "after": 1690,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 390,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 28
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 3,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "type": 0,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 35,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 29
+          },
+          {
+            "kind": "trigger.start",
+            "round": 3,
+            "phase": "passive",
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21034,
+            "sourceSeq": 29,
+            "reason": "enemy_ninjutsu_triggered",
+            "depth": 1,
+            "seq": 30
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 3,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21034,
+            "phase": "passive",
+            "isTrigger": true,
+            "depth": 1,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 31
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21034,
+            "type": 15,
+            "trigger": "passive",
+            "params": {
+              "x": 35,
+              "y": 0,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "copy target = last enemy activated Ninjutsu; copy persists until used or overwritten"
+            ],
+            "ambiguity": [],
+            "seq": 32
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21034,
+            "round": 3,
+            "chancePct": 35,
+            "success": true,
+            "seq": 33
+          },
+          {
+            "kind": "buff.apply",
+            "unit": "a",
+            "skillId": 21034,
+            "status": "copiedNinjutsu",
+            "sourceSkillId": 21034,
+            "duration": null,
+            "before": null,
+            "after": {
+              "sourceSkillId": 21034,
+              "duration": null,
+              "skillId": 21003
+            },
+            "seq": 34
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21034,
+            "round": 3,
+            "target": "a",
+            "targetInstanceId": "a",
+            "op": "flag",
+            "basis": null,
+            "pct": null,
+            "status": "copiedNinjutsu",
+            "before": 1300,
+            "after": 1300,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 0,
+            "statusesBefore": {},
+            "statusesAfter": {
+              "copiedNinjutsu": {
+                "sourceSkillId": 21034,
+                "duration": null,
+                "skillId": 21003
+              }
+            },
+            "seq": 35
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 3,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21034,
+            "type": 15,
+            "phase": "passive",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 35,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": true,
+            "depth": 1,
+            "seq": 36
+          },
+          {
+            "kind": "round.end",
+            "round": 3,
+            "startSeq": 24,
+            "endSeq": 36,
+            "outcome": null,
+            "seq": 37
+          }
+        ]
+      }
+    },
+    {
+      "name": "negate-reaction-then-blocked-attempt",
+      "scenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "skills": [
+              21029,
+              21003
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "skills": [
+              21003
+            ]
+          }
+        ],
+        "schedule": [
+          {
+            "round": 1,
+            "side": "enemies",
+            "unitId": "e",
+            "skillId": 21003
+          },
+          {
+            "round": 2,
+            "side": "enemies",
+            "unitId": "e",
+            "skillId": 21003
+          },
+          {
+            "round": 3,
+            "side": "enemies",
+            "unitId": "e",
+            "skillId": 21003
+          }
+        ],
+        "maxRounds": 3
+      },
+      "result": {
+        "status": "EXPERIMENTAL_ONLY",
+        "outcome": "max_rounds",
+        "seed": 1,
+        "summary": {
+          "roundsPlayed": 3,
+          "actionsAttempted": 5,
+          "actionsTriggered": 4,
+          "actionsApplied": 4,
+          "actionsBlocked": 1,
+          "actionsSkipped": 0,
+          "actionsUnsupported": 0,
+          "triggerAttempts": 2,
+          "duplicateTriggersSkipped": 0,
+          "totalDamageDealt": 0
+        },
+        "rounds": [
+          {
+            "round": 1,
+            "outcomeAfterRound": null
+          },
+          {
+            "round": 2,
+            "outcomeAfterRound": null
+          },
+          {
+            "round": 3,
+            "outcomeAfterRound": null
+          }
+        ],
+        "finalState": {
+          "allies": [
+            {
+              "id": "a",
+              "power": 1000,
+              "skills": [
+                21029,
+                21003
+              ],
+              "heroId": "a",
+              "instanceId": "a",
+              "side": "allies",
+              "rootId": "a",
+              "initialPower": 1000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 0,
+              "damageDealt": 0
+            }
+          ],
+          "enemies": [
+            {
+              "id": "e",
+              "power": 1690,
+              "skills": [
+                21003
+              ],
+              "heroId": "e",
+              "instanceId": "e",
+              "side": "enemies",
+              "rootId": "e",
+              "initialPower": 1000,
+              "alive": true,
+              "statuses": {
+                "ninjutsuNegated": {
+                  "sourceSkillId": 21029,
+                  "duration": 1
+                }
+              },
+              "autoSkillIndex": 0,
+              "damageDealt": 0
+            }
+          ]
+        },
+        "rngLogLength": 4,
+        "events": [
+          {
+            "kind": "round.start",
+            "round": 1,
+            "seq": 1
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 1,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 2
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21003,
+            "type": 0,
+            "trigger": "during_battle",
+            "params": {
+              "x": 35,
+              "y": 30,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only"
+            ],
+            "ambiguity": [],
+            "seq": 3
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21003,
+            "round": 1,
+            "chancePct": 35,
+            "success": true,
+            "seq": 4
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21003,
+            "round": 1,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "addPct",
+            "basis": "own_current",
+            "pct": 30,
+            "status": null,
+            "before": 1000,
+            "after": 1300,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 300,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 5
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "type": 0,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 35,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 6
+          },
+          {
+            "kind": "trigger.start",
+            "round": 1,
+            "phase": "reaction",
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21029,
+            "sourceSeq": 6,
+            "reason": "enemy_ninjutsu_triggered",
+            "depth": 1,
+            "seq": 7
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21029,
+            "phase": "reaction",
+            "isTrigger": true,
+            "depth": 1,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 8
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21029,
+            "type": 16,
+            "trigger": "reaction",
+            "params": {
+              "x": 34,
+              "y": 0,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "negation expires after two end-of-round ticks if not consumed"
+            ],
+            "ambiguity": [],
+            "seq": 9
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21029,
+            "round": 1,
+            "chancePct": 34,
+            "success": true,
+            "seq": 10
+          },
+          {
+            "kind": "buff.apply",
+            "unit": "e",
+            "skillId": 21029,
+            "status": "ninjutsuNegated",
+            "sourceSkillId": 21029,
+            "duration": 2,
+            "before": null,
+            "after": {
+              "sourceSkillId": 21029,
+              "duration": 2
+            },
+            "seq": 11
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21029,
+            "round": 1,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "flag",
+            "basis": null,
+            "pct": null,
+            "status": "ninjutsuNegated",
+            "before": 1300,
+            "after": 1300,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 0,
+            "statusesBefore": {},
+            "statusesAfter": {
+              "ninjutsuNegated": {
+                "sourceSkillId": 21029,
+                "duration": 2
+              }
+            },
+            "seq": 12
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21029,
+            "type": 16,
+            "phase": "reaction",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 34,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": true,
+            "depth": 1,
+            "seq": 13
+          },
+          {
+            "kind": "buff.tick",
+            "unit": "e",
+            "status": "ninjutsuNegated",
+            "sourceSkillId": 21029,
+            "before": {
+              "sourceSkillId": 21029,
+              "duration": 2
+            },
+            "after": {
+              "sourceSkillId": 21029,
+              "duration": 1
+            },
+            "expired": false,
+            "seq": 14
+          },
+          {
+            "kind": "round.end",
+            "round": 1,
+            "startSeq": 1,
+            "endSeq": 14,
+            "outcome": null,
+            "seq": 15
+          },
+          {
+            "kind": "round.start",
+            "round": 2,
+            "seq": 16
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 2,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 17
+          },
+          {
+            "kind": "buff.remove",
+            "unit": "e",
+            "skillId": 21003,
+            "status": "ninjutsuNegated",
+            "sourceSkillId": 21003,
+            "reason": "negated_skill_consumed",
+            "before": {
+              "sourceSkillId": 21029,
+              "duration": 1
+            },
+            "after": null,
+            "seq": 18
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 2,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "type": 0,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": false,
+            "applied": false,
+            "executed": false,
+            "outcome": "blocked",
+            "reason": "blocked by status ninjutsuNegated",
+            "roll": null,
+            "blockedBy": "ninjutsuNegated",
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 19
+          },
+          {
+            "kind": "round.end",
+            "round": 2,
+            "startSeq": 16,
+            "endSeq": 19,
+            "outcome": null,
+            "seq": 20
+          },
+          {
+            "kind": "round.start",
+            "round": 3,
+            "seq": 21
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 3,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 22
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21003,
+            "type": 0,
+            "trigger": "during_battle",
+            "params": {
+              "x": 35,
+              "y": 30,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only"
+            ],
+            "ambiguity": [],
+            "seq": 23
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21003,
+            "round": 3,
+            "chancePct": 35,
+            "success": true,
+            "seq": 24
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21003,
+            "round": 3,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "addPct",
+            "basis": "own_current",
+            "pct": 30,
+            "status": null,
+            "before": 1300,
+            "after": 1690,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 390,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 25
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 3,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21003,
+            "type": 0,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 35,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 26
+          },
+          {
+            "kind": "trigger.start",
+            "round": 3,
+            "phase": "reaction",
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21029,
+            "sourceSeq": 26,
+            "reason": "enemy_ninjutsu_triggered",
+            "depth": 1,
+            "seq": 27
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 3,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21029,
+            "phase": "reaction",
+            "isTrigger": true,
+            "depth": 1,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 28
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21029,
+            "type": 16,
+            "trigger": "reaction",
+            "params": {
+              "x": 34,
+              "y": 0,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "negation expires after two end-of-round ticks if not consumed"
+            ],
+            "ambiguity": [],
+            "seq": 29
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21029,
+            "round": 3,
+            "chancePct": 34,
+            "success": true,
+            "seq": 30
+          },
+          {
+            "kind": "buff.apply",
+            "unit": "e",
+            "skillId": 21029,
+            "status": "ninjutsuNegated",
+            "sourceSkillId": 21029,
+            "duration": 2,
+            "before": null,
+            "after": {
+              "sourceSkillId": 21029,
+              "duration": 2
+            },
+            "seq": 31
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21029,
+            "round": 3,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "flag",
+            "basis": null,
+            "pct": null,
+            "status": "ninjutsuNegated",
+            "before": 1690,
+            "after": 1690,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 0,
+            "statusesBefore": {},
+            "statusesAfter": {
+              "ninjutsuNegated": {
+                "sourceSkillId": 21029,
+                "duration": 2
+              }
+            },
+            "seq": 32
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 3,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21029,
+            "type": 16,
+            "phase": "reaction",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 34,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": true,
+            "depth": 1,
+            "seq": 33
+          },
+          {
+            "kind": "buff.tick",
+            "unit": "e",
+            "status": "ninjutsuNegated",
+            "sourceSkillId": 21029,
+            "before": {
+              "sourceSkillId": 21029,
+              "duration": 2
+            },
+            "after": {
+              "sourceSkillId": 21029,
+              "duration": 1
+            },
+            "expired": false,
+            "seq": 34
+          },
+          {
+            "kind": "round.end",
+            "round": 3,
+            "startSeq": 21,
+            "endSeq": 34,
+            "outcome": null,
+            "seq": 35
+          }
+        ]
+      }
+    },
+    {
+      "name": "poison-blocks-later-revival",
+      "scenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "skills": [
+              21336
+            ]
+          },
+          {
+            "id": "b",
+            "power": 2000,
+            "skills": [
+              21408
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 100,
+            "skills": []
+          },
+          {
+            "id": "healer",
+            "power": 1000,
+            "skills": [
+              21006
+            ]
+          }
+        ],
+        "schedule": [
+          {
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "skillId": 21336
+          },
+          {
+            "round": 1,
+            "side": "allies",
+            "unitId": "b",
+            "skillId": 21408
+          },
+          {
+            "round": 2,
+            "side": "enemies",
+            "unitId": "healer",
+            "skillId": 21006
+          }
+        ],
+        "maxRounds": 3
+      },
+      "result": {
+        "status": "EXPERIMENTAL_ONLY",
+        "outcome": "max_rounds",
+        "seed": 1,
+        "summary": {
+          "roundsPlayed": 3,
+          "actionsAttempted": 3,
+          "actionsTriggered": 3,
+          "actionsApplied": 2,
+          "actionsBlocked": 0,
+          "actionsSkipped": 1,
+          "actionsUnsupported": 0,
+          "triggerAttempts": 0,
+          "duplicateTriggersSkipped": 0,
+          "totalDamageDealt": 100
+        },
+        "rounds": [
+          {
+            "round": 1,
+            "outcomeAfterRound": null
+          },
+          {
+            "round": 2,
+            "outcomeAfterRound": null
+          },
+          {
+            "round": 3,
+            "outcomeAfterRound": null
+          }
+        ],
+        "finalState": {
+          "allies": [
+            {
+              "id": "a",
+              "power": 1000,
+              "skills": [
+                21336
+              ],
+              "heroId": "a",
+              "instanceId": "a",
+              "side": "allies",
+              "rootId": "a",
+              "initialPower": 1000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 0,
+              "damageDealt": 0
+            },
+            {
+              "id": "b",
+              "power": 2000,
+              "skills": [
+                21408
+              ],
+              "heroId": "b",
+              "instanceId": "b",
+              "side": "allies",
+              "rootId": "b",
+              "initialPower": 2000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 0,
+              "damageDealt": 100
+            }
+          ],
+          "enemies": [
+            {
+              "id": "e",
+              "power": 0,
+              "skills": [],
+              "heroId": "e",
+              "instanceId": "e",
+              "side": "enemies",
+              "rootId": "e",
+              "initialPower": 100,
+              "alive": false,
+              "statuses": {
+                "poison": {
+                  "sourceSkillId": 21336,
+                  "count": 1
+                }
+              },
+              "autoSkillIndex": 0,
+              "damageDealt": 0
+            },
+            {
+              "id": "healer",
+              "power": 1000,
+              "skills": [
+                21006
+              ],
+              "heroId": "healer",
+              "instanceId": "healer",
+              "side": "enemies",
+              "rootId": "healer",
+              "initialPower": 1000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 0,
+              "damageDealt": 0
+            }
+          ]
+        },
+        "rngLogLength": 3,
+        "events": [
+          {
+            "kind": "round.start",
+            "round": 1,
+            "seq": 1
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21336,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 2
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21336,
+            "type": 31,
+            "trigger": "during_battle",
+            "params": {
+              "x": 30,
+              "y": 0,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "poison blocks revival and stacks count; per-turn poison damage is UNKNOWN and not modeled"
+            ],
+            "ambiguity": [],
+            "seq": 3
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21336,
+            "round": 1,
+            "chancePct": 30,
+            "success": true,
+            "seq": 4
+          },
+          {
+            "kind": "buff.apply",
+            "unit": "e",
+            "skillId": 21336,
+            "status": "poison",
+            "sourceSkillId": 21336,
+            "duration": null,
+            "before": null,
+            "after": {
+              "sourceSkillId": 21336,
+              "count": 1
+            },
+            "seq": 5
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21336,
+            "round": 1,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "flag",
+            "basis": null,
+            "pct": null,
+            "status": "poison",
+            "before": 100,
+            "after": 100,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 0,
+            "statusesBefore": {},
+            "statusesAfter": {
+              "poison": {
+                "sourceSkillId": 21336,
+                "count": 1
+              }
+            },
+            "seq": 6
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21336,
+            "type": 31,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 30,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 7
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 1,
+            "side": "allies",
+            "unitId": "b",
+            "heroId": "b",
+            "skillId": 21408,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 8
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21408,
+            "type": 38,
+            "trigger": "during_battle",
+            "params": {
+              "x": 35,
+              "y": 100,
+              "z": 300
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "seal occurs on activation and blocks during-battle activation for two end-of-round ticks; BP difference inflicted only when own BP higher"
+            ],
+            "ambiguity": [],
+            "seq": 9
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21408,
+            "round": 1,
+            "chancePct": 35,
+            "success": true,
+            "seq": 10
+          },
+          {
+            "kind": "buff.apply",
+            "unit": "e",
+            "skillId": 21408,
+            "status": "seal",
+            "sourceSkillId": 21408,
+            "duration": 2,
+            "before": null,
+            "after": {
+              "sourceSkillId": 21408,
+              "duration": 2
+            },
+            "seq": 11
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21408,
+            "round": 1,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "flag",
+            "basis": null,
+            "pct": null,
+            "status": "seal",
+            "before": 100,
+            "after": 100,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 0,
+            "statusesBefore": {
+              "poison": {
+                "sourceSkillId": 21336,
+                "count": 1
+              }
+            },
+            "statusesAfter": {
+              "poison": {
+                "sourceSkillId": 21336,
+                "count": 1
+              },
+              "seal": {
+                "sourceSkillId": 21408,
+                "duration": 2
+              }
+            },
+            "seq": 12
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21408,
+            "round": 1,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "subPct",
+            "basis": "difference_self_enemy_for_enemy",
+            "pct": 300,
+            "status": null,
+            "before": 100,
+            "after": 0,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": -100,
+            "statusesBefore": {
+              "poison": {
+                "sourceSkillId": 21336,
+                "count": 1
+              },
+              "seal": {
+                "sourceSkillId": 21408,
+                "duration": 2
+              }
+            },
+            "statusesAfter": {
+              "poison": {
+                "sourceSkillId": 21336,
+                "count": 1
+              },
+              "seal": {
+                "sourceSkillId": 21408,
+                "duration": 2
+              }
+            },
+            "seq": 13
+          },
+          {
+            "kind": "unit.death",
+            "round": 1,
+            "target": "e",
+            "targetUnitId": "e",
+            "targetInstanceId": "e",
+            "skillId": 21408,
+            "cause": "power_zero",
+            "alive": false,
+            "seq": 14
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "side": "allies",
+            "unitId": "b",
+            "heroId": "b",
+            "skillId": 21408,
+            "type": 38,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 35,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 15
+          },
+          {
+            "kind": "buff.tick",
+            "unit": "e",
+            "status": "seal",
+            "sourceSkillId": 21408,
+            "before": {
+              "sourceSkillId": 21408,
+              "duration": 2
+            },
+            "after": {
+              "sourceSkillId": 21408,
+              "duration": 1
+            },
+            "expired": false,
+            "seq": 16
+          },
+          {
+            "kind": "round.end",
+            "round": 1,
+            "startSeq": 1,
+            "endSeq": 16,
+            "outcome": null,
+            "seq": 17
+          },
+          {
+            "kind": "round.start",
+            "round": 2,
+            "seq": 18
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 2,
+            "side": "enemies",
+            "unitId": "healer",
+            "heroId": "healer",
+            "skillId": 21006,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 19
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21006,
+            "type": 20,
+            "trigger": "during_battle",
+            "params": {
+              "x": 13,
+              "y": 120,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "first dead ally is selected; selection order UNKNOWN"
+            ],
+            "ambiguity": [],
+            "seq": 20
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21006,
+            "round": 2,
+            "chancePct": 13,
+            "success": true,
+            "seq": 21
+          },
+          {
+            "kind": "skill.experimental.action_skip",
+            "skillId": 21006,
+            "round": 2,
+            "target": "e",
+            "reason": "poisoned unit cannot be revived",
+            "seq": 22
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 2,
+            "side": "enemies",
+            "unitId": "healer",
+            "heroId": "healer",
+            "skillId": 21006,
+            "type": 20,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": false,
+            "executed": true,
+            "outcome": "skipped",
+            "reason": "no effect applied",
+            "roll": {
+              "chancePct": 13,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 23
+          },
+          {
+            "kind": "buff.tick",
+            "unit": "e",
+            "status": "seal",
+            "sourceSkillId": 21408,
+            "before": {
+              "sourceSkillId": 21408,
+              "duration": 1
+            },
+            "after": {
+              "sourceSkillId": 21408,
+              "duration": 0
+            },
+            "expired": true,
+            "seq": 24
+          },
+          {
+            "kind": "buff.expire",
+            "unit": "e",
+            "status": "seal",
+            "sourceSkillId": 21408,
+            "before": {
+              "sourceSkillId": 21408,
+              "duration": 1
+            },
+            "after": null,
+            "seq": 25
+          },
+          {
+            "kind": "unit.status_expired",
+            "round": 2,
+            "unitId": "e",
+            "expired": [
+              "seal"
+            ],
+            "seq": 26
+          },
+          {
+            "kind": "round.end",
+            "round": 2,
+            "startSeq": 18,
+            "endSeq": 26,
+            "outcome": null,
+            "seq": 27
+          },
+          {
+            "kind": "round.start",
+            "round": 3,
+            "seq": 28
+          },
+          {
+            "kind": "round.end",
+            "round": 3,
+            "startSeq": 28,
+            "endSeq": 28,
+            "outcome": null,
+            "seq": 29
+          }
+        ]
+      }
+    },
+    {
+      "name": "next-turn-debt-and-duplicate-actors",
+      "scenario": {
+        "allies": [
+          {
+            "id": "x",
+            "power": 1000,
+            "skills": [
+              21031
+            ]
+          },
+          {
+            "id": "x",
+            "power": 1000,
+            "skills": [
+              21031
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 10000,
+            "skills": []
+          }
+        ],
+        "maxRounds": 2
+      },
+      "result": {
+        "status": "EXPERIMENTAL_ONLY",
+        "outcome": "max_rounds",
+        "seed": 1,
+        "summary": {
+          "roundsPlayed": 2,
+          "actionsAttempted": 4,
+          "actionsTriggered": 4,
+          "actionsApplied": 4,
+          "actionsBlocked": 0,
+          "actionsSkipped": 0,
+          "actionsUnsupported": 0,
+          "triggerAttempts": 0,
+          "duplicateTriggersSkipped": 0,
+          "totalDamageDealt": 0
+        },
+        "rounds": [
+          {
+            "round": 1,
+            "outcomeAfterRound": null
+          },
+          {
+            "round": 2,
+            "outcomeAfterRound": null
+          }
+        ],
+        "finalState": {
+          "allies": [
+            {
+              "id": "x",
+              "power": 1536,
+              "skills": [
+                21031
+              ],
+              "heroId": "x",
+              "instanceId": "x",
+              "side": "allies",
+              "rootId": "x",
+              "initialPower": 1000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 2,
+              "damageDealt": 0,
+              "nextTurnDebtPct": 40,
+              "nextTurnDebtSourceSkillId": 21031,
+              "nextTurnDebtSourceRound": 2
+            },
+            {
+              "id": "x",
+              "power": 1536,
+              "skills": [
+                21031
+              ],
+              "heroId": "x",
+              "instanceId": "x#2",
+              "side": "allies",
+              "rootId": "x",
+              "initialPower": 1000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 2,
+              "damageDealt": 0,
+              "nextTurnDebtPct": 40,
+              "nextTurnDebtSourceSkillId": 21031,
+              "nextTurnDebtSourceRound": 2
+            }
+          ],
+          "enemies": [
+            {
+              "id": "e",
+              "power": 10000,
+              "skills": [],
+              "heroId": "e",
+              "instanceId": "e",
+              "side": "enemies",
+              "rootId": "e",
+              "initialPower": 10000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 0,
+              "damageDealt": 0
+            }
+          ]
+        },
+        "rngLogLength": 4,
+        "events": [
+          {
+            "kind": "round.start",
+            "round": 1,
+            "seq": 1
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 1,
+            "side": "allies",
+            "unitId": "x",
+            "heroId": "x",
+            "skillId": 21031,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 2
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21031,
+            "type": 5,
+            "trigger": "during_battle",
+            "params": {
+              "x": 11,
+              "y": 60,
+              "z": 40
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "next-turn reduction applies to BP remainder after current increase"
+            ],
+            "ambiguity": [],
+            "seq": 3
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21031,
+            "round": 1,
+            "chancePct": 11,
+            "success": true,
+            "seq": 4
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21031,
+            "round": 1,
+            "target": "x",
+            "targetInstanceId": "x",
+            "op": "addPct",
+            "basis": "own_current",
+            "pct": 60,
+            "status": null,
+            "before": 1000,
+            "after": 1600,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 600,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 5
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21031,
+            "round": 1,
+            "target": "x",
+            "targetInstanceId": "x",
+            "op": "flag",
+            "basis": null,
+            "pct": 40,
+            "status": "nextTurnDebtPct",
+            "before": 1600,
+            "after": 1600,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 0,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 6
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "side": "allies",
+            "unitId": "x",
+            "heroId": "x",
+            "skillId": 21031,
+            "type": 5,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 11,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 7
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 1,
+            "side": "allies",
+            "unitId": "x#2",
+            "heroId": "x",
+            "skillId": 21031,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 8
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21031,
+            "type": 5,
+            "trigger": "during_battle",
+            "params": {
+              "x": 11,
+              "y": 60,
+              "z": 40
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "next-turn reduction applies to BP remainder after current increase"
+            ],
+            "ambiguity": [],
+            "seq": 9
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21031,
+            "round": 1,
+            "chancePct": 11,
+            "success": true,
+            "seq": 10
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21031,
+            "round": 1,
+            "target": "x#2",
+            "targetInstanceId": "x#2",
+            "op": "addPct",
+            "basis": "own_current",
+            "pct": 60,
+            "status": null,
+            "before": 1000,
+            "after": 1600,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 600,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 11
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21031,
+            "round": 1,
+            "target": "x#2",
+            "targetInstanceId": "x#2",
+            "op": "flag",
+            "basis": null,
+            "pct": 40,
+            "status": "nextTurnDebtPct",
+            "before": 1600,
+            "after": 1600,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 0,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 12
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "side": "allies",
+            "unitId": "x#2",
+            "heroId": "x",
+            "skillId": 21031,
+            "type": 5,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 11,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 13
+          },
+          {
+            "kind": "round.end",
+            "round": 1,
+            "startSeq": 1,
+            "endSeq": 13,
+            "outcome": null,
+            "seq": 14
+          },
+          {
+            "kind": "round.start",
+            "round": 2,
+            "seq": 15
+          },
+          {
+            "kind": "unit.next_turn_debt",
+            "round": 2,
+            "target": "x",
+            "instanceId": "x",
+            "pct": 40,
+            "sourceSkillId": 21031,
+            "sourceRound": 1,
+            "before": 1600,
+            "after": 960,
+            "delta": -640,
+            "applied": true,
+            "seq": 16
+          },
+          {
+            "kind": "unit.next_turn_debt",
+            "round": 2,
+            "target": "x#2",
+            "instanceId": "x#2",
+            "pct": 40,
+            "sourceSkillId": 21031,
+            "sourceRound": 1,
+            "before": 1600,
+            "after": 960,
+            "delta": -640,
+            "applied": true,
+            "seq": 17
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 2,
+            "side": "allies",
+            "unitId": "x",
+            "heroId": "x",
+            "skillId": 21031,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 18
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21031,
+            "type": 5,
+            "trigger": "during_battle",
+            "params": {
+              "x": 11,
+              "y": 60,
+              "z": 40
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "next-turn reduction applies to BP remainder after current increase"
+            ],
+            "ambiguity": [],
+            "seq": 19
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21031,
+            "round": 2,
+            "chancePct": 11,
+            "success": true,
+            "seq": 20
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21031,
+            "round": 2,
+            "target": "x",
+            "targetInstanceId": "x",
+            "op": "addPct",
+            "basis": "own_current",
+            "pct": 60,
+            "status": null,
+            "before": 960,
+            "after": 1536,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 576,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 21
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21031,
+            "round": 2,
+            "target": "x",
+            "targetInstanceId": "x",
+            "op": "flag",
+            "basis": null,
+            "pct": 40,
+            "status": "nextTurnDebtPct",
+            "before": 1536,
+            "after": 1536,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 0,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 22
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 2,
+            "side": "allies",
+            "unitId": "x",
+            "heroId": "x",
+            "skillId": 21031,
+            "type": 5,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 11,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 23
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 2,
+            "side": "allies",
+            "unitId": "x#2",
+            "heroId": "x",
+            "skillId": 21031,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 24
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21031,
+            "type": 5,
+            "trigger": "during_battle",
+            "params": {
+              "x": 11,
+              "y": 60,
+              "z": 40
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "next-turn reduction applies to BP remainder after current increase"
+            ],
+            "ambiguity": [],
+            "seq": 25
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21031,
+            "round": 2,
+            "chancePct": 11,
+            "success": true,
+            "seq": 26
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21031,
+            "round": 2,
+            "target": "x#2",
+            "targetInstanceId": "x#2",
+            "op": "addPct",
+            "basis": "own_current",
+            "pct": 60,
+            "status": null,
+            "before": 960,
+            "after": 1536,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 576,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 27
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21031,
+            "round": 2,
+            "target": "x#2",
+            "targetInstanceId": "x#2",
+            "op": "flag",
+            "basis": null,
+            "pct": 40,
+            "status": "nextTurnDebtPct",
+            "before": 1536,
+            "after": 1536,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 0,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 28
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 2,
+            "side": "allies",
+            "unitId": "x#2",
+            "heroId": "x",
+            "skillId": 21031,
+            "type": 5,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 11,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 29
+          },
+          {
+            "kind": "round.end",
+            "round": 2,
+            "startSeq": 15,
+            "endSeq": 29,
+            "outcome": null,
+            "seq": 30
+          }
+        ]
+      }
+    },
+    {
+      "name": "type42-marked-naruto-passive-and-immunity",
+      "scenario": {
+        "allies": [
+          {
+            "id": "sasuke",
+            "power": 100,
+            "isCommemSusanooSasuke": true,
+            "skills": []
+          },
+          {
+            "id": "naruto",
+            "power": 1000,
+            "isNaruto": true,
+            "skills": [
+              21410,
+              21003
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "skills": [
+              21408
+            ]
+          }
+        ],
+        "schedule": [
+          {
+            "round": 1,
+            "side": "enemies",
+            "unitId": "e",
+            "skillId": 21408
+          },
+          {
+            "round": 2,
+            "side": "enemies",
+            "unitId": "e",
+            "skillId": 21408
+          }
+        ],
+        "maxRounds": 3
+      },
+      "result": {
+        "status": "EXPERIMENTAL_ONLY",
+        "outcome": "max_rounds",
+        "seed": 1,
+        "summary": {
+          "roundsPlayed": 3,
+          "actionsAttempted": 3,
+          "actionsTriggered": 3,
+          "actionsApplied": 2,
+          "actionsBlocked": 1,
+          "actionsSkipped": 0,
+          "actionsUnsupported": 0,
+          "triggerAttempts": 1,
+          "duplicateTriggersSkipped": 0,
+          "totalDamageDealt": 1099
+        },
+        "rounds": [
+          {
+            "round": 1,
+            "outcomeAfterRound": null
+          },
+          {
+            "round": 2,
+            "outcomeAfterRound": null
+          },
+          {
+            "round": 3,
+            "outcomeAfterRound": null
+          }
+        ],
+        "finalState": {
+          "allies": [
+            {
+              "id": "sasuke",
+              "power": 0,
+              "isCommemSusanooSasuke": true,
+              "skills": [],
+              "heroId": "sasuke",
+              "instanceId": "sasuke",
+              "side": "allies",
+              "rootId": "sasuke",
+              "initialPower": 100,
+              "alive": false,
+              "statuses": {},
+              "autoSkillIndex": 0,
+              "damageDealt": 0
+            },
+            {
+              "id": "naruto",
+              "power": 1000,
+              "isNaruto": true,
+              "skills": [
+                21410,
+                21003
+              ],
+              "heroId": "naruto",
+              "instanceId": "naruto",
+              "side": "allies",
+              "rootId": "naruto",
+              "initialPower": 1000,
+              "alive": true,
+              "statuses": {
+                "berserk": {
+                  "sourceSkillId": 21410,
+                  "duration": null,
+                  "immunity": "ninjutsu"
+                },
+                "immuneNinjutsu": {
+                  "sourceSkillId": 21410,
+                  "duration": null
+                }
+              },
+              "autoSkillIndex": 0,
+              "damageDealt": 999
+            }
+          ],
+          "enemies": [
+            {
+              "id": "e",
+              "power": 1,
+              "skills": [
+                21408
+              ],
+              "heroId": "e",
+              "instanceId": "e",
+              "side": "enemies",
+              "rootId": "e",
+              "initialPower": 1000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 0,
+              "damageDealt": 100
+            }
+          ]
+        },
+        "rngLogLength": 3,
+        "events": [
+          {
+            "kind": "round.start",
+            "round": 1,
+            "seq": 1
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 1,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21408,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 2
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21408,
+            "type": 38,
+            "trigger": "during_battle",
+            "params": {
+              "x": 35,
+              "y": 100,
+              "z": 300
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "seal occurs on activation and blocks during-battle activation for two end-of-round ticks; BP difference inflicted only when own BP higher"
+            ],
+            "ambiguity": [],
+            "seq": 3
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21408,
+            "round": 1,
+            "chancePct": 35,
+            "success": true,
+            "seq": 4
+          },
+          {
+            "kind": "buff.apply",
+            "unit": "sasuke",
+            "skillId": 21408,
+            "status": "seal",
+            "sourceSkillId": 21408,
+            "duration": 2,
+            "before": null,
+            "after": {
+              "sourceSkillId": 21408,
+              "duration": 2
+            },
+            "seq": 5
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21408,
+            "round": 1,
+            "target": "sasuke",
+            "targetInstanceId": "sasuke",
+            "op": "flag",
+            "basis": null,
+            "pct": null,
+            "status": "seal",
+            "before": 100,
+            "after": 100,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 0,
+            "statusesBefore": {},
+            "statusesAfter": {
+              "seal": {
+                "sourceSkillId": 21408,
+                "duration": 2
+              }
+            },
+            "seq": 6
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21408,
+            "round": 1,
+            "target": "sasuke",
+            "targetInstanceId": "sasuke",
+            "op": "subPct",
+            "basis": "difference_self_enemy_for_enemy",
+            "pct": 300,
+            "status": null,
+            "before": 100,
+            "after": 0,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": -100,
+            "statusesBefore": {
+              "seal": {
+                "sourceSkillId": 21408,
+                "duration": 2
+              }
+            },
+            "statusesAfter": {
+              "seal": {
+                "sourceSkillId": 21408,
+                "duration": 2
+              }
+            },
+            "seq": 7
+          },
+          {
+            "kind": "unit.death",
+            "round": 1,
+            "target": "sasuke",
+            "targetUnitId": "sasuke",
+            "targetInstanceId": "sasuke",
+            "skillId": 21408,
+            "cause": "power_zero",
+            "alive": false,
+            "seq": 8
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21408,
+            "type": 38,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 35,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 9
+          },
+          {
+            "kind": "trigger.start",
+            "round": 1,
+            "phase": "passive",
+            "side": "allies",
+            "unitId": "naruto",
+            "heroId": "naruto",
+            "skillId": 21410,
+            "sourceSeq": 8,
+            "reason": "commem_sasuke_died",
+            "depth": 0,
+            "seq": 10
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 1,
+            "side": "allies",
+            "unitId": "naruto",
+            "heroId": "naruto",
+            "skillId": 21410,
+            "phase": "passive",
+            "isTrigger": true,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 11
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21410,
+            "type": 42,
+            "trigger": "passive",
+            "params": {
+              "x": 90,
+              "y": 0,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "berserk and immunity to Ninjutsu last for the rest of the battle"
+            ],
+            "ambiguity": [],
+            "seq": 12
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21410,
+            "round": 1,
+            "chancePct": 90,
+            "success": true,
+            "seq": 13
+          },
+          {
+            "kind": "buff.apply",
+            "unit": "naruto",
+            "skillId": 21410,
+            "status": "berserk",
+            "sourceSkillId": 21410,
+            "duration": null,
+            "before": null,
+            "after": {
+              "sourceSkillId": 21410,
+              "duration": null,
+              "immunity": "ninjutsu"
+            },
+            "seq": 14
+          },
+          {
+            "kind": "buff.apply",
+            "unit": "naruto",
+            "skillId": 21410,
+            "status": "immuneNinjutsu",
+            "sourceSkillId": 21410,
+            "duration": null,
+            "before": null,
+            "after": {
+              "sourceSkillId": 21410,
+              "duration": null
+            },
+            "seq": 15
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21410,
+            "round": 1,
+            "target": "naruto",
+            "targetInstanceId": "naruto",
+            "op": "flag",
+            "basis": null,
+            "pct": null,
+            "status": "berserk",
+            "before": 1000,
+            "after": 1000,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 0,
+            "statusesBefore": {},
+            "statusesAfter": {
+              "berserk": {
+                "sourceSkillId": 21410,
+                "duration": null,
+                "immunity": "ninjutsu"
+              },
+              "immuneNinjutsu": {
+                "sourceSkillId": 21410,
+                "duration": null
+              }
+            },
+            "seq": 16
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21410,
+            "round": 1,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "set",
+            "basis": "absolute",
+            "pct": 1,
+            "status": null,
+            "before": 1000,
+            "after": 1,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": -999,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 17
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "side": "allies",
+            "unitId": "naruto",
+            "heroId": "naruto",
+            "skillId": 21410,
+            "type": 42,
+            "phase": "passive",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 90,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": true,
+            "depth": 0,
+            "seq": 18
+          },
+          {
+            "kind": "buff.tick",
+            "unit": "sasuke",
+            "status": "seal",
+            "sourceSkillId": 21408,
+            "before": {
+              "sourceSkillId": 21408,
+              "duration": 2
+            },
+            "after": {
+              "sourceSkillId": 21408,
+              "duration": 1
+            },
+            "expired": false,
+            "seq": 19
+          },
+          {
+            "kind": "round.end",
+            "round": 1,
+            "startSeq": 1,
+            "endSeq": 19,
+            "outcome": null,
+            "seq": 20
+          },
+          {
+            "kind": "round.start",
+            "round": 2,
+            "seq": 21
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 2,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21408,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 22
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21408,
+            "type": 38,
+            "trigger": "during_battle",
+            "params": {
+              "x": 35,
+              "y": 100,
+              "z": 300
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "seal occurs on activation and blocks during-battle activation for two end-of-round ticks; BP difference inflicted only when own BP higher"
+            ],
+            "ambiguity": [],
+            "seq": 23
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21408,
+            "round": 2,
+            "chancePct": 35,
+            "success": true,
+            "seq": 24
+          },
+          {
+            "kind": "effect.blocked_immunity",
+            "skillId": 21408,
+            "round": 2,
+            "target": "naruto",
+            "action": "flag",
+            "status": "seal",
+            "seq": 25
+          },
+          {
+            "kind": "skill.experimental.action_skip",
+            "skillId": 21408,
+            "round": 2,
+            "when": "self_higher",
+            "reason": "own BP not higher",
+            "seq": 26
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 2,
+            "side": "enemies",
+            "unitId": "e",
+            "heroId": "e",
+            "skillId": 21408,
+            "type": 38,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": false,
+            "executed": true,
+            "outcome": "blocked",
+            "reason": "hostile effect blocked by immunity or counter",
+            "roll": {
+              "chancePct": 35,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 27
+          },
+          {
+            "kind": "buff.tick",
+            "unit": "sasuke",
+            "status": "seal",
+            "sourceSkillId": 21408,
+            "before": {
+              "sourceSkillId": 21408,
+              "duration": 1
+            },
+            "after": {
+              "sourceSkillId": 21408,
+              "duration": 0
+            },
+            "expired": true,
+            "seq": 28
+          },
+          {
+            "kind": "buff.expire",
+            "unit": "sasuke",
+            "status": "seal",
+            "sourceSkillId": 21408,
+            "before": {
+              "sourceSkillId": 21408,
+              "duration": 1
+            },
+            "after": null,
+            "seq": 29
+          },
+          {
+            "kind": "unit.status_expired",
+            "round": 2,
+            "unitId": "sasuke",
+            "expired": [
+              "seal"
+            ],
+            "seq": 30
+          },
+          {
+            "kind": "round.end",
+            "round": 2,
+            "startSeq": 21,
+            "endSeq": 30,
+            "outcome": null,
+            "seq": 31
+          },
+          {
+            "kind": "round.start",
+            "round": 3,
+            "seq": 32
+          },
+          {
+            "kind": "round.end",
+            "round": 3,
+            "startSeq": 32,
+            "endSeq": 32,
+            "outcome": null,
+            "seq": 33
+          }
+        ]
+      }
+    },
+    {
+      "name": "type13-model-a-vs-b-21004",
+      "scenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "skills": [
+              21004
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "skills": []
+          }
+        ],
+        "maxRounds": 1
+      },
+      "result": {
+        "status": "EXPERIMENTAL_ONLY",
+        "outcome": "max_rounds",
+        "seed": 1,
+        "summary": {
+          "roundsPlayed": 1,
+          "actionsAttempted": 1,
+          "actionsTriggered": 1,
+          "actionsApplied": 1,
+          "actionsBlocked": 0,
+          "actionsSkipped": 0,
+          "actionsUnsupported": 0,
+          "triggerAttempts": 0,
+          "duplicateTriggersSkipped": 0,
+          "totalDamageDealt": 0
+        },
+        "rounds": [
+          {
+            "round": 1,
+            "outcomeAfterRound": null
+          }
+        ],
+        "finalState": {
+          "allies": [
+            {
+              "id": "a",
+              "power": 1150,
+              "skills": [
+                21004
+              ],
+              "heroId": "a",
+              "instanceId": "a",
+              "side": "allies",
+              "rootId": "a",
+              "initialPower": 1000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 1,
+              "damageDealt": 0
+            }
+          ],
+          "enemies": [
+            {
+              "id": "e",
+              "power": 1000,
+              "skills": [],
+              "heroId": "e",
+              "instanceId": "e",
+              "side": "enemies",
+              "rootId": "e",
+              "initialPower": 1000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 0,
+              "damageDealt": 0
+            }
+          ]
+        },
+        "rngLogLength": 1,
+        "events": [
+          {
+            "kind": "round.start",
+            "round": 1,
+            "seq": 1
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21004,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 2
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21004,
+            "type": 13,
+            "trigger": "during_battle",
+            "params": {
+              "x": 35,
+              "y": 15,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "MODEL B (default): enemy reduction uses raw z although client display shows y twice"
+            ],
+            "ambiguity": [
+              "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+            ],
+            "seq": 3
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21004,
+            "round": 1,
+            "chancePct": 35,
+            "success": true,
+            "seq": 4
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21004,
+            "round": 1,
+            "target": "a",
+            "targetInstanceId": "a",
+            "op": "addPct",
+            "basis": "own_current",
+            "pct": 15,
+            "status": null,
+            "before": 1000,
+            "after": 1150,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 150,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 5
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21004,
+            "round": 1,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "subPct",
+            "basis": "target_current",
+            "pct": 0,
+            "status": null,
+            "before": 1000,
+            "after": 1000,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 0,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 6
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21004,
+            "type": 13,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 35,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 7
+          },
+          {
+            "kind": "round.end",
+            "round": 1,
+            "startSeq": 1,
+            "endSeq": 7,
+            "outcome": null,
+            "seq": 8
+          }
+        ]
+      }
+    },
+    {
+      "name": "type13-model-a-vs-b-21004",
+      "scenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "skills": [
+              21004
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "skills": []
+          }
+        ],
+        "maxRounds": 1
+      },
+      "result": {
+        "status": "EXPERIMENTAL_ONLY",
+        "outcome": "max_rounds",
+        "seed": 1,
+        "summary": {
+          "roundsPlayed": 1,
+          "actionsAttempted": 1,
+          "actionsTriggered": 1,
+          "actionsApplied": 1,
+          "actionsBlocked": 0,
+          "actionsSkipped": 0,
+          "actionsUnsupported": 0,
+          "triggerAttempts": 0,
+          "duplicateTriggersSkipped": 0,
+          "totalDamageDealt": 150
+        },
+        "rounds": [
+          {
+            "round": 1,
+            "outcomeAfterRound": null
+          }
+        ],
+        "finalState": {
+          "allies": [
+            {
+              "id": "a",
+              "power": 1150,
+              "skills": [
+                21004
+              ],
+              "heroId": "a",
+              "instanceId": "a",
+              "side": "allies",
+              "rootId": "a",
+              "initialPower": 1000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 1,
+              "damageDealt": 150
+            }
+          ],
+          "enemies": [
+            {
+              "id": "e",
+              "power": 850,
+              "skills": [],
+              "heroId": "e",
+              "instanceId": "e",
+              "side": "enemies",
+              "rootId": "e",
+              "initialPower": 1000,
+              "alive": true,
+              "statuses": {},
+              "autoSkillIndex": 0,
+              "damageDealt": 0
+            }
+          ]
+        },
+        "rngLogLength": 1,
+        "events": [
+          {
+            "kind": "round.start",
+            "round": 1,
+            "seq": 1
+          },
+          {
+            "kind": "skill.action.attempted",
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21004,
+            "phase": "during_battle",
+            "isTrigger": false,
+            "depth": 0,
+            "copied": false,
+            "extraAction": false,
+            "extraActionReason": null,
+            "seq": 2
+          },
+          {
+            "kind": "skill.experimental.start",
+            "skillId": 21004,
+            "type": 13,
+            "trigger": "during_battle",
+            "params": {
+              "x": 35,
+              "y": 15,
+              "z": 0
+            },
+            "assumptions": [
+              "EXPERIMENTAL: rule derived from skill_desc template text only",
+              "MODEL A: enemy reduction uses y although client display also shows y twice"
+            ],
+            "ambiguity": [
+              "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+            ],
+            "seq": 3
+          },
+          {
+            "kind": "skill.experimental.roll",
+            "skillId": 21004,
+            "round": 1,
+            "chancePct": 35,
+            "success": true,
+            "seq": 4
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21004,
+            "round": 1,
+            "target": "a",
+            "targetInstanceId": "a",
+            "op": "addPct",
+            "basis": "own_current",
+            "pct": 15,
+            "status": null,
+            "before": 1000,
+            "after": 1150,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": 150,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 5
+          },
+          {
+            "kind": "skill.experimental.action",
+            "skillId": 21004,
+            "round": 1,
+            "target": "e",
+            "targetInstanceId": "e",
+            "op": "subPct",
+            "basis": "target_current",
+            "pct": 15,
+            "status": null,
+            "before": 1000,
+            "after": 850,
+            "aliveBefore": true,
+            "aliveAfter": true,
+            "delta": -150,
+            "statusesBefore": {},
+            "statusesAfter": {},
+            "seq": 6
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "heroId": "a",
+            "skillId": 21004,
+            "type": 13,
+            "phase": "during_battle",
+            "copied": false,
+            "attempted": true,
+            "triggered": true,
+            "applied": true,
+            "executed": true,
+            "outcome": "applied",
+            "reason": null,
+            "roll": {
+              "chancePct": 35,
+              "success": true
+            },
+            "blockedBy": null,
+            "isTrigger": false,
+            "depth": 0,
+            "seq": 7
+          },
+          {
+            "kind": "round.end",
+            "round": 1,
+            "startSeq": 1,
+            "endSeq": 7,
+            "outcome": null,
+            "seq": 8
+          }
+        ]
+      }
+    }
+  ]
+}

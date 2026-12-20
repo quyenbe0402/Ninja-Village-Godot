@@ -1,0 +1,1 @@
+{"skin": "TabBaseButtonSkin", "elements": [{"tag": "Image", "id": "", "source": "commonUI_json.button_hengxiang_bg", "rect": [0.0, 0.0, 0.0, 0.0], "source_disabledAndSelected": "commonUI_json.button_hengxiangdinjihou_bg"}, {"tag": "Label", "id": "labelDisplay", "source": "", "rect": [8.0, 0.0, 704.0, 0.0]}]}

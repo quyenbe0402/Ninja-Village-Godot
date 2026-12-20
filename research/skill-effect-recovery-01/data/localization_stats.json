@@ -1,0 +1,138 @@
+{
+  "VN": {
+    "key_sets_match_skill": true,
+    "key_sets_match_hero": true,
+    "skill_rows": 6477,
+    "skill_text_diff_rows": 6401,
+    "skill_nontext_diff_count": 1,
+    "skill_nontext_diff_examples": [
+      {
+        "skillId": 25707,
+        "fields": {
+          "position": [
+            0,
+            1
+          ],
+          "type": [
+            21,
+            7
+          ]
+        }
+      }
+    ],
+    "hero_nontext_diff_field_counts": {},
+    "bond_skill0_label_only_diff_heroes": 791,
+    "bond_skill0_structural_diff_heroes": 0,
+    "skill_desc_rows": 161,
+    "placeholder_token_sequence_same": 156,
+    "placeholder_index_set_same": 157,
+    "placeholder_index_mismatch_types": [
+      44,
+      46,
+      52,
+      91
+    ],
+    "skill_desc_exact_diff_rows": 155,
+    "base_skill_desc_rows": 10
+  },
+  "ID": {
+    "key_sets_match_skill": true,
+    "key_sets_match_hero": true,
+    "skill_rows": 6477,
+    "skill_text_diff_rows": 6477,
+    "skill_nontext_diff_count": 1,
+    "skill_nontext_diff_examples": [
+      {
+        "skillId": 25707,
+        "fields": {
+          "position": [
+            0,
+            1
+          ],
+          "type": [
+            21,
+            7
+          ]
+        }
+      }
+    ],
+    "hero_nontext_diff_field_counts": {},
+    "bond_skill0_label_only_diff_heroes": 753,
+    "bond_skill0_structural_diff_heroes": 0,
+    "skill_desc_rows": 161,
+    "placeholder_token_sequence_same": 159,
+    "placeholder_index_set_same": 160,
+    "placeholder_index_mismatch_types": [
+      6
+    ],
+    "skill_desc_exact_diff_rows": 155,
+    "base_skill_desc_rows": 10
+  },
+  "VN_malformed_examples": {
+    "type38": "Trong trận chiến, có {@1|ORA％NGE|Bold|9} cơ hội để phong ấn Ninja của đối phương. Nếu Lực chiến của chính mình cao hơn Ninja của đối phương, sẽ gây ra {@2|ORA％NGE|Bold|9} chênh lệch cho kẻ thù.",
+    "type52": "Trong trận chiến, nếu Ninja của đối phương hiện tại kích hoạt Ninjutsu, có {@2|ORANGE|Bold|9％} cơ hội để vô hiệu hóa hiệu ứng của Ninja và hồi sinh ngẫu nhiên 1 đồng minh đã chết. Ninja hồi sinh có {@2|ORANGE|Bold|9％} sức mạnh chiến đấu ban đầu.",
+    "type44": "Trong trận chiến, có {@1|ORANGE|Bold|9}％ cơ hội hồi sinh nhiều Ninjas đồng minh đã chết. Các Ninjas hồi sinh có {@2|ORANGE|Bold|9}％ Sức mạnh chiến đấu ban đầu của họ, hồi sinh {@ 3 | ORANGE | Bold | 9} Ninjas.",
+    "type46": "Trong trận chiến, nếu Ninja của đối phương hiện tại kích hoạt Ninja, có {@1|ORANGE|Bold|9}％ cơ hội để vô hiệu hóa tác dụng của Ninja. Nếu trận chiến thắng, thu hồi {@2|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu.",
+    "type51": "Trong trận chiến, nếu có bất kỳ Ninjas nào lặp lại trong đội đối phương, hãy tăng Sức mạnh Chiến đấu của chính họ lên {@1|ORANGE|Bold|9}％. Sau khi chiến thắng, có {@2|ORANGE|Bold|9}％ cơ hội tự chữa lành cho bản thân bằng {@3|ORANGE|Bold|9}％ sức mạnh chiến đấu ban đầu.",
+    "type91": "Trong trận đấu, có {@1|ORANGE|Bold|9}％ cơ hội kích hoạt. Vô hiệu hóa nhẫn thuật của đối thủ. Nếu thắng trận sẽ từ hồi phục Sức mạnh chiến đấu lên 1 lượng tương đương {@2|ORANGE|Bold|9}％ Sức mạnh ban đầu."
+  },
+  "skill_25707": {
+    "EN": {
+      "name": "Susanoo",
+      "description": "Susanoo: A very useful skill.",
+      "type": 21,
+      "anime": "49A",
+      "level": 4,
+      "position": 0,
+      "passive": 0,
+      "effect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "x": 50,
+      "y": 36,
+      "z": 0,
+      "cycle": 0
+    },
+    "VN": {
+      "name": "Susanoo",
+      "description": "tên nhân vật của người ta đó",
+      "type": 7,
+      "anime": "75A",
+      "level": 4,
+      "position": 1,
+      "passive": 0,
+      "effect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "x": 50,
+      "y": 36,
+      "z": 0,
+      "cycle": 0
+    },
+    "ID": {
+      "name": "Susano'o",
+      "description": "Uchiha Madara",
+      "type": 7,
+      "anime": "75A",
+      "level": 4,
+      "position": 1,
+      "passive": 0,
+      "effect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "x": 50,
+      "y": 36,
+      "z": 0,
+      "cycle": 0
+    }
+  }
+}

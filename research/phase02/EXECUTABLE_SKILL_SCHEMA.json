@@ -1,0 +1,316 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "key": {
+        "type": "string",
+        "pattern": "^ninja/[0-9]+/[0-9]+$"
+      },
+      "trigger": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "value",
+          "label",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "enum": [
+              "before_contact"
+            ]
+          },
+          "label": {
+            "enum": [
+              "VERIFIED_DATA",
+              "VERIFIED_CODE",
+              "INFERRED",
+              "INFERRED_VALIDATED",
+              "OBSERVED",
+              "UNKNOWN",
+              "REMAKE_DECISION"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "condition": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "value",
+          "label",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "enum": [
+              "both_alive"
+            ]
+          },
+          "label": {
+            "enum": [
+              "VERIFIED_DATA",
+              "VERIFIED_CODE",
+              "INFERRED",
+              "INFERRED_VALIDATED",
+              "OBSERVED",
+              "UNKNOWN",
+              "REMAKE_DECISION"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "probability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "value",
+          "label",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "label": {
+            "enum": [
+              "VERIFIED_DATA",
+              "VERIFIED_CODE",
+              "INFERRED",
+              "INFERRED_VALIDATED",
+              "OBSERVED",
+              "UNKNOWN",
+              "REMAKE_DECISION"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "target": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "value",
+          "label",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "enum": [
+              "opponent"
+            ]
+          },
+          "label": {
+            "enum": [
+              "VERIFIED_DATA",
+              "VERIFIED_CODE",
+              "INFERRED",
+              "INFERRED_VALIDATED",
+              "OBSERVED",
+              "UNKNOWN",
+              "REMAKE_DECISION"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "effect": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "value",
+          "label",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "type": "object",
+            "required": [
+              "op",
+              "percent"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "op": {
+                "const": "reduce_current_floor"
+              },
+              "percent": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100
+              }
+            }
+          },
+          "label": {
+            "enum": [
+              "VERIFIED_DATA",
+              "VERIFIED_CODE",
+              "INFERRED",
+              "INFERRED_VALIDATED",
+              "OBSERVED",
+              "UNKNOWN",
+              "REMAKE_DECISION"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "duration": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "value",
+          "label",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "const": "instant"
+          },
+          "label": {
+            "enum": [
+              "VERIFIED_DATA",
+              "VERIFIED_CODE",
+              "INFERRED",
+              "INFERRED_VALIDATED",
+              "OBSERVED",
+              "UNKNOWN",
+              "REMAKE_DECISION"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "stacking": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "value",
+          "label",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "const": "once_per_key_per_round"
+          },
+          "label": {
+            "enum": [
+              "VERIFIED_DATA",
+              "VERIFIED_CODE",
+              "INFERRED",
+              "INFERRED_VALIDATED",
+              "OBSERVED",
+              "UNKNOWN",
+              "REMAKE_DECISION"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "priority": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "value",
+          "label",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "type": "integer"
+          },
+          "label": {
+            "enum": [
+              "VERIFIED_DATA",
+              "VERIFIED_CODE",
+              "INFERRED",
+              "INFERRED_VALIDATED",
+              "OBSERVED",
+              "UNKNOWN",
+              "REMAKE_DECISION"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "evidence": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "value",
+          "label",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "label": {
+            "enum": [
+              "VERIFIED_DATA",
+              "VERIFIED_CODE",
+              "INFERRED",
+              "INFERRED_VALIDATED",
+              "OBSERVED",
+              "UNKNOWN",
+              "REMAKE_DECISION"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "required": [
+      "key",
+      "trigger",
+      "condition",
+      "probability",
+      "target",
+      "effect",
+      "duration",
+      "stacking",
+      "priority",
+      "evidence"
+    ]
+  }
+}

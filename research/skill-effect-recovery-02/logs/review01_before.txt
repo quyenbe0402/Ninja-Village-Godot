@@ -1,0 +1,338 @@
+✔ R01: STRICT rejects and logs all 6477 without mutation or RNG (25.746597ms)
+✖ R02: experimental boundary across the 5979 non-direct records (26.229972ms)
+✖ R03: object input cannot promote a non-direct ID (6.174211ms)
+✖ R04: Tsunade is never a fallback Naruto target (0.491149ms)
+✖ R05: type 42 does not grant Tsunade berserk or change enemy BP (6.041362ms)
+✖ R06: historical buff counts do not change after poison is reapplied (7.903946ms)
+✖ R07: expiry cannot rewrite duration in log (5.816812ms)
+✖ R08: enemy fallback is usable for a team flag (18.910858ms)
+✖ R09: invalid replay process is not accepted as an array (5.515889ms)
+✖ R10: Vietnamese type 38 must retain both percentage signs (7.459736ms)
+✖ R11: explicit wrong phase must not execute a during-battle action (5.849603ms)
+✖ R12: an absent skill is logged with no mutation (7.762533ms)
+✖ R13: all 63 type 13 plans expose unresolved y versus z (6.470365ms)
+✔ R14: all 498 direct IDs can be resolved without promoting any to STRICT (9.707561ms)
+✖ R15: registry rejects a form with a broken skill reference (40.679514ms)
+✖ R16: a scripted draw also enforces 32-bit generator limits (0.221064ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 2
+ℹ fail 14
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 269.15578
+
+✖ failing tests:
+
+test at tests/review01.test.mjs:14:1
+✖ R02: experimental boundary across the 5979 non-direct records (26.229972ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1737 !== 0
+  
+      at TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/skill-effect-recovery-02/tests/review01.test.mjs:20:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1737,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/review01.test.mjs:22:1
+✖ R03: object input cannot promote a non-direct ID (6.174211ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'EXPERIMENTAL_ONLY'
+  - 'UNSUPPORTED'
+  
+      at TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/skill-effect-recovery-02/tests/review01.test.mjs:25:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'EXPERIMENTAL_ONLY',
+    expected: 'UNSUPPORTED',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/review01.test.mjs:27:1
+✖ R04: Tsunade is never a fallback Naruto target (0.491149ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      {
+        alive: true,
+  +     id: 10106,
+  +     power: 500
+  +   },
+  +   {
+  +     alive: true,
+        id: 'n',
+        isNaruto: true,
+        power: 500
+      }
+    ]
+  
+      at TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/skill-effect-recovery-02/tests/review01.test.mjs:31:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { id: 10106, power: 500, alive: true }, { id: 'n', isNaruto: true, power: 500, alive: true } ],
+    expected: [ { id: 'n', isNaruto: true, power: 500, alive: true } ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests/review01.test.mjs:34:1
+✖ R05: type 42 does not grant Tsunade berserk or change enemy BP (6.041362ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 1000
+  
+      at TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/skill-effect-recovery-02/tests/review01.test.mjs:38:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 1000,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/review01.test.mjs:40:1
+✖ R06: historical buff counts do not change after poison is reapplied (7.903946ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+  -   1,
+  -   1,
+      2,
+  +   2,
+  +   2
+    ]
+  
+      at TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/skill-effect-recovery-02/tests/review01.test.mjs:43:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 2, 2, 2 ],
+    expected: [ 1, 1, 2 ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests/review01.test.mjs:45:1
+✖ R07: expiry cannot rewrite duration in log (5.816812ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0 !== 1
+  
+      at TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/skill-effect-recovery-02/tests/review01.test.mjs:48:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/review01.test.mjs:50:1
+✖ R08: enemy fallback is usable for a team flag (18.910858ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(engine.buffs.has(c.enemy,'ninjutsuDisabled'))
+  
+      at TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/skill-effect-recovery-02/tests/review01.test.mjs:52:39)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/review01.test.mjs:54:1
+✖ R09: invalid replay process is not accepted as an array (5.515889ms)
+  AssertionError [ERR_ASSERTION]: Expected "actual" to be strictly unequal to:
+  
+  'SERVER_REPLAY_DATA_ONLY'
+      at TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/skill-effect-recovery-02/tests/review01.test.mjs:57:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'SERVER_REPLAY_DATA_ONLY',
+    expected: 'SERVER_REPLAY_DATA_ONLY',
+    operator: 'notStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests/review01.test.mjs:59:1
+✖ R10: Vietnamese type 38 must retain both percentage signs (7.459736ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /35[%％].*300[%％]/s. Input:
+  
+  'Trong trận chiến, có 35 cơ hội để phong ấn Ninja của đối phương. Nếu Lực chiến của chính mình cao hơn Ninja của đối phương, sẽ gây ra 300 chênh lệch cho kẻ thù.'
+  
+      at TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/skill-effect-recovery-02/tests/review01.test.mjs:61:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Trong trận chiến, có 35 cơ hội để phong ấn Ninja của đối phương. Nếu Lực chiến của chính mình cao hơn Ninja của đối phương, sẽ gây ra 300 chênh lệch cho kẻ thù.',
+    expected: /35[%％].*300[%％]/s,
+    operator: 'match',
+    diff: 'simple'
+  }
+
+test at tests/review01.test.mjs:63:1
+✖ R11: explicit wrong phase must not execute a during-battle action (5.849603ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  true !== false
+  
+      at TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/skill-effect-recovery-02/tests/review01.test.mjs:66:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: true,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/review01.test.mjs:68:1
+✖ R12: an absent skill is logged with no mutation (7.762533ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0 !== 1
+  
+      at TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/skill-effect-recovery-02/tests/review01.test.mjs:70:48)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/review01.test.mjs:72:1
+✖ R13: all 63 type 13 plans expose unresolved y versus z (6.470365ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(r.ambiguity.length>0)
+  
+      at TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/skill-effect-recovery-02/tests/review01.test.mjs:76:49)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/review01.test.mjs:85:1
+✖ R15: registry rejects a form with a broken skill reference (40.679514ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  true !== false
+  
+      at TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/skill-effect-recovery-02/tests/review01.test.mjs:87:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: true,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/review01.test.mjs:89:1
+✖ R16: a scripted draw also enforces 32-bit generator limits (0.221064ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/skill-effect-recovery-02/tests/review01.test.mjs:90:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }

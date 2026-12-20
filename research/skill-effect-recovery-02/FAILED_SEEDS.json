@@ -1,0 +1,12 @@
+{
+  "schema": "skill-effect-recovery-02.2/failed-seeds/v1",
+  "generatedAt": "2026-12-19T09:22:09.015Z",
+  "count": 10000,
+  "seedRange": {
+    "from": 1,
+    "to": 10000
+  },
+  "failedCount": 0,
+  "failedSeeds": [],
+  "failures": []
+}

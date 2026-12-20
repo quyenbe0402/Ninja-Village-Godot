@@ -1,0 +1,1 @@
+{"skin": "ItemRendererSkin", "elements": [{"tag": "Image", "id": "", "source": "button_up_png", "rect": [0.0, 0.0, 0.0, 0.0], "source_down": "button_down_png"}, {"tag": "Label", "id": "labelDisplay", "source": "", "rect": [8.0, 0.0, 704.0, 0.0], "text": "{data}", "size": 20.0, "color": [255, 255, 255]}]}

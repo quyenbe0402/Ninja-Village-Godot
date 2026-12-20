@@ -1,0 +1,242 @@
+{
+  "schema": "skill-effect-recovery-02.2/status-effect-interaction-matrix/v2",
+  "evidencePolicy": "All rows are EXPERIMENTAL_ONLY unless noted; original durations, stacking, trigger order and immunity rules are UNKNOWN.",
+  "processingOrder": [
+    "1. Resolve actor identity (instanceId, side, heroId, rootId)",
+    "2. Resolve canonical skill data from registry (never caller object)",
+    "3. Validate skill eligibility (STRICT/EXPERIMENTAL/direct collection/type rule)",
+    "4. Validate trigger phase",
+    "5. Validate actor state (alive unless on_death/on_victory/passive lifecycle)",
+    "6. Evaluate blocking statuses (seal/silence/ninjutsuDisabled/ninjutsuNegated)",
+    "7. Validate required targets (enemy, dead ally, marked Naruto)",
+    "8. Evaluate activation conditions",
+    "9. Execute RNG when required",
+    "10. Commit applicable state changes",
+    "11. Record immutable battle events"
+  ],
+  "orderingPolicy": "Unsupported skills and blocked/skipped activations never consume RNG or mutate battle state. copiedNinjutsu is preserved when an activation is blocked or skipped before execution and consumed only when the copied skill executes. ninjutsuNegated is consumed once by an eligible blocked during-battle attempt.",
+  "statuses": {
+    "seal": {
+      "sourceTypes": [
+        38,
+        41
+      ],
+      "defaultDuration": "2 end-of-round ticks",
+      "blocksDuringBattle": true,
+      "blocksPhases": [
+        "during_battle"
+      ],
+      "stacking": "overwrite with new sourceSkillId and duration",
+      "onExpire": "remove at end-of-round tick 0",
+      "originalDuration": "UNKNOWN"
+    },
+    "silence": {
+      "sourceTypes": [
+        34
+      ],
+      "defaultDuration": "2 end-of-round ticks",
+      "blocksDuringBattle": true,
+      "blocksPhases": [
+        "during_battle"
+      ],
+      "stacking": "overwrite",
+      "onExpire": "remove",
+      "originalDuration": "UNKNOWN"
+    },
+    "ninjutsuDisabled": {
+      "sourceTypes": [
+        30
+      ],
+      "defaultDuration": null,
+      "blocksDuringBattle": true,
+      "blocksPhases": [
+        "during_battle"
+      ],
+      "stacking": "overwrite",
+      "onExpire": "battle end only",
+      "originalDuration": "UNKNOWN"
+    },
+    "ninjutsuNegated": {
+      "sourceTypes": [
+        16
+      ],
+      "defaultDuration": "2 end-of-round ticks or consumed on blocked attempt",
+      "blocksDuringBattle": true,
+      "blocksPhases": [
+        "during_battle"
+      ],
+      "stacking": "overwrite",
+      "onExpire": "removed on blocked attempt or tick 0",
+      "originalDuration": "UNKNOWN"
+    },
+    "berserk": {
+      "sourceTypes": [
+        42
+      ],
+      "defaultDuration": null,
+      "blocksDuringBattle": false,
+      "effect": "grants Ninjutsu immunity; persistent",
+      "stacking": "overwrite",
+      "onExpire": "battle end only",
+      "originalDuration": "UNKNOWN"
+    },
+    "immuneNinjutsu": {
+      "sourceTypes": [
+        42
+      ],
+      "defaultDuration": null,
+      "blocksDuringBattle": false,
+      "effect": "blocks hostile subPct/set-decrease/hostile flags",
+      "stacking": "overwrite",
+      "onExpire": "battle end only",
+      "originalDuration": "UNKNOWN"
+    },
+    "copiedNinjutsu": {
+      "sourceTypes": [
+        15
+      ],
+      "defaultDuration": null,
+      "blocksDuringBattle": false,
+      "effect": "stores enemy skill id; owner next action uses it; preserved on blocked/skipped/unsupported activation and consumed only when the copied skill executes",
+      "stacking": "overwrite",
+      "onExpire": "consumed on execution",
+      "originalDuration": "UNKNOWN"
+    },
+    "poison": {
+      "sourceTypes": [
+        31
+      ],
+      "defaultDuration": null,
+      "blocksDuringBattle": false,
+      "effect": "blocks revivalPct; stacks count; no tick damage modeled",
+      "stacking": "count increments, no cap",
+      "onExpire": "never in current experimental policy",
+      "originalDuration": "UNKNOWN"
+    },
+    "counter": {
+      "sourceTypes": [
+        "external experimental input only; no direct skill type"
+      ],
+      "defaultDuration": "consumed on first hostile effect",
+      "effect": "blocks one hostile action and is removed",
+      "stacking": "overwrite",
+      "onExpire": "consumed",
+      "originalDuration": "UNKNOWN"
+    },
+    "nextTurnDebtPct": {
+      "sourceTypes": [
+        5
+      ],
+      "defaultDuration": "one next round",
+      "effect": "subtracts debt percent of current BP at start of next round, then clears",
+      "stacking": "overwrite value",
+      "onExpire": "after application",
+      "originalDuration": "UNKNOWN"
+    },
+    "revivedAfterVictory": {
+      "sourceTypes": [
+        21
+      ],
+      "defaultDuration": null,
+      "effect": "sets alive true before victory BP increase",
+      "stacking": "n/a",
+      "onExpire": "n/a",
+      "originalDuration": "UNKNOWN"
+    }
+  },
+  "interactions": [
+    {
+      "attacker": "hostile effect (subPct/set-decrease/hostile flag)",
+      "defender": "immuneNinjutsu/berserk immunity",
+      "outcome": "blocked",
+      "logKind": "effect.blocked_immunity",
+      "evidence": "EXPERIMENTAL_ONLY"
+    },
+    {
+      "attacker": "hostile effect",
+      "defender": "counter",
+      "outcome": "blocked, counter removed",
+      "logKind": "effect.countered",
+      "evidence": "EXPERIMENTAL_ONLY"
+    },
+    {
+      "attacker": "revivePct",
+      "defender": "poison",
+      "outcome": "skipped, unit stays dead",
+      "logKind": "skill.experimental.action_skip",
+      "evidence": "EXPERIMENTAL_ONLY"
+    },
+    {
+      "attacker": "during_battle activation",
+      "defender": "seal/silence/ninjutsuDisabled",
+      "outcome": "blocked after eligibility/phase/actor-state checks and before RNG; status retained; copiedNinjutsu preserved",
+      "evidence": "EXPERIMENTAL_ONLY"
+    },
+    {
+      "attacker": "during_battle activation",
+      "defender": "ninjutsuNegated",
+      "outcome": "blocked after eligibility/phase/actor-state checks and before RNG; negation consumed; copiedNinjutsu preserved",
+      "evidence": "EXPERIMENTAL_ONLY"
+    },
+    {
+      "attacker": "unsupported skill (missing/non-direct/no rule)",
+      "defender": "all statuses and RNG",
+      "outcome": "rejected before blocking status evaluation; no status/RNG/state mutation",
+      "evidence": "EXPERIMENTAL_ONLY"
+    },
+    {
+      "attacker": "wrong trigger phase",
+      "defender": "ninjutsuNegated and other statuses",
+      "outcome": "skipped before blocking status evaluation; statuses and RNG untouched",
+      "evidence": "EXPERIMENTAL_ONLY"
+    },
+    {
+      "attacker": "missing required target",
+      "defender": "copiedNinjutsu and RNG",
+      "outcome": "skipped before conditions/RNG; copiedNinjutsu preserved",
+      "evidence": "EXPERIMENTAL_ONLY"
+    },
+    {
+      "attacker": "enemy Ninjutsu activation",
+      "defender": "type 16 reaction",
+      "outcome": "trigger ninjutsuNegated on enemy; reaction does not recursively trigger reactions",
+      "evidence": "EXPERIMENTAL_ONLY"
+    },
+    {
+      "attacker": "enemy Ninjutsu activation",
+      "defender": "type 15 passive",
+      "outcome": "store copiedNinjutsu; consumed by owner next action",
+      "evidence": "EXPERIMENTAL_ONLY"
+    },
+    {
+      "attacker": "ally death (marked commemorative Sasuke)",
+      "defender": "type 42 passive on marked Naruto",
+      "outcome": "grant berserk+immuneNinjutsu, set current enemy BP 1",
+      "evidence": "EXPERIMENTAL_ONLY"
+    },
+    {
+      "attacker": "damage taken to 0",
+      "defender": "alive/death sync",
+      "outcome": "power forced 0, alive false, unit.death logged, on_death triggers enqueue once",
+      "evidence": "EXPERIMENTAL_ONLY"
+    },
+    {
+      "attacker": "revivePct positive",
+      "defender": "alive state",
+      "outcome": "alive true, power set, unit.revive logged",
+      "evidence": "EXPERIMENTAL_ONLY"
+    },
+    {
+      "attacker": "status duration tick",
+      "defender": "end of round",
+      "outcome": "duration decremented; removed at 0; buff.tick/buff.expire logged",
+      "evidence": "EXPERIMENTAL_ONLY"
+    },
+    {
+      "attacker": "nextTurnDebtPct",
+      "defender": "start of following round",
+      "outcome": "subtract pct of current BP once, log before/after, clear",
+      "evidence": "EXPERIMENTAL_ONLY"
+    }
+  ]
+}

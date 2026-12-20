@@ -1,0 +1,141 @@
+{
+  "A_sha256": "14770eab8c6c65d3e884e552377377298098e82ca20cd6046071ea13f96c2dab",
+  "matches": {
+    "ninja": {
+      "table": "NinjiaInfo_En",
+      "count": 211,
+      "equal": true,
+      "sha256": "7d04c5402df4e53f429157aa35f72d18f78d99e1fb25afd3c4e3bcf3712880ed"
+    },
+    "gear": {
+      "table": "EquipmentInfo_En",
+      "count": 94,
+      "equal": true,
+      "sha256": "e90b0e03af6aa8064fc8779eb295d446ee2e6857a7267ff0f26527858dfd2567"
+    },
+    "skill": {
+      "table": "NinjiaSkillInfo_En",
+      "count": 199,
+      "equal": true,
+      "sha256": "d04b6722f2f7968d8287a10142c1c498b0efa71ccebc305776797fdea5333101"
+    },
+    "beast": {
+      "table": "Beast_En",
+      "count": 10,
+      "equal": true,
+      "sha256": "31a8553fc90753be8d485e28492ef01c810e693877039d17f4e776db2141b629"
+    },
+    "ninjaXP": {
+      "table": "NinjiaExperience",
+      "count": 5,
+      "equal": true,
+      "sha256": "0d4a349f77ebdfc39bb31f203f4b1c2280050bc5f792a0381d8603cced340a1a"
+    },
+    "playerXP": {
+      "table": "PlayerExperience",
+      "count": 120,
+      "equal": true,
+      "sha256": "9116b0aced3ab343f8b16581f9e35c53928945e3f1634d5426daaba32aaf7074"
+    },
+    "beastXP": {
+      "table": "BeastExperience",
+      "count": 10,
+      "equal": true,
+      "sha256": "67b78bba6f7a10dc8dd8f242e43c3f6696bfb46ac738461cb6e0b97c28885dbb"
+    },
+    "fight": {
+      "table": "FightBuildingInfo_En",
+      "count": 6,
+      "equal": true,
+      "sha256": "dbb7b8dce42c879cf09c7108e06c8f04aa0660c923cb1562708a2c6e341cca93"
+    },
+    "commerce": {
+      "table": "CommercialBuildingInfo_En",
+      "count": 9,
+      "equal": true,
+      "sha256": "7c5895fa3c6a062b4105244b9b8ad9e13250e433bb26cf88b2eee43241e20e35"
+    }
+  },
+  "inputs": {
+    "GameConfig": "56cad5b390c2247b20f0c684c24755517dd96894a0a3798c622fc715078a2d7c",
+    "Task_En": "c5dfdfa6a02389abe5b2cdab88d33c3bbb1ff86e3515dcd62deb093c016d5a35",
+    "UltimateTrials": "8e2e451932b8ebef982367d2ca59a0835611bae3bdec2f9326c40cead04ceb2a",
+    "StringResources_En": "62b333542e78c56ff2436514c82db444cc90463cebb6b2d9721942e92d48cc25",
+    "PlayerLevelBuildLock": "037c1f5d41ec3f4309517b00bd00201d654759b09effb97b64b2fbaf2bd97733",
+    "phase03.1/src/catalog.json": "d854879350b82872c178aa0c455abe2bddb9491922adca3112c0df52e41e3537",
+    "phase03.1/SKILL_IMPLEMENTATION_COVERAGE.json": "31151ecce1a9ea2be49da146d410a7904b8baccee54134d3b092f20900ab0296",
+    "live-server/tools/capture.py": "2fac05e3919e48bed84902137e68248eeb2e02e0f00fea74504aacdca91cc859",
+    "live-server/evidence/static-paths.json": "3bc863b28d44acac2e949c1f772586e0f45c2e97dd663f1fd2136ab4f32d2406",
+    "live-server/RECOVERED_DATA_INVENTORY.json": "682ca44c1157717db01359dccdf8178e70f1bd040cec9cf7a358cecc2247802f"
+  },
+  "tasks": 1145,
+  "unique_scid": 1144,
+  "trials_groups": 2,
+  "build_lock": 47,
+  "config": {
+    "playertoplevel": "120",
+    "equiptoplevel": "60",
+    "ninjiatoplevel": "60",
+    "plotopenchapter": "28",
+    "strategy": "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15"
+  },
+  "playerXP": {
+    "1": "4",
+    "30": "2124",
+    "60": "8340",
+    "120": "1289090"
+  },
+  "ninjaXP": {
+    "1": [
+      "10",
+      "1470"
+    ],
+    "2": [
+      "12",
+      "1837"
+    ],
+    "3": [
+      "14",
+      "2204"
+    ],
+    "4": [
+      "19",
+      "2939"
+    ],
+    "5": [
+      "24",
+      "3674"
+    ]
+  },
+  "beastXP": {
+    "1": "150",
+    "2": "300",
+    "3": "450",
+    "4": "750",
+    "5": "1050",
+    "6": "1350",
+    "7": "1800",
+    "8": "2400",
+    "9": "3000",
+    "10": "0"
+  },
+  "coverage": {
+    "unsupported": 85,
+    "supported": 260,
+    "experimental": 1
+  },
+  "scid_680": [
+    {
+      "row": 680,
+      "scpid1": "136",
+      "scpid2": "14",
+      "sciid": "5"
+    },
+    {
+      "row": 690,
+      "scpid1": "138",
+      "scpid2": "14",
+      "sciid": "5"
+    }
+  ]
+}

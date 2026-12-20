@@ -1,0 +1,73 @@
+{
+  "reproductions": [
+    {
+      "id": "P0-INSTANCE-ID-COLLISION",
+      "accepted": true,
+      "error": null,
+      "sameRoundEvidence": null,
+      "laterRoundEvidence": null
+    },
+    {
+      "id": "P0-DUPLICATE-SCHEDULE",
+      "accepted": false,
+      "error": "duplicate scheduled action for a in round 1",
+      "sameRoundEvidence": null,
+      "laterRoundEvidence": null
+    },
+    {
+      "id": "P0-INTENTIONAL-EXTRA-ACTION",
+      "accepted": true,
+      "error": null,
+      "sameRoundEvidence": null,
+      "laterRoundEvidence": null
+    },
+    {
+      "id": "P1-NEGATIVE-POWER",
+      "accepted": false,
+      "error": "invalid allies unit 0 power: must be >= 0",
+      "sameRoundEvidence": null,
+      "laterRoundEvidence": null
+    },
+    {
+      "id": "P1-DEAD-UNIT-POSITIVE-POWER",
+      "accepted": false,
+      "error": "invalid allies unit 0: dead unit has positive power 1000",
+      "sameRoundEvidence": null,
+      "laterRoundEvidence": null
+    },
+    {
+      "id": "P1-ZERO-MAX-ROUNDS",
+      "accepted": false,
+      "error": "invalid maxRounds: must be >= 1",
+      "sameRoundEvidence": null,
+      "laterRoundEvidence": null
+    },
+    {
+      "id": "P1-FRACTIONAL-MAX-ROUNDS",
+      "accepted": false,
+      "error": "invalid maxRounds: must be an integer",
+      "sameRoundEvidence": null,
+      "laterRoundEvidence": null
+    },
+    {
+      "id": "P1-OVERSIZED-MAX-ROUNDS",
+      "accepted": false,
+      "error": "invalid maxRounds: must be <= 100",
+      "sameRoundEvidence": null,
+      "laterRoundEvidence": null
+    },
+    {
+      "id": "P1-INVALID-SCHEDULE-SIDE",
+      "accepted": false,
+      "error": "invalid schedule side: enemy",
+      "sameRoundEvidence": null,
+      "laterRoundEvidence": null
+    },
+    {
+      "id": "P1-CROSS-ROUND-AUDIT",
+      "error": null,
+      "sameRoundEvidence": false,
+      "laterRoundEvidence": true
+    }
+  ]
+}

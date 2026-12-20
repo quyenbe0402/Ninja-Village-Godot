@@ -1,0 +1,128 @@
+{
+  "scope": "Research 02 online only",
+  "bootstrap": "NO_HTTP_RESPONSE",
+  "verified_manifest": false,
+  "downloaded_count": 0,
+  "items": [
+    {
+      "priority": 1,
+      "name": "hero.enc",
+      "client_reference": "staticEnc/hero.enc",
+      "static_reference_found": true,
+      "manifest_member": null,
+      "status": "BLOCKED_BEFORE_MANIFEST",
+      "url": null,
+      "bytes": null,
+      "sha256": null,
+      "raw_path": null
+    },
+    {
+      "priority": 2,
+      "name": "skill.enc",
+      "client_reference": "staticEnc/skill.enc",
+      "static_reference_found": true,
+      "manifest_member": null,
+      "status": "BLOCKED_BEFORE_MANIFEST",
+      "url": null,
+      "bytes": null,
+      "sha256": null,
+      "raw_path": null
+    },
+    {
+      "priority": 3,
+      "name": "user.enc",
+      "client_reference": "staticEnc/user.enc",
+      "static_reference_found": true,
+      "manifest_member": null,
+      "status": "BLOCKED_BEFORE_MANIFEST",
+      "url": null,
+      "bytes": null,
+      "sha256": null,
+      "raw_path": null
+    },
+    {
+      "priority": 4,
+      "name": "exp.enc",
+      "client_reference": "staticEnc/exp.enc",
+      "static_reference_found": true,
+      "manifest_member": null,
+      "status": "BLOCKED_BEFORE_MANIFEST",
+      "url": null,
+      "bytes": null,
+      "sha256": null,
+      "raw_path": null
+    },
+    {
+      "priority": 5,
+      "name": "config.enc",
+      "client_reference": "staticEnc/config.enc",
+      "static_reference_found": true,
+      "manifest_member": null,
+      "status": "BLOCKED_BEFORE_MANIFEST",
+      "url": null,
+      "bytes": null,
+      "sha256": null,
+      "raw_path": null
+    },
+    {
+      "priority": 6,
+      "name": "item.enc",
+      "client_reference": "staticEnc/item.enc",
+      "static_reference_found": true,
+      "manifest_member": null,
+      "status": "BLOCKED_BEFORE_MANIFEST",
+      "url": null,
+      "bytes": null,
+      "sha256": null,
+      "raw_path": null
+    },
+    {
+      "priority": 7,
+      "name": "task.enc",
+      "client_reference": "staticEnc/task.enc",
+      "static_reference_found": true,
+      "manifest_member": null,
+      "status": "BLOCKED_BEFORE_MANIFEST",
+      "url": null,
+      "bytes": null,
+      "sha256": null,
+      "raw_path": null
+    },
+    {
+      "priority": 8,
+      "name": "pet.enc",
+      "client_reference": "staticEnc/pet.enc",
+      "static_reference_found": true,
+      "manifest_member": null,
+      "status": "BLOCKED_BEFORE_MANIFEST",
+      "url": null,
+      "bytes": null,
+      "sha256": null,
+      "raw_path": null
+    },
+    {
+      "priority": 9,
+      "name": "building.enc",
+      "client_reference": "staticEnc/building.enc",
+      "static_reference_found": true,
+      "manifest_member": null,
+      "status": "BLOCKED_BEFORE_MANIFEST",
+      "url": null,
+      "bytes": null,
+      "sha256": null,
+      "raw_path": null
+    },
+    {
+      "priority": 10,
+      "name": "skill_desc.enc",
+      "client_reference": "staticEnc/skill_desc.enc",
+      "static_reference_found": true,
+      "manifest_member": null,
+      "status": "BLOCKED_BEFORE_MANIFEST",
+      "url": null,
+      "bytes": null,
+      "sha256": null,
+      "raw_path": null
+    }
+  ]
+}

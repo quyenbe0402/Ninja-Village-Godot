@@ -1,0 +1,32 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"BattleContext A · Phase 03",
+  "type":"object","additionalProperties":false,"required":["a","d","seed"],
+  "properties":{
+    "a":{"$ref":"#/$defs/team"},"d":{"$ref":"#/$defs/team"},
+    "seed":{"type":"integer","minimum":0,"maximum":4294967295},
+    "mode":{"enum":["strict","experimental"]},"altar":{"type":"boolean"},"passives":{"type":"boolean"},
+    "first":{"enum":["a","d"]},"limit":{"type":"integer","minimum":1,"maximum":512},
+    "pre":{"type":"array","uniqueItems":true,"items":{"enum":["beasts","skills","elements"]}},
+    "post":{"type":"array","uniqueItems":true,"items":{"enum":["defeat","victory","revival"]}},
+    "script":{"type":"array","items":{"type":"integer","minimum":0,"maximum":99}}
+  },
+  "$defs":{
+    "pair":{"type":"object","propertyNames":{"enum":["atk","def"]},"additionalProperties":{"type":"number","minimum":0,"maximum":1000}},
+    "base":{"type":"object","propertyNames":{"enum":["atk","def"]},"additionalProperties":{"type":"integer","minimum":0,"maximum":1000000}},
+    "team":{"type":"object","required":["members"],"additionalProperties":false,"properties":{
+      "members":{"type":"array","maxItems":64,"items":{"$ref":"#/$defs/unit"}},
+      "beasts":{"type":"array","maxItems":10,"items":{"type":"object","additionalProperties":false,"required":["id","level"],
+        "properties":{"id":{"type":"integer","minimum":1,"maximum":10},"level":{"type":"integer","minimum":1,"maximum":10}}}},
+      "calling":{"$ref":"#/$defs/pair"},"building":{"$ref":"#/$defs/pair"}
+    }},
+    "unit":{"type":"object","required":["instance","template","level"],"additionalProperties":false,"properties":{
+      "instance":{"type":"integer","minimum":1,"maximum":9007199254740991},
+      "template":{"type":"integer","minimum":1,"maximum":9999},
+      "level":{"type":"integer","minimum":1,"maximum":60},"nature":{"type":"integer","minimum":0,"maximum":6},
+      "super":{"type":"boolean"},"gear":{"type":"array","maxItems":2,"uniqueItems":true,"items":{"type":"integer","minimum":1}},
+      "skills":{"type":"array","maxItems":2,"uniqueItems":true,"items":{"type":"integer","minimum":1}},
+      "base":{"$ref":"#/$defs/base"}
+    }}
+  }
+}

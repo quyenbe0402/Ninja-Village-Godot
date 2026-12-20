@@ -1,0 +1,90 @@
+{
+  "reproductions": [
+    {
+      "id": "DEFECT-2-DUPLICATE-IDENTITY",
+      "afterFix": {
+        "alliedPowers": [
+          1600,
+          1600
+        ],
+        "instanceIds": [
+          "x",
+          "x#2"
+        ],
+        "actionUnitIds": [
+          "x",
+          "x#2"
+        ],
+        "verdict": "both allies act once; each reaches 1600; unitId values are unique instanceIds"
+      }
+    },
+    {
+      "id": "DEFECT-3A-COPIED-BEFORE-SEAL",
+      "afterFix": {
+        "actionOutcomes": [
+          {
+            "round": 1,
+            "outcome": "blocked",
+            "blockedBy": "seal",
+            "copied": true
+          },
+          {
+            "round": 2,
+            "outcome": "blocked",
+            "blockedBy": "seal",
+            "copied": true
+          },
+          {
+            "round": 3,
+            "outcome": "applied",
+            "blockedBy": null,
+            "copied": true
+          }
+        ],
+        "copiedUseEvents": [
+          {
+            "round": 3,
+            "unitId": "a",
+            "skillId": 21003
+          }
+        ],
+        "copiedStatusFinal": null,
+        "verdict": "copiedNinjutsu survives both sealed rounds and is consumed only on the eligible round-3 execution"
+      }
+    },
+    {
+      "id": "DEFECT-3B-UNSUPPORTED-CONSUMES-NEGATION",
+      "afterFix": {
+        "result": {
+          "kind": "skill.action.result",
+          "round": 1,
+          "side": "allies",
+          "unitId": "a",
+          "heroId": "a",
+          "skillId": 21174,
+          "type": 0,
+          "phase": "during_battle",
+          "copied": false,
+          "attempted": true,
+          "triggered": false,
+          "applied": false,
+          "executed": false,
+          "outcome": "unsupported",
+          "reason": "outside direct collection",
+          "roll": null,
+          "blockedBy": null,
+          "isTrigger": false,
+          "depth": 0,
+          "seq": 3
+        },
+        "ninjutsuNegatedFinal": {
+          "sourceSkillId": 21229,
+          "duration": null
+        },
+        "rngLogLength": 0,
+        "verdict": "unsupported skill leaves status, RNG log and battle state unchanged"
+      }
+    }
+  ],
+  "representativeScenarios": 9
+}

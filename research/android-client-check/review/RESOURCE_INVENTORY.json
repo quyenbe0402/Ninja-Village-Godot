@@ -1,0 +1,148 @@
+{
+  "package": "com.pn.web",
+  "apk_version": "8.1",
+  "version_code": 13,
+  "apk_sha256": "34ecc9fc70b5e9ef615f3df67ebe72457796ab1b22db457566bff4b30983d85b",
+  "display_before": "v8.1(0)",
+  "display_after": "v8.1(81041)",
+  "advertised_MB": 22.18,
+  "source": "APK C UI observation on NinjaC81_ARM",
+  "screenshots": [
+    {
+      "file": "evidence/s09.png",
+      "bytes": 913442,
+      "sha256": "3fefc5984ee2e20d6b3b951f3e7d6a16c4980b4e5e28ca678a3ea81177e55798",
+      "utc": "2026-12-18T05:27:38Z"
+    },
+    {
+      "file": "evidence/s10.png",
+      "bytes": 1027963,
+      "sha256": "16c570341a2adfe8cafb41dc6875a360345f930a9d3fd5816510b28e7afec651",
+      "utc": "2026-12-18T05:27:50Z"
+    },
+    {
+      "file": "evidence/s13.png",
+      "bytes": 1048203,
+      "sha256": "d8977e8d78ab913641f0a161c347330662542bfd82293672a856d752af476ee0",
+      "utc": "2026-12-18T05:27:55Z"
+    },
+    {
+      "file": "evidence/s16.png",
+      "bytes": 994382,
+      "sha256": "566972c34f5d08bac81ab3bf4388a540efca4546cb14bb185caca179b95ade45",
+      "utc": "2026-12-18T05:28:00Z"
+    },
+    {
+      "file": "evidence/s19.png",
+      "bytes": 778482,
+      "sha256": "773b830114abd8517261c53773274820519b3f3fe250362fb5196d6b54503ab6",
+      "utc": "2026-12-18T05:29:26Z"
+    },
+    {
+      "file": "evidence/s24.png",
+      "bytes": 794175,
+      "sha256": "0ddc75ef60fe0228bfc27658f12b472827af46566dd49e06e222c39bb51f2ee2",
+      "utc": "2026-12-18T05:30:34Z"
+    }
+  ],
+  "recovered_count": 0,
+  "scope": "visible shared storage only",
+  "items": [
+    {
+      "name": "resource_remote.ver",
+      "status": "NOT_OBSERVED_IN_SCOPE",
+      "bytes": null,
+      "sha256": null,
+      "version": null,
+      "source": null
+    },
+    {
+      "name": "resource_remote.lst",
+      "status": "NOT_OBSERVED_IN_SCOPE",
+      "bytes": null,
+      "sha256": null,
+      "version": null,
+      "source": null
+    },
+    {
+      "name": "hero.enc",
+      "status": "NOT_OBSERVED_IN_SCOPE",
+      "bytes": null,
+      "sha256": null,
+      "version": null,
+      "source": null
+    },
+    {
+      "name": "skill.enc",
+      "status": "NOT_OBSERVED_IN_SCOPE",
+      "bytes": null,
+      "sha256": null,
+      "version": null,
+      "source": null
+    },
+    {
+      "name": "user.enc",
+      "status": "NOT_OBSERVED_IN_SCOPE",
+      "bytes": null,
+      "sha256": null,
+      "version": null,
+      "source": null
+    },
+    {
+      "name": "exp.enc",
+      "status": "NOT_OBSERVED_IN_SCOPE",
+      "bytes": null,
+      "sha256": null,
+      "version": null,
+      "source": null
+    },
+    {
+      "name": "config.enc",
+      "status": "NOT_OBSERVED_IN_SCOPE",
+      "bytes": null,
+      "sha256": null,
+      "version": null,
+      "source": null
+    },
+    {
+      "name": "item.enc",
+      "status": "NOT_OBSERVED_IN_SCOPE",
+      "bytes": null,
+      "sha256": null,
+      "version": null,
+      "source": null
+    },
+    {
+      "name": "task.enc",
+      "status": "NOT_OBSERVED_IN_SCOPE",
+      "bytes": null,
+      "sha256": null,
+      "version": null,
+      "source": null
+    },
+    {
+      "name": "pet.enc",
+      "status": "NOT_OBSERVED_IN_SCOPE",
+      "bytes": null,
+      "sha256": null,
+      "version": null,
+      "source": null
+    },
+    {
+      "name": "building.enc",
+      "status": "NOT_OBSERVED_IN_SCOPE",
+      "bytes": null,
+      "sha256": null,
+      "version": null,
+      "source": null
+    },
+    {
+      "name": "skill_desc.enc",
+      "status": "NOT_OBSERVED_IN_SCOPE",
+      "bytes": null,
+      "sha256": null,
+      "version": null,
+      "source": null
+    }
+  ]
+}

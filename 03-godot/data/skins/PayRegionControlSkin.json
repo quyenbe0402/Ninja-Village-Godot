@@ -1,0 +1,1 @@
+{"skin": "PayRegionControlSkin", "elements": [{"tag": "Image", "id": "imgBg", "source": "payUI_json.bg_tiankongtiao", "rect": [0.0, 0.0, 260.0, 28.5]}, {"tag": "Image", "id": "imgSelected", "source": "payUI_json.bg_huitiao", "rect": [0.0, 0.0, 260.0, 28.5]}, {"tag": "Label", "id": "lbRegion", "source": "", "rect": [10.0, 0.0, 249.0, 0.0]}]}

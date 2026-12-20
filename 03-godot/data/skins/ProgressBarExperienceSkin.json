@@ -1,0 +1,1 @@
+{"skin": "ProgressBarExperienceSkin", "elements": [{"tag": "Image", "id": "", "source": "kuangUI_json.tiaobg1", "rect": [0.0, 0.0, 0.0, 0.0]}, {"tag": "Image", "id": "thumb", "source": "kuangUI_json.tiao_jingyan", "rect": [0.0, 0.0, 0.0, 0.0]}, {"tag": "Label", "id": "labelDisplay", "source": "", "rect": [0.0, 1.5, 0.0, 0.0]}]}

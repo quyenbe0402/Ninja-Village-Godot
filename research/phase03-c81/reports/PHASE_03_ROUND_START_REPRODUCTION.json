@@ -1,0 +1,127 @@
+{
+  "schema": "ninja-village/phase03/round-start-reproduction",
+  "generatedAt": "2026-12-19T10:14:17.527Z",
+  "baselineEngine": "../../skill-effect-recovery-02/engine/index.mjs",
+  "patchedEngine": "../engine/index.mjs",
+  "cases": [
+    {
+      "case": "initial_ko",
+      "scenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 100,
+            "skills": [
+              21003
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "b",
+            "power": 0,
+            "nextTurnDebtPct": null
+          }
+        ]
+      },
+      "baseline_02_2": {
+        "outcome": "allies_win",
+        "allyPower": 130,
+        "rngDraws": 1,
+        "actionsAttempted": 1,
+        "actionsApplied": 1,
+        "appliedResults": 1,
+        "resultEvents": 1,
+        "battleEndEvents": 1,
+        "defects": {
+          "ordinaryActionAfterElimination": true,
+          "allyPowerChangedByAction": true,
+          "rngConsumed": true
+        }
+      },
+      "patched": {
+        "outcome": "allies_win",
+        "allyPower": 100,
+        "rngDraws": 0,
+        "actionsAttempted": 0,
+        "actionsApplied": 0,
+        "appliedResults": 0,
+        "resultEvents": 0,
+        "battleEndEvents": 1,
+        "defects": {
+          "ordinaryActionAfterElimination": false,
+          "allyPowerChangedByAction": false,
+          "rngConsumed": false
+        }
+      }
+    },
+    {
+      "case": "deferred_bp_debt",
+      "scenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 100,
+            "skills": [
+              21003
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "b",
+            "power": 100,
+            "nextTurnDebtPct": 100
+          }
+        ]
+      },
+      "baseline_02_2": {
+        "outcome": "allies_win",
+        "allyPower": 130,
+        "rngDraws": 1,
+        "actionsAttempted": 1,
+        "actionsApplied": 1,
+        "appliedResults": 1,
+        "resultEvents": 1,
+        "battleEndEvents": 1,
+        "defects": {
+          "ordinaryActionAfterElimination": true,
+          "allyPowerChangedByAction": true,
+          "rngConsumed": true
+        }
+      },
+      "patched": {
+        "outcome": "allies_win",
+        "allyPower": 100,
+        "rngDraws": 0,
+        "actionsAttempted": 0,
+        "actionsApplied": 0,
+        "appliedResults": 0,
+        "resultEvents": 0,
+        "battleEndEvents": 1,
+        "defects": {
+          "ordinaryActionAfterElimination": false,
+          "allyPowerChangedByAction": false,
+          "rngConsumed": false
+        }
+      }
+    }
+  ],
+  "missingTargetLogging": {
+    "baseline_02_2": {
+      "outcome": "max_rounds",
+      "skippedAfterElimination": 0,
+      "missingTargetResults": 0
+    },
+    "patched": {
+      "outcome": "max_rounds",
+      "skippedAfterElimination": 0,
+      "missingTargetResults": 0
+    }
+  },
+  "summary": {
+    "baselineDefectsReproduced": true,
+    "patchedDefectsCleared": true,
+    "missingTargetLoggingPreserved": true
+  }
+}

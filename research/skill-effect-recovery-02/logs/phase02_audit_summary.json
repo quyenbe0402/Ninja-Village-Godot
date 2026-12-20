@@ -1,0 +1,17 @@
+{
+  "all": 6477,
+  "direct": 498,
+  "nonDirect": 5979,
+  "strictFails": 0,
+  "nonDirectFails": 0,
+  "totals": {
+    "dataAvailable": 498,
+    "descriptionResolved": 498,
+    "executionPlanAvailable": 498,
+    "effectSimulated": 498,
+    "multiTurnTested": 498,
+    "originalGameplayIndependentlyVerified": 0
+  },
+  "executionFailures": [],
+  "multiTurnFailures": []
+}

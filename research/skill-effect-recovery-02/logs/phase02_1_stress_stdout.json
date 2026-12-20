@@ -1,0 +1,39 @@
+{
+  "count": 10000,
+  "seedRange": {
+    "from": 1,
+    "to": 10000
+  },
+  "results": {
+    "passed": 10000,
+    "failed": 0,
+    "historicalMutationDetected": 0,
+    "nonDeterministic": 0,
+    "statusConsumptionViolations": 0,
+    "triggerLoopViolations": 0,
+    "invalidTargetViolations": 0,
+    "duplicateActionViolations": 0
+  },
+  "failedSeeds": [],
+  "categories": {
+    "teamSizes": {
+      "3v1": 1228,
+      "1v3": 1204,
+      "5v3": 819,
+      "3v3": 823,
+      "1v1": 1839,
+      "5v1": 1225,
+      "1v5": 1244,
+      "5v5": 812,
+      "3v5": 806
+    },
+    "scheduledScenarios": 5499,
+    "modelB": 5000,
+    "modelA": 5000,
+    "evolutionStageDuplicate": 1113,
+    "automaticScenarios": 4501,
+    "opposingTeamDuplicate": 1110,
+    "sameTeamDuplicate": 1112,
+    "zeroPowerSideScenarios": 401
+  }
+}

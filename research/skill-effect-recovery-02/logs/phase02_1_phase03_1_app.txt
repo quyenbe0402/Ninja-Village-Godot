@@ -1,0 +1,12 @@
+✔ setup, exact Node parity, Skip, Restart and replay controls (63.645973ms)
+✔ edit teams, seed, gear, nature, experimental switch, validation, unsupported (21.56194ms)
+✔ page cropping, draw queue, controls and frame rate independence across 12 runtime battles (292.017485ms)
+✔ Naruto second slot status updates at 1, 29, 30, 60 without losing gear (11.392346ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 394.937011

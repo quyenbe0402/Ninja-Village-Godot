@@ -1,0 +1,147 @@
+{
+ "skin": "HomeUISkin",
+ "elements": [
+  {
+   "tag": "Image",
+   "id": "",
+   "source": "homeUI_json.downUIBg",
+   "rect": [
+    0.0,
+    1182.5,
+    720.0,
+    97.5
+   ]
+  },
+  {
+   "tag": "ToggleButton",
+   "id": "btnVillage",
+   "source": "icon2_cunzhuang",
+   "rect": [
+    12.0,
+    1166.0,
+    120.0,
+    114.0
+   ],
+   "source_down": "icon2_cunzhuang2",
+   "source_disabledAndSelected": "icon2_cunzhuang2"
+  },
+  {
+   "tag": "ToggleButton",
+   "id": "btnSquad",
+   "source": "icon2_zhenrong",
+   "rect": [
+    156.0,
+    1166.0,
+    120.0,
+    114.0
+   ],
+   "source_down": "icon2_zhenrong2",
+   "source_disabledAndSelected": "icon2_zhenrong2"
+  },
+  {
+   "tag": "ToggleButton",
+   "id": "btnTask",
+   "source": "icon2_fuben",
+   "rect": [
+    300.0,
+    1166.0,
+    120.0,
+    114.0
+   ],
+   "source_down": "icon2_fuben2",
+   "source_disabledAndSelected": "icon2_fuben2"
+  },
+  {
+   "tag": "ToggleButton",
+   "id": "btnFight",
+   "source": "icon2_renzhan",
+   "rect": [
+    444.0,
+    1166.0,
+    120.0,
+    114.0
+   ],
+   "source_down": "icon2_renzhan2",
+   "source_disabledAndSelected": "icon2_renzhan2"
+  },
+  {
+   "tag": "ToggleButton",
+   "id": "btnBeast",
+   "source": "icon2_weishou",
+   "rect": [
+    588.0,
+    1166.0,
+    120.0,
+    114.0
+   ],
+   "source_down": "icon2_weishou2",
+   "source_disabledAndSelected": "icon2_weishou2"
+  },
+  {
+   "tag": "Image",
+   "id": "",
+   "source": "gonggaolan",
+   "rect": [
+    0.0,
+    0.0,
+    720.0,
+    0.0
+   ]
+  },
+  {
+   "tag": "Group",
+   "id": "gpSystemMsg",
+   "source": "",
+   "rect": [
+    44.0,
+    9.0,
+    635.0,
+    27.0
+   ]
+  },
+  {
+   "tag": "Label",
+   "id": "lbSystemMsg",
+   "source": "",
+   "rect": [
+    44.0,
+    13.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "tag": "Group",
+   "id": "gpSystime",
+   "source": "",
+   "rect": [
+    0.0,
+    0.0,
+    719.0,
+    48.0
+   ]
+  },
+  {
+   "tag": "Label",
+   "id": "lbTitle",
+   "source": "",
+   "rect": [
+    47.0,
+    12.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "tag": "Label",
+   "id": "lbSystemTime",
+   "source": "",
+   "rect": [
+    99.0,
+    12.0,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}

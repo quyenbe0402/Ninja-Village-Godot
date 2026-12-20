@@ -1,0 +1,1 @@
+{"skin": "VSliderSkin", "elements": [{"tag": "Image", "id": "track", "source": "track_png", "rect": [356.5, 0.0, 7.0, 0.0]}, {"tag": "Image", "id": "thumb", "source": "thumb_png", "rect": [0.0, 0.0, 0.0, 0.0]}]}

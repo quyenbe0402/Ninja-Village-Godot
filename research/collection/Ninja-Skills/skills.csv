@@ -1,0 +1,7 @@
+﻿Ninja,Stars,Slot,Skill,Rank,Lv UI,Effect EN,Hiệu ứng,A candidate,Evidence
+Sakura,5,1,Enhanced Strength,A,1,"If there is any repeat Ninja in enemy’s team during battle, increases own BP by 36%",Đội địch có ninja trùng lặp → tăng BP bản thân 36%.,303/50012,images/sakura_a.png
+Sakura,5,2,Byakugo no Jutsu,A,30,"After winning the battle, has 35% to recover the Ninja by 25% of initial BP","Sau khi thắng, 35% cơ hội hồi 25% BP ban đầu.",303/50013,images/sakura_b.png
+Sasuke,4,1,Susanoo,B,1,"During battle, has 11% to increase own BP by 60%. Reduces BP by 40% of remainder next turn.",11% cơ hội tăng BP bản thân 60%. Lượt sau giảm 40% phần BP còn lại theo mô tả.,15/50024,images/sasuke_a.png
+Sasuke,4,2,Kagutsuchi,B,30,"During battle, has 18% to increase own BP by 16% of the current enemy",18% cơ hội tăng BP bản thân bằng 16% của đối thủ hiện tại.,15/50109,images/sasuke_b.png
+Kiba,3,1,Garoga,C,1,"During battle, has 17% to increase own BP by 15%",17% cơ hội tăng BP bản thân 15%.,35/50126,images/kiba_a.png
+Mizuki,2,1,Power of Tiger,D,1,"During battle, has 6% to increase own BP by 35%. Reduces BP by 25% of remainder next turn.",6% cơ hội tăng BP bản thân 35%. Lượt sau giảm 25% phần BP còn lại theo mô tả.,11/50151,images/mizuki_a.png

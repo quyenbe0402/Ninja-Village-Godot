@@ -1,0 +1,26 @@
+✔ SIM-01 STRICT isolation and no mutation/RNG in multi-turn simulation (16.156246ms)
+✔ SIM-02 deterministic results: same state + same seed => identical; different seed => different RNG (33.004717ms)
+✔ SIM-03 successful activation and failed activation observed separately (21.223382ms)
+✔ SIM-04 missing/invalid targets and missing actors are skipped before RNG/state mutation (10.524663ms)
+✔ SIM-05 wrong trigger phase does not execute or consume RNG (9.025426ms)
+✔ SIM-06 silence blocks skill activation in application and next rounds, then expires (9.745875ms)
+✔ SIM-07 seal blocks activation, expires after two round ticks, and HP/damage stays in sync (10.020859ms)
+✔ SIM-08 poison stacks and blocks revival; dead target stays dead (12.218224ms)
+✔ SIM-09 death trigger type30 disables enemy ninjutsu; type10 and non-poison revival sequences work (25.503414ms)
+✔ SIM-10 type42 triggers only for marked Naruto, grants immunity, and blocks later hostile effects (21.104519ms)
+✔ SIM-11 multiple simultaneous effects: type41 buffs allies and seals enemies (7.95946ms)
+✔ SIM-12 next-turn debt applies at start of next round only once and clears (9.073527ms)
+✔ SIM-13 buff expiration snapshots and historical log stay immutable (16.614794ms)
+✔ SIM-14 zero BP is normalized to dead and damage keeps power/alive in sync (11.687099ms)
+✔ SIM-15 victory and after-battle triggers run once each with explicit outcomes (8.64791ms)
+✔ SIM-16 copy skill lifecycle: copy is stored then consumed by next action (8.126353ms)
+✔ SIM-17 counter consumes one hostile effect and immunity blocks hostile effects (17.492016ms)
+✔ SIM-18 reaction triggers do not recurse or duplicate and unsupported skills stay isolated (16.280548ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 373.392427

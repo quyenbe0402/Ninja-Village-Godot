@@ -1,0 +1,2309 @@
+[
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "Ninja+Coming-Strategy+Card+Ninja+Games_1.0.6_APKPure.apk",
+    "path": "../../00-nguon/Ninja+Coming-Strategy+Card+Ninja+Games_1.0.6_APKPure.apk",
+    "logical": "A",
+    "sha256": "14770eab8c6c65d3e884e552377377298098e82ca20cd6046071ea13f96c2dab",
+    "bytes": 88951309,
+    "method": "local APK",
+    "fields": [
+      "ZIP"
+    ],
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "61ac95a5_54878.json",
+    "path": "assets/egret-game/resource/61/61ac95a5_54878.json",
+    "logical": "resource/json/Animation_Cn.json",
+    "sha256": "e4c6aedd6700fa861c7fcaba2416360e3fc679151bf155d171f4eba0837f4682",
+    "bytes": 54878,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 270,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "dbb65337_56123.json",
+    "path": "assets/egret-game/resource/db/dbb65337_56123.json",
+    "logical": "resource/json/Animation_En.json",
+    "sha256": "4f64cf76035508194466df58da8969e6dd6898a3ddbcf6b9e3deef40ffca0dd2",
+    "bytes": 56123,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 270,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "c6da5993_1755.json",
+    "path": "assets/egret-game/resource/c6/c6da5993_1755.json",
+    "logical": "resource/json/BeastComingReward.json",
+    "sha256": "39796c2b14b9423a50d8e42d0e840e209e2aafc7d310fc899522e9fd19389f06",
+    "bytes": 1755,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 1,
+      "keys": [
+        "rewards"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "9adf8838_147.json",
+    "path": "assets/egret-game/resource/9a/9adf8838_147.json",
+    "logical": "resource/json/BeastExperience.json",
+    "sha256": "67b78bba6f7a10dc8dd8f242e43c3f6696bfb46ac738461cb6e0b97c28885dbb",
+    "bytes": 147,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 10,
+      "keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "8457b807_16340.json",
+    "path": "assets/egret-game/resource/84/8457b807_16340.json",
+    "logical": "resource/json/Beast_Cn.json",
+    "sha256": "808022e93fe17e544df681b2d2b0d087df3b592d772d58bbd2dc27d898df2ce7",
+    "bytes": 16340,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 10,
+      "keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "df97f659_21095.json",
+    "path": "assets/egret-game/resource/df/df97f659_21095.json",
+    "logical": "resource/json/Beast_En.json",
+    "sha256": "31a8553fc90753be8d485e28492ef01c810e693877039d17f4e776db2141b629",
+    "bytes": 21095,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 10,
+      "keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "b3d4bd43_14650.json",
+    "path": "assets/egret-game/resource/b3/b3d4bd43_14650.json",
+    "logical": "resource/json/CommercialBuildingInfo_AI.json",
+    "sha256": "8c26edc4a3284ee3591eccf8edc5337f1b7a8df7e4ebc2449b5b11f7309834a3",
+    "bytes": 14650,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 9,
+      "keys": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "2",
+        "1",
+        "3"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "4a3f305e_14588.json",
+    "path": "assets/egret-game/resource/4a/4a3f305e_14588.json",
+    "logical": "resource/json/CommercialBuildingInfo_Cn.json",
+    "sha256": "e683973b773980c8d49527c78bbe733a92e4b2cfcf99a5426dc37e5b3fe67e83",
+    "bytes": 14588,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 9,
+      "keys": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "2",
+        "1",
+        "3"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "d4be54d4_14591.json",
+    "path": "assets/egret-game/resource/d4/d4be54d4_14591.json",
+    "logical": "resource/json/CommercialBuildingInfo_En.json",
+    "sha256": "7c5895fa3c6a062b4105244b9b8ad9e13250e433bb26cf88b2eee43241e20e35",
+    "bytes": 14591,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 9,
+      "keys": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "2",
+        "1",
+        "3"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "777048d5_14696.json",
+    "path": "assets/egret-game/resource/77/777048d5_14696.json",
+    "logical": "resource/json/CommercialBuildingInfo_Xipiwan.json",
+    "sha256": "8368dbb2e06dc0f555e9fb2df1f1ac1eee0a2a81582e5275245be7e2e9c43aa5",
+    "bytes": 14696,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 9,
+      "keys": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "2",
+        "1",
+        "3"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "eaabca2_38037.json",
+    "path": "assets/egret-game/resource/ea/eaabca2_38037.json",
+    "logical": "resource/json/EquipmentInfo_Cn.json",
+    "sha256": "ccda38a750332849e90d254e3faa100d48a71a928095532f1d33a0c10f8d43db",
+    "bytes": 38037,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 94,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "9eab8a58_45333.json",
+    "path": "assets/egret-game/resource/9e/9eab8a58_45333.json",
+    "logical": "resource/json/EquipmentInfo_En.json",
+    "sha256": "e90b0e03af6aa8064fc8779eb295d446ee2e6857a7267ff0f26527858dfd2567",
+    "bytes": 45333,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 94,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "a7145bff_19406.json",
+    "path": "assets/egret-game/resource/a7/a7145bff_19406.json",
+    "logical": "resource/json/FightBuildingInfo_AI.json",
+    "sha256": "0d117a9283014780eb431fdb888bd66e0ae7c2da8d3febd2e842e70403238881",
+    "bytes": 19406,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 6,
+      "keys": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "d78e05e_19286.json",
+    "path": "assets/egret-game/resource/d7/d78e05e_19286.json",
+    "logical": "resource/json/FightBuildingInfo_Cn.json",
+    "sha256": "cce4eae2f3dfc1cbda55c94d5298bf0b47a0454abaf7c93210b54c26e29e1c9e",
+    "bytes": 19286,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 6,
+      "keys": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "bee8ce12_19291.json",
+    "path": "assets/egret-game/resource/be/bee8ce12_19291.json",
+    "logical": "resource/json/FightBuildingInfo_En.json",
+    "sha256": "dbb7b8dce42c879cf09c7108e06c8f04aa0660c923cb1562708a2c6e341cca93",
+    "bytes": 19291,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 6,
+      "keys": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "93f0e5fd_19500.json",
+    "path": "assets/egret-game/resource/93/93f0e5fd_19500.json",
+    "logical": "resource/json/FightBuildingInfo_Xipiwan.json",
+    "sha256": "e39053c97a46c6f59747a72d44a0069f68f33390631a097fc3c5105b4cab0402",
+    "bytes": 19500,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 6,
+      "keys": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "374b808d_175.json",
+    "path": "assets/egret-game/resource/37/374b808d_175.json",
+    "logical": "resource/json/GameConfig.json",
+    "sha256": "56cad5b390c2247b20f0c684c24755517dd96894a0a3798c622fc715078a2d7c",
+    "bytes": 175,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 5,
+      "keys": [
+        "playertoplevel",
+        "equiptoplevel",
+        "ninjiatoplevel",
+        "plotopenchapter",
+        "strategy"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "eedde1f3_9099.json",
+    "path": "assets/egret-game/resource/ee/eedde1f3_9099.json",
+    "logical": "resource/json/GradePackage.json",
+    "sha256": "83ce72a4ce467973318ca0c3bef650b0c06ee070ea4733fd487950fdf6d21a9d",
+    "bytes": 9099,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 24,
+      "keys": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35",
+        "40",
+        "45",
+        "50",
+        "55",
+        "60",
+        "65",
+        "70",
+        "75",
+        "80",
+        "85",
+        "90",
+        "95",
+        "100",
+        "105",
+        "110",
+        "115",
+        "120"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "418f5b7d_9113.json",
+    "path": "assets/egret-game/resource/41/418f5b7d_9113.json",
+    "logical": "resource/json/GradePackage_AI.json",
+    "sha256": "8a14b2f755e175d181be14f4f965c857cab738a6c0a5b2cb6b2fe0899beda1ed",
+    "bytes": 9113,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 24,
+      "keys": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35",
+        "40",
+        "45",
+        "50",
+        "55",
+        "60",
+        "65",
+        "70",
+        "75",
+        "80",
+        "85",
+        "90",
+        "95",
+        "100",
+        "105",
+        "110",
+        "115",
+        "120"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "4fb2c6c9_9125.json",
+    "path": "assets/egret-game/resource/4f/4fb2c6c9_9125.json",
+    "logical": "resource/json/GradePackage_Xipiwan.json",
+    "sha256": "78cf0a58a952b0edeb7b50f2e757f54f5691a36f413ead2731777c7a090a2f54",
+    "bytes": 9125,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 24,
+      "keys": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35",
+        "40",
+        "45",
+        "50",
+        "55",
+        "60",
+        "65",
+        "70",
+        "75",
+        "80",
+        "85",
+        "90",
+        "95",
+        "100",
+        "105",
+        "110",
+        "115",
+        "120"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "18723a08_454899.json",
+    "path": "assets/egret-game/resource/18/18723a08_454899.json",
+    "logical": "resource/json/GroupSkill_Cn.json",
+    "sha256": "9b5e6c6cab9917f94e366a962d59459dfdc2956f706a6055af79b653983783af",
+    "bytes": 454899,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 183,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "86f3a2bc_472424.json",
+    "path": "assets/egret-game/resource/86/86f3a2bc_472424.json",
+    "logical": "resource/json/GroupSkill_En.json",
+    "sha256": "d7df33ea5d4996e8dffa23260de6ae28d833f133ca426a54c6c3daabc983408a",
+    "bytes": 472424,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 183,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "d51ddb11_6756.json",
+    "path": "assets/egret-game/resource/d5/d51ddb11_6756.json",
+    "logical": "resource/json/NinjiaExperience.json",
+    "sha256": "0d4a349f77ebdfc39bb31f203f4b1c2280050bc5f792a0381d8603cced340a1a",
+    "bytes": 6756,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 5,
+      "keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "cf1fcee1_116993.json",
+    "path": "assets/egret-game/resource/cf/cf1fcee1_116993.json",
+    "logical": "resource/json/NinjiaInfo_Cn.json",
+    "sha256": "6d4a8380470adeba46ec9245485500bb673f82005292f118dda1d11c38e52681",
+    "bytes": 116993,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 211,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "71bff2c8_128221.json",
+    "path": "assets/egret-game/resource/71/71bff2c8_128221.json",
+    "logical": "resource/json/NinjiaInfo_En.json",
+    "sha256": "7d04c5402df4e53f429157aa35f72d18f78d99e1fb25afd3c4e3bcf3712880ed",
+    "bytes": 128221,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 211,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "ed1fe355_1566.json",
+    "path": "assets/egret-game/resource/ed/ed1fe355_1566.json",
+    "logical": "resource/json/NinjiaMagicSkillInfo_Cn.json",
+    "sha256": "faec880643c3175ce906f116cf8ed59b80506c4edfaf2da47b384bebeb034dad",
+    "bytes": 1566,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 12,
+      "keys": [
+        "10001",
+        "10002",
+        "10003",
+        "10004",
+        "10005",
+        "10006",
+        "10007",
+        "10008",
+        "10009",
+        "10010",
+        "10011",
+        "10012"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "ef3fd688_1814.json",
+    "path": "assets/egret-game/resource/ef/ef3fd688_1814.json",
+    "logical": "resource/json/NinjiaMagicSkillInfo_En.json",
+    "sha256": "9b2d398c9ef210f1126987be4839901008a8247e12296193222261197732c6d8",
+    "bytes": 1814,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 12,
+      "keys": [
+        "10001",
+        "10002",
+        "10003",
+        "10004",
+        "10005",
+        "10006",
+        "10007",
+        "10008",
+        "10009",
+        "10010",
+        "10011",
+        "10012"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "76b608d7_2182.json",
+    "path": "assets/egret-game/resource/76/76b608d7_2182.json",
+    "logical": "resource/json/NinjiaPlunderReward.json",
+    "sha256": "59fa8e0f1af6f0fafbe91c06384305818fdf16b0f6a1cb8f50ec53724ff14947",
+    "bytes": 2182,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 1,
+      "keys": [
+        "reward"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "cc54f400_106758.json",
+    "path": "assets/egret-game/resource/cc/cc54f400_106758.json",
+    "logical": "resource/json/NinjiaSkillInfo_Cn.json",
+    "sha256": "ea2330ec66369a297cc84a9beb6cac290b71378dd87ad58d1ab957e75a1a35c9",
+    "bytes": 106758,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 199,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "e663f0c_132732.json",
+    "path": "assets/egret-game/resource/e6/e663f0c_132732.json",
+    "logical": "resource/json/NinjiaSkillInfo_En.json",
+    "sha256": "d04b6722f2f7968d8287a10142c1c498b0efa71ccebc305776797fdea5333101",
+    "bytes": 132732,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 199,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "5df32585_2859.json",
+    "path": "assets/egret-game/resource/5d/5df32585_2859.json",
+    "logical": "resource/json/NinjiaWorldBattle.json",
+    "sha256": "027e99a097ed6be84a2e361f1809594a5c01d81e942033e547142935187c6fdc",
+    "bytes": 2859,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 30,
+      "keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "fcba26c0_12839.json",
+    "path": "assets/egret-game/resource/fc/fcba26c0_12839.json",
+    "logical": "resource/json/PayCountry_En.json",
+    "sha256": "c6e270b44ec41bfc7e3b88bed34a97e3c889886a94430f7964ca5ffc673c974c",
+    "bytes": 12839,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 1,
+      "keys": [
+        "region"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "8f02323e_1964.json",
+    "path": "assets/egret-game/resource/8f/8f02323e_1964.json",
+    "logical": "resource/json/PlayerExperience.json",
+    "sha256": "9116b0aced3ab343f8b16581f9e35c53928945e3f1634d5426daaba32aaf7074",
+    "bytes": 1964,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 120,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "46ce2c73_1095.json",
+    "path": "assets/egret-game/resource/46/46ce2c73_1095.json",
+    "logical": "resource/json/PlayerLevelBuildLock.json",
+    "sha256": "037c1f5d41ec3f4309517b00bd00201d654759b09effb97b64b2fbaf2bd97733",
+    "bytes": 1095,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 47,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "803c511c_1500.json",
+    "path": "assets/egret-game/resource/80/803c511c_1500.json",
+    "logical": "resource/json/Product_AI.json",
+    "sha256": "6e9f06e92b568841f85b6f79b31cff8cda8f1ff7f2ec9d5a5744807c5f55836b",
+    "bytes": 1500,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 1,
+      "keys": [
+        "product"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "7e291881_1480.json",
+    "path": "assets/egret-game/resource/7e/7e291881_1480.json",
+    "logical": "resource/json/Product_Cn.json",
+    "sha256": "9d31733ce9d179ee88557a5af5fb93e29e668dcb96280e8582813b99bbe17b34",
+    "bytes": 1480,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 1,
+      "keys": [
+        "product"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "d79e188d_1469.json",
+    "path": "assets/egret-game/resource/d7/d79e188d_1469.json",
+    "logical": "resource/json/Product_En.json",
+    "sha256": "f8a5f3aae9c5f2774e26b5a1811e54818fe1ef2653549ce78d4878dc9253d776",
+    "bytes": 1469,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 1,
+      "keys": [
+        "product"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "e39f25e_1510.json",
+    "path": "assets/egret-game/resource/e3/e39f25e_1510.json",
+    "logical": "resource/json/Product_Xipiwan.json",
+    "sha256": "45aaf37318af79f2ed56b25ed64ac67aca1930d64602231a198faa8d459c9299",
+    "bytes": 1510,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 1,
+      "keys": [
+        "product"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "573dcab4_1943.json",
+    "path": "assets/egret-game/resource/57/573dcab4_1943.json",
+    "logical": "resource/json/RandamName_Cn.json",
+    "sha256": "438227be5e8a2a86f364a0f0936dcd27bbd8c64eb767fc05201ffcb057c348d8",
+    "bytes": 1943,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 2,
+      "keys": [
+        "first",
+        "second"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "1b0ef2b2_2789.json",
+    "path": "assets/egret-game/resource/1b/1b0ef2b2_2789.json",
+    "logical": "resource/json/RandamName_En.json",
+    "sha256": "696d4d9c689b6310f5ba044f4ee56c206155d6bd9077de09f7c00dae04451531",
+    "bytes": 2789,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 2,
+      "keys": [
+        "first",
+        "second"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "f9c7ea91_927.json",
+    "path": "assets/egret-game/resource/f9/f9c7ea91_927.json",
+    "logical": "resource/json/RestoreTool.json",
+    "sha256": "07a5561923958cf767b937be9b7733c511968bbcdb7046bc81df8f4d3e3e4f14",
+    "bytes": 927,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 4,
+      "keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "cb405499_931.json",
+    "path": "assets/egret-game/resource/cb/cb405499_931.json",
+    "logical": "resource/json/RestoreTool_AI.json",
+    "sha256": "86d1499ca8d700cebd2473eaceb961da2e47dd4762534aab1fd918d5c8fbe807",
+    "bytes": 931,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 4,
+      "keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "cd31e105_936.json",
+    "path": "assets/egret-game/resource/cd/cd31e105_936.json",
+    "logical": "resource/json/RestoreTool_Xipiwan.json",
+    "sha256": "5cbdbfd231e85b9e8e11f3b17ddcceaeff0ebba0fb27a32b7f70378894cdbbe7",
+    "bytes": 936,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 4,
+      "keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "b34d4e44_1225.json",
+    "path": "assets/egret-game/resource/b3/b34d4e44_1225.json",
+    "logical": "resource/json/Server_Cn.json",
+    "sha256": "a6f0b3db3f70c6874656dacdab1118dde09f14a9c7bedc33f30d158fcfafc329",
+    "bytes": 1225,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 39,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "10fd243a_2079.json",
+    "path": "assets/egret-game/resource/10/10fd243a_2079.json",
+    "logical": "resource/json/Server_En.json",
+    "sha256": "5bf6045995bcf302a38b9f141aff478a8c8d1fa50ab480ed338d8ada06886e79",
+    "bytes": 2079,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 62,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "e2c8cc31_85681.json",
+    "path": "assets/egret-game/resource/e2/e2c8cc31_85681.json",
+    "logical": "resource/json/StringResources_Cn.json",
+    "sha256": "2ff7fea2e54b941d6c767ccba50a8ea6817b811440ad5bf3282ed2f1dda4863b",
+    "bytes": 85681,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 1245,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "7b5597c2_97526.json",
+    "path": "assets/egret-game/resource/7b/7b5597c2_97526.json",
+    "logical": "resource/json/StringResources_En.json",
+    "sha256": "62b333542e78c56ff2436514c82db444cc90463cebb6b2d9721942e92d48cc25",
+    "bytes": 97526,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 1243,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "cf434182_363732.json",
+    "path": "assets/egret-game/resource/cf/cf434182_363732.json",
+    "logical": "resource/json/Task_Cn.json",
+    "sha256": "a536b2bd9d6abcc52c425868e74bedb4c3b4c20ffeac53f24501c4ae59eb5698",
+    "bytes": 363732,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 1,
+      "keys": [
+        "task"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "d5ad79f2_377036.json",
+    "path": "assets/egret-game/resource/d5/d5ad79f2_377036.json",
+    "logical": "resource/json/Task_En.json",
+    "sha256": "c5dfdfa6a02389abe5b2cdab88d33c3bbb1ff86e3515dcd62deb093c016d5a35",
+    "bytes": 377036,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 1,
+      "keys": [
+        "task"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "ae4c1cee_3477.json",
+    "path": "assets/egret-game/resource/ae/ae4c1cee_3477.json",
+    "logical": "resource/json/ToolsInChests.json",
+    "sha256": "2eaab3b4a79be0d39f7b6777a1bdae6d6a1b85080cb4b6b542bc4f17755b4315",
+    "bytes": 3477,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 3,
+      "keys": [
+        "1",
+        "2",
+        "3"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "3a66a62e_16336.json",
+    "path": "assets/egret-game/resource/3a/3a66a62e_16336.json",
+    "logical": "resource/json/Tools_Cn.json",
+    "sha256": "dbda828f292344568862990d15be3c2e85032cef51ae35ab2b2929b85378cb29",
+    "bytes": 16336,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 68,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "a5c28538_17040.json",
+    "path": "assets/egret-game/resource/a5/a5c28538_17040.json",
+    "logical": "resource/json/Tools_En.json",
+    "sha256": "453f3c2dca3a712220a1c3b16db5c9f345a71bbee32e6dc9514532543e156f21",
+    "bytes": 17040,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 68,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "ad61e0cb_2498.json",
+    "path": "assets/egret-game/resource/ad/ad61e0cb_2498.json",
+    "logical": "resource/json/UltimateTrials.json",
+    "sha256": "8e2e451932b8ebef982367d2ca59a0835611bae3bdec2f9326c40cead04ceb2a",
+    "bytes": 2498,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 2,
+      "keys": [
+        "1",
+        "2"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "93fd2afa_1765.json",
+    "path": "assets/egret-game/resource/93/93fd2afa_1765.json",
+    "logical": "resource/json/UltimateTrialsAddProperties.json",
+    "sha256": "694aa362bed5ab3d3e856de5906d694ac740c019b498b0c011b1f7cba419505b",
+    "bytes": 1765,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 19,
+      "keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "a3ddf26c_6368.json",
+    "path": "assets/egret-game/resource/a3/a3ddf26c_6368.json",
+    "logical": "resource/json/VipInfo.json",
+    "sha256": "b6b91833b18abaa3173860c727f34963d02fbed21e6c11739c2a446c1d2fbfa9",
+    "bytes": 6368,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 15,
+      "keys": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "44fa8382_353.json",
+    "path": "assets/egret-game/resource/44/44fa8382_353.json",
+    "logical": "resource/json/VipPrivilege.json",
+    "sha256": "b8bf9030d117043e3cc9c31a8d657a6b58d50e94845cd88383854787ad88ec13",
+    "bytes": 353,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 14,
+      "keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "a39e1e6e_2384.json",
+    "path": "assets/egret-game/resource/a3/a39e1e6e_2384.json",
+    "logical": "resource/json/VipShopNew_Cn.json",
+    "sha256": "34e86a2c5fc2d38fb76de67d23bae01ba79517cd71743e8d12b0a7ada3d9f9ed",
+    "bytes": 2384,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 14,
+      "keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "7e0287c9_3060.json",
+    "path": "assets/egret-game/resource/7e/7e0287c9_3060.json",
+    "logical": "resource/json/VipShopNew_En.json",
+    "sha256": "87a33cb9447c635ab54ba672cc4665153442a2dd2c110af1a31ef04fddde0fd4",
+    "bytes": 3060,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 14,
+      "keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "A",
+    "version": "1.0.6/7",
+    "filename": "3460c0d2_1611.json",
+    "path": "assets/egret-game/resource/34/3460c0d2_1611.json",
+    "logical": "resource/json/battleSample.json",
+    "sha256": "43d6b9a6fcef00d2f74b49bd9e26bc304c6e04c10ec7ceb16575312800e68a95",
+    "bytes": 1611,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 34,
+      "keys": [
+        "rt",
+        "ft",
+        "fr",
+        "g",
+        "e",
+        "t",
+        "i",
+        "c",
+        "a",
+        "d",
+        "ci",
+        "sc",
+        "gi",
+        "nt",
+        "pt",
+        "h",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "u",
+        "v",
+        "w",
+        "x",
+        "s",
+        "bi",
+        "bl",
+        "ab",
+        "db",
+        "bce"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "baseline",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "B",
+    "version": "8.1/13",
+    "filename": "com.dygame.hzyz.apk",
+    "path": "../../00-nguon/com.dygame.hzyz.apk",
+    "logical": "B",
+    "sha256": "9b9a2565e06a9275b28437bd57e92a7eb67d718cde3251f4a16706cfbe186ede",
+    "bytes": 266221984,
+    "method": "local APK",
+    "fields": [
+      "ZIP"
+    ],
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "B",
+    "version": "8.1/13",
+    "filename": "lang.json",
+    "path": "assets/lang/en-us/lang.json",
+    "logical": "assets/lang/en-us/lang.json",
+    "sha256": "46723871701d81ca63808fa1f8e0229597184d43ac4d70852bd8483317fc56c6",
+    "bytes": 743,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 16,
+      "keys": [
+        "一倍经验 : %i",
+        "上一页",
+        "下一页",
+        "不能出售已上阵的卡牌！！",
+        "不能出售已镶嵌的宝石！！",
+        "体术等级 :",
+        "增加体术 :",
+        "我的积分：%d",
+        "每%d小时产生%d%s收益",
+        "每%d小时产生%d金币收益",
+        "每小时产生%d%s收益",
+        "每小时产生%d金币收益",
+        "消耗%i张卡牌,提升经验%i,预计到%i级.",
+        "第%i名  %s",
+        "第0%i名   %s",
+        "页码：%i / %i"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "B",
+    "version": "8.1/13",
+    "filename": "lang.json",
+    "path": "assets/lang/pt-br/lang.json",
+    "logical": "assets/lang/pt-br/lang.json",
+    "sha256": "46723871701d81ca63808fa1f8e0229597184d43ac4d70852bd8483317fc56c6",
+    "bytes": 743,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 16,
+      "keys": [
+        "一倍经验 : %i",
+        "上一页",
+        "下一页",
+        "不能出售已上阵的卡牌！！",
+        "不能出售已镶嵌的宝石！！",
+        "体术等级 :",
+        "增加体术 :",
+        "我的积分：%d",
+        "每%d小时产生%d%s收益",
+        "每%d小时产生%d金币收益",
+        "每小时产生%d%s收益",
+        "每小时产生%d金币收益",
+        "消耗%i张卡牌,提升经验%i,预计到%i级.",
+        "第%i名  %s",
+        "第0%i名   %s",
+        "页码：%i / %i"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "B",
+    "version": "8.1/13",
+    "filename": "lang.json",
+    "path": "assets/lang/zh-cn/lang.json",
+    "logical": "assets/lang/zh-cn/lang.json",
+    "sha256": "46723871701d81ca63808fa1f8e0229597184d43ac4d70852bd8483317fc56c6",
+    "bytes": 743,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 16,
+      "keys": [
+        "一倍经验 : %i",
+        "上一页",
+        "下一页",
+        "不能出售已上阵的卡牌！！",
+        "不能出售已镶嵌的宝石！！",
+        "体术等级 :",
+        "增加体术 :",
+        "我的积分：%d",
+        "每%d小时产生%d%s收益",
+        "每%d小时产生%d金币收益",
+        "每小时产生%d%s收益",
+        "每小时产生%d金币收益",
+        "消耗%i张卡牌,提升经验%i,预计到%i级.",
+        "第%i名  %s",
+        "第0%i名   %s",
+        "页码：%i / %i"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "B",
+    "version": "8.1/13",
+    "filename": "exchangeInfor.json",
+    "path": "assets/metafile/exchangeInfor.json",
+    "logical": "assets/metafile/exchangeInfor.json",
+    "sha256": "a59c22d6cab156cd6b94f60f38ffa4cde35435bfba88fb59da623097f1a7de07",
+    "bytes": 2249,
+    "method": "ZIP",
+    "fields": {
+      "root": "list",
+      "count": 2,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "B",
+    "version": "8.1/13",
+    "filename": "gamebase.json",
+    "path": "assets/metafile/gamebase.json",
+    "logical": "assets/metafile/gamebase.json",
+    "sha256": "23a8ee3e1b15b750340f488994ae9f127af5957ebe2cac2023713763ba90861a",
+    "bytes": 4048,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 23,
+      "keys": [
+        "exchange",
+        "enemyMoneyState",
+        "heroCardForces",
+        "heroExp_itemExp",
+        "wordNum",
+        "fontNum",
+        "starStr",
+        "fjtx",
+        "expCardID",
+        "dropItem",
+        "dropItemTask",
+        "dayRewardPos",
+        "bloodRewardPos",
+        "bigWheelCell",
+        "cardMaxHoneLevel",
+        "ninjaIndex",
+        "shipMaster",
+        "ninjaSpeed",
+        "levelMark",
+        "monsterStyle",
+        "heroStyleBaseOn",
+        "createHeroIndex",
+        "bossPetIndex"
+      ],
+      "literalHits": [
+        "heroExp",
+        "itemExp"
+      ]
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "B",
+    "version": "8.1/13",
+    "filename": "word.json",
+    "path": "assets/metafile/word.json",
+    "logical": "assets/metafile/word.json",
+    "sha256": "fb11274f3aa56e2544059e48cee5fd10f57b53cfe7c74188ad8582e2b08bce8c",
+    "bytes": 2531,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 57,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "B",
+    "version": "8.1/13",
+    "filename": "ninjaNames.json",
+    "path": "assets/ninjaNames.json",
+    "logical": "assets/ninjaNames.json",
+    "sha256": "a248be44673ef9ab98ffaeb1348ced094dc48fccce5347794048aa2303261ef7",
+    "bytes": 18835,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 3,
+      "keys": [
+        "surnames",
+        "male",
+        "female"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "B",
+    "version": "8.1/13",
+    "filename": "libgame.so",
+    "path": "lib/arm64-v8a/libgame.so",
+    "logical": "lib/arm64-v8a/libgame.so",
+    "sha256": "99c7d2d37a69459799a9947af4f0a3ec4b5c8ea64a9ab11e202ae4aec062e3df",
+    "bytes": 17417864,
+    "method": "ZIP + ELF",
+    "fields": {
+      "heroSlots": 14051120,
+      "skill0": 14049936,
+      "atkGrowth": 14055424,
+      "defGrowth": 14055440,
+      "rebirthBasisCoefficient": 14055464,
+      "starStepEffect": 14055520,
+      "suitEffectInfo": 14051064,
+      "heroExp": -1,
+      "itemExp": -1
+    },
+    "status": "VERIFIED_CODE",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "com.pn.web-8.1.apk",
+    "path": "~/Bản tải về/com.pn.web-8.1.apk",
+    "logical": "C",
+    "sha256": "34ecc9fc70b5e9ef615f3df67ebe72457796ab1b22db457566bff4b30983d85b",
+    "bytes": 256727654,
+    "method": "local APK",
+    "fields": [
+      "ZIP"
+    ],
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "lang.json",
+    "path": "assets/lang/en-us/lang.json",
+    "logical": "assets/lang/en-us/lang.json",
+    "sha256": "46723871701d81ca63808fa1f8e0229597184d43ac4d70852bd8483317fc56c6",
+    "bytes": 743,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 16,
+      "keys": [
+        "一倍经验 : %i",
+        "上一页",
+        "下一页",
+        "不能出售已上阵的卡牌！！",
+        "不能出售已镶嵌的宝石！！",
+        "体术等级 :",
+        "增加体术 :",
+        "我的积分：%d",
+        "每%d小时产生%d%s收益",
+        "每%d小时产生%d金币收益",
+        "每小时产生%d%s收益",
+        "每小时产生%d金币收益",
+        "消耗%i张卡牌,提升经验%i,预计到%i级.",
+        "第%i名  %s",
+        "第0%i名   %s",
+        "页码：%i / %i"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "lang.json",
+    "path": "assets/lang/pt-br/lang.json",
+    "logical": "assets/lang/pt-br/lang.json",
+    "sha256": "46723871701d81ca63808fa1f8e0229597184d43ac4d70852bd8483317fc56c6",
+    "bytes": 743,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 16,
+      "keys": [
+        "一倍经验 : %i",
+        "上一页",
+        "下一页",
+        "不能出售已上阵的卡牌！！",
+        "不能出售已镶嵌的宝石！！",
+        "体术等级 :",
+        "增加体术 :",
+        "我的积分：%d",
+        "每%d小时产生%d%s收益",
+        "每%d小时产生%d金币收益",
+        "每小时产生%d%s收益",
+        "每小时产生%d金币收益",
+        "消耗%i张卡牌,提升经验%i,预计到%i级.",
+        "第%i名  %s",
+        "第0%i名   %s",
+        "页码：%i / %i"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "lang.json",
+    "path": "assets/lang/zh-cn/lang.json",
+    "logical": "assets/lang/zh-cn/lang.json",
+    "sha256": "46723871701d81ca63808fa1f8e0229597184d43ac4d70852bd8483317fc56c6",
+    "bytes": 743,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 16,
+      "keys": [
+        "一倍经验 : %i",
+        "上一页",
+        "下一页",
+        "不能出售已上阵的卡牌！！",
+        "不能出售已镶嵌的宝石！！",
+        "体术等级 :",
+        "增加体术 :",
+        "我的积分：%d",
+        "每%d小时产生%d%s收益",
+        "每%d小时产生%d金币收益",
+        "每小时产生%d%s收益",
+        "每小时产生%d金币收益",
+        "消耗%i张卡牌,提升经验%i,预计到%i级.",
+        "第%i名  %s",
+        "第0%i名   %s",
+        "页码：%i / %i"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "exchangeInfor.json",
+    "path": "assets/localization_EN/metafile/exchangeInfor.json",
+    "logical": "assets/localization_EN/metafile/exchangeInfor.json",
+    "sha256": "af833dcdd663667f8e3dcccd9d60856ab1acdb0f65d571fcb64bd50bdea4d9a0",
+    "bytes": 2279,
+    "method": "ZIP",
+    "fields": {
+      "root": "list",
+      "count": 2,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "gamebase.json",
+    "path": "assets/localization_EN/metafile/gamebase.json",
+    "logical": "assets/localization_EN/metafile/gamebase.json",
+    "sha256": "8ca92f7e44b7c28fcedc593585675e28a9d0d2bf37328f73eac7e7666640f1c2",
+    "bytes": 4038,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 23,
+      "keys": [
+        "exchange",
+        "enemyMoneyState",
+        "heroCardForces",
+        "heroExp_itemExp",
+        "wordNum",
+        "fontNum",
+        "starStr",
+        "fjtx",
+        "expCardID",
+        "dropItem",
+        "dropItemTask",
+        "dayRewardPos",
+        "bloodRewardPos",
+        "bigWheelCell",
+        "cardMaxHoneLevel",
+        "ninjaIndex",
+        "shipMaster",
+        "ninjaSpeed",
+        "levelMark",
+        "monsterStyle",
+        "heroStyleBaseOn",
+        "createHeroIndex",
+        "bossPetIndex"
+      ],
+      "literalHits": [
+        "heroExp",
+        "itemExp"
+      ]
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "word.json",
+    "path": "assets/localization_EN/metafile/word.json",
+    "logical": "assets/localization_EN/metafile/word.json",
+    "sha256": "1a9aeb58507fd6218a7f6f083fc1178160656ce91382025780ea989cffe10d15",
+    "bytes": 38494,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 350,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "exchangeInfor.json",
+    "path": "assets/localization_ID/metafile/exchangeInfor.json",
+    "logical": "assets/localization_ID/metafile/exchangeInfor.json",
+    "sha256": "286e9768894fc841f6e01d9ec178cb1ff75fb7957a6529cb3edc48f35a687b46",
+    "bytes": 2413,
+    "method": "ZIP",
+    "fields": {
+      "root": "list",
+      "count": 2,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "gamebase.json",
+    "path": "assets/localization_ID/metafile/gamebase.json",
+    "logical": "assets/localization_ID/metafile/gamebase.json",
+    "sha256": "46f80d44cb8aa6a967238259246654b906aa3b2e5f7b9f892cc1994dc3d35c0a",
+    "bytes": 4244,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 23,
+      "keys": [
+        "exchange",
+        "enemyMoneyState",
+        "heroCardForces",
+        "heroExp_itemExp",
+        "wordNum",
+        "fontNum",
+        "starStr",
+        "fjtx",
+        "expCardID",
+        "dropItem",
+        "dropItemTask",
+        "dayRewardPos",
+        "bloodRewardPos",
+        "bigWheelCell",
+        "cardMaxHoneLevel",
+        "ninjaIndex",
+        "shipMaster",
+        "ninjaSpeed",
+        "levelMark",
+        "monsterStyle",
+        "heroStyleBaseOn",
+        "createHeroIndex",
+        "bossPetIndex"
+      ],
+      "literalHits": [
+        "heroExp",
+        "itemExp"
+      ]
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "word.json",
+    "path": "assets/localization_ID/metafile/word.json",
+    "logical": "assets/localization_ID/metafile/word.json",
+    "sha256": "1a9aeb58507fd6218a7f6f083fc1178160656ce91382025780ea989cffe10d15",
+    "bytes": 38494,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 350,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "exchangeInfor.json",
+    "path": "assets/localization_VN/metafile/exchangeInfor.json",
+    "logical": "assets/localization_VN/metafile/exchangeInfor.json",
+    "sha256": "af833dcdd663667f8e3dcccd9d60856ab1acdb0f65d571fcb64bd50bdea4d9a0",
+    "bytes": 2279,
+    "method": "ZIP",
+    "fields": {
+      "root": "list",
+      "count": 2,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "gamebase.json",
+    "path": "assets/localization_VN/metafile/gamebase.json",
+    "logical": "assets/localization_VN/metafile/gamebase.json",
+    "sha256": "70bf0c7acdf3563b4624d0f3ca1dd24c3c8eba9dd6421b4d21c65fca076f0439",
+    "bytes": 4044,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 23,
+      "keys": [
+        "exchange",
+        "enemyMoneyState",
+        "heroCardForces",
+        "heroExp_itemExp",
+        "wordNum",
+        "fontNum",
+        "starStr",
+        "fjtx",
+        "expCardID",
+        "dropItem",
+        "dropItemTask",
+        "dayRewardPos",
+        "bloodRewardPos",
+        "bigWheelCell",
+        "cardMaxHoneLevel",
+        "ninjaIndex",
+        "shipMaster",
+        "ninjaSpeed",
+        "levelMark",
+        "monsterStyle",
+        "heroStyleBaseOn",
+        "createHeroIndex",
+        "bossPetIndex"
+      ],
+      "literalHits": [
+        "heroExp",
+        "itemExp"
+      ]
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "word.json",
+    "path": "assets/localization_VN/metafile/word.json",
+    "logical": "assets/localization_VN/metafile/word.json",
+    "sha256": "1a9aeb58507fd6218a7f6f083fc1178160656ce91382025780ea989cffe10d15",
+    "bytes": 38494,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 350,
+      "keys": [],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "ninjaNames.json",
+    "path": "assets/ninjaNames.json",
+    "logical": "assets/ninjaNames.json",
+    "sha256": "365b4d2af026a0fa986c2f53e95626055846f6b329f59e7ea95f3bdd8f1a2b29",
+    "bytes": 4309,
+    "method": "ZIP",
+    "fields": {
+      "root": "dict",
+      "count": 3,
+      "keys": [
+        "surnames",
+        "male",
+        "female"
+      ],
+      "literalHits": []
+    },
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "libgame.so",
+    "path": "lib/arm64-v8a/libgame.so",
+    "logical": "lib/arm64-v8a/libgame.so",
+    "sha256": "cdd88080fa3680c243db9353b4906e82a8a9a3f2ac56564cb09821b6e9191de0",
+    "bytes": 17503880,
+    "method": "ZIP + ELF",
+    "fields": {
+      "heroSlots": 14139376,
+      "skill0": 14138192,
+      "atkGrowth": 14143744,
+      "defGrowth": 14143760,
+      "rebirthBasisCoefficient": 14143784,
+      "starStepEffect": 14143840,
+      "suitEffectInfo": 14139320,
+      "heroExp": -1,
+      "itemExp": -1
+    },
+    "status": "VERIFIED_CODE",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "C",
+    "version": "8.1/13",
+    "filename": "resource_internal.lst",
+    "path": "assets/resource_internal.lst",
+    "logical": "assets/resource_internal.lst",
+    "sha256": "65b1aff49e7b899f3fbf49ca6f3f460d6ec20b01b96c4058141d5af712c314c2",
+    "bytes": 2251,
+    "method": "ZIP, original build paths omitted",
+    "fields": [
+      "md5",
+      "size",
+      "build path"
+    ],
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "P",
+    "version": "03.1",
+    "filename": "SKILL_IMPLEMENTATION_COVERAGE.json",
+    "path": "../phase03.1/SKILL_IMPLEMENTATION_COVERAGE.json",
+    "logical": "phase03.1/SKILL_IMPLEMENTATION_COVERAGE.json",
+    "sha256": "31151ecce1a9ea2be49da146d410a7904b8baccee54134d3b092f20900ab0296",
+    "bytes": 688114,
+    "method": "local phase",
+    "fields": [
+      "rows.status",
+      "owner",
+      "id",
+      "unlock"
+    ],
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "R",
+    "version": "00",
+    "filename": "DATA_SCHEMA.md",
+    "path": "../DATA_SCHEMA.md",
+    "logical": "DATA_SCHEMA.md",
+    "sha256": "5a191e2fc45be4827b902d103416109c17a23896755b153acc5ba91ad8580d56",
+    "bytes": 4384,
+    "method": "local phase",
+    "fields": [
+      "A/B baseline"
+    ],
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "R",
+    "version": "00",
+    "filename": "APK_INVENTORY.md",
+    "path": "../APK_INVENTORY.md",
+    "logical": "APK_INVENTORY.md",
+    "sha256": "31aa1c285aeb190897b7011735bc0cc095ee114112aa2a9ecc6ec6d02a773a87",
+    "bytes": 3257,
+    "method": "local phase",
+    "fields": [
+      "A/B baseline"
+    ],
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  },
+  {
+    "source": "R",
+    "version": "00",
+    "filename": "4fb8d0_ReturnBaseData_getCurrentLevelMaxHeroSlots.c",
+    "path": "../decompiled/4fb8d0_ReturnBaseData_getCurrentLevelMaxHeroSlots.c",
+    "logical": "decompiled/4fb8d0_ReturnBaseData_getCurrentLevelMaxHeroSlots.c",
+    "sha256": "4c88e6ed32616bada37f48680a6a92c6b51cd155763a536f5516afb7d4225376",
+    "bytes": 1246,
+    "method": "local phase",
+    "fields": [
+      "A/B baseline"
+    ],
+    "status": "VERIFIED_DATA",
+    "applicability_A": "comparison only",
+    "uncertainty": "static only, no runtime confirmation"
+  }
+]

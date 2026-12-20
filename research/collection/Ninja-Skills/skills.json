@@ -1,0 +1,140 @@
+[
+  {
+    "name": "Sakura",
+    "stars": 5,
+    "collection_atk": 133,
+    "collection_def": 170,
+    "third_icon": 45,
+    "info": "images/sakura.png",
+    "bonds": [
+      "Đội hình 5 sao, DEF +57%. Câu “more than 5 more than 5★ Ninja” không rõ ngưỡng.",
+      "Konoha Obito → DEF +52%",
+      "Vũ khí và giáp 5★ → DEF +55%",
+      "Tsunade → DEF +55%"
+    ],
+    "bond_image": "images/sakura_bond.png",
+    "skills": [
+      {
+        "slot": 1,
+        "title": "Enhanced Strength",
+        "rank": "A",
+        "level_shown": 1,
+        "effect": "If there is any repeat Ninja in enemy’s team during battle, increases own BP by 36%",
+        "vi": "Đội địch có ninja trùng lặp → tăng BP bản thân 36%.",
+        "A_candidate": "303/50012",
+        "source": "images/sakura_a.png"
+      },
+      {
+        "slot": 2,
+        "title": "Byakugo no Jutsu",
+        "rank": "A",
+        "level_shown": 30,
+        "effect": "After winning the battle, has 35% to recover the Ninja by 25% of initial BP",
+        "vi": "Sau khi thắng, 35% cơ hội hồi 25% BP ban đầu.",
+        "A_candidate": "303/50013",
+        "source": "images/sakura_b.png"
+      }
+    ]
+  },
+  {
+    "name": "Sasuke",
+    "stars": 4,
+    "collection_atk": 170,
+    "collection_def": 133,
+    "third_icon": 35,
+    "info": "images/sasuke.png",
+    "bonds": [
+      "Naruto → ATK +35%",
+      "Madara → ATK +35%",
+      "K. Sword → ATK +30%",
+      "Itachi → ATK +35%"
+    ],
+    "bond_image": "images/sasuke_bond.png",
+    "skills": [
+      {
+        "slot": 1,
+        "title": "Susanoo",
+        "rank": "B",
+        "level_shown": 1,
+        "effect": "During battle, has 11% to increase own BP by 60%. Reduces BP by 40% of remainder next turn.",
+        "vi": "11% cơ hội tăng BP bản thân 60%. Lượt sau giảm 40% phần BP còn lại theo mô tả.",
+        "A_candidate": "15/50024",
+        "source": "images/sasuke_a.png"
+      },
+      {
+        "slot": 2,
+        "title": "Kagutsuchi",
+        "rank": "B",
+        "level_shown": 30,
+        "effect": "During battle, has 18% to increase own BP by 16% of the current enemy",
+        "vi": "18% cơ hội tăng BP bản thân bằng 16% của đối thủ hiện tại.",
+        "A_candidate": "15/50109",
+        "source": "images/sasuke_b.png"
+      }
+    ]
+  },
+  {
+    "name": "Kiba",
+    "stars": 3,
+    "collection_atk": 117,
+    "collection_def": 88,
+    "third_icon": 13,
+    "info": "images/kiba.png",
+    "bonds": [
+      "Shino và Hinata → ATK +35%",
+      "Kurenai → ATK +35%",
+      "Akamaru → ATK +30%"
+    ],
+    "bond_image": "images/kiba_bond.png",
+    "skills": [
+      {
+        "slot": 1,
+        "title": "Garoga",
+        "rank": "C",
+        "level_shown": 1,
+        "effect": "During battle, has 17% to increase own BP by 15%",
+        "vi": "17% cơ hội tăng BP bản thân 15%.",
+        "A_candidate": "35/50126",
+        "source": "images/kiba_a.png"
+      }
+    ]
+  },
+  {
+    "name": "Mizuki",
+    "stars": 2,
+    "collection_atk": 78,
+    "collection_def": 104,
+    "third_icon": 9,
+    "info": "images/mizuki.png",
+    "bonds": [
+      "Naruto → DEF +30%",
+      "Iruka → DEF +20%"
+    ],
+    "bond_image": "images/mizuki_bond.png",
+    "skills": [
+      {
+        "slot": 1,
+        "title": "Power of Tiger",
+        "rank": "D",
+        "level_shown": 1,
+        "effect": "During battle, has 6% to increase own BP by 35%. Reduces BP by 25% of remainder next turn.",
+        "vi": "6% cơ hội tăng BP bản thân 35%. Lượt sau giảm 25% phần BP còn lại theo mô tả.",
+        "A_candidate": "11/50151",
+        "source": "images/mizuki_a.png"
+      }
+    ]
+  },
+  {
+    "name": "Konoha Genin",
+    "stars": 1,
+    "collection_atk": 90,
+    "collection_def": 68,
+    "third_icon": 5,
+    "info": "images/genin.png",
+    "bonds": [
+      "Iwa Genin, Sand Genin, Mist Genin và Cloud Genin → DEF +30%"
+    ],
+    "bond_image": "images/genin.png",
+    "skills": []
+  }
+]

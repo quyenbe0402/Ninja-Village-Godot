@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Battle Lab · 03.1</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><span class="mark">忍</span><div><small>NINJA VILLAGE &nbsp; / &nbsp; 03.1</small><h1>Battle Lab</h1></div><span id="status">Ngoại tuyến</span></header>
+<section id="setup">
+<div class="settings"><label>Seed<input id="seed" value="106" type="number" min="0" max="4294967295" step="1"></label>
+<label>Luật<select id="mode"><option value="strict">Strict · luật remake</option><option value="experimental">Experimental</option></select></label>
+<label class="inline"><input id="altar" type="checkbox" disabled>Bàn thờ ×1,2</label></div>
+<p style="font-size:13px;color:#b6bfce;margin:0 0 12px">Strict dùng bộ luật remake đã chọn. Quy tắc máy chủ chưa được xác minh.</p>
+<div id="teams"></div>
+<p id="error" role="alert"></p>
+<footer><button id="reset">Đội mẫu</button><button class="primary" id="go">Bắt đầu trận đấu &nbsp; ▶</button></footer>
+</section>
+<section id="play" hidden>
+<div class="columns"><div class="arena">
+<canvas width="720" height="1140" aria-label="Trận chiến"></canvas>
+<nav><button id="pause">Dừng</button><button id="speed">1×</button><button id="skip">Skip</button><button id="restart">Restart</button></nav>
+</div><aside>
+<div class="toolbar"><button id="back">‹ Đội hình</button><button id="logbtn">Nhật ký</button></div>
+<h2 id="title"></h2><p id="sub"></p><div id="issues"></div><small id="metrics"></small>
+<details id="details"><summary>Diễn biến trận đấu</summary><ol id="events"></ol>
+<details><summary>RNG và chỉ số</summary><pre id="raw"></pre></details></details>
+</aside></div>
+</section>
+</main><script src="data.js"></script><script src="core.js"></script><script src="stage.js"></script><script src="adapter.js"></script><script src="ui.js"></script></body></html>

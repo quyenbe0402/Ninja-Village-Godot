@@ -1,0 +1,50 @@
+stress progress 2000/10000
+stress progress 4000/10000
+stress progress 6000/10000
+stress progress 8000/10000
+stress progress 10000/10000
+{
+  "count": 10000,
+  "seedRange": {
+    "from": 100001,
+    "to": 110000
+  },
+  "results": {
+    "passed": 10000,
+    "failed": 0,
+    "historicalMutationDetected": 0,
+    "nonDeterministic": 0,
+    "statusConsumptionViolations": 0,
+    "triggerLoopViolations": 0,
+    "invalidTargetViolations": 0,
+    "duplicateActionViolations": 0,
+    "invalidInputViolations": 0,
+    "uniquenessViolations": 0
+  },
+  "failedSeeds": [],
+  "categories": {
+    "teamSizes": {
+      "1v1": 2000,
+      "3v3": 2000,
+      "5v5": 2000,
+      "2v5": 1000,
+      "8v3": 1000,
+      "5v1": 1000,
+      "12v8": 1000
+    },
+    "plainIdentity": 1665,
+    "scheduledScenarios": 5776,
+    "sameEngineReuse": 10000,
+    "invalidInputScenarios": 40000,
+    "modelB": 5000,
+    "evolutionStage": 1669,
+    "automaticScenarios": 4224,
+    "modelA": 5000,
+    "mixedImplicitExplicit": 1019,
+    "sameTeamDuplicate": 1667,
+    "crossTeamDuplicate": 1667,
+    "largerFormations": 2000,
+    "crossTeamIdPreReservation": 2313,
+    "intentionalExtraActionScenarios": 852
+  }
+}

@@ -1,0 +1,62 @@
+{"debt":false,"outcome":"allies_win","power":130,"rng":[{"raw":0,"limit":10000,"value":0}],"events":[{"kind":"round.start","round":1,"seq":1},{"kind":"skill.action.attempted","round":1,"side":"allies","unitId":"a","heroId":"a","skillId":21003,"phase":"during_battle","isTrigger":false,"depth":0,"copied":false,"extraAction":false,"extraActionReason":null,"seq":2},{"kind":"skill.experimental.start","skillId":21003,"type":0,"trigger":"during_battle","params":{"x":35,"y":30,"z":0},"assumptions":["EXPERIMENTAL: rule derived from skill_desc template text only"],"ambiguity":[],"seq":3},{"kind":"skill.experimental.roll","skillId":21003,"round":1,"chancePct":35,"success":true,"seq":4},{"kind":"skill.experimental.action","skillId":21003,"round":1,"target":"a","targetInstanceId":"a","op":"addPct","basis":"own_current","pct":30,"status":null,"before":100,"after":130,"aliveBefore":true,"aliveAfter":true,"delta":30,"statusesBefore":{},"statusesAfter":{},"seq":5},{"kind":"skill.action.result","round":1,"side":"allies","unitId":"a","heroId":"a","skillId":21003,"type":0,"phase":"during_battle","copied":false,"attempted":true,"triggered":true,"applied":true,"executed":true,"outcome":"applied","reason":null,"roll":{"chancePct":35,"success":true},"blockedBy":null,"isTrigger":false,"depth":0,"seq":6},{"kind":"round.end","round":1,"startSeq":1,"endSeq":6,"outcome":"allies_win","seq":7},{"kind":"battle.end","round":1,"outcome":"allies_win","winnerSide":"allies","seq":8}]}
+{"debt":true,"outcome":"allies_win","power":130,"rng":[{"raw":0,"limit":10000,"value":0}],"events":[{"kind":"round.start","round":1,"seq":1},{"kind":"unit.next_turn_debt","round":1,"target":"b","instanceId":"b","pct":100,"sourceSkillId":null,"sourceRound":null,"before":100,"after":0,"delta":-100,"applied":true,"seq":2},{"kind":"unit.death","round":1,"target":"b","targetUnitId":"b","targetInstanceId":"b","cause":"next_turn_debt","alive":false,"seq":3},{"kind":"skill.action.attempted","round":1,"side":"allies","unitId":"a","heroId":"a","skillId":21003,"phase":"during_battle","isTrigger":false,"depth":0,"copied":false,"extraAction":false,"extraActionReason":null,"seq":4},{"kind":"skill.experimental.start","skillId":21003,"type":0,"trigger":"during_battle","params":{"x":35,"y":30,"z":0},"assumptions":["EXPERIMENTAL: rule derived from skill_desc template text only"],"ambiguity":[],"seq":5},{"kind":"skill.experimental.roll","skillId":21003,"round":1,"chancePct":35,"success":true,"seq":6},{"kind":"skill.experimental.action","skillId":21003,"round":1,"target":"a","targetInstanceId":"a","op":"addPct","basis":"own_current","pct":30,"status":null,"before":100,"after":130,"aliveBefore":true,"aliveAfter":true,"delta":30,"statusesBefore":{},"statusesAfter":{},"seq":7},{"kind":"skill.action.result","round":1,"side":"allies","unitId":"a","heroId":"a","skillId":21003,"type":0,"phase":"during_battle","copied":false,"attempted":true,"triggered":true,"applied":true,"executed":true,"outcome":"applied","reason":null,"roll":{"chancePct":35,"success":true},"blockedBy":null,"isTrigger":false,"depth":0,"seq":8},{"kind":"round.end","round":1,"startSeq":1,"endSeq":8,"outcome":"allies_win","seq":9},{"kind":"battle.end","round":1,"outcome":"allies_win","winnerSide":"allies","seq":10}]}
+TAP version 13
+# Subtest: elimination before ordinary action: initial KO
+not ok 1 - elimination before ordinary action: initial KO
+  ---
+  duration_ms: 31.915159
+  type: 'test'
+  location: '/home/hieu/Dự án/Ninja-Village-Godot/research/phase03-c81/tests/round_start.test.mjs:5:33'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    1 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 1
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/phase03-c81/tests/round_start.test.mjs:10:9)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.start (node:internal/test_runner/test:1262:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17)
+  ...
+# Subtest: elimination before ordinary action: deferred debt
+not ok 2 - elimination before ordinary action: deferred debt
+  ---
+  duration_ms: 20.698507
+  type: 'test'
+  location: '/home/hieu/Dự án/Ninja-Village-Godot/research/phase03-c81/tests/round_start.test.mjs:5:33'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    1 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 1
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///home/hieu/D%E1%BB%B1%20%C3%A1n/Ninja-Village-Godot/research/phase03-c81/tests/round_start.test.mjs:10:9)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+    Test.run (node:internal/test_runner/test:1467:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 0
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 131.118178

@@ -1,0 +1,1 @@
+{"skin": "ProgressBarSkin", "elements": [{"tag": "Image", "id": "", "source": "track_pb_png", "rect": [0.0, 0.0, 0.0, 0.0]}, {"tag": "Image", "id": "thumb", "source": "thumb_pb_png", "rect": [0.0, 0.0, 0.0, 0.0]}, {"tag": "Label", "id": "labelDisplay", "source": "", "rect": [0.0, 0.0, 0.0, 0.0]}]}

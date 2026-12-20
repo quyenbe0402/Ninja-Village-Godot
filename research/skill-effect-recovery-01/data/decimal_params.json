@@ -1,0 +1,960 @@
+{
+  "count_ids": 77,
+  "ids": [
+    21037,
+    21057,
+    21109,
+    21224,
+    21237,
+    22000,
+    22035,
+    22036,
+    22037,
+    22041,
+    22042,
+    22043,
+    22044,
+    22045,
+    22046,
+    22047,
+    22048,
+    22049,
+    22050,
+    22051,
+    22052,
+    22053,
+    22054,
+    22055,
+    22056,
+    22057,
+    22059,
+    22061,
+    22062,
+    22064,
+    22074,
+    22092,
+    22098,
+    22119,
+    22120,
+    22121,
+    22122,
+    22123,
+    22124,
+    22125,
+    22126,
+    22127,
+    22128,
+    22129,
+    22130,
+    22131,
+    22132,
+    22134,
+    22137,
+    22138,
+    22140,
+    22141,
+    22142,
+    22143,
+    22144,
+    22145,
+    22146,
+    22154,
+    22155,
+    22156,
+    22157,
+    22158,
+    22159,
+    22160,
+    22161,
+    22207,
+    22211,
+    22213,
+    22215,
+    23003,
+    23060,
+    23063,
+    23075,
+    23149,
+    23217,
+    23221,
+    24144
+  ],
+  "fields": [
+    {
+      "skillId": 21037,
+      "field": "x",
+      "value": 9.5,
+      "type": 5,
+      "name": "Hirudora"
+    },
+    {
+      "skillId": 21057,
+      "field": "x",
+      "value": 9.5,
+      "type": 5,
+      "name": "Suika n. J."
+    },
+    {
+      "skillId": 21109,
+      "field": "x",
+      "value": 7.5,
+      "type": 10,
+      "name": "Kisei K. n."
+    },
+    {
+      "skillId": 21224,
+      "field": "x",
+      "value": 12.5,
+      "type": 5,
+      "name": "Kaido S."
+    },
+    {
+      "skillId": 21237,
+      "field": "y",
+      "value": 25.71,
+      "type": 1,
+      "name": "Kotoamatsukami"
+    },
+    {
+      "skillId": 22000,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Jukai K."
+    },
+    {
+      "skillId": 22000,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Jukai K."
+    },
+    {
+      "skillId": 22035,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Flying S."
+    },
+    {
+      "skillId": 22035,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Flying S."
+    },
+    {
+      "skillId": 22036,
+      "field": "x",
+      "value": 21.25,
+      "type": 14,
+      "name": "Suikodan n. J."
+    },
+    {
+      "skillId": 22036,
+      "field": "y",
+      "value": 76.5,
+      "type": 14,
+      "name": "Suikodan n. J."
+    },
+    {
+      "skillId": 22037,
+      "field": "z",
+      "value": 42.5,
+      "type": 5,
+      "name": "Hirudora"
+    },
+    {
+      "skillId": 22041,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Kami n. S."
+    },
+    {
+      "skillId": 22041,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Kami n. S."
+    },
+    {
+      "skillId": 22042,
+      "field": "x",
+      "value": 25.5,
+      "type": 1,
+      "name": "Spore J."
+    },
+    {
+      "skillId": 22042,
+      "field": "y",
+      "value": 21.86,
+      "type": 1,
+      "name": "Spore J."
+    },
+    {
+      "skillId": 22043,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Kaze n. Y."
+    },
+    {
+      "skillId": 22043,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Kaze n. Y."
+    },
+    {
+      "skillId": 22044,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Hiramekarei K."
+    },
+    {
+      "skillId": 22044,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Hiramekarei K."
+    },
+    {
+      "skillId": 22045,
+      "field": "z",
+      "value": 42.5,
+      "type": 5,
+      "name": "Guillotine D."
+    },
+    {
+      "skillId": 22046,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Renzoku B."
+    },
+    {
+      "skillId": 22046,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Renzoku B."
+    },
+    {
+      "skillId": 22047,
+      "field": "z",
+      "value": 42.5,
+      "type": 5,
+      "name": "Hyakki n. S."
+    },
+    {
+      "skillId": 22048,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Genkai H."
+    },
+    {
+      "skillId": 22048,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Genkai H."
+    },
+    {
+      "skillId": 22049,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Genkai H."
+    },
+    {
+      "skillId": 22049,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Genkai H."
+    },
+    {
+      "skillId": 22050,
+      "field": "x",
+      "value": 7.5,
+      "type": 10,
+      "name": "Joki B."
+    },
+    {
+      "skillId": 22051,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Gold D."
+    },
+    {
+      "skillId": 22051,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Gold D."
+    },
+    {
+      "skillId": 22052,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Nezumi K."
+    },
+    {
+      "skillId": 22052,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Nezumi K."
+    },
+    {
+      "skillId": 22053,
+      "field": "x",
+      "value": 29.75,
+      "type": 16,
+      "name": "Rinpungakure"
+    },
+    {
+      "skillId": 22054,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Raikiri"
+    },
+    {
+      "skillId": 22054,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Raikiri"
+    },
+    {
+      "skillId": 22055,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Rakurai"
+    },
+    {
+      "skillId": 22055,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Rakurai"
+    },
+    {
+      "skillId": 22056,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "E. S. S."
+    },
+    {
+      "skillId": 22056,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "E. S. S."
+    },
+    {
+      "skillId": 22057,
+      "field": "z",
+      "value": 42.5,
+      "type": 5,
+      "name": "Suika n. J."
+    },
+    {
+      "skillId": 22059,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "H. N. S."
+    },
+    {
+      "skillId": 22059,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "H. N. S."
+    },
+    {
+      "skillId": 22061,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Shiji H."
+    },
+    {
+      "skillId": 22062,
+      "field": "y",
+      "value": 25.5,
+      "type": 21,
+      "name": "Heart T."
+    },
+    {
+      "skillId": 22064,
+      "field": "x",
+      "value": 7.5,
+      "type": 10,
+      "name": "C0·Ultimate A."
+    },
+    {
+      "skillId": 22074,
+      "field": "y",
+      "value": 25.5,
+      "type": 21,
+      "name": "Healing J."
+    },
+    {
+      "skillId": 22092,
+      "field": "y",
+      "value": 25.5,
+      "type": 21,
+      "name": "Healing J."
+    },
+    {
+      "skillId": 22098,
+      "field": "x",
+      "value": 25.5,
+      "type": 1,
+      "name": "Sharingan"
+    },
+    {
+      "skillId": 22098,
+      "field": "y",
+      "value": 21.9,
+      "type": 1,
+      "name": "Sharingan"
+    },
+    {
+      "skillId": 22119,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Raiju T."
+    },
+    {
+      "skillId": 22119,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "Raiju T."
+    },
+    {
+      "skillId": 22120,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Raigo: S."
+    },
+    {
+      "skillId": 22120,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Raigo: S."
+    },
+    {
+      "skillId": 22121,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Suiro S."
+    },
+    {
+      "skillId": 22121,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Suiro S."
+    },
+    {
+      "skillId": 22122,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Asa K."
+    },
+    {
+      "skillId": 22122,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "Asa K."
+    },
+    {
+      "skillId": 22123,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Great W."
+    },
+    {
+      "skillId": 22123,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Great W."
+    },
+    {
+      "skillId": 22124,
+      "field": "x",
+      "value": 21.25,
+      "type": 14,
+      "name": "Paper C."
+    },
+    {
+      "skillId": 22124,
+      "field": "y",
+      "value": 76.5,
+      "type": 14,
+      "name": "Paper C."
+    },
+    {
+      "skillId": 22125,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Mayfly"
+    },
+    {
+      "skillId": 22126,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Daijurin n. J."
+    },
+    {
+      "skillId": 22127,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Deadly W. B."
+    },
+    {
+      "skillId": 22127,
+      "field": "y",
+      "value": 10.93,
+      "type": 13,
+      "name": "Deadly W. B."
+    },
+    {
+      "skillId": 22128,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Heavy a."
+    },
+    {
+      "skillId": 22128,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Heavy a."
+    },
+    {
+      "skillId": 22129,
+      "field": "x",
+      "value": 25.5,
+      "type": 1,
+      "name": "Double L."
+    },
+    {
+      "skillId": 22129,
+      "field": "y",
+      "value": 21.9,
+      "type": 1,
+      "name": "Double L."
+    },
+    {
+      "skillId": 22130,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "8-Sword S."
+    },
+    {
+      "skillId": 22130,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "8-Sword S."
+    },
+    {
+      "skillId": 22131,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Hakugeki"
+    },
+    {
+      "skillId": 22131,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "Hakugeki"
+    },
+    {
+      "skillId": 22132,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Kaen H."
+    },
+    {
+      "skillId": 22132,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "Kaen H."
+    },
+    {
+      "skillId": 22134,
+      "field": "x",
+      "value": 25.5,
+      "type": 1,
+      "name": "Keijugan n. J."
+    },
+    {
+      "skillId": 22134,
+      "field": "y",
+      "value": 21.86,
+      "type": 1,
+      "name": "Keijugan n. J."
+    },
+    {
+      "skillId": 22137,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Bug B."
+    },
+    {
+      "skillId": 22137,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Bug B."
+    },
+    {
+      "skillId": 22138,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Chidori"
+    },
+    {
+      "skillId": 22140,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Water S."
+    },
+    {
+      "skillId": 22141,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "T. A. S."
+    },
+    {
+      "skillId": 22141,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "T. A. S."
+    },
+    {
+      "skillId": 22142,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Gosuiwan n. J."
+    },
+    {
+      "skillId": 22143,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Kokuu n. J."
+    },
+    {
+      "skillId": 22143,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Kokuu n. J."
+    },
+    {
+      "skillId": 22144,
+      "field": "x",
+      "value": 25.5,
+      "type": 1,
+      "name": "Suizetsusan"
+    },
+    {
+      "skillId": 22144,
+      "field": "y",
+      "value": 21.86,
+      "type": 1,
+      "name": "Suizetsusan"
+    },
+    {
+      "skillId": 22145,
+      "field": "y",
+      "value": 25.5,
+      "type": 21,
+      "name": "Immortally"
+    },
+    {
+      "skillId": 22146,
+      "field": "x",
+      "value": 29.75,
+      "type": 22,
+      "name": "FALSE D."
+    },
+    {
+      "skillId": 22146,
+      "field": "y",
+      "value": 59.5,
+      "type": 22,
+      "name": "FALSE D."
+    },
+    {
+      "skillId": 22154,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "C4·Karura"
+    },
+    {
+      "skillId": 22154,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "C4·Karura"
+    },
+    {
+      "skillId": 22155,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Rasenshuriken"
+    },
+    {
+      "skillId": 22155,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Rasenshuriken"
+    },
+    {
+      "skillId": 22156,
+      "field": "x",
+      "value": 25.5,
+      "type": 1,
+      "name": "Kagutsuchi"
+    },
+    {
+      "skillId": 22156,
+      "field": "y",
+      "value": 21.86,
+      "type": 1,
+      "name": "Kagutsuchi"
+    },
+    {
+      "skillId": 22157,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Kusa B."
+    },
+    {
+      "skillId": 22157,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Kusa B."
+    },
+    {
+      "skillId": 22158,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Sawarabi n. M."
+    },
+    {
+      "skillId": 22158,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Sawarabi n. M."
+    },
+    {
+      "skillId": 22159,
+      "field": "x",
+      "value": 21.25,
+      "type": 14,
+      "name": "Water M."
+    },
+    {
+      "skillId": 22159,
+      "field": "y",
+      "value": 76.5,
+      "type": 14,
+      "name": "Water M."
+    },
+    {
+      "skillId": 22160,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Shakugaryugan"
+    },
+    {
+      "skillId": 22160,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Shakugaryugan"
+    },
+    {
+      "skillId": 22161,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Mizurappa"
+    },
+    {
+      "skillId": 22161,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "Mizurappa"
+    },
+    {
+      "skillId": 22207,
+      "field": "x",
+      "value": 29.75,
+      "type": 2,
+      "name": "Ice S."
+    },
+    {
+      "skillId": 22207,
+      "field": "y",
+      "value": 59.5,
+      "type": 2,
+      "name": "Ice S."
+    },
+    {
+      "skillId": 22211,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Ikkaku H."
+    },
+    {
+      "skillId": 22211,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "Ikkaku H."
+    },
+    {
+      "skillId": 22213,
+      "field": "x",
+      "value": 29.75,
+      "type": 16,
+      "name": "Ice L."
+    },
+    {
+      "skillId": 22215,
+      "field": "x",
+      "value": 25.5,
+      "type": 13,
+      "name": "Haryu M."
+    },
+    {
+      "skillId": 23003,
+      "field": "x",
+      "value": 25.5,
+      "type": 0,
+      "name": "Shin S."
+    },
+    {
+      "skillId": 23003,
+      "field": "y",
+      "value": 21.86,
+      "type": 0,
+      "name": "Shin S."
+    },
+    {
+      "skillId": 23060,
+      "field": "x",
+      "value": 24.5,
+      "type": 22,
+      "name": "Bluntsword S."
+    },
+    {
+      "skillId": 23063,
+      "field": "x",
+      "value": 24.5,
+      "type": 2,
+      "name": "10 P. C."
+    },
+    {
+      "skillId": 23075,
+      "field": "x",
+      "value": 17.5,
+      "type": 21,
+      "name": "Healing J."
+    },
+    {
+      "skillId": 23149,
+      "field": "x",
+      "value": 24.5,
+      "type": 22,
+      "name": "Silent K."
+    },
+    {
+      "skillId": 23217,
+      "field": "x",
+      "value": 21.25,
+      "type": 7,
+      "name": "Lariat"
+    },
+    {
+      "skillId": 23217,
+      "field": "y",
+      "value": 25.5,
+      "type": 7,
+      "name": "Lariat"
+    },
+    {
+      "skillId": 23221,
+      "field": "x",
+      "value": 21.25,
+      "type": 14,
+      "name": "Kajugan n. J."
+    },
+    {
+      "skillId": 23221,
+      "field": "y",
+      "value": 76.5,
+      "type": 14,
+      "name": "Kajugan n. J."
+    },
+    {
+      "skillId": 24144,
+      "field": "y",
+      "value": 25.71,
+      "type": 1,
+      "name": "Suizetsusan"
+    }
+  ],
+  "client_behavior": "getCardJsonByInt 0x5299dc casts JSON real to int (trunc toward zero); getSkill formats with \"%i\""
+}

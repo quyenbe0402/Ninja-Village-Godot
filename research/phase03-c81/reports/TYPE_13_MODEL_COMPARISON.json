@@ -1,0 +1,1211 @@
+{
+  "schema": "skill-effect-recovery-02/type-13-model-comparison/v1",
+  "generatedAt": "2026-12-19T05:30:26.945Z",
+  "evidencePolicy": "Both models are EXPERIMENTAL_ONLY hypotheses. No original battle formula is verified; STRICT remains UNSUPPORTED.",
+  "defaultModel": "B",
+  "stats": {
+    "directType13Count": 63,
+    "allYPositive": true,
+    "allZZero": true,
+    "x": {
+      "min": 16,
+      "max": 35
+    },
+    "y": {
+      "min": 7,
+      "max": 19
+    },
+    "z": {
+      "min": 0,
+      "max": 0
+    },
+    "displayArgs": [
+      "x",
+      "y",
+      "y"
+    ],
+    "modelA": {
+      "enemyReductionSource": "y",
+      "all63UseY": true,
+      "equalScenarioEnemyMinusSelfTotal": -7433.700000000002
+    },
+    "modelB": {
+      "enemyReductionSource": "z (current default)",
+      "all63UseZ": true,
+      "equalScenarioEnemyDeltaTotal": 0
+    }
+  },
+  "mandatorySkill21004": {
+    "skillId": 21004,
+    "x": 35,
+    "y": 15,
+    "z": 0,
+    "scenarios": [
+      {
+        "name": "equal_1000_1000",
+        "self": 1000,
+        "enemy": 1000,
+        "modelA": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 1150,
+          "enemyAfter": 850,
+          "selfDelta": 150,
+          "enemyDelta": -150,
+          "reductionPct": 15,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        },
+        "modelB": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 1150,
+          "enemyAfter": 1000,
+          "selfDelta": 150,
+          "enemyDelta": 0,
+          "reductionPct": 0,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        }
+      },
+      {
+        "name": "self_lower_500_1500",
+        "self": 500,
+        "enemy": 1500,
+        "modelA": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 575,
+          "enemyAfter": 1275,
+          "selfDelta": 75,
+          "enemyDelta": -225,
+          "reductionPct": 15,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        },
+        "modelB": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 575,
+          "enemyAfter": 1500,
+          "selfDelta": 75,
+          "enemyDelta": 0,
+          "reductionPct": 0,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        }
+      },
+      {
+        "name": "self_higher_1500_500",
+        "self": 1500,
+        "enemy": 500,
+        "modelA": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 1725,
+          "enemyAfter": 425,
+          "selfDelta": 225,
+          "enemyDelta": -75,
+          "reductionPct": 15,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        },
+        "modelB": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 1725,
+          "enemyAfter": 500,
+          "selfDelta": 225,
+          "enemyDelta": 0,
+          "reductionPct": 0,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        }
+      }
+    ]
+  },
+  "selectedSkills": [
+    {
+      "skillId": 21004,
+      "name": "Koka S.",
+      "x": 35,
+      "y": 15,
+      "z": 0,
+      "displayArgs": [
+        "x",
+        "y",
+        "y"
+      ],
+      "equal": {
+        "input": {
+          "self": 1000,
+          "enemy": 1000
+        },
+        "modelA": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 1150,
+          "enemyAfter": 850,
+          "selfDelta": 150,
+          "enemyDelta": -150,
+          "reductionPct": 15,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        },
+        "modelB": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 1150,
+          "enemyAfter": 1000,
+          "selfDelta": 150,
+          "enemyDelta": 0,
+          "reductionPct": 0,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        }
+      },
+      "differenceEnemyPowerAtEqual": -150
+    },
+    {
+      "skillId": 21005,
+      "name": "Koka S.",
+      "x": 16,
+      "y": 7,
+      "z": 0,
+      "displayArgs": [
+        "x",
+        "y",
+        "y"
+      ],
+      "equal": {
+        "input": {
+          "self": 1000,
+          "enemy": 1000
+        },
+        "modelA": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 1070,
+          "enemyAfter": 930,
+          "selfDelta": 70,
+          "enemyDelta": -70,
+          "reductionPct": 7,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        },
+        "modelB": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 1070,
+          "enemyAfter": 1000,
+          "selfDelta": 70,
+          "enemyDelta": 0,
+          "reductionPct": 0,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        }
+      },
+      "differenceEnemyPowerAtEqual": -70
+    },
+    {
+      "skillId": 23700,
+      "name": "Mokuryu n. J.",
+      "x": 30,
+      "y": 14,
+      "z": 0,
+      "displayArgs": [
+        "x",
+        "y",
+        "y"
+      ],
+      "equal": {
+        "input": {
+          "self": 1000,
+          "enemy": 1000
+        },
+        "modelA": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 1140,
+          "enemyAfter": 860,
+          "selfDelta": 140,
+          "enemyDelta": -140,
+          "reductionPct": 14,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        },
+        "modelB": {
+          "status": "EXPERIMENTAL_ONLY",
+          "outcome": "applied",
+          "selfAfter": 1140,
+          "enemyAfter": 1000,
+          "selfDelta": 140,
+          "enemyDelta": 0,
+          "reductionPct": 0,
+          "ambiguity": [
+            "type 13: display x,y,y vs MODEL A(y)/MODEL B(z); original battle rule unknown"
+          ]
+        }
+      },
+      "differenceEnemyPowerAtEqual": -140
+    }
+  ],
+  "all63EqualScenario": [
+    {
+      "skillId": 21004,
+      "x": 35,
+      "y": 15,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1150,
+        "enemyAfter": 850
+      },
+      "modelB": {
+        "selfAfter": 1150,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -150
+    },
+    {
+      "skillId": 21005,
+      "x": 16,
+      "y": 7,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1070,
+        "enemyAfter": 930
+      },
+      "modelB": {
+        "selfAfter": 1070,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -70
+    },
+    {
+      "skillId": 21020,
+      "x": 27,
+      "y": 12,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1120,
+        "enemyAfter": 880
+      },
+      "modelB": {
+        "selfAfter": 1120,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -120
+    },
+    {
+      "skillId": 21021,
+      "x": 28,
+      "y": 13,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1130,
+        "enemyAfter": 870
+      },
+      "modelB": {
+        "selfAfter": 1130,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -130
+    },
+    {
+      "skillId": 21024,
+      "x": 30,
+      "y": 13,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1130,
+        "enemyAfter": 870
+      },
+      "modelB": {
+        "selfAfter": 1130,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -130
+    },
+    {
+      "skillId": 21035,
+      "x": 23,
+      "y": 10,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1100,
+        "enemyAfter": 900
+      },
+      "modelB": {
+        "selfAfter": 1100,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -100
+    },
+    {
+      "skillId": 21044,
+      "x": 24,
+      "y": 9,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1090,
+        "enemyAfter": 910
+      },
+      "modelB": {
+        "selfAfter": 1090,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -90
+    },
+    {
+      "skillId": 21046,
+      "x": 22,
+      "y": 11,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1110,
+        "enemyAfter": 890
+      },
+      "modelB": {
+        "selfAfter": 1110,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -110
+    },
+    {
+      "skillId": 21048,
+      "x": 24,
+      "y": 10,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1100,
+        "enemyAfter": 900
+      },
+      "modelB": {
+        "selfAfter": 1100,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -100
+    },
+    {
+      "skillId": 21049,
+      "x": 24,
+      "y": 10,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1100,
+        "enemyAfter": 900
+      },
+      "modelB": {
+        "selfAfter": 1100,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -100
+    },
+    {
+      "skillId": 21051,
+      "x": 23,
+      "y": 10,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1100,
+        "enemyAfter": 900
+      },
+      "modelB": {
+        "selfAfter": 1100,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -100
+    },
+    {
+      "skillId": 21054,
+      "x": 23,
+      "y": 11,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1110,
+        "enemyAfter": 890
+      },
+      "modelB": {
+        "selfAfter": 1110,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -110
+    },
+    {
+      "skillId": 21059,
+      "x": 22,
+      "y": 9,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1090,
+        "enemyAfter": 910
+      },
+      "modelB": {
+        "selfAfter": 1090,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -90
+    },
+    {
+      "skillId": 21061,
+      "x": 24,
+      "y": 10,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1100,
+        "enemyAfter": 900
+      },
+      "modelB": {
+        "selfAfter": 1100,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -100
+    },
+    {
+      "skillId": 21065,
+      "x": 17,
+      "y": 9,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1090,
+        "enemyAfter": 910
+      },
+      "modelB": {
+        "selfAfter": 1090,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -90
+    },
+    {
+      "skillId": 21079,
+      "x": 17,
+      "y": 8,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1080,
+        "enemyAfter": 920
+      },
+      "modelB": {
+        "selfAfter": 1080,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -80
+    },
+    {
+      "skillId": 21081,
+      "x": 19,
+      "y": 9,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1090,
+        "enemyAfter": 910
+      },
+      "modelB": {
+        "selfAfter": 1090,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -90
+    },
+    {
+      "skillId": 21090,
+      "x": 17,
+      "y": 9,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1090,
+        "enemyAfter": 910
+      },
+      "modelB": {
+        "selfAfter": 1090,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -90
+    },
+    {
+      "skillId": 21095,
+      "x": 17,
+      "y": 8,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1080,
+        "enemyAfter": 920
+      },
+      "modelB": {
+        "selfAfter": 1080,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -80
+    },
+    {
+      "skillId": 21097,
+      "x": 19,
+      "y": 9,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1090,
+        "enemyAfter": 910
+      },
+      "modelB": {
+        "selfAfter": 1090,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -90
+    },
+    {
+      "skillId": 21100,
+      "x": 18,
+      "y": 7,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1070,
+        "enemyAfter": 930
+      },
+      "modelB": {
+        "selfAfter": 1070,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -70
+    },
+    {
+      "skillId": 21111,
+      "x": 17,
+      "y": 9,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1090,
+        "enemyAfter": 910
+      },
+      "modelB": {
+        "selfAfter": 1090,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -90
+    },
+    {
+      "skillId": 21125,
+      "x": 23,
+      "y": 10,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1100,
+        "enemyAfter": 900
+      },
+      "modelB": {
+        "selfAfter": 1100,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -100
+    },
+    {
+      "skillId": 21127,
+      "x": 24,
+      "y": 11,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1110,
+        "enemyAfter": 890
+      },
+      "modelB": {
+        "selfAfter": 1110,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -110
+    },
+    {
+      "skillId": 21204,
+      "x": 30,
+      "y": 13,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1130,
+        "enemyAfter": 870
+      },
+      "modelB": {
+        "selfAfter": 1130,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -130
+    },
+    {
+      "skillId": 21215,
+      "x": 24,
+      "y": 10,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1100,
+        "enemyAfter": 900
+      },
+      "modelB": {
+        "selfAfter": 1100,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -100
+    },
+    {
+      "skillId": 21222,
+      "x": 33,
+      "y": 13,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1130,
+        "enemyAfter": 870
+      },
+      "modelB": {
+        "selfAfter": 1130,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -130
+    },
+    {
+      "skillId": 21228,
+      "x": 27,
+      "y": 11,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1110,
+        "enemyAfter": 890
+      },
+      "modelB": {
+        "selfAfter": 1110,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -110
+    },
+    {
+      "skillId": 21244,
+      "x": 32,
+      "y": 14,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1140,
+        "enemyAfter": 860
+      },
+      "modelB": {
+        "selfAfter": 1140,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -140
+    },
+    {
+      "skillId": 21245,
+      "x": 33,
+      "y": 14,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1140,
+        "enemyAfter": 860
+      },
+      "modelB": {
+        "selfAfter": 1140,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -140
+    },
+    {
+      "skillId": 21259,
+      "x": 18,
+      "y": 8,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1080,
+        "enemyAfter": 920
+      },
+      "modelB": {
+        "selfAfter": 1080,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -80
+    },
+    {
+      "skillId": 21261,
+      "x": 33,
+      "y": 14,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1140,
+        "enemyAfter": 860
+      },
+      "modelB": {
+        "selfAfter": 1140,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -140
+    },
+    {
+      "skillId": 21296,
+      "x": 35,
+      "y": 15,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1150,
+        "enemyAfter": 850
+      },
+      "modelB": {
+        "selfAfter": 1150,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -150
+    },
+    {
+      "skillId": 21302,
+      "x": 35,
+      "y": 15,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1150,
+        "enemyAfter": 850
+      },
+      "modelB": {
+        "selfAfter": 1150,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -150
+    },
+    {
+      "skillId": 21320,
+      "x": 30,
+      "y": 13,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1130,
+        "enemyAfter": 870
+      },
+      "modelB": {
+        "selfAfter": 1130,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -130
+    },
+    {
+      "skillId": 21323,
+      "x": 35,
+      "y": 18,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1180,
+        "enemyAfter": 820
+      },
+      "modelB": {
+        "selfAfter": 1180,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -180
+    },
+    {
+      "skillId": 21327,
+      "x": 35,
+      "y": 15,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1150,
+        "enemyAfter": 850
+      },
+      "modelB": {
+        "selfAfter": 1150,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -150
+    },
+    {
+      "skillId": 21337,
+      "x": 30,
+      "y": 15,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1150,
+        "enemyAfter": 850
+      },
+      "modelB": {
+        "selfAfter": 1150,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -150
+    },
+    {
+      "skillId": 21341,
+      "x": 35,
+      "y": 19,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1190,
+        "enemyAfter": 810
+      },
+      "modelB": {
+        "selfAfter": 1190,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -190
+    },
+    {
+      "skillId": 21343,
+      "x": 35,
+      "y": 18,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1180,
+        "enemyAfter": 820
+      },
+      "modelB": {
+        "selfAfter": 1180,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -180
+    },
+    {
+      "skillId": 21372,
+      "x": 35,
+      "y": 16,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1160,
+        "enemyAfter": 840
+      },
+      "modelB": {
+        "selfAfter": 1160,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -160
+    },
+    {
+      "skillId": 21373,
+      "x": 35,
+      "y": 18,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1180,
+        "enemyAfter": 820
+      },
+      "modelB": {
+        "selfAfter": 1180,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -180
+    },
+    {
+      "skillId": 21700,
+      "x": 35,
+      "y": 18,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1180,
+        "enemyAfter": 820
+      },
+      "modelB": {
+        "selfAfter": 1180,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -180
+    },
+    {
+      "skillId": 22020,
+      "x": 30,
+      "y": 15,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1150,
+        "enemyAfter": 850
+      },
+      "modelB": {
+        "selfAfter": 1150,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -150
+    },
+    {
+      "skillId": 22024,
+      "x": 35,
+      "y": 15,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1150,
+        "enemyAfter": 850
+      },
+      "modelB": {
+        "selfAfter": 1150,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -150
+    },
+    {
+      "skillId": 22035,
+      "x": 25.5,
+      "y": 10.93,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 890.7
+      },
+      "modelB": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -109.29999999999995
+    },
+    {
+      "skillId": 22044,
+      "x": 25.5,
+      "y": 10.93,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 890.7
+      },
+      "modelB": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -109.29999999999995
+    },
+    {
+      "skillId": 22046,
+      "x": 25.5,
+      "y": 10.93,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 890.7
+      },
+      "modelB": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -109.29999999999995
+    },
+    {
+      "skillId": 22048,
+      "x": 25.5,
+      "y": 10.93,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 890.7
+      },
+      "modelB": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -109.29999999999995
+    },
+    {
+      "skillId": 22049,
+      "x": 25.5,
+      "y": 10.93,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 890.7
+      },
+      "modelB": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -109.29999999999995
+    },
+    {
+      "skillId": 22051,
+      "x": 25.5,
+      "y": 10.93,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 890.7
+      },
+      "modelB": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -109.29999999999995
+    },
+    {
+      "skillId": 22054,
+      "x": 25.5,
+      "y": 10.93,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 890.7
+      },
+      "modelB": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -109.29999999999995
+    },
+    {
+      "skillId": 22059,
+      "x": 25.5,
+      "y": 10.93,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 890.7
+      },
+      "modelB": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -109.29999999999995
+    },
+    {
+      "skillId": 22061,
+      "x": 25.5,
+      "y": 13,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1130,
+        "enemyAfter": 870
+      },
+      "modelB": {
+        "selfAfter": 1130,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -130
+    },
+    {
+      "skillId": 22125,
+      "x": 25.5,
+      "y": 11,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1110,
+        "enemyAfter": 890
+      },
+      "modelB": {
+        "selfAfter": 1110,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -110
+    },
+    {
+      "skillId": 22127,
+      "x": 25.5,
+      "y": 10.93,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 890.7
+      },
+      "modelB": {
+        "selfAfter": 1109.3,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -109.29999999999995
+    },
+    {
+      "skillId": 22215,
+      "x": 25.5,
+      "y": 11,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1110,
+        "enemyAfter": 890
+      },
+      "modelB": {
+        "selfAfter": 1110,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -110
+    },
+    {
+      "skillId": 23065,
+      "x": 21,
+      "y": 10,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1100,
+        "enemyAfter": 900
+      },
+      "modelB": {
+        "selfAfter": 1100,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -100
+    },
+    {
+      "skillId": 23090,
+      "x": 21,
+      "y": 9,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1090,
+        "enemyAfter": 910
+      },
+      "modelB": {
+        "selfAfter": 1090,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -90
+    },
+    {
+      "skillId": 23097,
+      "x": 21,
+      "y": 9,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1090,
+        "enemyAfter": 910
+      },
+      "modelB": {
+        "selfAfter": 1090,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -90
+    },
+    {
+      "skillId": 23259,
+      "x": 23,
+      "y": 10,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1100,
+        "enemyAfter": 900
+      },
+      "modelB": {
+        "selfAfter": 1100,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -100
+    },
+    {
+      "skillId": 23261,
+      "x": 28,
+      "y": 12,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1120,
+        "enemyAfter": 880
+      },
+      "modelB": {
+        "selfAfter": 1120,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -120
+    },
+    {
+      "skillId": 23700,
+      "x": 30,
+      "y": 14,
+      "z": 0,
+      "modelA": {
+        "selfAfter": 1140,
+        "enemyAfter": 860
+      },
+      "modelB": {
+        "selfAfter": 1140,
+        "enemyAfter": 1000
+      },
+      "differenceEnemyPower": -140
+    }
+  ]
+}

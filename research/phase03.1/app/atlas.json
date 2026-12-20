@@ -1,0 +1,1632 @@
+{
+  "sprites": {
+    "1": {
+      "name": "Leaf Genin",
+      "element": 1,
+      "head": "n_1",
+      "body": "n_1"
+    },
+    "2": {
+      "name": "Rock Genin",
+      "element": 2,
+      "head": "n_2",
+      "body": "n_2"
+    },
+    "3": {
+      "name": "Sand Genin",
+      "element": 3,
+      "head": "n_3",
+      "body": "n_3"
+    },
+    "4": {
+      "name": "Mist Genin",
+      "element": 4,
+      "head": "n_4",
+      "body": "n_4"
+    },
+    "5": {
+      "name": "Cloud Genin",
+      "element": 5,
+      "head": "n_5",
+      "body": "n_5"
+    },
+    "6": {
+      "name": "Iruka Umino",
+      "element": 1,
+      "head": "n_6",
+      "body": "n_6"
+    },
+    "7": {
+      "name": "Ino Yamanaka",
+      "element": 4,
+      "head": "n_7",
+      "body": "n_7"
+    },
+    "8": {
+      "name": "Akamaru",
+      "element": 2,
+      "head": "n_8",
+      "body": "n_8"
+    },
+    "9": {
+      "name": "Yahiko",
+      "element": 3,
+      "head": "n_9",
+      "body": "n_9"
+    },
+    "10": {
+      "name": "Kuromaru",
+      "element": 1,
+      "head": "n_10",
+      "body": "n_10"
+    },
+    "11": {
+      "name": "Mizuki",
+      "element": 1,
+      "head": "n_11",
+      "body": "n_11"
+    },
+    "12": {
+      "name": "Ghost Brothers: Meizu",
+      "element": 3,
+      "head": "n_12",
+      "body": "n_12"
+    },
+    "13": {
+      "name": "Ghost Brothers: Gozu",
+      "element": 3,
+      "head": "n_13",
+      "body": "n_13"
+    },
+    "15": {
+      "name": "Sasuke Uchiha",
+      "element": 1,
+      "head": "n_15",
+      "body": "n_15"
+    },
+    "16": {
+      "name": "Hozuki Suigetsu",
+      "element": 2,
+      "head": "n_16",
+      "body": "n_16"
+    },
+    "17": {
+      "name": "Jugo",
+      "element": 2,
+      "head": "n_17",
+      "body": "n_17"
+    },
+    "18": {
+      "name": "Kurenai Yuhi",
+      "element": 2,
+      "head": "n_18",
+      "body": "n_18"
+    },
+    "19": {
+      "name": "Gaara",
+      "element": 5,
+      "head": "n_19",
+      "body": "n_19"
+    },
+    "20": {
+      "name": "Neji Hyuga",
+      "element": 2,
+      "head": "n_20",
+      "body": "n_20"
+    },
+    "21": {
+      "name": "Naruto Uzumaki",
+      "element": 2,
+      "head": "n_21",
+      "body": "n_21"
+    },
+    "22": {
+      "name": "Sakura Haruno",
+      "element": 3,
+      "head": "n_22",
+      "body": "n_22"
+    },
+    "23": {
+      "name": "Karin",
+      "element": 4,
+      "head": "n_23",
+      "body": "n_23"
+    },
+    "24": {
+      "name": "Sai",
+      "element": 2,
+      "head": "n_24",
+      "body": "n_24"
+    },
+    "25": {
+      "name": "Kankuro",
+      "element": 2,
+      "head": "n_25",
+      "body": "n_25"
+    },
+    "26": {
+      "name": "Ao",
+      "element": 3,
+      "head": "n_26",
+      "body": "n_26"
+    },
+    "27": {
+      "name": "Darui",
+      "element": 4,
+      "head": "n_27",
+      "body": "n_27"
+    },
+    "28": {
+      "name": "Anko Mitarashi",
+      "element": 5,
+      "head": "n_28",
+      "body": "n_28"
+    },
+    "29": {
+      "name": "Rin Nohara",
+      "element": 4,
+      "head": "n_29",
+      "body": "n_29"
+    },
+    "30": {
+      "name": "Homura Mitokado",
+      "element": 1,
+      "head": "n_30",
+      "body": "n_30"
+    },
+    "31": {
+      "name": "Koharu Utatane",
+      "element": 5,
+      "head": "n_31",
+      "body": "n_31"
+    },
+    "32": {
+      "name": "Temari",
+      "element": 2,
+      "head": "n_32",
+      "body": "n_32"
+    },
+    "33": {
+      "name": "Shikamaru Nara",
+      "element": 5,
+      "head": "n_33",
+      "body": "n_33"
+    },
+    "34": {
+      "name": "Choji Akimichi",
+      "element": 5,
+      "head": "n_34",
+      "body": "n_34"
+    },
+    "35": {
+      "name": "Kiba Inuzuka",
+      "element": 2,
+      "head": "n_35",
+      "body": "n_35"
+    },
+    "36": {
+      "name": "Hinata Hyuga",
+      "element": 2,
+      "head": "n_36",
+      "body": "n_36"
+    },
+    "37": {
+      "name": "Rock Lee",
+      "element": 1,
+      "head": "n_37",
+      "body": "n_37"
+    },
+    "38": {
+      "name": "Shino Aburame",
+      "element": 2,
+      "head": "n_38",
+      "body": "n_38"
+    },
+    "39": {
+      "name": "Haku",
+      "element": 3,
+      "head": "n_39",
+      "body": "n_39"
+    },
+    "40": {
+      "name": "Tenten",
+      "element": 1,
+      "head": "n_40",
+      "body": "n_40"
+    },
+    "41": {
+      "name": "Nono Yakushi",
+      "element": 3,
+      "head": "n_41",
+      "body": "n_41"
+    },
+    "42": {
+      "name": "Hiashi Hyuga",
+      "element": 5,
+      "head": "n_42",
+      "body": "n_42"
+    },
+    "43": {
+      "name": "Shin",
+      "element": 1,
+      "head": "n_43",
+      "body": "n_43"
+    },
+    "44": {
+      "name": "Shizune",
+      "element": 3,
+      "head": "n_44",
+      "body": "n_44"
+    },
+    "45": {
+      "name": "Inoichi Yamanaka",
+      "element": 4,
+      "head": "n_45",
+      "body": "n_45"
+    },
+    "46": {
+      "name": "Shikaku Nara",
+      "element": 5,
+      "head": "n_46",
+      "body": "n_46"
+    },
+    "47": {
+      "name": "Choza Akimichi",
+      "element": 5,
+      "head": "n_47",
+      "body": "n_47"
+    },
+    "48": {
+      "name": "Fugaku Uchiha",
+      "element": 1,
+      "head": "n_48",
+      "body": "n_48"
+    },
+    "49": {
+      "name": "Mikoto Uchiha",
+      "element": 1,
+      "head": "n_49",
+      "body": "n_49"
+    },
+    "50": {
+      "name": "Hizashi Hyuga",
+      "element": 3,
+      "head": "n_50",
+      "body": "n_50"
+    },
+    "51": {
+      "name": "Dan Kato",
+      "element": 2,
+      "head": "n_51",
+      "body": "n_51"
+    },
+    "52": {
+      "name": "Yoshino Nara",
+      "element": 5,
+      "head": "n_52",
+      "body": "n_52"
+    },
+    "53": {
+      "name": "Hana Inuzuka",
+      "element": 3,
+      "head": "n_53",
+      "body": "n_53"
+    },
+    "54": {
+      "name": "Tsume Inuzuka",
+      "element": 1,
+      "head": "n_54",
+      "body": "n_54"
+    },
+    "55": {
+      "name": "Aoba Yamashiro",
+      "element": 1,
+      "head": "n_55",
+      "body": "n_55"
+    },
+    "56": {
+      "name": "Raido Namiashi",
+      "element": 4,
+      "head": "n_56",
+      "body": "n_56"
+    },
+    "57": {
+      "name": "Genma Shiranui",
+      "element": 2,
+      "head": "n_57",
+      "body": "n_57"
+    },
+    "58": {
+      "name": "Ebisu",
+      "element": 1,
+      "head": "n_58",
+      "body": "n_58"
+    },
+    "59": {
+      "name": "Kidomaru",
+      "element": 1,
+      "head": "n_59",
+      "body": "n_59"
+    },
+    "60": {
+      "name": "Sakon and Ukon",
+      "element": 3,
+      "head": "n_60",
+      "body": "n_60"
+    },
+    "61": {
+      "name": "Tayuya",
+      "element": 4,
+      "head": "n_61",
+      "body": "n_61"
+    },
+    "62": {
+      "name": "Jirobo",
+      "element": 5,
+      "head": "n_62",
+      "body": "n_62"
+    },
+    "63": {
+      "name": "White-Zetsu",
+      "element": 1,
+      "head": "n_63",
+      "body": "n_63"
+    },
+    "64": {
+      "name": "Leaf Jonin",
+      "element": 1,
+      "head": "n_64",
+      "body": "n_64"
+    },
+    "65": {
+      "name": "Rock Jonin",
+      "element": 2,
+      "head": "n_65",
+      "body": "n_65"
+    },
+    "66": {
+      "name": "Sand Jonin",
+      "element": 3,
+      "head": "n_66",
+      "body": "n_66"
+    },
+    "67": {
+      "name": "Mist Jonin",
+      "element": 0,
+      "head": "n_67",
+      "body": "n_67"
+    },
+    "68": {
+      "name": "Cloud Jonin",
+      "element": 5,
+      "head": "n_68",
+      "body": "n_68"
+    },
+    "69": {
+      "name": "Kakashi Hatake",
+      "element": 4,
+      "head": "n_69",
+      "body": "n_69"
+    },
+    "70": {
+      "name": "Asuma Sarutobi",
+      "element": 2,
+      "head": "n_70",
+      "body": "n_70"
+    },
+    "71": {
+      "name": "Kisame Hoshigaki",
+      "element": 3,
+      "head": "n_71",
+      "body": "n_71"
+    },
+    "72": {
+      "name": "Might Guy",
+      "element": 1,
+      "head": "n_72",
+      "body": "n_72"
+    },
+    "73": {
+      "name": "Zabuza Momochi",
+      "element": 3,
+      "head": "n_73",
+      "body": "n_73"
+    },
+    "74": {
+      "name": "Pain",
+      "element": 4,
+      "head": "n_74",
+      "body": "n_74"
+    },
+    "75": {
+      "name": "Konan",
+      "element": 1,
+      "head": "n_75",
+      "body": "n_75"
+    },
+    "76": {
+      "name": "Zetsu",
+      "element": 5,
+      "head": "n_76",
+      "body": "n_76"
+    },
+    "77": {
+      "name": "Yamato",
+      "element": 5,
+      "head": "n_77",
+      "body": "n_77"
+    },
+    "78": {
+      "name": "Baki",
+      "element": 2,
+      "head": "n_78",
+      "body": "n_78"
+    },
+    "79": {
+      "name": "Chiyo",
+      "element": 2,
+      "head": "n_79",
+      "body": "n_79"
+    },
+    "80": {
+      "name": "Chojuro",
+      "element": 3,
+      "head": "n_80",
+      "body": "n_80"
+    },
+    "81": {
+      "name": "Lightning A",
+      "element": 4,
+      "head": "n_81",
+      "body": "n_81"
+    },
+    "82": {
+      "name": "Killer B",
+      "element": 4,
+      "head": "n_82",
+      "body": "n_82"
+    },
+    "83": {
+      "name": "Kabuto Yakushi",
+      "element": 3,
+      "head": "n_83",
+      "body": "n_83"
+    },
+    "84": {
+      "name": "Kimimaro",
+      "element": 2,
+      "head": "n_84",
+      "body": "n_84"
+    },
+    "85": {
+      "name": "Sasori",
+      "element": 2,
+      "head": "n_85",
+      "body": "n_85"
+    },
+    "86": {
+      "name": "Deidara",
+      "element": 5,
+      "head": "n_86",
+      "body": "n_86"
+    },
+    "87": {
+      "name": "Hidan",
+      "element": 4,
+      "head": "n_87",
+      "body": "n_87"
+    },
+    "88": {
+      "name": "Kakuzu",
+      "element": 5,
+      "head": "n_88",
+      "body": "n_88"
+    },
+    "89": {
+      "name": "Kushina Uzumaki",
+      "element": 1,
+      "head": "n_89",
+      "body": "n_89"
+    },
+    "90": {
+      "name": "Mu",
+      "element": 5,
+      "head": "n_90",
+      "body": "n_90"
+    },
+    "91": {
+      "name": "Second Mizukage",
+      "element": 3,
+      "head": "n_91",
+      "body": "n_91"
+    },
+    "92": {
+      "name": "Fourth Kazekage",
+      "element": 2,
+      "head": "n_92",
+      "body": "n_92"
+    },
+    "93": {
+      "name": "Onoki",
+      "element": 5,
+      "head": "n_93",
+      "body": "n_93"
+    },
+    "94": {
+      "name": "Yugito Nii",
+      "element": 4,
+      "head": "n_94",
+      "body": "n_94"
+    },
+    "95": {
+      "name": "Yagura",
+      "element": 3,
+      "head": "n_95",
+      "body": "n_95"
+    },
+    "96": {
+      "name": "Roshi",
+      "element": 1,
+      "head": "n_96",
+      "body": "n_96"
+    },
+    "97": {
+      "name": "Han",
+      "element": 2,
+      "head": "n_97",
+      "body": "n_97"
+    },
+    "98": {
+      "name": "Utakata",
+      "element": 3,
+      "head": "n_98",
+      "body": "n_98"
+    },
+    "99": {
+      "name": "Fu",
+      "element": 4,
+      "head": "n_99",
+      "body": "n_99"
+    },
+    "100": {
+      "name": "Sakumo Hatake",
+      "element": 4,
+      "head": "n_100",
+      "body": "n_100"
+    },
+    "101": {
+      "name": "Shibi Aburame",
+      "element": 3,
+      "head": "n_101",
+      "body": "n_101"
+    },
+    "102": {
+      "name": "Ameyuri Ringo",
+      "element": 4,
+      "head": "n_102",
+      "body": "n_102"
+    },
+    "103": {
+      "name": "Kushimaru Kuriarare",
+      "element": 5,
+      "head": "n_103",
+      "body": "n_103"
+    },
+    "104": {
+      "name": "Mangetsu Hozuki",
+      "element": 3,
+      "head": "n_104",
+      "body": "n_104"
+    },
+    "105": {
+      "name": "Jinpachi Munashi",
+      "element": 2,
+      "head": "n_105",
+      "body": "n_105"
+    },
+    "106": {
+      "name": "Fuguki Suikazan",
+      "element": 1,
+      "head": "n_106",
+      "body": "n_106"
+    },
+    "107": {
+      "name": "Jinin Akebino",
+      "element": 5,
+      "head": "n_107",
+      "body": "n_107"
+    },
+    "108": {
+      "name": "Hashirama Senju",
+      "element": 5,
+      "head": "n_108",
+      "body": "n_108"
+    },
+    "109": {
+      "name": "Tobirama Senju",
+      "element": 3,
+      "head": "n_109",
+      "body": "n_109"
+    },
+    "110": {
+      "name": "Minato Namikaze",
+      "element": 2,
+      "head": "n_110",
+      "body": "n_110"
+    },
+    "111": {
+      "name": "Jiraiya",
+      "element": 2,
+      "head": "n_111",
+      "body": "n_111"
+    },
+    "112": {
+      "name": "Itachi Uchiha",
+      "element": 1,
+      "head": "n_112",
+      "body": "n_112"
+    },
+    "113": {
+      "name": "Orochimaru",
+      "element": 1,
+      "head": "n_113",
+      "body": "n_113"
+    },
+    "114": {
+      "name": "Tsunade Senju",
+      "element": 5,
+      "head": "n_114",
+      "body": "n_114"
+    },
+    "115": {
+      "name": "Hiruzen Sarutobi",
+      "element": 5,
+      "head": "n_115",
+      "body": "n_115"
+    },
+    "116": {
+      "name": "Obito Uchiha",
+      "element": 4,
+      "head": "n_116",
+      "body": "n_116"
+    },
+    "117": {
+      "name": "Nagato Uzumaki",
+      "element": 4,
+      "head": "n_117",
+      "body": "n_117"
+    },
+    "118": {
+      "name": "Danzo Shimura",
+      "element": 2,
+      "head": "n_118",
+      "body": "n_118"
+    },
+    "119": {
+      "name": "Mei Terumi",
+      "element": 3,
+      "head": "n_119",
+      "body": "n_119"
+    },
+    "120": {
+      "name": "Hanzo",
+      "element": 3,
+      "head": "n_120",
+      "body": "n_120"
+    },
+    "121": {
+      "name": "Madara Uchiha",
+      "element": 1,
+      "head": "n_121",
+      "body": "n_121"
+    },
+    "122": {
+      "name": "Third Raikage",
+      "element": 4,
+      "head": "n_122",
+      "body": "n_122"
+    },
+    "123": {
+      "name": "Orochi-Kabuto",
+      "element": 1,
+      "head": "n_123",
+      "body": "n_123"
+    },
+    "124": {
+      "name": "Masked Man",
+      "element": 2,
+      "head": "n_124",
+      "body": "n_124"
+    },
+    "125": {
+      "name": "Ten-Tails Jinchuriki",
+      "element": 2,
+      "head": "n_125",
+      "body": "n_125"
+    },
+    "126": {
+      "name": "Kurama-Naruto",
+      "element": 1,
+      "head": "n_126",
+      "body": "n_126"
+    },
+    "127": {
+      "name": "Kinkaku",
+      "element": 5,
+      "head": "n_127",
+      "body": "n_127"
+    },
+    "128": {
+      "name": "Ginkaku",
+      "element": 5,
+      "head": "n_128",
+      "body": "n_128"
+    },
+    "129": {
+      "name": "Susanoo-Sasuke",
+      "element": 2,
+      "head": "n_129",
+      "body": "n_129"
+    },
+    "130": {
+      "name": "Sage-Hashirama",
+      "element": 1,
+      "head": "n_130",
+      "body": "n_130"
+    },
+    "131": {
+      "name": "Kurama-Minato",
+      "element": 1,
+      "head": "n_131",
+      "body": "n_131"
+    },
+    "132": {
+      "name": "Sage-Jiraiya",
+      "element": 2,
+      "head": "n_132",
+      "body": "n_132"
+    },
+    "133": {
+      "name": "Reincarnated Itachi",
+      "element": 1,
+      "head": "n_133",
+      "body": "n_133"
+    },
+    "134": {
+      "name": "Juin-Sasuke",
+      "element": 1,
+      "head": "n_134",
+      "body": "n_134"
+    },
+    "135": {
+      "name": "Six Paths Madara",
+      "element": 1,
+      "head": "n_135",
+      "body": "n_135"
+    },
+    "136": {
+      "name": "Guy of Eight Gates",
+      "element": 5,
+      "head": "n_136",
+      "body": "n_136"
+    },
+    "137": {
+      "name": "White Snake Orochimaru",
+      "element": 2,
+      "head": "n_137",
+      "body": "n_137"
+    },
+    "138": {
+      "name": "Leaf Obito",
+      "element": 1,
+      "head": "n_138",
+      "body": "n_138"
+    },
+    "139": {
+      "name": "Kamui Kakashi",
+      "element": 4,
+      "head": "n_139",
+      "body": "n_139"
+    },
+    "140": {
+      "name": "Six Paths Pain",
+      "element": 4,
+      "head": "n_140",
+      "body": "n_140"
+    },
+    "141": {
+      "name": "Rinne-Nagato",
+      "element": 4,
+      "head": "n_141",
+      "body": "n_141"
+    },
+    "142": {
+      "name": "Magatama-Rinne Susuke",
+      "element": 4,
+      "head": "n_142",
+      "body": "n_142"
+    },
+    "143": {
+      "name": "Sage Body Naruto",
+      "element": 1,
+      "head": "n_143",
+      "body": "n_143"
+    },
+    "144": {
+      "name": "The Sage of Six Paths",
+      "element": 2,
+      "head": "n_144",
+      "body": "n_144"
+    },
+    "145": {
+      "name": "Kaguya Otsutsuki",
+      "element": 1,
+      "head": "n_145",
+      "body": "n_145"
+    },
+    "146": {
+      "name": "Indra Otsutsuki",
+      "element": 2,
+      "head": "n_146",
+      "body": "n_146"
+    },
+    "147": {
+      "name": "Asura Otsutsuki",
+      "element": 1,
+      "head": "n_147",
+      "body": "n_147"
+    },
+    "148": {
+      "name": "Hamura Otsutsuki",
+      "element": 1,
+      "head": "n_148",
+      "body": "n_148"
+    },
+    "149": {
+      "name": "Toneri Otsutsuki",
+      "element": 3,
+      "head": "n_149",
+      "body": "n_149"
+    },
+    "150": {
+      "name": "Kazekage-Gaara",
+      "element": 5,
+      "head": "n_150",
+      "body": "n_150"
+    },
+    "151": {
+      "name": "Unsealed Sakura",
+      "element": 3,
+      "head": "n_151",
+      "body": "n_151"
+    },
+    "152": {
+      "name": "Anbu-Zabuza",
+      "element": 3,
+      "head": "n_152",
+      "body": "n_152"
+    },
+    "153": {
+      "name": "Monster-Kisame",
+      "element": 3,
+      "head": "n_153",
+      "body": "n_153"
+    },
+    "154": {
+      "name": "FIFA-Naruto",
+      "element": 1,
+      "head": "n_154",
+      "body": "n_154"
+    },
+    "155": {
+      "name": "Christmas Ninja",
+      "element": 6,
+      "head": "n_155",
+      "body": "n_155"
+    },
+    "156": {
+      "name": "Shisui Uchiha",
+      "element": 1,
+      "head": "n_156",
+      "body": "n_156"
+    },
+    "157": {
+      "name": "Izuna Uchiha",
+      "element": 1,
+      "head": "n_157",
+      "body": "n_157"
+    },
+    "158": {
+      "name": "Tajima Uchiha",
+      "element": 1,
+      "head": "n_158",
+      "body": "n_158"
+    },
+    "159": {
+      "name": "Butsuma Senju",
+      "element": 1,
+      "head": "n_159",
+      "body": "n_159"
+    },
+    "160": {
+      "name": "Worldly Hashirama",
+      "element": 1,
+      "head": "n_160",
+      "body": "n_160"
+    },
+    "161": {
+      "name": "Worldly Tobirama",
+      "element": 3,
+      "head": "n_161",
+      "body": "n_161"
+    },
+    "162": {
+      "name": "Worldly Sarutobi",
+      "element": 5,
+      "head": "n_162",
+      "body": "n_162"
+    },
+    "163": {
+      "name": "Worldly Minato",
+      "element": 2,
+      "head": "n_163",
+      "body": "n_163"
+    },
+    "164": {
+      "name": "Worldly Sasori",
+      "element": 5,
+      "head": "n_164",
+      "body": "n_164"
+    },
+    "165": {
+      "name": "Worldly Chiyo",
+      "element": 2,
+      "head": "n_165",
+      "body": "n_165"
+    },
+    "166": {
+      "name": "Worldly Asuma",
+      "element": 2,
+      "head": "n_166",
+      "body": "n_166"
+    },
+    "167": {
+      "name": "Juin-Kimimaro",
+      "element": 2,
+      "head": "n_167",
+      "body": "n_167"
+    },
+    "168": {
+      "name": "Juin-Jugo",
+      "element": 4,
+      "head": "n_168",
+      "body": "n_168"
+    },
+    "169": {
+      "name": "Fukasaku",
+      "element": 1,
+      "head": "n_169",
+      "body": "n_169"
+    },
+    "170": {
+      "name": "Shima",
+      "element": 1,
+      "head": "n_170",
+      "body": "n_170"
+    },
+    "171": {
+      "name": "Manda",
+      "element": 4,
+      "head": "n_171",
+      "body": "n_171"
+    },
+    "172": {
+      "name": "Katsuyu",
+      "element": 5,
+      "head": "n_172",
+      "body": "n_172"
+    },
+    "173": {
+      "name": "Enma",
+      "element": 5,
+      "head": "n_173",
+      "body": "n_173"
+    },
+    "174": {
+      "name": "Gamabunta",
+      "element": 1,
+      "head": "n_174",
+      "body": "n_174"
+    },
+    "175": {
+      "name": "Gamahiro",
+      "element": 2,
+      "head": "n_175",
+      "body": "n_175"
+    },
+    "176": {
+      "name": "Gamaken",
+      "element": 3,
+      "head": "n_176",
+      "body": "n_176"
+    },
+    "200": {
+      "name": "Gamamaru",
+      "element": 2,
+      "head": "n_200",
+      "body": "n_200"
+    },
+    "201": {
+      "name": "Sage-Naruto",
+      "element": 2,
+      "head": "n_201",
+      "body": "n_201"
+    },
+    "202": {
+      "name": "Hundreds of Healings Tsunade",
+      "element": 5,
+      "head": "n_202",
+      "body": "n_202"
+    },
+    "203": {
+      "name": "Hokage Naruto",
+      "element": 2,
+      "head": "n_203",
+      "body": "n_203"
+    },
+    "204": {
+      "name": "Hundreds of Healings Sakura",
+      "element": 5,
+      "head": "n_204",
+      "body": "n_204"
+    },
+    "205": {
+      "name": "Leaf Sasuke",
+      "element": 4,
+      "head": "n_205",
+      "body": "n_205"
+    },
+    "206": {
+      "name": "Hokage Kakashi",
+      "element": 4,
+      "head": "n_206",
+      "body": "n_206"
+    },
+    "207": {
+      "name": "Spring Festival Ninja",
+      "element": 1,
+      "head": "n_207",
+      "body": "n_207"
+    },
+    "208": {
+      "name": "Susanoo-Itachi",
+      "element": 1,
+      "head": "n_208",
+      "body": "n_208"
+    },
+    "209": {
+      "name": "Worldly Madara",
+      "element": 1,
+      "head": "",
+      "body": ""
+    },
+    "301": {
+      "name": "Naruto Uzumaki",
+      "element": 2,
+      "head": "n_301",
+      "body": "n_301"
+    },
+    "302": {
+      "name": "Sasuke Uchiha",
+      "element": 4,
+      "head": "n_302",
+      "body": "n_302"
+    },
+    "303": {
+      "name": "Sakura Haruno",
+      "element": 5,
+      "head": "n_303",
+      "body": "n_303"
+    },
+    "304": {
+      "name": "Gaara",
+      "element": 5,
+      "head": "n_304",
+      "body": "n_304"
+    },
+    "999": {
+      "name": "Black-Zetsu",
+      "element": 5,
+      "head": "n_999",
+      "body": "n_999"
+    },
+    "800": {
+      "name": "Guard of Mount Myoboku",
+      "element": 5,
+      "head": "",
+      "body": ""
+    },
+    "801": {
+      "name": "Genin of Mount Myoboku",
+      "element": 5,
+      "head": "",
+      "body": ""
+    },
+    "802": {
+      "name": "Chunin of Mount Myoboku",
+      "element": 5,
+      "head": "",
+      "body": ""
+    },
+    "803": {
+      "name": "Jonin of Mount Myoboku",
+      "element": 5,
+      "head": "",
+      "body": ""
+    },
+    "804": {
+      "name": "Supernin of Mount Myoboku",
+      "element": 5,
+      "head": "",
+      "body": ""
+    },
+    "805": {
+      "name": "Kagenin of Mount Myoboku",
+      "element": 6,
+      "head": "",
+      "body": ""
+    },
+    "806": {
+      "name": "Sage of Mount Myoboku",
+      "element": 6,
+      "head": "",
+      "body": ""
+    },
+    "807": {
+      "name": "Guard of Ryuchi Cave",
+      "element": 4,
+      "head": "",
+      "body": ""
+    },
+    "808": {
+      "name": "Genin of Ryuchi Cave",
+      "element": 4,
+      "head": "",
+      "body": ""
+    },
+    "809": {
+      "name": "Chunin of Ryuchi Cave",
+      "element": 4,
+      "head": "",
+      "body": ""
+    },
+    "810": {
+      "name": "Jonin of Ryuchi Cave",
+      "element": 4,
+      "head": "",
+      "body": ""
+    },
+    "811": {
+      "name": "Supernin of Ryuchi Cave",
+      "element": 4,
+      "head": "",
+      "body": ""
+    },
+    "812": {
+      "name": "Kagenin of Ryuchi Cave",
+      "element": 6,
+      "head": "",
+      "body": ""
+    },
+    "813": {
+      "name": "Sage of Ryuchi Cave",
+      "element": 6,
+      "head": "",
+      "body": ""
+    },
+    "814": {
+      "name": "Guard of Shikkotsu Woods",
+      "element": 3,
+      "head": "",
+      "body": ""
+    },
+    "815": {
+      "name": "Genin of Shikkotsu Woods",
+      "element": 3,
+      "head": "",
+      "body": ""
+    },
+    "816": {
+      "name": "Chunin of Shikkotsu Woods",
+      "element": 3,
+      "head": "",
+      "body": ""
+    },
+    "817": {
+      "name": "Jonin of Shikkotsu Woods",
+      "element": 3,
+      "head": "",
+      "body": ""
+    },
+    "818": {
+      "name": "Supernin of Shikkotsu Woods",
+      "element": 3,
+      "head": "",
+      "body": ""
+    },
+    "819": {
+      "name": "Kagenin of Shikkotsu Woods",
+      "element": 6,
+      "head": "",
+      "body": ""
+    },
+    "820": {
+      "name": "Sage of Shikkotsu Woods",
+      "element": 6,
+      "head": "",
+      "body": ""
+    }
+  },
+  "sheets": {
+    "40001_play": {
+      "w": 416,
+      "h": 301,
+      "cols": 4,
+      "pivot": [
+        9,
+        11
+      ],
+      "count": 61,
+      "fps": 30,
+      "duration": 2.033333333333333,
+      "anchor": [
+        195.0,
+        145.0
+      ],
+      "perPage": 24,
+      "pages": [
+        "40001_play_0",
+        "40001_play_1",
+        "40001_play_2"
+      ]
+    },
+    "40002_play": {
+      "w": 115,
+      "h": 246,
+      "cols": 17,
+      "pivot": [
+        2,
+        3
+      ],
+      "count": 60,
+      "fps": 30,
+      "duration": 2,
+      "anchor": [
+        55.0,
+        120.0
+      ],
+      "perPage": 136,
+      "pages": [
+        "40002_play_0"
+      ]
+    },
+    "40007_play": {
+      "w": 187,
+      "h": 190,
+      "cols": 10,
+      "pivot": [
+        -36,
+        -4
+      ],
+      "count": 30,
+      "fps": 30,
+      "duration": 1,
+      "anchor": [
+        180.0,
+        180.0
+      ],
+      "perPage": 100,
+      "pages": [
+        "40007_play_0"
+      ]
+    },
+    "40009_play": {
+      "w": 1540,
+      "h": 236,
+      "cols": 1,
+      "pivot": [
+        622,
+        28
+      ],
+      "count": 58,
+      "fps": 30,
+      "duration": 1.9333333333333333,
+      "anchor": [
+        400.0,
+        150.0
+      ],
+      "perPage": 8,
+      "pages": [
+        "40009_play_0",
+        "40009_play_1",
+        "40009_play_2",
+        "40009_play_3",
+        "40009_play_4",
+        "40009_play_5",
+        "40009_play_6",
+        "40009_play_7"
+      ]
+    },
+    "cloud_play": {
+      "w": 324,
+      "h": 269,
+      "cols": 6,
+      "pivot": [
+        2,
+        -25
+      ],
+      "count": 20,
+      "fps": 30,
+      "duration": 0.6666666666666666,
+      "anchor": [
+        130.0,
+        130.0
+      ],
+      "perPage": 42,
+      "pages": [
+        "cloud_play_0"
+      ]
+    },
+    "fight_play": {
+      "w": 369,
+      "h": 357,
+      "cols": 5,
+      "pivot": [
+        -18,
+        -2
+      ],
+      "count": 20,
+      "fps": 24,
+      "duration": 0.8333333333333334,
+      "anchor": [
+        200.0,
+        200.0
+      ],
+      "perPage": 25,
+      "pages": [
+        "fight_play_0"
+      ]
+    },
+    "fire_play": {
+      "w": 186,
+      "h": 248,
+      "cols": 11,
+      "pivot": [
+        2,
+        3
+      ],
+      "count": 14,
+      "fps": 24,
+      "duration": 0.5833333333333334,
+      "anchor": [
+        93.0,
+        124.0
+      ],
+      "perPage": 88,
+      "pages": [
+        "fire_play_0"
+      ]
+    },
+    "50006_play": {
+      "w": 274,
+      "h": 269,
+      "cols": 7,
+      "pivot": [
+        3,
+        -6
+      ],
+      "count": 33,
+      "fps": 30,
+      "duration": 1.1,
+      "anchor": [
+        150.0,
+        150.0
+      ],
+      "perPage": 49,
+      "pages": [
+        "50006_play_0"
+      ]
+    },
+    "50015_play": {
+      "w": 670,
+      "h": 670,
+      "cols": 3,
+      "pivot": [
+        144,
+        141
+      ],
+      "count": 36,
+      "fps": 30,
+      "duration": 1.2,
+      "anchor": [
+        140.0,
+        140.0
+      ],
+      "perPage": 9,
+      "pages": [
+        "50015_play_0",
+        "50015_play_1",
+        "50015_play_2",
+        "50015_play_3"
+      ]
+    },
+    "50020_play": {
+      "w": 414,
+      "h": 308,
+      "cols": 4,
+      "pivot": [
+        2,
+        -23
+      ],
+      "count": 33,
+      "fps": 30,
+      "duration": 1.1,
+      "anchor": [
+        200.0,
+        165.0
+      ],
+      "perPage": 24,
+      "pages": [
+        "50020_play_0",
+        "50020_play_1"
+      ]
+    },
+    "50024_play": {
+      "w": 447,
+      "h": 435,
+      "cols": 4,
+      "pivot": [
+        -2,
+        -2
+      ],
+      "count": 36,
+      "fps": 30,
+      "duration": 1.2,
+      "anchor": [
+        35.5,
+        36.5
+      ],
+      "perPage": 16,
+      "pages": [
+        "50024_play_0",
+        "50024_play_1",
+        "50024_play_2"
+      ]
+    },
+    "50051_play": {
+      "w": 304,
+      "h": 330,
+      "cols": 6,
+      "pivot": [
+        2,
+        -12
+      ],
+      "count": 34,
+      "fps": 30,
+      "duration": 1.1333333333333333,
+      "anchor": [
+        150.0,
+        175.0
+      ],
+      "perPage": 36,
+      "pages": [
+        "50051_play_0"
+      ]
+    },
+    "50055_play": {
+      "w": 168,
+      "h": 279,
+      "cols": 12,
+      "pivot": [
+        -24,
+        -3
+      ],
+      "count": 32,
+      "fps": 30,
+      "duration": 1.0666666666666667,
+      "anchor": [
+        125.0,
+        200.0
+      ],
+      "perPage": 84,
+      "pages": [
+        "50055_play_0"
+      ]
+    },
+    "50114_play": {
+      "w": 380,
+      "h": 352,
+      "cols": 5,
+      "pivot": [
+        2,
+        2
+      ],
+      "count": 32,
+      "fps": 30,
+      "duration": 1.0666666666666667,
+      "anchor": [
+        180.0,
+        190.0
+      ],
+      "perPage": 25,
+      "pages": [
+        "50114_play_0",
+        "50114_play_1"
+      ]
+    },
+    "50116_play": {
+      "w": 267,
+      "h": 263,
+      "cols": 7,
+      "pivot": [
+        -3,
+        -6
+      ],
+      "count": 36,
+      "fps": 30,
+      "duration": 1.2,
+      "anchor": [
+        150.0,
+        150.0
+      ],
+      "perPage": 49,
+      "pages": [
+        "50116_play_0"
+      ]
+    },
+    "skill_release_play": {
+      "w": 324,
+      "h": 394,
+      "cols": 6,
+      "pivot": [
+        2,
+        2
+      ],
+      "count": 32,
+      "fps": 30,
+      "duration": 1.0666666666666667,
+      "anchor": [
+        162.0,
+        197.0
+      ],
+      "perPage": 30,
+      "pages": [
+        "skill_release_play_0",
+        "skill_release_play_1"
+      ]
+    },
+    "tsunade_stand": {
+      "w": 413,
+      "h": 465,
+      "cols": 4,
+      "pivot": [
+        4,
+        14
+      ],
+      "count": 60,
+      "fps": 30,
+      "duration": 2,
+      "anchor": [
+        202.5,
+        218.5
+      ],
+      "perPage": 16,
+      "pages": [
+        "tsunade_stand_0",
+        "tsunade_stand_1",
+        "tsunade_stand_2",
+        "tsunade_stand_3"
+      ]
+    }
+  }
+}

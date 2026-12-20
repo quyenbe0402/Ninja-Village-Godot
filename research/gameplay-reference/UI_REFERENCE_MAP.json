@@ -1,0 +1,3000 @@
+{
+  "scope": "APK A 1.0.6 làm chuẩn. Các asset A là gợi ý chức năng đối chiếu trong workspace, chưa xác nhận trùng pixel. APK C 8.1 chỉ cung cấp ảnh và video quan sát. Không trích tệp từ cache.",
+  "counts": {
+    ".png": 244,
+    ".mp4": 10
+  },
+  "screens": {
+    "entry": {
+      "title": "Guest & Server",
+      "ui_layout": "Hộp đăng nhập giữa màn hình, danh sách máy chủ dọc, hàng bốn thẻ khởi đầu.",
+      "buttons": "Guest Mode mở cảnh báo. Continue giữ hồ sơ khách. Enter vào server đã chọn.",
+      "navigation": "Login → S84 → chọn ninja → Begin Journey → làng",
+      "source_A": [
+        {
+          "path": "03-godot/data/skins/LoginWindowSkin.json",
+          "sha256": "11ceb5640313cff7ff2e2c1636f09de9bff70bef56a20175db89414441c982db",
+          "elements": [
+            {
+              "id": "imgBgInit",
+              "source": "bg_denglu1_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "imgComplete",
+              "source": "bg_denglu2_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                1280.0
+              ]
+            },
+            {
+              "id": "groupAnime",
+              "source": "huoxing1_png",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                1200.0
+              ]
+            },
+            {
+              "id": "imgFire1",
+              "source": "huoxing1_png",
+              "rect": [
+                -720.0,
+                0.0,
+                720.0,
+                1200.0
+              ]
+            },
+            {
+              "id": "imgFire2",
+              "source": "huoxing2_png",
+              "rect": [
+                -720.0,
+                0.0,
+                720.0,
+                1200.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/SelectServerWindowSkin.json",
+          "sha256": "2a5642c2be14350a5b8466cc798778605e5c450d4a7d8783f61175a2099af6c9",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_denglu2_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "commonUI_json.dangqianxuanze_fuwuqi",
+              "rect": [
+                0.0,
+                40.0,
+                720.0,
+                1200.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "commonUI_json.dangqianxuanze_fuwuqi",
+              "rect": [
+                240.0,
+                649.0,
+                240.0,
+                34.5
+              ]
+            },
+            {
+              "id": "",
+              "source": "commonUI_json.fuwuqi_kuang",
+              "rect": [
+                0.0,
+                688.0,
+                0.0,
+                75.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/SelectFristNinjiaWindowSkin.json",
+          "sha256": "8938472ed664765960f1edd6eea9bb969892d9ccb8e8ca150e2e6dee8a6b7f9d",
+          "elements": [
+            {
+              "id": "",
+              "source": "chuangjianjuesebg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "gpLayout",
+              "source": "n_15_png",
+              "rect": [
+                0.0,
+                40.0,
+                720.0,
+                1200.0
+              ]
+            },
+            {
+              "id": "gpZuozhu",
+              "source": "n_15_png",
+              "rect": [
+                0.0,
+                40.0,
+                720.0,
+                825.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "n_15_png",
+              "rect": [
+                195.0,
+                40.0,
+                525.0,
+                525.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "fristNinjiaUI_json.chuangjianjuese_zuozhuwenzi_name",
+              "rect": [
+                0.0,
+                40.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/ui/runtime/login.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/ui/runtime/login.png",
+        "evidence/ui/runtime/guest.png",
+        "evidence/ui/runtime/continue.png",
+        "evidence/ui/runtime/enter.png",
+        "evidence/ui/runtime/intro.png",
+        "evidence/new/server.png"
+      ],
+      "videos": [
+        "evidence/ui/runtime/guest.mp4"
+      ]
+    },
+    "village": {
+      "title": "Village",
+      "ui_layout": "Thanh cấp, EXP, vàng, năng lượng và đội ở trên. Bản đồ kéo ngang giữa màn hình, menu sáu mục ở đáy.",
+      "buttons": "Chạm công trình mở Enter. Ô đất trống mở Build. Utility và Combat đổi nhóm. Complete Now trên Ramen trong hướng dẫn cho vàng.",
+      "navigation": "Village → ô đất → Build → nhóm công trình. Village → Ichiraku Ramen → Enter → sản lượng",
+      "source_A": [
+        {
+          "path": "03-godot/data/skins/HomeUISkin.json",
+          "sha256": "8bf2246ece25b88564544684b53f605b69fd8faa0b4771ca3f2e513b005313d2",
+          "elements": [
+            {
+              "id": "",
+              "source": "homeUI_json.downUIBg",
+              "rect": [
+                0.0,
+                1182.5,
+                720.0,
+                97.5
+              ]
+            },
+            {
+              "id": "btnVillage",
+              "source": "icon2_cunzhuang",
+              "rect": [
+                12.0,
+                1166.0,
+                120.0,
+                114.0
+              ]
+            },
+            {
+              "id": "btnSquad",
+              "source": "icon2_zhenrong",
+              "rect": [
+                156.0,
+                1166.0,
+                120.0,
+                114.0
+              ]
+            },
+            {
+              "id": "btnTask",
+              "source": "icon2_fuben",
+              "rect": [
+                300.0,
+                1166.0,
+                120.0,
+                114.0
+              ]
+            },
+            {
+              "id": "btnFight",
+              "source": "icon2_renzhan",
+              "rect": [
+                444.0,
+                1166.0,
+                120.0,
+                114.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/VillageAreaSkin.json",
+          "sha256": "6fdfd5cf83d76a7005c1df0a0330f9a0ffcb331b593100ff54b3fd3093a81108",
+          "elements": [
+            {
+              "id": "imgBuildingBg",
+              "source": "day_jpg",
+              "rect": [
+                0.0,
+                324.0,
+                1930.0,
+                840.0
+              ]
+            },
+            {
+              "id": "imgPlayerInfo",
+              "source": "zhujiemian_bg1_png",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                180.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "commonUI_json.juanzhou1_2",
+              "rect": [
+                14.21,
+                177.05,
+                684.58,
+                165.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "commonUI_json.juanzhou1_1",
+              "rect": [
+                -6.08,
+                163.44,
+                49.5,
+                181.5
+              ]
+            },
+            {
+              "id": "",
+              "source": "commonUI_json.juanzhou1_1",
+              "rect": [
+                682.5,
+                163.44,
+                49.5,
+                181.5
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/VillageSquadSkin.json",
+          "sha256": "f0467d12ed007ac83e79580477287d3715ef4f06b62eb434cad207d198274a19",
+          "elements": [
+            {
+              "id": "imgNInjia",
+              "source": "{data.icon}",
+              "rect": [
+                320.0,
+                5.0,
+                80.0,
+                80.0
+              ]
+            },
+            {
+              "id": "imgNone",
+              "source": "kuangUI_json.squadHeadBg_0",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "btnNinjia",
+              "source": "{data.btnIcon}",
+              "rect": [
+                315.0,
+                0.0,
+                90.0,
+                90.0
+              ]
+            },
+            {
+              "id": "imgLock",
+              "source": "iconUI_json.squadLockIcon",
+              "rect": [
+                340.0,
+                10.0,
+                40.0,
+                40.0
+              ]
+            },
+            {
+              "id": "gpLockLevel",
+              "source": "iconUI_json.level",
+              "rect": [
+                322.0,
+                60.0,
+                76.0,
+                22.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/BuildingListWindowSkin.json",
+          "sha256": "4b7c24dd5e7e7f243c643372e8a428f302a611a92f32a0b82fe44b60000ad75a",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "gpTop",
+              "source": "kuangUI_json.jinbibg",
+              "rect": [
+                427.34,
+                -0.3,
+                180.0,
+                120.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "kuangUI_json.jinbibg",
+              "rect": [
+                427.56,
+                64.47,
+                180.0,
+                33.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "kuangUI_json.jinbibg",
+              "rect": [
+                427.56,
+                19.47,
+                180.0,
+                33.0
+              ]
+            },
+            {
+              "id": "imgDiamond",
+              "source": "iconUI_json.zuanshi",
+              "rect": [
+                427.56,
+                61.47,
+                45.0,
+                45.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/CommercialBuildingInfoWindowSkin.json",
+          "sha256": "cdc3393c63075b560eb070ba331a15e3da6fccd5ab5daab70e210e4043d24020",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "decoratorUI_json.bg_lianzi",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                120.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "decoratorUI_json.wuding",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                142.5
+              ]
+            },
+            {
+              "id": "gpTop",
+              "source": "kuangUI_json.jinbibg",
+              "rect": [
+                270.73,
+                20.88,
+                353.79,
+                96.36
+              ]
+            },
+            {
+              "id": "",
+              "source": "kuangUI_json.jinbibg",
+              "rect": [
+                446.58,
+                68.95,
+                180.0,
+                33.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/FightBuildingWindowSkin.json",
+          "sha256": "8596e8aa92d4c1c7fcfd0f2cd7a66370f33faf1e0ffd100bbe3c1054ae0ddd0e",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                1280.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "decoratorUI_json.bg_lianzi",
+              "rect": [
+                0.0,
+                117.4,
+                720.0,
+                120.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "decoratorUI_json.wuding",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                142.5
+              ]
+            },
+            {
+              "id": "gpTop",
+              "source": "kuangUI_json.jinbibg",
+              "rect": [
+                271.36,
+                18.52,
+                365.91,
+                88.34
+              ]
+            },
+            {
+              "id": "",
+              "source": "kuangUI_json.jinbibg",
+              "rect": [
+                456.09,
+                65.17,
+                180.0,
+                33.0
+              ]
+            }
+          ]
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/ui/runtime/begin.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/ui/runtime/begin.png",
+        "evidence/ui/runtime/recruit.png",
+        "evidence/ui/runtime/space.png",
+        "evidence/ui/runtime/village.png",
+        "evidence/ui/runtime/buildings.png",
+        "evidence/ui/runtime/build2.png",
+        "evidence/ui/runtime/buildcombat.png",
+        "evidence/ui/runtime/buildcombat2.png",
+        "evidence/ui/runtime/ramen6.png",
+        "evidence/ui/runtime/ramen7.png",
+        "evidence/ui/runtime/ramen8.png",
+        "evidence/new/arena10.png",
+        "evidence/new/arena_intro.png",
+        "evidence/new/end10.png",
+        "evidence/new/entry.png",
+        "evidence/new/home6.png"
+      ],
+      "videos": [
+        "evidence/ui/runtime/tutorial.mp4",
+        "evidence/ui/runtime/village.mp4"
+      ]
+    },
+    "house": {
+      "title": "Ninja House",
+      "ui_layout": "Thẻ mới phía trên, bốn người tuyển xếp lưới 2 × 2.",
+      "buttons": "Chạm giá để tuyển trong hướng dẫn. Thẻ nhận được chuyển vào danh sách.",
+      "navigation": "Làng → Ninja House → Enter → Genin → Chunin → Jonin → Kage → Team",
+      "source_A": [
+        {
+          "path": "03-godot/data/skins/NinjiaHomeWindowSkin.json",
+          "sha256": "935cb1d33eccc98bc54763eaa8e297f6ee901a96dfffe2643f8df813c4b58956",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "bg_renzhiwu_png",
+              "rect": [
+                0.0,
+                75.0,
+                720.0,
+                192.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "decoratorUI_json.wuding",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                142.5
+              ]
+            },
+            {
+              "id": "",
+              "source": "buildingUI_json.bn_1",
+              "rect": [
+                11.06,
+                19.09,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "gpTop",
+              "source": "kuangUI_json.jinbibg",
+              "rect": [
+                302.82,
+                12.0,
+                225.0,
+                97.5
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/PumpingNinjiaWindowSkin.json",
+          "sha256": "ec1378812b5d68bd7538427e06cdb66b52493994b00c480795f096a6422d20d1",
+          "elements": [
+            {
+              "id": "",
+              "source": "pumping_back_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                1014.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "pumping_back_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "grpLeft",
+              "source": "pumpNinjiaUI_json.pumping_rule",
+              "rect": [
+                0.0,
+                0.0,
+                450.0,
+                915.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "pumpNinjiaUI_json.pumping_rule",
+              "rect": [
+                240.0,
+                0.0,
+                240.0,
+                105.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "pumpNinjiaUI_json.pumping_rule_bg",
+              "rect": [
+                0.0,
+                0.0,
+                435.71,
+                300.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/RandomForNinjiaWindowSkin.json",
+          "sha256": "0bce5567a6bcf49c0e62648517a32a21b72feff6f420dd6a33e266c229185a27",
+          "elements": [
+            {
+              "id": "gpLayout",
+              "source": "bg_tanchu_png",
+              "rect": [
+                0.0,
+                40.0,
+                720.0,
+                1200.0
+              ]
+            },
+            {
+              "id": "imgBg",
+              "source": "bg_tanchu_png",
+              "rect": [
+                0.0,
+                190.0,
+                720.0,
+                900.0
+              ]
+            },
+            {
+              "id": "imgLaohuji",
+              "source": "randomNinjiaUI_json.bg_laohuji",
+              "rect": [
+                75.0,
+                440.5,
+                570.0,
+                510.0
+              ]
+            },
+            {
+              "id": "imgMask",
+              "source": "randomNinjiaUI_json.bg_laohuji_diejia",
+              "rect": [
+                54.0,
+                437.5,
+                570.0,
+                510.0
+              ]
+            },
+            {
+              "id": "imgTitle",
+              "source": "randomNinjiaUI_json.shishishouqi",
+              "rect": [
+                75.0,
+                118.0,
+                570.0,
+                345.0
+              ]
+            }
+          ]
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/ui/runtime/house.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/ui/runtime/house.png",
+        "evidence/ui/runtime/hire.png",
+        "evidence/ui/runtime/genin.png",
+        "evidence/ui/runtime/draw.png",
+        "evidence/ui/runtime/chunin.png",
+        "evidence/ui/runtime/return.png",
+        "evidence/ui/runtime/jonin.png",
+        "evidence/ui/runtime/kage.png",
+        "evidence/ui/runtime/reward.png"
+      ],
+      "videos": [
+        "evidence/ui/runtime/hire.mp4",
+        "evidence/ui/runtime/team.mp4"
+      ]
+    },
+    "formation": {
+      "title": "Formation",
+      "ui_layout": "Hàng thẻ có ô trống hoặc khóa và tổng ATK/DEF. Nhân vật hiện ở giữa.",
+      "buttons": "Chọn ô thứ hai, Add, chọn thẻ để xem trước tổng. Add xác nhận.",
+      "navigation": "Team → ô trống → Switch Ninja → Add → Team",
+      "source_A": [
+        {
+          "path": "03-godot/data/skins/SetSquadWindowSkin.json",
+          "sha256": "66f22cb49013635c9f6f496e2bc10f2fa61f871dddee23b803649a52173b1113",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "zhujiemian_bg1_png",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                120.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "bg2_png",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "gpPlayerDiamond",
+              "source": "kuangUI_json.jinbibg",
+              "rect": [
+                0.0,
+                112.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "kuangUI_json.jinbibg",
+              "rect": [
+                0.0,
+                112.0,
+                180.0,
+                33.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/SquadAreaSkin.json",
+          "sha256": "6f547ff4820ca623a5c9b1aaf15ba8fb6992c3a6dcdb8698342388260b0d12d1",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "zhujiemian_bg1_png",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                180.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "juanzhou2_2",
+              "rect": [
+                0.0,
+                104.0,
+                720.0,
+                225.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "juanzhou2_1",
+              "rect": [
+                0.0,
+                102.0,
+                43.5,
+                213.0
+              ]
+            },
+            {
+              "id": "btnFormat",
+              "source": "commonUI_json.button_4",
+              "rect": [
+                76.22,
+                211.89,
+                60.0,
+                157.5
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/NinjiaChangeSquadControlSkin.json",
+          "sha256": "5c09795dc2ebfc209634d59ff9ee5eafcd459abd4506d86cb14c9de6485d9662",
+          "elements": [
+            {
+              "id": "imgSquad",
+              "source": "{data.icon}",
+              "rect": [
+                332.5,
+                2.5,
+                55.0,
+                55.0
+              ]
+            },
+            {
+              "id": "imgNone",
+              "source": "kuangUI_json.zhenrongbg_1",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "imgNoneHead",
+              "source": "iconUI_json.renzhe_anying",
+              "rect": [
+                340.0,
+                6.0,
+                40.0,
+                48.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "kuangUI_json.kuang3_touxiang",
+              "rect": [
+                322.5,
+                -7.5,
+                75.0,
+                75.0
+              ]
+            },
+            {
+              "id": "imgLevel",
+              "source": "iconUI_json.lv",
+              "rect": [
+                0.0,
+                0.0,
+                18.0,
+                11.0
+              ]
+            }
+          ]
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/ui/runtime/team.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/ui/runtime/team.png",
+        "evidence/ui/runtime/list.png",
+        "evidence/ui/runtime/pick.png",
+        "evidence/ui/runtime/add.png",
+        "evidence/ui/runtime/go.png",
+        "evidence/ui/runtime/team4.png",
+        "evidence/new/team6.png"
+      ],
+      "videos": [
+        "evidence/ui/runtime/team.mp4"
+      ]
+    },
+    "inventory": {
+      "title": "Inventory",
+      "ui_layout": "Switch Ninja nhóm theo sao. Gallery có tab bên trái, lưới ba cột và phân trang riêng từng nhóm.",
+      "buttons": "Prev và Next chuyển trang. Thẻ đã mở dẫn tới Ninja Info. Dấu hỏi hiện lời mời quay, Cancel đóng.",
+      "navigation": "Team → Switch Ninja hoặc Gallery → Ninja → Info. Kho sưu tầm khác danh sách sở hữu.",
+      "source_A": [
+        {
+          "path": "03-godot/data/skins/SelectNinjiaWindowSkin.json",
+          "sha256": "87b4e882e584729ce377e39677cd7434ceae3c1d8585c7f68d4590b83291f091",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "zhujiemian_bg2_png",
+              "rect": [
+                0.0,
+                1023.0,
+                720.0,
+                123.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "zhuangbeixiangqing_biaoti_png",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                93.0
+              ]
+            },
+            {
+              "id": "imgTitleChange",
+              "source": "iconUI_json.cardChange",
+              "rect": [
+                5.0,
+                14.0,
+                240.0,
+                60.0
+              ]
+            },
+            {
+              "id": "imgTitleStreng",
+              "source": "iconUI_json.cardStrengThen",
+              "rect": [
+                5.0,
+                14.0,
+                265.5,
+                60.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/GalleryWindowSkin.json",
+          "sha256": "1281c0ce2dd9e4f073e1c77792d45e132f7e3f5d7b67b8690af86740eb5c436d",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "decoratorUI_json.zuocelan",
+              "rect": [
+                0.0,
+                0.0,
+                90.0,
+                1166.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "decoratorUI_json.bumudi_chongzhi",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                169.5
+              ]
+            },
+            {
+              "id": "",
+              "source": "decoratorUI_json.bumu_chongzhi",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                312.0
+              ]
+            },
+            {
+              "id": "imgTitleNinjia",
+              "source": "galleryUI_json.renzhe",
+              "rect": [
+                120.0,
+                17.0,
+                480.0,
+                120.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/GalleryNinjiaControlSkin.json",
+          "sha256": "a31b355308991da6547141304b8ea23fbff335492046f4462b5fd3b7641622aa",
+          "elements": [
+            {
+              "id": "",
+              "source": "kuangUI_json.zhenrongbg_1",
+              "rect": [
+                0.0,
+                0.0,
+                110.0,
+                100.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "kuangUI_json.zhenrongbg_1",
+              "rect": [
+                7.5,
+                2.5,
+                95.0,
+                95.0
+              ]
+            },
+            {
+              "id": "imgLock",
+              "source": "iconUI_json.wenhao2",
+              "rect": [
+                42.5,
+                30.0,
+                25.0,
+                40.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "kuangUI_json.kuang3",
+              "rect": [
+                5.0,
+                0.0,
+                100.0,
+                100.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "commonUI_json.wenzi_bg3",
+              "rect": [
+                0.0,
+                98.0,
+                110.0,
+                30.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/BackpackPageControlSkin.json",
+          "sha256": "62d2cb0a4d2160545982f5999e2963fd5c49b0b4375c573f5de53fc43947bd75",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_dengji_png",
+              "rect": [
+                0.0,
+                11.0,
+                720.0,
+                26.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "commonUI_json.starbg",
+              "rect": [
+                20.0,
+                5.0,
+                158.0,
+                38.0
+              ]
+            },
+            {
+              "id": "gpJinjie",
+              "source": "numberUI_json.yr_10",
+              "rect": [
+                180.0,
+                15.0,
+                0.0,
+                20.0
+              ]
+            },
+            {
+              "id": "imgJinjieTitle",
+              "source": "numberUI_json.yr_10",
+              "rect": [
+                180.0,
+                15.0,
+                17.0,
+                18.0
+              ]
+            },
+            {
+              "id": "gpPage",
+              "source": "commonUI_json.button_next",
+              "rect": [
+                0.0,
+                1243.0,
+                720.0,
+                37.0
+              ]
+            }
+          ]
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/ui/runtime/list.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/ui/runtime/list.png",
+        "evidence/ui/runtime/pick.png",
+        "evidence/ui/collection/c01.png",
+        "evidence/ui/collection/c02.png",
+        "evidence/ui/collection/c03.png",
+        "evidence/ui/collection/c04.png",
+        "evidence/ui/collection/c05.png",
+        "evidence/ui/collection/c06.png",
+        "evidence/ui/collection/c07.png",
+        "evidence/ui/collection/c08.png",
+        "evidence/ui/collection/c09.png",
+        "evidence/ui/collection/c10.png",
+        "evidence/ui/collection/c11.png",
+        "evidence/ui/collection/c12.png",
+        "evidence/ui/collection/c13.png",
+        "evidence/ui/collection/c14.png",
+        "evidence/ui/collection/c15.png",
+        "evidence/ui/collection/c16.png",
+        "evidence/ui/collection/c17.png",
+        "evidence/ui/collection/c18.png",
+        "evidence/ui/collection/c19.png",
+        "evidence/ui/collection/c20.png",
+        "evidence/ui/collection/c21.png",
+        "evidence/ui/collection/c22.png",
+        "evidence/ui/collection/c23.png",
+        "evidence/ui/collection/e01.png",
+        "evidence/ui/collection/e02.png",
+        "evidence/ui/collection/e03.png",
+        "evidence/ui/collection/e04.png",
+        "evidence/ui/collection/e05.png",
+        "evidence/ui/collection/e06.png",
+        "evidence/ui/collection/f01.png",
+        "evidence/ui/collection/f02.png",
+        "evidence/ui/collection/f03.png",
+        "evidence/ui/collection/f04.png",
+        "evidence/ui/collection/f05.png",
+        "evidence/ui/collection/f06.png",
+        "evidence/ui/collection/f07.png",
+        "evidence/ui/collection/f08.png",
+        "evidence/ui/collection/g01.png",
+        "evidence/ui/collection/g02.png",
+        "evidence/ui/collection/g03.png",
+        "evidence/ui/collection/g04.png",
+        "evidence/ui/collection/g05.png",
+        "evidence/ui/collection/g06.png",
+        "evidence/ui/collection/g07.png",
+        "evidence/ui/collection/h01.png",
+        "evidence/ui/collection/h02.png",
+        "evidence/ui/collection/h03.png",
+        "evidence/ui/collection/h04.png",
+        "evidence/ui/collection/h05.png",
+        "evidence/ui/collection/h06.png",
+        "evidence/ui/collection/iruka.png",
+        "evidence/ui/collection/j01.png",
+        "evidence/ui/collection/k01.png",
+        "evidence/ui/collection/locked.png"
+      ],
+      "videos": [
+        "evidence/ui/runtime/team.mp4"
+      ]
+    },
+    "detail": {
+      "title": "Ninja Detail",
+      "ui_layout": "Thẻ và mô tả trên cùng, cột thao tác bên phải, chiêu và duyên ở dưới.",
+      "buttons": "Chạm chân dung mở chi tiết. Upgrade mở thẻ tiêu hao. Chiêu mở mô tả.",
+      "navigation": "Team → chân dung → Ninja Info hoặc Gallery → thẻ đã mở",
+      "source_A": [
+        {
+          "path": "03-godot/data/skins/NinjiaIntroductionWindowSkin.json",
+          "sha256": "ff879dfaccedb256afe0eba98776f75d3935ca4bbd987865ab195aaa9ca8d4ec",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "zhuangbeixiangqing_biaoti_png",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                93.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "iconUI_json.cardThing",
+              "rect": [
+                5.0,
+                19.06,
+                225.0,
+                51.0
+              ]
+            },
+            {
+              "id": "scrNinjiaInfo",
+              "source": "commonUI_json.newExpNameEffect",
+              "rect": [
+                0.0,
+                100.0,
+                720.0,
+                1026.0
+              ]
+            },
+            {
+              "id": "gpNinjiaInfo",
+              "source": "commonUI_json.newExpNameEffect",
+              "rect": [
+                0.0,
+                100.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/NinjiaInfoControlSkin.json",
+          "sha256": "0022115ba9b143affe710aa9c617720b4038f8eb7f410ef2bfbad4c4444dd36a",
+          "elements": [
+            {
+              "id": "",
+              "source": "kuangUI_json.renwubg",
+              "rect": [
+                5.0,
+                10.0,
+                150.0,
+                184.0
+              ]
+            },
+            {
+              "id": "imgNinjiaTypeBg",
+              "source": "ninjiaTypeUI_json.shuxingbg",
+              "rect": [
+                136.0,
+                0.0,
+                40.0,
+                40.0
+              ]
+            },
+            {
+              "id": "imgNinjiaTypeBg1",
+              "source": "ninjiaTypeUI_json.chaorenbg",
+              "rect": [
+                136.0,
+                0.0,
+                40.0,
+                40.0
+              ]
+            },
+            {
+              "id": "imgNinjiaAtt",
+              "source": "iconUI_json.gongjiIcon",
+              "rect": [
+                6.0,
+                192.0,
+                25.0,
+                25.0
+              ]
+            },
+            {
+              "id": "ImgNinjiaDef",
+              "source": "iconUI_json.fangyuIcon",
+              "rect": [
+                81.5,
+                192.0,
+                25.0,
+                25.0
+              ]
+            }
+          ]
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/ui/runtime/detail.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/ui/runtime/detail.png",
+        "evidence/ui/runtime/bonds.png",
+        "evidence/ui/runtime/sdetail.png",
+        "evidence/ui/collection/genin.png",
+        "evidence/ui/collection/kiba.png",
+        "evidence/ui/collection/mizuki.png",
+        "evidence/ui/collection/sakura.png",
+        "evidence/ui/collection/sasuke.png",
+        "evidence/new/detail10.png",
+        "evidence/new/evolve.png"
+      ],
+      "videos": [
+        "evidence/ui/runtime/campaign.mp4",
+        "evidence/ui/runtime/equipment.mp4"
+      ]
+    },
+    "skill": {
+      "title": "Ninjutsu",
+      "ui_layout": "Hai khối chiêu chính và phụ xếp dọc, mức và ổ khóa trên biểu tượng.",
+      "buttons": "Chạm biểu tượng để xem điều kiện và tỷ lệ. Vuốt lên xem phần còn lại. Chưa bấm Refine.",
+      "navigation": "Team hoặc Gallery → Ninja Info → biểu tượng → mô tả",
+      "source_A": [
+        {
+          "path": "03-godot/data/skins/NinjiaSkillControlSkin.json",
+          "sha256": "aa5fa71178a5a84dea930d98c4ef9a9325fd52b81fd830e77aeb7da73173853e",
+          "elements": [
+            {
+              "id": "imgSkill",
+              "source": "skillIconUI_json.s_0",
+              "rect": [
+                20.0,
+                0.0,
+                80.0,
+                80.0
+              ]
+            },
+            {
+              "id": "imgSkillNameBg",
+              "source": "commonUI_json.wenzi_bg2",
+              "rect": [
+                0.0,
+                80.0,
+                130.0,
+                30.0
+              ]
+            },
+            {
+              "id": "imgLock",
+              "source": "kuangUI_json.suotou",
+              "rect": [
+                43.0,
+                18.0,
+                35.0,
+                35.0
+              ]
+            },
+            {
+              "id": "imgSkillLevel",
+              "source": "skillIconUI_json.s_S",
+              "rect": [
+                63.0,
+                60.0,
+                15.0,
+                19.5
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/SkillInfoWindowSkin.json",
+          "sha256": "68730faa7bc15310e942d1a221fd6e937ebff2cda2b1faf456933d5b9c7b739c",
+          "elements": [
+            {
+              "id": "gpLayout",
+              "source": "bg_tanchu_png",
+              "rect": [
+                130.0,
+                340.0,
+                460.0,
+                600.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "bg_tanchu_png",
+              "rect": [
+                130.0,
+                340.0,
+                460.0,
+                600.0
+              ]
+            },
+            {
+              "id": "imgLock",
+              "source": "iconUI_json.suotou",
+              "rect": [
+                235.0,
+                380.0,
+                30.0,
+                30.0
+              ]
+            },
+            {
+              "id": "imgNameBg",
+              "source": "commonUI_json.wenzi_bg2",
+              "rect": [
+                304.0,
+                391.0,
+                180.0,
+                36.0
+              ]
+            },
+            {
+              "id": "gpSkillIntroduction",
+              "source": "restoreUI_json.bg_mianzhan2",
+              "rect": [
+                190.0,
+                477.0,
+                340.0,
+                200.0
+              ]
+            }
+          ]
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/ui/runtime/skill1.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/ui/runtime/skill1.png",
+        "evidence/ui/runtime/sasuke.png",
+        "evidence/ui/runtime/sasuke2.png",
+        "evidence/ui/collection/kiba_a.png",
+        "evidence/ui/collection/mizuki_a.png",
+        "evidence/ui/collection/sakura_a.png",
+        "evidence/ui/collection/sakura_b.png",
+        "evidence/ui/collection/sasuke_a.png",
+        "evidence/ui/collection/sasuke_b.png"
+      ],
+      "videos": [
+        "evidence/ui/runtime/village.mp4",
+        "evidence/ui/runtime/equipment.mp4"
+      ]
+    },
+    "gear": {
+      "title": "Equipment",
+      "ui_layout": "Ô vũ khí, giáp và bảo vật bên phải. Kho chia theo sao, Info và Equip ở đáy.",
+      "buttons": "Chọn giáp để xem trước DEF. Info mở chi tiết. Không dùng xem trước làm kết quả đã mặc.",
+      "navigation": "Team → Add Armor → Change Equip → Info → đóng",
+      "source_A": [
+        {
+          "path": "03-godot/data/skins/NinjiaEquipmentControlSkin.json",
+          "sha256": "5ee54f88e9fc4565290cb12c7c7e7caefd33297fada913e27bc40081c101c383",
+          "elements": [
+            {
+              "id": "",
+              "source": "kuangUI_json.weishou_2",
+              "rect": [
+                590.0,
+                35.0,
+                130.0,
+                130.0
+              ]
+            },
+            {
+              "id": "imgNoneArmor",
+              "source": "iconUI_json.addArmorFont",
+              "rect": [
+                83.0,
+                66.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "imgNoneEquip",
+              "source": "iconUI_json.addEquitFont",
+              "rect": [
+                83.0,
+                66.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "imgEquipment",
+              "source": "equipment_json.e_19",
+              "rect": [
+                78.0,
+                63.0,
+                75.0,
+                75.0
+              ]
+            },
+            {
+              "id": "imgEquipmentNameBg",
+              "source": "commonUI_json.wenzi_bg2",
+              "rect": [
+                50.0,
+                155.0,
+                130.0,
+                30.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/EquipmentSelectWindowSkin.json",
+          "sha256": "0606b39ff57dede9552fdfc8b7b38885a46f6ba914c942b4b6de9d5ffdeaabad",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "zhuangbeixiangqing_biaoti_png",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                93.22
+              ]
+            },
+            {
+              "id": "",
+              "source": "iconUI_json.equipChange",
+              "rect": [
+                0.0,
+                0.0,
+                240.0,
+                59.43
+              ]
+            },
+            {
+              "id": "gpChangeCtrl",
+              "source": "zhujiemian_bg2_png",
+              "rect": [
+                0.0,
+                1006.0,
+                720.0,
+                120.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "zhujiemian_bg2_png",
+              "rect": [
+                0.0,
+                1004.5,
+                720.0,
+                122.66
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/EquipmentIntroductionWindowSkin.json",
+          "sha256": "be8154d706949856963eb6af234b49d4598a1e36106774a5b6fa3d0fed5f5373",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "bg_zhuangbei_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                811.5
+              ]
+            },
+            {
+              "id": "",
+              "source": "BSbiaotibg_png",
+              "rect": [
+                0.0,
+                -20.0,
+                720.0,
+                165.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "iconUI_json.equipThing",
+              "rect": [
+                240.0,
+                36.06,
+                240.0,
+                60.0
+              ]
+            },
+            {
+              "id": "gpEquipment",
+              "source": "commonUI_json.bg_wenzi",
+              "rect": [
+                0.0,
+                135.47,
+                720.0,
+                630.0
+              ]
+            }
+          ]
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/ui/runtime/armor.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/ui/runtime/armor.png",
+        "evidence/ui/runtime/armorback.png",
+        "evidence/ui/runtime/robe.png"
+      ],
+      "videos": [
+        "evidence/ui/runtime/equipment.mp4"
+      ]
+    },
+    "bond": {
+      "title": "Bonds",
+      "ui_layout": "Danh sách Bond Set Effect bên dưới chiêu, mỗi dòng có điều kiện và thuộc tính.",
+      "buttons": "Vuốt lên để đọc các dòng bị khuất. Không xác nhận cộng dồn.",
+      "navigation": "Ninja Info → cuộn tới Bonds",
+      "source_A": [
+        {
+          "path": "03-godot/data/skins/NinjiaGroupSkillInfoSkin.json",
+          "sha256": "8e73180980d781b17a771b5e53d8ff754d7f9b355f9c9978e07902b9160df58e",
+          "elements": [
+            {
+              "id": "",
+              "source": "commonUI_json.wenzi_bg2",
+              "rect": [
+                0.0,
+                0.0,
+                130.0,
+                35.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "kuangUI_json.fenge",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/NinjiaIntroductionWindowSkin.json",
+          "sha256": "ff879dfaccedb256afe0eba98776f75d3935ca4bbd987865ab195aaa9ca8d4ec",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "zhuangbeixiangqing_biaoti_png",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                93.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "iconUI_json.cardThing",
+              "rect": [
+                5.0,
+                19.06,
+                225.0,
+                51.0
+              ]
+            },
+            {
+              "id": "scrNinjiaInfo",
+              "source": "commonUI_json.newExpNameEffect",
+              "rect": [
+                0.0,
+                100.0,
+                720.0,
+                1026.0
+              ]
+            },
+            {
+              "id": "gpNinjiaInfo",
+              "source": "commonUI_json.newExpNameEffect",
+              "rect": [
+                0.0,
+                100.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/ui/runtime/sbond.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/ui/runtime/sbond.png",
+        "evidence/ui/runtime/bonds.png",
+        "evidence/ui/collection/kiba_bond.png",
+        "evidence/ui/collection/mizuki_bond.png",
+        "evidence/ui/collection/sakura_bond.png",
+        "evidence/ui/collection/sasuke_bond.png"
+      ],
+      "videos": [
+        "evidence/ui/runtime/equipment.mp4"
+      ]
+    },
+    "upgrade": {
+      "title": "Upgrade",
+      "ui_layout": "Lưới nguyên liệu theo sao, EXP dự kiến và phí ở đáy. Hộp thành công cho chỉ số mới.",
+      "buttons": "Chọn thẻ tăng tổng EXP và phí. Upgrade tiêu thẻ. Confirm đóng. Bảng lên cấp người chơi là luồng riêng.",
+      "navigation": "Ninja Info → Upgrade → Confirm. Story → lên cấp người chơi",
+      "source_A": [
+        {
+          "path": "03-godot/data/skins/NinjiaUpgradeWindowSkin.json",
+          "sha256": "615d108da0c6a24ae46a58ba54c349f745a73ff64cf42c63d62d0c2e995b1839",
+          "elements": [
+            {
+              "id": "",
+              "source": "nj_upgrade_bj_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "ninjiaUpgradeUI_json.nj_upgrade_title",
+              "rect": [
+                30.0,
+                -3.33,
+                660.0,
+                246.67
+              ]
+            },
+            {
+              "id": "btnExplain",
+              "source": "nj_upgrade_explain",
+              "rect": [
+                -23.02,
+                248.52,
+                270.0,
+                60.0
+              ]
+            },
+            {
+              "id": "gpMoney",
+              "source": "iconUI_json.jinbi",
+              "rect": [
+                10.0,
+                10.0,
+                225.0,
+                90.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "iconUI_json.jinbi",
+              "rect": [
+                10.0,
+                10.0,
+                45.0,
+                45.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/NinjiaUpgradePageControlSkin.json",
+          "sha256": "bd5ee6fb6c14c1b6acefeb9cc79c57f60ffca2fc65de1d7e72d6b3a8a0442331",
+          "elements": [
+            {
+              "id": "gpNinjiaStarList",
+              "source": "commonUI_json.bg_dengji",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                75.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "commonUI_json.bg_dengji",
+              "rect": [
+                0.0,
+                18.0,
+                720.0,
+                39.38
+              ]
+            },
+            {
+              "id": "gpStarBg",
+              "source": "commonUI_json.starbg",
+              "rect": [
+                30.0,
+                9.0,
+                237.0,
+                57.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "commonUI_json.starbg",
+              "rect": [
+                30.0,
+                9.0,
+                237.0,
+                57.0
+              ]
+            },
+            {
+              "id": "gpNinjiaJinjie",
+              "source": "numberUI_json.yr_10",
+              "rect": [
+                270.0,
+                19.5,
+                300.0,
+                37.5
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/PlayerUpgradeWindowSkin.json",
+          "sha256": "ead5c01d3194d1dd7566f3394507f24b9625a4a2ee14986917006bfed1f5cbb1",
+          "elements": [
+            {
+              "id": "gpLayoutRoot",
+              "source": "bg_tanchu_png",
+              "rect": [
+                0.0,
+                190.0,
+                720.0,
+                900.0
+              ]
+            },
+            {
+              "id": "imgBg",
+              "source": "bg_tanchu_png",
+              "rect": [
+                0.0,
+                190.0,
+                720.0,
+                900.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "effectUI_json.shengjichenggogn",
+              "rect": [
+                0.0,
+                190.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "iconUI_json.ninyidadao",
+              "rect": [
+                120.0,
+                190.0,
+                480.0,
+                51.0
+              ]
+            },
+            {
+              "id": "gpNewEnergy",
+              "source": "iconUI_json.icon",
+              "rect": [
+                135.0,
+                415.0,
+                450.0,
+                40.5
+              ]
+            }
+          ]
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/ui/runtime/upgrade1.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/ui/runtime/upgrade1.png",
+        "evidence/ui/runtime/upgrade2.png",
+        "evidence/ui/runtime/upgrade3.png",
+        "evidence/ui/runtime/cost.png",
+        "evidence/ui/runtime/success.png",
+        "evidence/ui/runtime/keep.png",
+        "evidence/ui/runtime/lvl3.png",
+        "evidence/ui/runtime/lv5.png",
+        "evidence/new/card1.png",
+        "evidence/new/card2.png",
+        "evidence/new/level7.png",
+        "evidence/new/level8.png",
+        "evidence/new/q44.png",
+        "evidence/new/q52br.png",
+        "evidence/new/upgrade10.png"
+      ],
+      "videos": [
+        "evidence/ui/runtime/campaign.mp4",
+        "evidence/ui/runtime/progress.mp4",
+        "evidence/ui/runtime/normal.mp4"
+      ]
+    },
+    "campaign": {
+      "title": "Campaign",
+      "ui_layout": "Bản đồ chương, tab ải, danh sách nhiệm vụ có năng lượng, thưởng, tiến độ.",
+      "buttons": "Execute chạy nhiệm vụ. Keep nhận vật phẩm. Quick Clear ở ải cuối đã mở cảnh chiến đấu.",
+      "navigation": "Story → Story Mode → Normal → chương → nhiệm vụ → trận",
+      "source_A": [
+        {
+          "path": "03-godot/data/skins/PlotTaskWindowSkin.json",
+          "sha256": "2e5e33d1fc81ca179bdc923ed8e2b3bc44480213972ce231f72afbb983d327d6",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "zhujiemian_bg1_png",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                120.0
+              ]
+            },
+            {
+              "id": "gpTop",
+              "source": "kuangUI_json.dengjibg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                112.5
+              ]
+            },
+            {
+              "id": "",
+              "source": "kuangUI_json.dengjibg",
+              "rect": [
+                0.0,
+                48.0,
+                306.0,
+                63.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "iconUI_json.vip",
+              "rect": [
+                7.5,
+                0.0,
+                63.0,
+                63.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/PlotTaskDetailWindowSkin.json",
+          "sha256": "474657023af139181f1073134f54a7e1b0b47212938550267469e50dbc7d67e6",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "zhujiemian_bg1_png",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                120.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "kuangUI_json.fenge",
+              "rect": [
+                0.0,
+                94.76,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "gpTop",
+              "source": "kuangUI_json.dengjibg",
+              "rect": [
+                0.0,
+                0.0,
+                719.7,
+                112.5
+              ]
+            },
+            {
+              "id": "",
+              "source": "kuangUI_json.dengjibg",
+              "rect": [
+                0.0,
+                48.0,
+                306.0,
+                63.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/TaskDetailControlSkin.json",
+          "sha256": "ffad15da2b7a62592ac486e702008351594492a7ac2cb7108d5b0f4984bd9ac2",
+          "elements": [
+            {
+              "id": "",
+              "source": "fuben_chuangguan_png",
+              "rect": [
+                0.0,
+                0.0,
+                690.0,
+                510.0
+              ]
+            },
+            {
+              "id": "imgTaskBoss",
+              "source": "fuben_chuangguan_png",
+              "rect": [
+                -360.0,
+                0.0,
+                1080.0,
+                0.0
+              ]
+            },
+            {
+              "id": "imgTaskDetail",
+              "source": "fubenbg_2_png",
+              "rect": [
+                -360.0,
+                0.0,
+                1080.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "fubenbg_3_png",
+              "rect": [
+                30.0,
+                240.0,
+                660.0,
+                150.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "villageUI_json.icon_jingli",
+              "rect": [
+                33.0,
+                297.0,
+                75.0,
+                72.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/TaskRewardControlSkin.json",
+          "sha256": "efbfbea05cb5d903b390891406217678a6514b2871e70e8630298a6091807c40",
+          "elements": [
+            {
+              "id": "imgEquipBg",
+              "source": "kuangUI_json.kuang1",
+              "rect": [
+                310.0,
+                -10.0,
+                100.0,
+                100.0
+              ]
+            },
+            {
+              "id": "btnNinjia",
+              "source": "kuangUI_json.kuang3_touxiang",
+              "rect": [
+                310.0,
+                -10.0,
+                100.0,
+                100.0
+              ]
+            }
+          ]
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/ui/runtime/chapter.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/ui/runtime/chapter.png",
+        "evidence/ui/runtime/chapter1.png",
+        "evidence/ui/runtime/task1.png",
+        "evidence/ui/runtime/execute.png",
+        "evidence/ui/runtime/lv2.png",
+        "evidence/ui/runtime/first.png",
+        "evidence/ui/runtime/normal.png",
+        "evidence/ui/runtime/m23.png",
+        "evidence/ui/runtime/m24.png",
+        "evidence/ui/runtime/m24after.png",
+        "evidence/ui/runtime/check.png",
+        "evidence/ui/runtime/boss2.png",
+        "evidence/new/a33.png",
+        "evidence/new/a34.png",
+        "evidence/new/pre42.png",
+        "evidence/new/pre8.png",
+        "evidence/new/q41.png",
+        "evidence/new/q41b.png",
+        "evidence/new/q41br.png",
+        "evidence/new/q41r.png",
+        "evidence/new/q42.png",
+        "evidence/new/q42b.png",
+        "evidence/new/q43.png",
+        "evidence/new/q51.png",
+        "evidence/new/q51b.png",
+        "evidence/new/q51br.png",
+        "evidence/new/q51r.png",
+        "evidence/new/q52.png",
+        "evidence/new/q52b.png",
+        "evidence/new/q52r.png",
+        "evidence/new/r34.png",
+        "evidence/new/r44.png",
+        "evidence/new/stage4.png",
+        "evidence/new/stage5.png",
+        "evidence/new/state.png",
+        "evidence/new/story6.png",
+        "evidence/new/task34.png",
+        "evidence/new/task35.png",
+        "evidence/new/task44.png",
+        "evidence/new/task45.png"
+      ],
+      "videos": [
+        "evidence/ui/runtime/campaign.mp4",
+        "evidence/ui/runtime/normal.mp4"
+      ]
+    },
+    "battle": {
+      "title": "Battle",
+      "ui_layout": "Hai dải đội trên và dưới, ATK và DEF hai bên, đấu thủ giữa màn hình.",
+      "buttons": "Speed và Skip hiện trong trận. Quan sát phát tự động, chưa thử hai nút.",
+      "navigation": "Ải cuối → đối đầu → đổi người → WIN",
+      "source_A": [
+        {
+          "path": "03-godot/egret/battle/battleUI.png",
+          "sha256": "a01be01df803d873efaa0b812db7381574be9c6ba8c906c9e37b7859bac27ddf"
+        },
+        {
+          "path": "03-godot/egret/battle/battleUI.json",
+          "sha256": "7e2796aa49d7a08110a7e0824702c03bcfb3235035d6a9c9d829c63bc681da4d"
+        },
+        {
+          "path": "03-godot/egret/battle/battle_bg.jpg",
+          "sha256": "ac5d99fa63563c4dc40cb3881b6cc55c572394bf761ed5d20b22d490724036e9"
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/ui/runtime/boss.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/ui/runtime/boss.png",
+        "evidence/ui/runtime/battle.png",
+        "evidence/ui/runtime/fight2.png",
+        "evidence/new/battle45.png",
+        "evidence/new/boss35.png"
+      ],
+      "videos": [
+        "evidence/ui/runtime/campaign.mp4",
+        "evidence/ui/runtime/normal.mp4"
+      ]
+    },
+    "result": {
+      "title": "Battle Result",
+      "ui_layout": "WIN ở trên, tổng hai đội, thưởng, ba thẻ úp ở giữa.",
+      "buttons": "Chọn thẻ giữa để lật thưởng. Back trở về Story và có thể hiện bảng lên cấp.",
+      "navigation": "WIN → thưởng → Back → Story",
+      "source_A": [
+        {
+          "path": "03-godot/data/skins/TaskRewardControlSkin.json",
+          "sha256": "efbfbea05cb5d903b390891406217678a6514b2871e70e8630298a6091807c40",
+          "elements": [
+            {
+              "id": "imgEquipBg",
+              "source": "kuangUI_json.kuang1",
+              "rect": [
+                310.0,
+                -10.0,
+                100.0,
+                100.0
+              ]
+            },
+            {
+              "id": "btnNinjia",
+              "source": "kuangUI_json.kuang3_touxiang",
+              "rect": [
+                310.0,
+                -10.0,
+                100.0,
+                100.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/PlayerUpgradeWindowSkin.json",
+          "sha256": "ead5c01d3194d1dd7566f3394507f24b9625a4a2ee14986917006bfed1f5cbb1",
+          "elements": [
+            {
+              "id": "gpLayoutRoot",
+              "source": "bg_tanchu_png",
+              "rect": [
+                0.0,
+                190.0,
+                720.0,
+                900.0
+              ]
+            },
+            {
+              "id": "imgBg",
+              "source": "bg_tanchu_png",
+              "rect": [
+                0.0,
+                190.0,
+                720.0,
+                900.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "effectUI_json.shengjichenggogn",
+              "rect": [
+                0.0,
+                190.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "iconUI_json.ninyidadao",
+              "rect": [
+                120.0,
+                190.0,
+                480.0,
+                51.0
+              ]
+            },
+            {
+              "id": "gpNewEnergy",
+              "source": "iconUI_json.icon",
+              "rect": [
+                135.0,
+                415.0,
+                450.0,
+                40.5
+              ]
+            }
+          ]
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/ui/runtime/victory.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/ui/runtime/victory.png",
+        "evidence/ui/runtime/prize.png",
+        "evidence/ui/runtime/fight22.png",
+        "evidence/ui/runtime/drop2.png",
+        "evidence/new/prize35.png",
+        "evidence/new/win35.png",
+        "evidence/new/win45.png"
+      ],
+      "videos": [
+        "evidence/ui/runtime/campaign.mp4",
+        "evidence/ui/runtime/normal.mp4"
+      ]
+    },
+    "beast": {
+      "title": "Biju",
+      "ui_layout": "Thanh Biju dưới làng. Khi mở, thẻ ở trên và vòng mảnh ở giữa.",
+      "buttons": "Chạm Biju trước cấp 7 hiện yêu cầu. Sau mở khóa, hướng dẫn dẫn qua mảnh, chiến đấu và tổng hợp.",
+      "navigation": "Village → Biju → mảnh → tổng hợp → danh sách",
+      "source_A": [
+        {
+          "path": "03-godot/data/skins/BeastHomeWindowSkin.json",
+          "sha256": "72c321653db2d841ee84d872286b8b652f470276726f47727791c399eb5cd404",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "decoratorUI_json.wuding",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                142.5
+              ]
+            },
+            {
+              "id": "gpCall",
+              "source": "kuangUI_json.jinbibg",
+              "rect": [
+                432.22,
+                26.94,
+                180.0,
+                60.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "kuangUI_json.jinbibg",
+              "rect": [
+                446.23,
+                42.09,
+                180.0,
+                33.0
+              ]
+            },
+            {
+              "id": "imgCall",
+              "source": "villageUI_json.icon_zhao",
+              "rect": [
+                440.23,
+                25.59,
+                60.0,
+                60.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/BeastSelectWindowSkin.json",
+          "sha256": "47cc08f438b2eb55515997b24a5ff3e8e1322c10efd2a9decfcd388e27290f37",
+          "elements": [
+            {
+              "id": "gpBeastSelect",
+              "source": "bg_tanchu_png",
+              "rect": [
+                0.0,
+                190.0,
+                720.0,
+                900.0
+              ]
+            },
+            {
+              "id": "imgBg",
+              "source": "bg_tanchu_png",
+              "rect": [
+                0.0,
+                190.0,
+                720.0,
+                900.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "commonUI_json.bg_wenzi2",
+              "rect": [
+                105.0,
+                190.0,
+                510.0,
+                78.75
+              ]
+            },
+            {
+              "id": "",
+              "source": "bg_tanchu_wenzi_png",
+              "rect": [
+                112.5,
+                190.0,
+                495.0,
+                307.5
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/BeastUpgradeExplainWindowSkin.json",
+          "sha256": "220cf333dcb646b90c166f1eac32c9f705620ffccdc288cf4a2cc1d7e2fb5247",
+          "elements": [
+            {
+              "id": "gpBeast",
+              "source": "bg_tanchu_png",
+              "rect": [
+                0.0,
+                190.0,
+                720.0,
+                900.0
+              ]
+            },
+            {
+              "id": "imgBg",
+              "source": "bg_tanchu_png",
+              "rect": [
+                0.0,
+                190.0,
+                720.0,
+                900.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "commonUI_json.bg_wenzi2",
+              "rect": [
+                105.0,
+                190.0,
+                510.0,
+                78.75
+              ]
+            },
+            {
+              "id": "",
+              "source": "iconUI_json.star",
+              "rect": [
+                97.5,
+                265.0,
+                30.0,
+                30.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "iconUI_json.star",
+              "rect": [
+                111.0,
+                323.5,
+                30.0,
+                30.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/BeastFragmentSkin.json",
+          "sha256": "8129294e2fa1a7203015496cbda00ffdd1b9cac4c18ecc6974f758fb84c5fa5f",
+          "elements": [
+            {
+              "id": "",
+              "source": "kuangUI_json.weishou_2",
+              "rect": [
+                0.0,
+                0.0,
+                110.0,
+                110.0
+              ]
+            },
+            {
+              "id": "imgFragment",
+              "source": "{data.icon}",
+              "rect": [
+                0.0,
+                0.0,
+                110.0,
+                110.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "kuangUI_json.weishou_4",
+              "rect": [
+                305.0,
+                0.0,
+                110.0,
+                110.0
+              ]
+            },
+            {
+              "id": "imgMask",
+              "source": "kuangUI_json.weishou_3",
+              "rect": [
+                305.0,
+                0.0,
+                110.0,
+                110.0
+              ]
+            }
+          ]
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/ui/runtime/biju.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/ui/runtime/biju.png",
+        "evidence/new/biju.png",
+        "evidence/new/biju7.png",
+        "evidence/new/complete.png",
+        "evidence/new/fragmentfight.png",
+        "evidence/new/fragwin.png",
+        "evidence/new/shukaku.png",
+        "evidence/new/shukakua.png",
+        "evidence/new/summon.png",
+        "evidence/new/summon1.png",
+        "evidence/new/summon2.png",
+        "evidence/new/summon3.png",
+        "evidence/new/synth1.png",
+        "evidence/new/synth2.png",
+        "evidence/new/synth3.png",
+        "evidence/new/upgradebeast.png"
+      ],
+      "videos": [
+        "evidence/ui/runtime/village.mp4"
+      ]
+    },
+    "training": {
+      "title": "Training House",
+      "ui_layout": "Tòa nhà có biểu tượng ninja đen, nút Enter nổi. Train trong Ninja Info là chức năng khác.",
+      "buttons": "Chạm nhà rồi Enter hiển thị điều kiện cấp 10 khi cấp thấp. Cấp 10 chọn Potential, chọn ninja, tăng DEF bằng Normal. Senjutsu yêu cầu cấp 30.",
+      "navigation": "Village → Training House → Enter. Ninja Info → Train",
+      "source_A": [
+        {
+          "path": "03-godot/data/skins/NinjiaTrainingWindowSkin.json",
+          "sha256": "1da823253733a644477d63f57173a430fc29f63a0ba73ca3da3d41cae03f2d4f",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_huawen_png",
+              "rect": [
+                0.0,
+                491.5,
+                720.0,
+                297.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "bg_yinying_png",
+              "rect": [
+                0.0,
+                1104.0,
+                720.0,
+                176.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "trainingUI_json.bg1_xiulianwu",
+              "rect": [
+                0.0,
+                1016.0,
+                155.0,
+                104.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "trainingUI_json.bg2_xiulianwu",
+              "rect": [
+                282.5,
+                1016.0,
+                155.0,
+                104.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "trainingUI_json.bg3_xiulianwu",
+              "rect": [
+                565.0,
+                1016.0,
+                155.0,
+                104.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/NinjiaPotentialAddWindowSkin.json",
+          "sha256": "816148159dfb5493075f8d7c7fa9f0430a4caea66bbef954e669351f37d078cc",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "decoratorUI_json.wuding",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                142.5
+              ]
+            },
+            {
+              "id": "",
+              "source": "trainingUI_json.renzhexiulianwu",
+              "rect": [
+                0.0,
+                0.0,
+                360.0,
+                90.0
+              ]
+            },
+            {
+              "id": "gpTop",
+              "source": "kuangUI_json.jinbibg",
+              "rect": [
+                403.31,
+                12.47,
+                187.5,
+                97.5
+              ]
+            },
+            {
+              "id": "",
+              "source": "kuangUI_json.jinbibg",
+              "rect": [
+                410.93,
+                67.37,
+                180.0,
+                33.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/NinjiaTraingMagicWindowSkin.json",
+          "sha256": "3c93b08eee84b51843ab36e67b680c92ab401ce2f0f6a718f7528fdd16a74a74",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "zhuangbeixiangqing_biaoti_png",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                93.23
+              ]
+            },
+            {
+              "id": "imgTitle",
+              "source": "iconUI_json.renwuxuanze",
+              "rect": [
+                5.0,
+                18.0,
+                240.0,
+                54.93
+              ]
+            },
+            {
+              "id": "",
+              "source": "zhujiemian_bg2_png",
+              "rect": [
+                0.0,
+                1004.0,
+                720.0,
+                120.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "zhujiemian_bg2_png",
+              "rect": [
+                0.0,
+                1004.0,
+                720.0,
+                120.0
+              ]
+            }
+          ]
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/ui/runtime/traininghouse.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/ui/runtime/traininghouse.png",
+        "evidence/ui/runtime/training.png",
+        "evidence/ui/runtime/train.png",
+        "evidence/new/house10.png",
+        "evidence/new/pill.png",
+        "evidence/new/pill2.png",
+        "evidence/new/pill3.png",
+        "evidence/new/pill3a.png",
+        "evidence/new/potential.png",
+        "evidence/new/potential1.png",
+        "evidence/new/potential2.png",
+        "evidence/new/potential3.png",
+        "evidence/new/potential4.png",
+        "evidence/new/potentialS.png",
+        "evidence/new/senjutsu.png",
+        "evidence/new/train10.png",
+        "evidence/new/trainafter.png",
+        "evidence/new/trainbefore.png",
+        "evidence/new/trainconfirm.png",
+        "evidence/new/traindef.png",
+        "evidence/new/trainenter.png",
+        "evidence/new/training10.png",
+        "evidence/new/trainspecial.png"
+      ],
+      "videos": [
+        "evidence/ui/runtime/training.mp4",
+        "evidence/ui/runtime/equipment.mp4"
+      ]
+    },
+    "altar": {
+      "title": "Altar",
+      "ui_layout": "Bàn thờ trên bản đồ, ô chỉ định Biju và hướng dẫn trong cửa sổ.",
+      "buttons": "Biju → Summon → chọn thú → Summon. Altar Info hiện bonus theo cấp.",
+      "navigation": "Làng → Biju → Summon → chọn Biju",
+      "source_A": [
+        {
+          "path": "03-godot/data/skins/BeastAreaSkin.json",
+          "sha256": "87c7b8997e3ec62488bc63d4112e7379651df362ec81caead38983d28522d178",
+          "elements": [
+            {
+              "id": "",
+              "source": "bg_jpg",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                0.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "zhujiemian_bg1_png",
+              "rect": [
+                0.0,
+                0.0,
+                720.0,
+                120.0
+              ]
+            },
+            {
+              "id": "gpBeastExp",
+              "source": "kuangUI_json.biaoti1",
+              "rect": [
+                0.0,
+                0.0,
+                270.0,
+                102.0
+              ]
+            },
+            {
+              "id": "imgBeastLevelBg",
+              "source": "kuangUI_json.biaoti1",
+              "rect": [
+                0.0,
+                0.0,
+                270.0,
+                102.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "juanzhou2_2",
+              "rect": [
+                0.0,
+                104.92,
+                720.0,
+                225.0
+              ]
+            }
+          ]
+        },
+        {
+          "path": "03-godot/data/skins/BeastSelectWindowSkin.json",
+          "sha256": "47cc08f438b2eb55515997b24a5ff3e8e1322c10efd2a9decfcd388e27290f37",
+          "elements": [
+            {
+              "id": "gpBeastSelect",
+              "source": "bg_tanchu_png",
+              "rect": [
+                0.0,
+                190.0,
+                720.0,
+                900.0
+              ]
+            },
+            {
+              "id": "imgBg",
+              "source": "bg_tanchu_png",
+              "rect": [
+                0.0,
+                190.0,
+                720.0,
+                900.0
+              ]
+            },
+            {
+              "id": "",
+              "source": "commonUI_json.bg_wenzi2",
+              "rect": [
+                105.0,
+                190.0,
+                510.0,
+                78.75
+              ]
+            },
+            {
+              "id": "",
+              "source": "bg_tanchu_wenzi_png",
+              "rect": [
+                112.5,
+                190.0,
+                495.0,
+                307.5
+              ]
+            }
+          ]
+        }
+      ],
+      "source_C": {
+        "type": "runtime, UI only",
+        "reference": "evidence/new/altar.png",
+        "binary_asset": null
+      },
+      "screenshots": [
+        "evidence/new/altar.png",
+        "evidence/new/altar1.png",
+        "evidence/new/altar2.png",
+        "evidence/new/altar2a.png",
+        "evidence/new/altar7.png",
+        "evidence/new/altar8.png",
+        "evidence/new/altar9.png",
+        "evidence/new/altarinfo.png",
+        "evidence/new/altarstats.png",
+        "evidence/new/assigned.png",
+        "evidence/new/biassigned.png",
+        "evidence/new/bonus.png",
+        "evidence/new/description7.png",
+        "evidence/new/pick7.png",
+        "evidence/new/realaltar.png",
+        "evidence/new/set7.png",
+        "evidence/new/set8.png",
+        "evidence/new/set9.png",
+        "evidence/new/set9a.png"
+      ],
+      "videos": []
+    }
+  }
+}

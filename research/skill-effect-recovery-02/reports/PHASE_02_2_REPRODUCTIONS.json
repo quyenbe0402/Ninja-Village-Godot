@@ -1,0 +1,372 @@
+{
+  "schema": "skill-effect-recovery-02.2/reproductions/v1",
+  "generatedAt": "2026-12-19T09:34:53.728Z",
+  "evidencePolicy": "EXPERIMENTAL_ONLY simulations; not recovered C 8.1 gameplay",
+  "reproductions": [
+    {
+      "id": "P0-INSTANCE-ID-COLLISION",
+      "reviewerScenario": {
+        "allies": [
+          {
+            "id": "x",
+            "power": 1000,
+            "skills": [
+              21003
+            ]
+          },
+          {
+            "heroId": "y",
+            "instanceId": "x",
+            "power": 1000,
+            "skills": [
+              21003
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "skills": []
+          }
+        ],
+        "maxRounds": 1
+      },
+      "beforeFix": "both allies received instanceId \"x\"",
+      "afterFix": {
+        "accepted": true,
+        "instanceIds": [
+          "x#2",
+          "x",
+          "e"
+        ],
+        "events": [
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "unitId": "x#2",
+            "skillId": 21003,
+            "outcome": "applied",
+            "reason": null
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "unitId": "x",
+            "skillId": 21003,
+            "outcome": "applied",
+            "reason": null
+          }
+        ],
+        "logChanged": true,
+        "rngChanged": true,
+        "inputMutated": false
+      }
+    },
+    {
+      "id": "P0-DUPLICATE-SCHEDULE",
+      "reviewerScenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "skills": [
+              21003
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "skills": []
+          }
+        ],
+        "maxRounds": 1,
+        "schedule": [
+          {
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "skillId": 21003
+          },
+          {
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "skillId": 21003
+          }
+        ]
+      },
+      "beforeFix": "both identical scheduled actions executed",
+      "afterFix": {
+        "accepted": false,
+        "error": "duplicate scheduled action for a in round 1",
+        "logChanged": false,
+        "rngChanged": false,
+        "inputMutated": false
+      }
+    },
+    {
+      "id": "P0-INTENTIONAL-EXTRA-ACTION",
+      "reviewerScenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "skills": [
+              21003
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "skills": []
+          }
+        ],
+        "maxRounds": 1,
+        "schedule": [
+          {
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "skillId": 21003
+          },
+          {
+            "round": 1,
+            "side": "allies",
+            "unitId": "a",
+            "skillId": 21003,
+            "extraAction": true,
+            "extraActionReason": "explicit double action"
+          }
+        ]
+      },
+      "afterFix": {
+        "accepted": true,
+        "instanceIds": [
+          "a",
+          "e"
+        ],
+        "events": [
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "unitId": "a",
+            "skillId": 21003,
+            "outcome": "applied",
+            "reason": null
+          },
+          {
+            "kind": "skill.action.result",
+            "round": 1,
+            "unitId": "a",
+            "skillId": 21003,
+            "outcome": "applied",
+            "reason": null
+          }
+        ],
+        "logChanged": true,
+        "rngChanged": true,
+        "inputMutated": false
+      }
+    },
+    {
+      "id": "P1-NEGATIVE-POWER",
+      "reviewerScenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": -5,
+            "skills": [
+              21003
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "skills": []
+          }
+        ]
+      },
+      "beforeFix": "accepted and executed",
+      "afterFix": {
+        "accepted": false,
+        "error": "invalid allies unit 0 power: must be >= 0",
+        "logChanged": false,
+        "rngChanged": false,
+        "inputMutated": false
+      }
+    },
+    {
+      "id": "P1-DEAD-UNIT-POSITIVE-POWER",
+      "reviewerScenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "alive": false,
+            "skills": [
+              21003
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "skills": []
+          }
+        ]
+      },
+      "beforeFix": "accepted and executed",
+      "afterFix": {
+        "accepted": false,
+        "error": "invalid allies unit 0: dead unit has positive power 1000",
+        "logChanged": false,
+        "rngChanged": false,
+        "inputMutated": false
+      }
+    },
+    {
+      "id": "P1-ZERO-MAX-ROUNDS",
+      "reviewerScenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "skills": [
+              21003
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "skills": []
+          }
+        ],
+        "maxRounds": 0
+      },
+      "beforeFix": "accepted and executed",
+      "afterFix": {
+        "accepted": false,
+        "error": "invalid maxRounds: must be >= 1",
+        "logChanged": false,
+        "rngChanged": false,
+        "inputMutated": false
+      }
+    },
+    {
+      "id": "P1-FRACTIONAL-MAX-ROUNDS",
+      "reviewerScenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "skills": [
+              21003
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "skills": []
+          }
+        ],
+        "maxRounds": 1.5
+      },
+      "beforeFix": "accepted and executed",
+      "afterFix": {
+        "accepted": false,
+        "error": "invalid maxRounds: must be an integer",
+        "logChanged": false,
+        "rngChanged": false,
+        "inputMutated": false
+      }
+    },
+    {
+      "id": "P1-OVERSIZED-MAX-ROUNDS",
+      "reviewerScenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "skills": [
+              21003
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "skills": []
+          }
+        ],
+        "maxRounds": 101
+      },
+      "beforeFix": "accepted and executed",
+      "afterFix": {
+        "accepted": false,
+        "error": "invalid maxRounds: must be <= 100",
+        "logChanged": false,
+        "rngChanged": false,
+        "inputMutated": false
+      }
+    },
+    {
+      "id": "P1-INVALID-SCHEDULE-SIDE",
+      "reviewerScenario": {
+        "allies": [
+          {
+            "id": "a",
+            "power": 1000,
+            "skills": [
+              21003
+            ]
+          }
+        ],
+        "enemies": [
+          {
+            "id": "e",
+            "power": 1000,
+            "skills": []
+          }
+        ],
+        "schedule": [
+          {
+            "round": 1,
+            "side": "enemy",
+            "unitId": "a",
+            "skillId": 21003
+          }
+        ],
+        "maxRounds": 1
+      },
+      "beforeFix": "accepted and executed",
+      "afterFix": {
+        "accepted": false,
+        "error": "invalid schedule side: enemy",
+        "logChanged": false,
+        "rngChanged": false,
+        "inputMutated": false
+      }
+    },
+    {
+      "id": "P1-CROSS-ROUND-AUDIT",
+      "beforeFix": "hasCrossRoundEvidence returned true when application and consequence were in the same round",
+      "afterFix": {
+        "sameRoundEvidence": false,
+        "laterRoundEvidence": true
+      }
+    }
+  ]
+}

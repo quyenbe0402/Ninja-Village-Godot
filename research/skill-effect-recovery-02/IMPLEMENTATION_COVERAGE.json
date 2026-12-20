@@ -1,0 +1,1017 @@
+{
+  "schema": "skill-effect-recovery-02.2/implementation-coverage/v2",
+  "generatedAt": "2026-12-19T09:30:55.512Z",
+  "modes": [
+    "STRICT (default; verified behavior only)",
+    "EXPERIMENTAL (explicit; documented simulation hypotheses)"
+  ],
+  "statusLifecyclePolicy": "EXPERIMENTAL_ONLY; seal/silence/ninjutsuNegated default 2 end-of-round ticks; poison stacks and blocks revival; berserk/immuneNinjutsu/copiedNinjutsu/ninjutsuDisabled persistent until consumed or battle end",
+  "summary": {
+    "directSkills": 498,
+    "directTypes": 26,
+    "skillRecords": 6477,
+    "strictExecutableSkills": 0,
+    "strictExecutableTypes": 0,
+    "experimentalExecutableSkills": 498,
+    "experimentalExecutableTypes": 26,
+    "inferredOnlySkills": 498,
+    "serverDependentSkills": 498,
+    "strictUnsupportedDirectSkills": 498,
+    "experimentalUnsupportedNonDirectSkills": 5979,
+    "verifiedBattleEffectFormulas": 0,
+    "inferredBattleEffectFormulas": 26,
+    "strictAllRecordsRejected": {
+      "checked": 6477,
+      "failed": 0
+    },
+    "nonDirectRejectedBeforeRngOrMutation": {
+      "checked": 5979,
+      "failed": 0,
+      "includesObjectInput": true
+    },
+    "coverageLevels": [
+      {
+        "level": 1,
+        "name": "Data available",
+        "count": 498,
+        "of": 498,
+        "pct": 100
+      },
+      {
+        "level": 2,
+        "name": "Description resolved",
+        "count": 498,
+        "of": 498,
+        "pct": 100
+      },
+      {
+        "level": 3,
+        "name": "Execution plan available",
+        "count": 498,
+        "of": 498,
+        "pct": 100
+      },
+      {
+        "level": 4,
+        "name": "Effect successfully simulated",
+        "count": 498,
+        "of": 498,
+        "pct": 100
+      },
+      {
+        "level": 5,
+        "name": "Multi-round execution tested (actual skill result, >=2 rounds)",
+        "count": 498,
+        "of": 498,
+        "pct": 100
+      },
+      {
+        "level": 6,
+        "name": "Original gameplay independently verified",
+        "count": 0,
+        "of": 498,
+        "pct": 0
+      }
+    ],
+    "multiTurnCoverageCorrected": {
+      "totalDirectSkills": 498,
+      "singleTurnExecutionTested": 498,
+      "multiRoundsCompleted": 498,
+      "threeOrMoreRoundsCompleted": 466,
+      "multiTurnTested": 498,
+      "effectSuccessfullyApplied": 498,
+      "crossRoundInteractionVerified": 99,
+      "effectBlocked": {
+        "applicable": 408,
+        "tested": 408,
+        "notApplicable": 90
+      },
+      "effectExpired": {
+        "applicable": 36,
+        "tested": 36,
+        "notApplicable": 462
+      },
+      "originalGameplayIndependentlyVerified": 0,
+      "triggerStartAloneCountsAsApplication": false
+    },
+    "verifiedStatFormulas": [
+      "atk_level",
+      "def_level",
+      "tough_level",
+      "rebirth_multiplier",
+      "bond_bonus_div100",
+      "display_truncation_to_int"
+    ]
+  },
+  "coverageLevels": [
+    {
+      "level": 1,
+      "name": "Data available",
+      "count": 498,
+      "of": 498,
+      "pct": 100
+    },
+    {
+      "level": 2,
+      "name": "Description resolved",
+      "count": 498,
+      "of": 498,
+      "pct": 100
+    },
+    {
+      "level": 3,
+      "name": "Execution plan available",
+      "count": 498,
+      "of": 498,
+      "pct": 100
+    },
+    {
+      "level": 4,
+      "name": "Effect successfully simulated",
+      "count": 498,
+      "of": 498,
+      "pct": 100
+    },
+    {
+      "level": 5,
+      "name": "Multi-round execution tested (actual skill result, >=2 rounds)",
+      "count": 498,
+      "of": 498,
+      "pct": 100
+    },
+    {
+      "level": 6,
+      "name": "Original gameplay independently verified",
+      "count": 0,
+      "of": 498,
+      "pct": 0
+    }
+  ],
+  "components": {
+    "SkillRegistry": {
+      "path": "engine/database.mjs",
+      "status": "IMPLEMENTED_VERIFIED_DATA"
+    },
+    "DescriptionResolver": {
+      "path": "engine/description.mjs",
+      "status": "IMPLEMENTED_VERIFIED_CODE_DISPLAY"
+    },
+    "StatCalculator": {
+      "path": "engine/stats.mjs",
+      "status": "IMPLEMENTED_VERIFIED_CODE"
+    },
+    "BondResolver": {
+      "path": "engine/bonds.mjs",
+      "status": "IMPLEMENTED_STRICT_NO_APPLY_EXPERIMENTAL_INFERRED"
+    },
+    "TargetResolver": {
+      "path": "engine/targeting.mjs",
+      "status": "IMPLEMENTED_EXPERIMENTAL_INFERRED"
+    },
+    "BuffManager": {
+      "path": "engine/buffs.mjs",
+      "status": "IMPLEMENTED_EXPERIMENTAL_POLICY"
+    },
+    "TriggerSystem": {
+      "path": "engine/triggers.mjs",
+      "status": "IMPLEMENTED_EXPERIMENTAL_INFERRED"
+    },
+    "DeterministicRNG": {
+      "path": "engine/rng.mjs",
+      "status": "IMPLEMENTED_REMAKE_POLICY"
+    },
+    "BattleEventLog": {
+      "path": "engine/skill_engine.mjs",
+      "status": "IMPLEMENTED"
+    },
+    "SkillEngine": {
+      "path": "engine/skill_engine.mjs",
+      "status": "IMPLEMENTED_STRICT_UNSUPPORTED_EXPERIMENTAL_PLANS"
+    }
+  },
+  "types": [
+    {
+      "type": 0,
+      "directSkillCount": 52,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 52,
+        "descriptionResolved": 52,
+        "executionPlanAvailable": 52,
+        "effectSimulated": 52,
+        "singleTurnExecutionTested": 52,
+        "multiRoundsCompleted": 52,
+        "threeOrMoreRoundsCompleted": 52,
+        "multiTurnTested": 52,
+        "multiTurnApplied": 52,
+        "crossRoundInteractionVerified": 0,
+        "effectBlockedApplicable": 52,
+        "effectBlockedTested": 52,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 1,
+      "directSkillCount": 27,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 27,
+        "descriptionResolved": 27,
+        "executionPlanAvailable": 27,
+        "effectSimulated": 27,
+        "singleTurnExecutionTested": 27,
+        "multiRoundsCompleted": 27,
+        "threeOrMoreRoundsCompleted": 27,
+        "multiTurnTested": 27,
+        "multiTurnApplied": 27,
+        "crossRoundInteractionVerified": 0,
+        "effectBlockedApplicable": 27,
+        "effectBlockedTested": 27,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 2,
+      "directSkillCount": 48,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 48,
+        "descriptionResolved": 48,
+        "executionPlanAvailable": 48,
+        "effectSimulated": 48,
+        "singleTurnExecutionTested": 48,
+        "multiRoundsCompleted": 48,
+        "threeOrMoreRoundsCompleted": 48,
+        "multiTurnTested": 48,
+        "multiTurnApplied": 48,
+        "crossRoundInteractionVerified": 0,
+        "effectBlockedApplicable": 48,
+        "effectBlockedTested": 48,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 3,
+      "directSkillCount": 3,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 3,
+        "descriptionResolved": 3,
+        "executionPlanAvailable": 3,
+        "effectSimulated": 3,
+        "singleTurnExecutionTested": 3,
+        "multiRoundsCompleted": 3,
+        "threeOrMoreRoundsCompleted": 3,
+        "multiTurnTested": 3,
+        "multiTurnApplied": 3,
+        "crossRoundInteractionVerified": 0,
+        "effectBlockedApplicable": 3,
+        "effectBlockedTested": 3,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 4,
+      "directSkillCount": 17,
+      "displayBranchVa": "0x858c54",
+      "displayArgs": [
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 17,
+        "descriptionResolved": 17,
+        "executionPlanAvailable": 17,
+        "effectSimulated": 17,
+        "singleTurnExecutionTested": 17,
+        "multiRoundsCompleted": 17,
+        "threeOrMoreRoundsCompleted": 17,
+        "multiTurnTested": 17,
+        "multiTurnApplied": 17,
+        "crossRoundInteractionVerified": 0,
+        "effectBlockedApplicable": 17,
+        "effectBlockedTested": 17,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 5,
+      "directSkillCount": 42,
+      "displayBranchVa": "0x858b28",
+      "displayArgs": [
+        "x",
+        "y",
+        "z"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 42,
+        "descriptionResolved": 42,
+        "executionPlanAvailable": 42,
+        "effectSimulated": 42,
+        "singleTurnExecutionTested": 42,
+        "multiRoundsCompleted": 42,
+        "threeOrMoreRoundsCompleted": 42,
+        "multiTurnTested": 42,
+        "multiTurnApplied": 42,
+        "crossRoundInteractionVerified": 42,
+        "effectBlockedApplicable": 42,
+        "effectBlockedTested": 42,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 7,
+      "directSkillCount": 75,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 75,
+        "descriptionResolved": 75,
+        "executionPlanAvailable": 75,
+        "effectSimulated": 75,
+        "singleTurnExecutionTested": 75,
+        "multiRoundsCompleted": 75,
+        "threeOrMoreRoundsCompleted": 75,
+        "multiTurnTested": 75,
+        "multiTurnApplied": 75,
+        "crossRoundInteractionVerified": 0,
+        "effectBlockedApplicable": 75,
+        "effectBlockedTested": 75,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 10,
+      "directSkillCount": 24,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "on_death",
+      "coverage": {
+        "dataAvailable": 24,
+        "descriptionResolved": 24,
+        "executionPlanAvailable": 24,
+        "effectSimulated": 24,
+        "singleTurnExecutionTested": 24,
+        "multiRoundsCompleted": 24,
+        "threeOrMoreRoundsCompleted": 24,
+        "multiTurnTested": 24,
+        "multiTurnApplied": 24,
+        "crossRoundInteractionVerified": 0,
+        "effectBlockedApplicable": 0,
+        "effectBlockedTested": 0,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 13,
+      "directSkillCount": 63,
+      "displayBranchVa": "0x858ad8",
+      "displayArgs": [
+        "x",
+        "y",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 63,
+        "descriptionResolved": 63,
+        "executionPlanAvailable": 63,
+        "effectSimulated": 63,
+        "singleTurnExecutionTested": 63,
+        "multiRoundsCompleted": 63,
+        "threeOrMoreRoundsCompleted": 63,
+        "multiTurnTested": 63,
+        "multiTurnApplied": 63,
+        "crossRoundInteractionVerified": 0,
+        "effectBlockedApplicable": 63,
+        "effectBlockedTested": 63,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 14,
+      "directSkillCount": 29,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 29,
+        "descriptionResolved": 29,
+        "executionPlanAvailable": 29,
+        "effectSimulated": 29,
+        "singleTurnExecutionTested": 29,
+        "multiRoundsCompleted": 29,
+        "threeOrMoreRoundsCompleted": 29,
+        "multiTurnTested": 29,
+        "multiTurnApplied": 29,
+        "crossRoundInteractionVerified": 0,
+        "effectBlockedApplicable": 29,
+        "effectBlockedTested": 29,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 15,
+      "directSkillCount": 3,
+      "displayBranchVa": "0x858a90",
+      "displayArgs": [
+        "x"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "passive",
+      "coverage": {
+        "dataAvailable": 3,
+        "descriptionResolved": 3,
+        "executionPlanAvailable": 3,
+        "effectSimulated": 3,
+        "singleTurnExecutionTested": 3,
+        "multiRoundsCompleted": 3,
+        "threeOrMoreRoundsCompleted": 3,
+        "multiTurnTested": 3,
+        "multiTurnApplied": 3,
+        "crossRoundInteractionVerified": 3,
+        "effectBlockedApplicable": 0,
+        "effectBlockedTested": 0,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 16,
+      "directSkillCount": 29,
+      "displayBranchVa": "0x858a90",
+      "displayArgs": [
+        "x"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "reaction",
+      "coverage": {
+        "dataAvailable": 29,
+        "descriptionResolved": 29,
+        "executionPlanAvailable": 29,
+        "effectSimulated": 29,
+        "singleTurnExecutionTested": 29,
+        "multiRoundsCompleted": 29,
+        "threeOrMoreRoundsCompleted": 29,
+        "multiTurnTested": 29,
+        "multiTurnApplied": 29,
+        "crossRoundInteractionVerified": 29,
+        "effectBlockedApplicable": 0,
+        "effectBlockedTested": 0,
+        "effectExpiredApplicable": 29,
+        "effectExpiredTested": 29,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 19,
+      "directSkillCount": 6,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 6,
+        "descriptionResolved": 6,
+        "executionPlanAvailable": 6,
+        "effectSimulated": 6,
+        "singleTurnExecutionTested": 6,
+        "multiRoundsCompleted": 6,
+        "threeOrMoreRoundsCompleted": 6,
+        "multiTurnTested": 6,
+        "multiTurnApplied": 6,
+        "crossRoundInteractionVerified": 6,
+        "effectBlockedApplicable": 6,
+        "effectBlockedTested": 6,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 20,
+      "directSkillCount": 9,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 9,
+        "descriptionResolved": 9,
+        "executionPlanAvailable": 9,
+        "effectSimulated": 9,
+        "singleTurnExecutionTested": 9,
+        "multiRoundsCompleted": 9,
+        "threeOrMoreRoundsCompleted": 9,
+        "multiTurnTested": 9,
+        "multiTurnApplied": 9,
+        "crossRoundInteractionVerified": 9,
+        "effectBlockedApplicable": 9,
+        "effectBlockedTested": 9,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 21,
+      "directSkillCount": 31,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "on_victory",
+      "coverage": {
+        "dataAvailable": 31,
+        "descriptionResolved": 31,
+        "executionPlanAvailable": 31,
+        "effectSimulated": 31,
+        "singleTurnExecutionTested": 31,
+        "multiRoundsCompleted": 31,
+        "threeOrMoreRoundsCompleted": 0,
+        "multiTurnTested": 31,
+        "multiTurnApplied": 31,
+        "crossRoundInteractionVerified": 0,
+        "effectBlockedApplicable": 0,
+        "effectBlockedTested": 0,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 22,
+      "directSkillCount": 23,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 23,
+        "descriptionResolved": 23,
+        "executionPlanAvailable": 23,
+        "effectSimulated": 23,
+        "singleTurnExecutionTested": 23,
+        "multiRoundsCompleted": 23,
+        "threeOrMoreRoundsCompleted": 23,
+        "multiTurnTested": 23,
+        "multiTurnApplied": 23,
+        "crossRoundInteractionVerified": 0,
+        "effectBlockedApplicable": 23,
+        "effectBlockedTested": 23,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 30,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x858bf8",
+      "displayArgs": [],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "on_death",
+      "coverage": {
+        "dataAvailable": 1,
+        "descriptionResolved": 1,
+        "executionPlanAvailable": 1,
+        "effectSimulated": 1,
+        "singleTurnExecutionTested": 1,
+        "multiRoundsCompleted": 1,
+        "threeOrMoreRoundsCompleted": 1,
+        "multiTurnTested": 1,
+        "multiTurnApplied": 1,
+        "crossRoundInteractionVerified": 1,
+        "effectBlockedApplicable": 0,
+        "effectBlockedTested": 0,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 31,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x858a90",
+      "displayArgs": [
+        "x"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 1,
+        "descriptionResolved": 1,
+        "executionPlanAvailable": 1,
+        "effectSimulated": 1,
+        "singleTurnExecutionTested": 1,
+        "multiRoundsCompleted": 1,
+        "threeOrMoreRoundsCompleted": 1,
+        "multiTurnTested": 1,
+        "multiTurnApplied": 1,
+        "crossRoundInteractionVerified": 1,
+        "effectBlockedApplicable": 1,
+        "effectBlockedTested": 1,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 32,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x858c54",
+      "displayArgs": [
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "after_battle",
+      "coverage": {
+        "dataAvailable": 1,
+        "descriptionResolved": 1,
+        "executionPlanAvailable": 1,
+        "effectSimulated": 1,
+        "singleTurnExecutionTested": 1,
+        "multiRoundsCompleted": 1,
+        "threeOrMoreRoundsCompleted": 0,
+        "multiTurnTested": 1,
+        "multiTurnApplied": 1,
+        "crossRoundInteractionVerified": 0,
+        "effectBlockedApplicable": 0,
+        "effectBlockedTested": 0,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 33,
+      "directSkillCount": 4,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 4,
+        "descriptionResolved": 4,
+        "executionPlanAvailable": 4,
+        "effectSimulated": 4,
+        "singleTurnExecutionTested": 4,
+        "multiRoundsCompleted": 4,
+        "threeOrMoreRoundsCompleted": 4,
+        "multiTurnTested": 4,
+        "multiTurnApplied": 4,
+        "crossRoundInteractionVerified": 0,
+        "effectBlockedApplicable": 4,
+        "effectBlockedTested": 4,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 34,
+      "directSkillCount": 5,
+      "displayBranchVa": "0x858a90",
+      "displayArgs": [
+        "x"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 5,
+        "descriptionResolved": 5,
+        "executionPlanAvailable": 5,
+        "effectSimulated": 5,
+        "singleTurnExecutionTested": 5,
+        "multiRoundsCompleted": 5,
+        "threeOrMoreRoundsCompleted": 5,
+        "multiTurnTested": 5,
+        "multiTurnApplied": 5,
+        "crossRoundInteractionVerified": 5,
+        "effectBlockedApplicable": 5,
+        "effectBlockedTested": 5,
+        "effectExpiredApplicable": 5,
+        "effectExpiredTested": 5,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 35,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x858a90",
+      "displayArgs": [
+        "x"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 1,
+        "descriptionResolved": 1,
+        "executionPlanAvailable": 1,
+        "effectSimulated": 1,
+        "singleTurnExecutionTested": 1,
+        "multiRoundsCompleted": 1,
+        "threeOrMoreRoundsCompleted": 1,
+        "multiTurnTested": 1,
+        "multiTurnApplied": 1,
+        "crossRoundInteractionVerified": 0,
+        "effectBlockedApplicable": 1,
+        "effectBlockedTested": 1,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 37,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x858c54",
+      "displayArgs": [
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 1,
+        "descriptionResolved": 1,
+        "executionPlanAvailable": 1,
+        "effectSimulated": 1,
+        "singleTurnExecutionTested": 1,
+        "multiRoundsCompleted": 1,
+        "threeOrMoreRoundsCompleted": 1,
+        "multiTurnTested": 1,
+        "multiTurnApplied": 1,
+        "crossRoundInteractionVerified": 0,
+        "effectBlockedApplicable": 1,
+        "effectBlockedTested": 1,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 38,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x858c3c",
+      "displayArgs": [
+        "x",
+        "z"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 1,
+        "descriptionResolved": 1,
+        "executionPlanAvailable": 1,
+        "effectSimulated": 1,
+        "singleTurnExecutionTested": 1,
+        "multiRoundsCompleted": 1,
+        "threeOrMoreRoundsCompleted": 1,
+        "multiTurnTested": 1,
+        "multiTurnApplied": 1,
+        "crossRoundInteractionVerified": 1,
+        "effectBlockedApplicable": 1,
+        "effectBlockedTested": 1,
+        "effectExpiredApplicable": 1,
+        "effectExpiredTested": 1,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 41,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x8589f4",
+      "displayArgs": [
+        "x",
+        "y"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "during_battle",
+      "coverage": {
+        "dataAvailable": 1,
+        "descriptionResolved": 1,
+        "executionPlanAvailable": 1,
+        "effectSimulated": 1,
+        "singleTurnExecutionTested": 1,
+        "multiRoundsCompleted": 1,
+        "threeOrMoreRoundsCompleted": 1,
+        "multiTurnTested": 1,
+        "multiTurnApplied": 1,
+        "crossRoundInteractionVerified": 1,
+        "effectBlockedApplicable": 1,
+        "effectBlockedTested": 1,
+        "effectExpiredApplicable": 1,
+        "effectExpiredTested": 1,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    },
+    {
+      "type": 42,
+      "directSkillCount": 1,
+      "displayBranchVa": "0x858a90",
+      "displayArgs": [
+        "x"
+      ],
+      "strictStatus": "UNSUPPORTED",
+      "experimentalStatus": "EXPERIMENTAL_ONLY",
+      "triggerStatus": "INFERRED",
+      "formulaStatus": "UNKNOWN / EXPERIMENTAL_ONLY",
+      "serverDependent": true,
+      "triggerPhase": "passive",
+      "coverage": {
+        "dataAvailable": 1,
+        "descriptionResolved": 1,
+        "executionPlanAvailable": 1,
+        "effectSimulated": 1,
+        "singleTurnExecutionTested": 1,
+        "multiRoundsCompleted": 1,
+        "threeOrMoreRoundsCompleted": 1,
+        "multiTurnTested": 1,
+        "multiTurnApplied": 1,
+        "crossRoundInteractionVerified": 1,
+        "effectBlockedApplicable": 0,
+        "effectBlockedTested": 0,
+        "effectExpiredApplicable": 0,
+        "effectExpiredTested": 0,
+        "originalGameplayIndependentlyVerified": 0
+      }
+    }
+  ],
+  "unsupportedPolicy": "STRICT is default and returns UNSUPPORTED with no state mutation or RNG use. EXPERIMENTAL rejects all non-direct IDs before RNG/state changes; no experimental rule is promoted to verified."
+}

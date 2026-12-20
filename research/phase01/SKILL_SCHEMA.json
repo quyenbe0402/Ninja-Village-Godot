@@ -1,0 +1,229 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "apk": {
+      "const": "A"
+    },
+    "version": {
+      "const": "1.0.6"
+    },
+    "null_semantics": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "strings": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "skill_text_keys": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "skill_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "character_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "trigger": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "target": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "effect": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "duration": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "stacking_rule": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "key": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "ninja",
+              "magic",
+              "beast",
+              "group"
+            ]
+          },
+          "activation_probability": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 100
+          },
+          "activation_condition": {
+            "type": [
+              "object",
+              "string",
+              "null"
+            ]
+          },
+          "effect_value": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "verification_status": {
+            "const": "VERIFIED_DATA"
+          },
+          "evidence": {
+            "type": "string",
+            "pattern": "^evidence/A/"
+          },
+          "raw": {
+            "type": [
+              "object",
+              "string"
+            ]
+          },
+          "passive": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "beast_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "beast_info": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "beast_name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "character_name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "nature": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "secondary_trigger": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "animation_key": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "animation_evidence": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "code_evidence": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "skill_id",
+          "character_id",
+          "name",
+          "trigger",
+          "target",
+          "effect",
+          "duration",
+          "stacking_rule",
+          "key",
+          "kind",
+          "activation_probability",
+          "activation_condition",
+          "effect_value",
+          "verification_status",
+          "evidence",
+          "raw"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "apk",
+    "version",
+    "null_semantics",
+    "sources",
+    "strings",
+    "skill_text_keys",
+    "records"
+  ],
+  "additionalProperties": false
+}

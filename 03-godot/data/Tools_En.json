@@ -1,0 +1,682 @@
+{
+"1": {
+"tid": "1",
+"tname": "5★ Ninja Egg × 10",
+"tcname": "",
+"ttype": "0",
+"tdes": "",
+"tsdes": "A big wave of 5-Star ninjas coming toward you ~ Everyone are stunned, guaranteed 3-Star at least! ",
+"tcdes": "",
+"tstar": "5"
+},
+"2": {
+"tid": "2",
+"tname": "5★ Ninja Egg",
+"tcname": "5★ Ninja Egg",
+"ttype": "0",
+"tdes": "The fastest access to 5-Star ninjas, and guaranteed 3-Star at least! ~ ",
+"tsdes": "The fastest access to 5-Star ninjas, and guaranteed 3-Star at least! ",
+"tcdes": "Guaranteed 3-Star at least, and has a chance to get a 5-Star ninja.",
+"tstar": "5"
+},
+"3": {
+"tid": "3",
+"tname": "5★ Arm Egg",
+"tcname": "5★ Arm Egg",
+"ttype": "0",
+"tdes": "The fastest access to 5-Star arms, and guaranteed 3-Star at least! ~",
+"tsdes": "The fastest access to 5-Star arms, and guaranteed 3-Star at least! ~",
+"tcdes": "Guaranteed 3-Star at least, and has a chance to get a 5-Star arm.",
+"tstar": "5"
+},
+"4": {
+"tid": "4",
+"tname": "5★ Armor Egg",
+"tcname": "5★ Armor Egg",
+"ttype": "0",
+"tdes": "The fastest access to 5-Star armors, and guaranteed 3-Star at least! ~",
+"tsdes": "The fastest access to 5-Star armors, and guaranteed 3-Star at least! ~",
+"tcdes": "Guaranteed 3-Star at least, and has a chance to get a 5-Star armor.",
+"tstar": "5"
+},
+"5": {
+"tid": "5",
+"tname": "Pure 5★ Ninja Egg",
+"tcname": "",
+"ttype": "0",
+"tdes": "Open it to get a 5-Star ninja! ~",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"6": {
+"tid": "6",
+"tname": "Lottery",
+"tcname": "",
+"ttype": "0",
+"tdes": "Can be used for the world cup betting or exchange World Cup ninja.",
+"tsdes": "Can be used for the world cup betting or exchange World Cup ninja.",
+"tcdes": "",
+"tstar": "3"
+},
+"7": {
+"tid": "7",
+"tname": "Ramen",
+"tcname": "Ramen",
+"ttype": "0",
+"tdes": "Delicious, recovers energy value of 30. ",
+"tsdes": "Delicious Yile Ramen, recovers energy value of 30. ",
+"tcdes": "The food, recovers energy value of 30.",
+"tstar": "1"
+},
+"8": {
+"tid": "8",
+"tname": "Small Food Pill",
+"tcname": "Small Food Pill",
+"ttype": "0",
+"tdes": "Small Soldier Food Pills, recovers BP value of 1.",
+"tsdes": "Army necessary food, can quickly supplement BP, recovers BP value of 1",
+"tcdes": "No good tastes, recovers BP value of 1.",
+"tstar": "1"
+},
+"9": {
+"tid": "9",
+"tname": "Golden Shuriken",
+"tcname": "",
+"ttype": "2",
+"tdes": "Imitations of famous Shuriken, made of pure gold, very expensive, can be used to improve the experience of other arms.",
+"tsdes": "How to strengthen arms? Golden Shuriken can provide your arms a lot of experience!",
+"tcdes": "",
+"tstar": "2"
+},
+"10": {
+"tid": "10",
+"tname": "Small Purse",
+"tcname": "Small Purse",
+"ttype": "0",
+"tdes": "Little wealth, increases 30000 gold coins.",
+"tsdes": "It's easy to carry, there are 30,000 gold coins in it. ",
+"tcdes": "Open it to get 30,000 gold coins.",
+"tstar": "2"
+},
+"11": {
+"tid": "11",
+"tname": "Big Cashbox",
+"tcname": "Big Cashbox",
+"ttype": "0",
+"tdes": "Great wealth, increases 300,000 gold coins. ",
+"tsdes": "Hidden coffers for private savings, it read: No 300,000 gold coins in the box. ",
+"tcdes": "Open it to get 300,000 gold coins.",
+"tstar": "4"
+},
+"12": {
+"tid": "12",
+"tname": "TRUCE Card",
+"tcname": "TRUCE Card",
+"ttype": "0",
+"tdes": "Take an hour, nobody can attack you for plundering Tails-Fragments. ",
+"tsdes": "Take an hour, nobody can attack you for plundering Tails-Fragments. ",
+"tcdes": "Take an hour, nobody can attack you for plundering Tails-Fragments. ",
+"tstar": "3"
+},
+"13": {
+"tid": "13",
+"tname": "Sushi ",
+"tcname": "Sushi",
+"ttype": "0",
+"tdes": "Distinctive food, recovers energy value of 60.",
+"tsdes": "Advanced manual sushi, drools when see it. Have one to recover energy value of 60.",
+"tcdes": "The food, recovers energy value of 60.",
+"tstar": "3"
+},
+"14": {
+"tid": "14",
+"tname": "Golden Boots",
+"tcname": "",
+"ttype": "2",
+"tdes": "Imitations of famous Boots in the world, made of pure gold, can be used to improve the experience of other armors.",
+"tsdes": "How to strengthen armors? Golden Boots can provide your armors a lot of experience!",
+"tcdes": "",
+"tstar": "2"
+},
+"15": {
+"tid": "15",
+"tname": "Smoke Bomb",
+"tcname": "Smoke Bomb",
+"ttype": "0",
+"tdes": "Advanced tools for ninjas, good invisibility effect, sustainable protection of 12 hours from plundering Tails-Fragments by others.",
+"tsdes": "Advanced tools for ninjas, good invisibility effect, sustainable protection of 12 hours from plundering Tails-Fragments by others.",
+"tcdes": "Advanced tools for ninjas, good invisibility effect, sustainable protection of 12 hours from plundering Tails-Fragments by others.",
+"tstar": "5"
+},
+"16": {
+"tid": "16",
+"tname": "One-Tail Bag",
+"tcname": "",
+"ttype": "0",
+"tdes": "A bag having a fragment of One-Tail, nobody knows which part it is.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"17": {
+"tid": "17",
+"tname": "Two-Tails Bag",
+"tcname": "",
+"ttype": "0",
+"tdes": "A bag having a fragment of Two-Tails, nobody knows which part it is.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"18": {
+"tid": "18",
+"tname": "Three-Tails Bag",
+"tcname": "",
+"ttype": "0",
+"tdes": "A bag having a fragment of Three-Tails, nobody knows which part it is.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"19": {
+"tid": "19",
+"tname": "Four-Tails Bag",
+"tcname": "",
+"ttype": "0",
+"tdes": "A bag having a fragment of Four-Tails in it, nobody knows which part it is.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"20": {
+"tid": "20",
+"tname": "Five-Tails Bag",
+"tcname": "",
+"ttype": "0",
+"tdes": "A bag having a fragment of Five-Tails in it, nobody knows which part it is.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"21": {
+"tid": "21",
+"tname": "Six-Tails Bag",
+"tcname": "",
+"ttype": "0",
+"tdes": "A bag having a fragment of Six-Tails in it, nobody knows which part it is.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"22": {
+"tid": "22",
+"tname": "Seven-Tails Bag",
+"tcname": "",
+"ttype": "0",
+"tdes": "A bag having a fragment of Seven-Tails in it, nobody knows which part it is.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"23": {
+"tid": "23",
+"tname": "Eight-Tails Bag",
+"tcname": "",
+"ttype": "0",
+"tdes": "A bag having a fragment of Eight-Tails in it, nobody knows which part it is.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"24": {
+"tid": "24",
+"tname": "Nine-Tails Bag",
+"tcname": "",
+"ttype": "0",
+"tdes": "A bag having a fragment of Nine-Tails in it, nobody knows which part it is.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"25": {
+"tid": "25",
+"tname": "Alliance Token",
+"tcname": "",
+"ttype": "0",
+"tdes": "The necessities for creating an alliance.",
+"tsdes": "If you want to create an alliance, you have to find an Alliance Token.",
+"tcdes": "",
+"tstar": "5"
+},
+"26": {
+"tid": "26",
+"tname": "Chakra Pill",
+"tcname": "Chakra Pill",
+"ttype": "0",
+"tdes": "For training ninjas of high attributes, you need the pills.",
+"tsdes": "",
+"tcdes": "In Training House, consume the pills to increase ninjas' attributes.",
+"tstar": "5"
+},
+"27": {
+"tid": "27",
+"tname": "Gogyou Pill",
+"tcname": "",
+"ttype": "0",
+"tdes": "The tools for converting ninja natures.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "4"
+},
+"28": {
+"tid": "28",
+"tname": "Super 5★ Ninja Egg",
+"tcname": "",
+"ttype": "0",
+"tdes": "Guaranteed 4-Star at least! So close to 5-Star ninjas! ~",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"29": {
+"tid": "29",
+"tname": "Pure 4★ Ninja Egg",
+"tcname": "",
+"ttype": "0",
+"tdes": "Open it to get a 4-Star ninja! ~",
+"tsdes": "",
+"tcdes": "",
+"tstar": "4"
+},
+"30": {
+"tid": "30",
+"tname": "Stone Essence",
+"tcname": "",
+"ttype": "0",
+"tdes": "Stone Essence",
+"tsdes": "Stone Essence",
+"tcdes": "",
+"tstar": "1"
+},
+"31": {
+"tid": "31",
+"tname": "Stone Package",
+"tcname": "Stone Package",
+"ttype": "0",
+"tdes": "A lovely package, open it can get stones of level 2~6.",
+"tsdes": "A lovely package, open it can get stones of level 2~6.",
+"tcdes": "A lovely package, open it can get stones of level 2~6.",
+"tstar": "4"
+},
+"32": {
+"tid": "32",
+"tname": "Golden Armguard",
+"tcname": "",
+"ttype": "2",
+"tdes": "Imitations of famous Armguard, made of pure gold, very expensive, can be used to improve lots of experience of other armors.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "3"
+},
+"33": {
+"tid": "33",
+"tname": "4★ Ninja Egg",
+"tcname": "4★ Ninja Egg",
+"ttype": "0",
+"tdes": "A ninja of 3 or 4 Star Level is waiting for you.",
+"tsdes": "",
+"tcdes": "A ninja of 3 or 4 Star Level is waiting for you.",
+"tstar": "3"
+},
+"34": {
+"tid": "34",
+"tname": "Golden Kunai",
+"tcname": "",
+"ttype": "2",
+"tdes": "Imitations of famous Kunai, made of pure gold, very expensive, can be used to improve lots of experience of other arms.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "3"
+},
+"35": {
+"tid": "35",
+"tname": "10-Diamond Card",
+"tcname": "",
+"ttype": "0",
+"tdes": "Exchange for 10 diamonds.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"36": {
+"tid": "36",
+"tname": "Gold-Chest Key",
+"tcname": "Gold-Chest Key",
+"ttype": "0",
+"tdes": "Used for opening the Gold Chests.",
+"tsdes": "",
+"tcdes": "One Gold-Chest Key, used for opening a Gold Chest.",
+"tstar": "4"
+},
+"37": {
+"tid": "37",
+"tname": "Silver-Chest Key",
+"tcname": "Silver-Chest Key",
+"ttype": "0",
+"tdes": "Used for opening the Silver Chests.",
+"tsdes": "",
+"tcdes": "One Silver-Chest Key, used for opening a Silver Chest.",
+"tstar": "3"
+},
+"38": {
+"tid": "38",
+"tname": "Bronze-Chest Key",
+"tcname": "",
+"ttype": "0",
+"tdes": "Used for opening the Bronze Chests.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "2"
+},
+"39": {
+"tid": "39",
+"tname": "Stone Box",
+"tcname": "Stone Box",
+"ttype": "0",
+"tdes": "A great box, open it can get stones of level 4~8.",
+"tsdes": "A great box, open it can get stones of level 4~8.",
+"tcdes": "A great box, open it can get stones of level 4~8.",
+"tstar": "5"
+},
+"40": {
+"tid": "40",
+"tname": "Pure 5★ Armor Egg",
+"tcname": "",
+"ttype": "0",
+"tdes": "Open it to get a 5-Star armor! ~",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"41": {
+"tid": "41",
+"tname": "Pure 5★ Arm Egg",
+"tcname": "",
+"ttype": "0",
+"tdes": "Open it to get a 5-Star arm! ~",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"42": {
+"tid": "42",
+"tname": "5★ Leaf Egg",
+"tcname": "",
+"ttype": "0",
+"tdes": "The collection of Leaf ninja elite, and guaranteed 3-Star at least! ~",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"43": {
+"tid": "43",
+"tname": "Hot Pot",
+"tcname": "",
+"ttype": "0",
+"tdes": "Tasty food, recovers the Energy value to full.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"44": {
+"tid": "44",
+"tname": "Reward Doubled",
+"tcname": "Reward Doubled",
+"ttype": "3",
+"tdes": "",
+"tsdes": "",
+"tcdes": "The rewards will be doubled next time. For different chests, it is calculated separately. ",
+"tstar": "0"
+},
+"45": {
+"tid": "45",
+"tname": "Gold Plundered",
+"tcname": "",
+"ttype": "3",
+"tdes": "The gold coins plundered from players.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "0"
+},
+"46": {
+"tid": "46",
+"tname": "Fragments Plundered",
+"tcname": "",
+"ttype": "3",
+"tdes": "The Tails-Fragments plundered from players.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "0"
+},
+"47": {
+"tid": "47",
+"tname": "Akatsuki Egg",
+"tcname": "",
+"ttype": "0",
+"tdes": "A wave of S-Class ninja is coming, wearing red black coat and a bamboo hat~",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"48": {
+"tid": "48",
+"tname": "Big Food Pill",
+"tcname": "Big Food Pill",
+"ttype": "0",
+"tdes": "The legendary power pill! Recovers BP value of 5. ",
+"tsdes": "It is very great for big appetite, recovers BP value of 5.",
+"tcdes": "Tastes much better, recovers BP value of 5.",
+"tstar": "3"
+},
+"49": {
+"tid": "49",
+"tname": "100-Diamond Card",
+"tcname": "100-Diamond Card",
+"ttype": "0",
+"tdes": "Exchange for 100 diamonds.",
+"tsdes": "",
+"tcdes": "Obtain a 100-Diamond Card.",
+"tstar": "5"
+},
+"50": {
+"tid": "50",
+"tname": "500 Diamonds",
+"tcname": "500 Diamonds",
+"ttype": "0",
+"tdes": "",
+"tsdes": "",
+"tcdes": "Obtain five 100-Diamond Card.",
+"tstar": "5"
+},
+"51": {
+"tid": "51",
+"tname": "1,000 Diamonds",
+"tcname": "1,000 Diamonds",
+"ttype": "0",
+"tdes": "",
+"tsdes": "",
+"tcdes": "Obtain ten 100-Diamond Card.",
+"tstar": "5"
+},
+"52": {
+"tid": "52",
+"tname": "Legendry Egg",
+"tcname": "",
+"ttype": "0",
+"tdes": "Guaranteed 5-Star at least! It has a great chance to get a legendary activity ninja.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"53": {
+"tid": "53",
+"tname": "Ordinary Nin-Soul",
+"tcname": "",
+"ttype": "0",
+"tdes": "Break up 4 star ninjas for Ordinary Nin-Souls, also the necessary for 4 star ninja's evolution.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "4"
+},
+"54": {
+"tid": "54",
+"tname": "Advanced Nin-Soul",
+"tcname": "",
+"ttype": "0",
+"tdes": "Break up 5 star ninjas for Advanced Nin-Souls, also the necessary for 5 star ninja's evolution.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"55": {
+"tid": "55",
+"tname": "Kerosene of Mount Myoboku",
+"tcname": "",
+"ttype": "0",
+"tdes": "Jiraiya's secret weapon, has the effect of delay assists, used by ninjas of〈Leaf, Cloud, Rock, Sand〉 for Sage Jutsu practice.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"56": {
+"tid": "56",
+"tname": "Holy Water of Ryuchi Cave",
+"tcname": "",
+"ttype": "0",
+"tdes": "Orochimaru's love, has the effect of getting through acupuncture points, stimulating the potential effectiveness, used by ninjas of〈Sound, Akatsuki, Rain, Waterfall〉 for sage jutsu practice.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"57": {
+"tid": "57",
+"tname": "Arcanum of Shikkotsu Woods",
+"tcname": "",
+"ttype": "0",
+"tdes": "Granny Tsunade's private cosmetic medicine, has the effect of skin care, used by ninjas of〈Ninshu, Worldly, Mist〉 for sage jutsu practice.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"58": {
+"tid": "58",
+"tname": "Sage Essence",
+"tcname": "",
+"ttype": "0",
+"tdes": "Sage Essence can be used for the exchange of goods and materials in the store.",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"59": {
+"tid": "59",
+"tname": "Pure 5★ Arm Egg",
+"tcname": "",
+"ttype": "0",
+"tdes": "Open it to get a 5-Star arm! ~",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"60": {
+"tid": "60",
+"tname": "Pure 5★ Armor Egg",
+"tcname": "",
+"ttype": "0",
+"tdes": "Open it to get a 5-Star armor! ~",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"61": {
+"tid": "61",
+"tname": "Legendary Ninja Egg",
+"tcname": "",
+"ttype": "0",
+"tdes": "Open it to get a 5-Star ninja (a legendary activity ninja)!!! ~",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"62": {
+"tid": "62",
+"tname": "Legendary Equipment Egg",
+"tcname": "",
+"ttype": "0",
+"tdes": "Open it to get a 5-Star equipment (a legendary activity equipment)!!! ~",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"63": {
+"tid": "63",
+"tname": "White-Zetsu",
+"tcname": "White-Zetsu Card",
+"ttype": "1",
+"tdes": "〈Akatsuki〉The clones created by the cells of Hashirama Senju. Provides 2,000 experience to other ninjas when intensifying.",
+"tsdes": "",
+"tcdes": "Sacrificed to intensify other ninjas, contributes 2,000 experience.",
+"tstar": "3"
+},
+"64": {
+"tid": "64",
+"tname": "Senior Stone Box",
+"tcname": "Senior Stone Box",
+"ttype": "0",
+"tdes": "Open it to get the stones of level 6~10.",
+"tsdes": "Open it to get the stones of level 6~10.",
+"tcdes": "Open it to get the stones of level 6~10.",
+"tstar": "5"
+},
+"65": {
+"tid": "65",
+"tname": "Fusion Stone",
+"tcname": "Fusion Stone",
+"ttype": "0",
+"tdes": "Fusion material, used in Fusion with purple, green, orange and multicoloured stones.",
+"tsdes": "Fusion material, used in Fusion with purple, green, orange and multicoloured stones.",
+"tcdes": "Fusion material, used in Fusion with purple, green, orange and multicoloured stones.",
+"tstar": "5"
+},
+"66": {
+"tid": "66",
+"tname": "Memorable Ninja Egg",
+"tcname": "",
+"ttype": "0",
+"tdes": "Open it to get a memorable ninja (a legendary activity ninja)!!! ~",
+"tsdes": "",
+"tcdes": "",
+"tstar": "5"
+},
+"101": {
+"tid": "101",
+"tname": "Fragments Bag",
+"tcname": "Fragments Bag",
+"ttype": "0",
+"tdes": "",
+"tsdes": "",
+"tcdes": "The general name of fragment bags.",
+"tstar": "0"
+},
+"999": {
+"tid": "999",
+"tname": "Black-Zetsu",
+"tcname": "Black-Zetsu",
+"ttype": "1",
+"tdes": "〈Akatsuki〉The clones created by the cells of Hashirama Senju. Provides 400 experience to other ninjas when intensifying.",
+"tsdes": "Although it is not as delicious as White-Zetsu, but to strengthen the ninja is also very good. ",
+"tcdes": "Sacrificed to intensify other ninjas, contributes 400 experience.",
+"tstar": "2"
+}
+}
