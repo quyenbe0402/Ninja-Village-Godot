@@ -18,5 +18,6 @@ Dự án chưa có Git history trước baseline này; lịch sử dựng lại 
 | Phase 03 — C 8.1 integration | 19/12 | Port engine JS sang GDScript, BattleLab Godot 7 màn, 1.200 fixture differential, UI smoke | `research/phase03-c81/` (**runtime hiện tại**) |
 | Full Project Audit Prep | 20/12 | 17 tài liệu kiểm toán + archive source review + Git readiness | `review/full-project-audit/` |
 | Git baseline | 20/12 | Khởi tạo repo private, `.gitignore`, docs, commit baseline, nhánh `main`/`develop`, tag `v0.3.0-audit-baseline` | Repo `quyenbe0402/Ninja-Village-Godot` |
+| Phase 03.1 — Runtime Integration Rework | 20/12 | Sửa G2–G7 (fallback skill, equipment runtime, gender/identity, replay sync, evolution stage, load formation), probe G1–G7, E2E UI test, đóng gói đầy đủ | `review/phase03-1-runtime-fixes/`, `NinjaVillage-C81-Runtime-Fixes-review.zip` |
 
 Chi tiết theo phase: `review/full-project-audit/DEVELOPMENT_HISTORY.md`, `PHASE_HISTORY.md`.

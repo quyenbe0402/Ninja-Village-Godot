@@ -65,6 +65,52 @@ func skill_text(skill_id) -> String:
 func bond_entries(form: Dictionary) -> Array:
 	return form.get("skill0", [])
 
+func equipment_items() -> Array:
+	var out: Array = []
+	for key in engine_root.equipment.keys():
+		var item = engine_root.equipment[key]
+		if item is Dictionary:
+			out.append({
+				"id": int(item.get("eid", key)), "name": str(item.get("ename", "#" + str(key))),
+				"attack": float(item.get("eattack", 0)), "defense": float(item.get("edefense", 0))
+			})
+	out.sort_custom(func(a, b): return int(a["id"]) < int(b["id"]))
+	return out
+
+# EXPERIMENTAL runtime integration policy: gearPower is the sum of eattack + edefense of
+# the equipped items. The base equipment rows are VERIFIED_DATA from EquipmentInfo; the
+# choice to use their sum as the single gearPower input of skill types 2/22 is INFERRED.
+func equipment_power(equipment_ids) -> float:
+	if not (equipment_ids is Array):
+		return 0.0
+	var total := 0.0
+	for eid in equipment_ids:
+		if typeof(eid) not in [TYPE_INT, TYPE_FLOAT] and typeof(eid) != TYPE_STRING:
+			continue
+		var item = engine_root.equipment.get(str(int(eid)))
+		if item is Dictionary:
+			total += float(item.get("eattack", 0)) + float(item.get("edefense", 0))
+	return total
+
+# Character identity is derived from original form data (name / skill references) and is
+# marked INFERRED. Explicit formation flags can override it.
+func is_naruto_form(form: Dictionary) -> bool:
+	var name := str(form.get("name", "")).to_lower()
+	if name.contains("naruto"):
+		return true
+	for key in ["skill1", "skill2"]:
+		var skill = engine_root.skills_db.skill(int(form.get(key, 0)))
+		if skill != null and int(skill.get("type", -1)) == 42:
+			return true
+	return false
+
+func is_commem_sasuke_form(form: Dictionary) -> bool:
+	# Commemorative Susanoo Sasuke uses Susanoo 22348 (chain 15117 -> 16117 -> 17117).
+	for key in ["skill1", "skill2"]:
+		if int(form.get(key, 0)) == 22348:
+			return true
+	return engine_root.cards.root_of(form.get("heroId")) == "15117"
+
 func scenario_from_formation(formation: Dictionary) -> Dictionary:
 	var allies: Array = []
 	var enemies: Array = []
@@ -85,16 +131,29 @@ func _unit_from_entry(entry: Dictionary, side: String) -> Dictionary:
 		# Battle BP is not recovered for C 8.1. This test BP uses the verified level ATK value
 		# and is marked EXPERIMENTAL in every report.
 		power = maxf(1.0, float(stats.get("atk", 100)))
+	# No fabricated fallback skills: a card without direct skill references stays skill-less.
 	var skills := card_skill_ids(form) if form != null else []
-	if skills.is_empty():
-		for s in engine_root.skills_db.direct_skill_ids.slice(0, 1):
-			skills = [s]
+	var gear_power := float(entry.get("gearPower", 0.0))
+	if entry.get("equipment") is Array and not (entry["equipment"] as Array).is_empty():
+		gear_power = equipment_power(entry["equipment"])
 	var unit := {
 		"instanceId": str(entry.get("instanceId", "%s_%s" % [side, hero_id])),
-		"heroId": hero_id, "rootId": hero_id, "id": str(entry.get("instanceId", hero_id)),
+		"heroId": hero_id, "rootId": str(entry.get("rootHeroId", engine_root.cards.root_of(hero_id) if form != null else hero_id)),
+		"id": str(entry.get("instanceId", hero_id)),
 		"name": card_name(hero_id), "power": power, "initialPower": power,
-		"skills": skills, "gearPower": 0.0, "level": level
+		"skills": skills, "gearPower": gear_power, "level": level,
+		"equipment": (entry.get("equipment", []) as Array).duplicate()
 	}
+	if form != null:
+		var gender_value := int(form.get("gender", -1))
+		if gender_value == 1:
+			unit["gender"] = "M"
+		elif gender_value == 0:
+			unit["gender"] = "F"
+		unit["isNaruto"] = is_naruto_form(form)
+		unit["isCommemSusanooSasuke"] = is_commem_sasuke_form(form)
+	if entry.get("gender") != null:
+		unit["gender"] = str(entry["gender"])
 	if entry.get("isNaruto") == true:
 		unit["isNaruto"] = true
 	if entry.get("isCommemSusanooSasuke") == true:

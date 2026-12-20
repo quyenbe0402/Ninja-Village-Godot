@@ -1,0 +1,2158 @@
+{
+  "schema": "ninja-village/phase03/differential-test-results/v1",
+  "generatedAt": "2026-12-20T05:06:00.357Z",
+  "reference": "research/phase03-c81/engine (JavaScript, Phase 02.2 + round-start patch)",
+  "candidate": "research/phase03-c81/godot/scripts/engine (GDScript)",
+  "comparedFields": [
+    "outcome",
+    "rounds",
+    "finalState",
+    "events",
+    "rngLog",
+    "summary"
+  ],
+  "fixtures": 1200,
+  "coverage": {
+    "directSkills": 498,
+    "coveredSkills": 498,
+    "types": 26,
+    "coveredTypes": 26,
+    "matchedTypes": 26,
+    "matchedSkills": 498,
+    "matchedTypeList": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      10,
+      13,
+      14,
+      15,
+      16,
+      19,
+      20,
+      21,
+      22,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      37,
+      38,
+      41,
+      42
+    ]
+  },
+  "results": {
+    "compared": 1200,
+    "matched": 1200,
+    "mismatched": 0
+  },
+  "mismatches": [],
+  "perType": {
+    "0": {
+      "compared": 53,
+      "matched": 53
+    },
+    "1": {
+      "compared": 28,
+      "matched": 28
+    },
+    "2": {
+      "compared": 49,
+      "matched": 49
+    },
+    "3": {
+      "compared": 4,
+      "matched": 4
+    },
+    "4": {
+      "compared": 18,
+      "matched": 18
+    },
+    "5": {
+      "compared": 43,
+      "matched": 43
+    },
+    "7": {
+      "compared": 76,
+      "matched": 76
+    },
+    "10": {
+      "compared": 25,
+      "matched": 25
+    },
+    "13": {
+      "compared": 64,
+      "matched": 64
+    },
+    "14": {
+      "compared": 30,
+      "matched": 30
+    },
+    "15": {
+      "compared": 4,
+      "matched": 4
+    },
+    "16": {
+      "compared": 30,
+      "matched": 30
+    },
+    "19": {
+      "compared": 7,
+      "matched": 7
+    },
+    "20": {
+      "compared": 10,
+      "matched": 10
+    },
+    "21": {
+      "compared": 32,
+      "matched": 32
+    },
+    "22": {
+      "compared": 24,
+      "matched": 24
+    },
+    "30": {
+      "compared": 2,
+      "matched": 2
+    },
+    "31": {
+      "compared": 2,
+      "matched": 2
+    },
+    "32": {
+      "compared": 2,
+      "matched": 2
+    },
+    "33": {
+      "compared": 5,
+      "matched": 5
+    },
+    "34": {
+      "compared": 6,
+      "matched": 6
+    },
+    "35": {
+      "compared": 2,
+      "matched": 2
+    },
+    "37": {
+      "compared": 2,
+      "matched": 2
+    },
+    "38": {
+      "compared": 2,
+      "matched": 2
+    },
+    "41": {
+      "compared": 2,
+      "matched": 2
+    },
+    "42": {
+      "compared": 2,
+      "matched": 2
+    }
+  },
+  "perSkill": {
+    "21000": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21001": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21002": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21003": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21004": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21005": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21006": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21007": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21008": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21009": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21010": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21011": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21013": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21014": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21015": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21016": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21017": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21018": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21019": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21020": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21021": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21022": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21023": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21024": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21025": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21026": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21027": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21028": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21029": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21030": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21031": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21032": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21033": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21034": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21035": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21036": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21037": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21038": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21039": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21040": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21041": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21042": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21043": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21044": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21045": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21046": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21047": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21048": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21049": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21050": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21051": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21052": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21053": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21054": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21055": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21056": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21057": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21058": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21059": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21060": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21061": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21062": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21063": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21064": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21065": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21066": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21067": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21068": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21069": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21070": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21071": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21072": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21073": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21074": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21075": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21076": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21077": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21078": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21079": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21080": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21081": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21082": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21083": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21084": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21085": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21086": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21087": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21088": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21089": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21090": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21091": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21092": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21093": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21094": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21095": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21096": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21097": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21098": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21099": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21100": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21101": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21102": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21103": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21104": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21105": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21106": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21107": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21108": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21109": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21110": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21111": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21112": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21113": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21114": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21115": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21116": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21117": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21118": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21119": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21120": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21121": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21122": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21123": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21124": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21125": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21126": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21127": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21128": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21129": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21130": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21131": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21132": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21133": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21134": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21135": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21136": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21137": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21138": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21139": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21140": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21141": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21142": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21143": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21144": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21145": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21146": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21147": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21148": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21149": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21150": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21151": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21152": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21154": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21155": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21156": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21157": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21158": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21159": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21160": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21161": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21162": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21163": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21164": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21165": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21166": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21167": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21168": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21169": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21179": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21180": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21181": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21182": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21183": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21184": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21188": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21189": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21190": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21191": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21192": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21193": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21194": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21195": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21196": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21197": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21198": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21199": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21200": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21201": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21202": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21203": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21204": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21205": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21206": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21207": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21208": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21209": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21210": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21211": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21212": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21213": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21214": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21215": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21217": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21218": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21219": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21220": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21221": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21222": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21223": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21224": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21225": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21226": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21227": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21228": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21229": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21230": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21231": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21232": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21233": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21234": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21236": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21237": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21238": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21240": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21241": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21242": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21243": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21244": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21245": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21247": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21248": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21249": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21250": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21251": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21252": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21253": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21254": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21255": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21256": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21257": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21258": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21259": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21260": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21261": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21262": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21263": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21264": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21265": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21266": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21267": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21269": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21270": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21271": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21272": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21273": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21274": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21275": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21276": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21277": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21278": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21279": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21280": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21281": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21282": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21283": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21284": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21285": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21286": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21287": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21288": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21289": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21290": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21291": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21292": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21293": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21294": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21295": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21296": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21297": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21298": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21299": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21300": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21301": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21302": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21303": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21304": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21305": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21306": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21307": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21308": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21309": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21310": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21311": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21312": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21313": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21314": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21315": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21316": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21317": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21318": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21319": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21320": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21321": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21323": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21324": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21325": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21326": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21327": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21328": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21329": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21330": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21331": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21332": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21333": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21334": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21336": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21337": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21338": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21340": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21341": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21342": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21343": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21345": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21346": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21347": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21348": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21351": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21352": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21353": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21354": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21355": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21356": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21357": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21359": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21360": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21361": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21362": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21363": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21364": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21365": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21370": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21372": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21373": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21376": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21379": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21380": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21381": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21385": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21388": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21391": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21392": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21393": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21394": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21399": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21401": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21402": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21403": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21404": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21405": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21408": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21409": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21410": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21700": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21701": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21703": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21706": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21707": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21708": {
+      "compared": 1,
+      "matched": 1
+    },
+    "21712": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22000": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22006": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22008": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22016": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22017": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22020": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22023": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22024": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22025": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22027": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22028": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22029": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22031": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22034": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22035": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22036": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22037": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22040": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22041": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22042": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22043": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22044": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22045": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22046": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22047": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22048": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22049": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22050": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22051": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22052": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22053": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22054": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22055": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22056": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22057": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22058": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22059": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22061": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22062": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22064": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22068": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22069": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22074": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22092": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22098": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22119": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22120": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22121": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22122": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22123": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22124": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22125": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22126": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22127": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22128": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22129": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22130": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22131": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22132": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22134": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22137": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22138": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22140": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22141": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22142": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22143": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22144": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22145": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22146": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22147": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22148": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22152": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22154": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22155": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22156": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22157": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22158": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22159": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22160": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22161": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22189": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22207": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22211": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22213": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22215": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22231": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22247": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22249": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22250": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22251": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22252": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22260": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22263": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22266": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22270": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22271": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22277": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22295": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22339": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22348": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22366": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22367": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22368": {
+      "compared": 1,
+      "matched": 1
+    },
+    "22378": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23003": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23060": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23063": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23065": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23075": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23090": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23091": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23093": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23094": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23097": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23129": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23133": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23135": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23136": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23139": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23149": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23217": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23221": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23259": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23261": {
+      "compared": 1,
+      "matched": 1
+    },
+    "23700": {
+      "compared": 1,
+      "matched": 1
+    },
+    "24034": {
+      "compared": 1,
+      "matched": 1
+    },
+    "24078": {
+      "compared": 1,
+      "matched": 1
+    },
+    "24105": {
+      "compared": 1,
+      "matched": 1
+    },
+    "24144": {
+      "compared": 1,
+      "matched": 1
+    }
+  },
+  "conclusion": "Every compared field matches exactly: outcome, round sequence, final state, event log, RNG log and summary."
+}

@@ -1,15 +1,18 @@
-# REVIEW_HISTORY — Lịch sử review và kết quả xử lý
+# REVIEW_HISTORY — Lịch sử review và xử lý
 
-| Ngày | Reviewer | Phạm vi | Findings chính | Trạng thái xử lý | Bằng chứng |
-|---|---|---|---|---|---|
-| 19/12/2026 | Review độc lập (Recovery 02.1) | Engine JS 02, coverage, state | instanceId trùng, consumed state, coverage gộp sai, ID ngoài direct lọt nhánh thử nghiệm, log bị mutate, RNG > 2^32 | Đã sửa + test hồi quy | `research/skill-effect-recovery-02/PHASE_02_1_REWORK_REPORT.md`, `REVIEW_FIXES.md`, test 80 → 86 |
-| 19/12/2026 | Hardening 02.2 | P0/P1 | trùng lịch hành động, validate schedule/input, instanceId toàn cục, stress 10k + 40k invalid | Đã sửa + test | `PHASE_02_2_REPORT.md`, 86 test PASS |
-| 20/12/2026 | Audit nội bộ toàn dự án | 283 file nguồn, mọi phase | 17 tài liệu kiểm toán; archive thiếu 11 file nguồn chỉ mục | 11 file đã đưa vào Git baseline | `review/full-project-audit/`, `docs/KNOWN_BUGS.md` G8 |
-| 20/12/2026 | GPT review độc lập (báo cáo qua chủ dự án) | Runtime phase03-c81 | G1 100 trận 3v3 mặc định chạm `max_rounds`; G2 5 thẻ không skill nhận fallback skill; G3 thiếu dữ liệu trang bị; G4 thiếu gender/eligibility; G5 replay lệch đồng bộ trạng thái; G6 hạn chế chọn stage tiến hoá; G7 hạn chế load formation; G8 archive thiếu test dependency | G1–G7 OPEN (chưa sửa, chờ tái hiện); G8 RESOLVED trong repo | `docs/KNOWN_BUGS.md` mục 2 |
+## Phase 03.1 — Godot Runtime Integration Rework (2026-12-20)
 
-## Quy ước ghi nhận review mới
+Nguồn phát hiện: `docs/KNOWN_BUGS.md` mục 2 (G1–G8) và yêu cầu Phase 03.1. Lưu ý: file `NinjaVillage-Runtime-Audit.zip` không có trên máy tại thời điểm thực hiện; đã tái hiện độc lập bằng `research/phase03-c81/godot/tests/runtime_probe.tscn`.
 
-1. Thêm dòng vào bảng trên (ngày, reviewer, phạm vi, findings).
-2. Với mỗi finding: tạo mục trong `docs/KNOWN_BUGS.md` (mã G/P/R…), ghi mức độ và trạng thái `OPEN` / `IN_PROGRESS` / `RESOLVED`.
-3. Khi sửa: thêm test hồi quy, ghi commit SHA và cập nhật trạng thái.
-4. Không thăng cấp `INFERRED`/`UNKNOWN` thành `VERIFIED` nếu thiếu bằng chứng code/server/gameplay.
+| # | Phát hiện | Mức độ | Bằng chứng tái hiện | Trạng thái |
+|---|---|---|---|---|
+| G1 | 100/100 trận 3v3 mặc định chạm `max_rounds` | P1 | `RUNTIME_PROBE_RESULT.json`, engine_tests `_test_default_3v3_diagnostic` | INVESTIGATED — nguyên nhân là policy % BP hiện tại + roll xác suất + không có ordinary attack xác minh; không bịa công thức, không ép winner |
+| G2 | 5 thẻ không có skill nhận fallback bịa | P0 | probe G2 (IDs 10171–10175), UI smoke | RESOLVED |
+| G3 | Skill phụ thuộc trang bị thiếu dữ liệu runtime | P1 | probe G3 (`gearPower=213` cho item 60), UI smoke | RESOLVED (policy `sum(eattack+edefense)` là INFERRED) |
+| G4 | Thiếu gender và điều kiện nhân vật | P1 | probe G4, UI smoke | RESOLVED (identity INFERRED từ dữ liệu form) |
+| G5 | Replay lệch đồng bộ trạng thái | P1 | engine_tests replay sync, probe G5, UI smoke | RESOLVED |
+| G6 | Chưa chọn được bậc tiến hóa | P1 | probe G6, UI smoke (11100) | RESOLVED |
+| G7 | Chưa tải được formation đã lưu | P1 | probe G7 round-trip, UI smoke | RESOLVED |
+| G8 | Archive review cũ thiếu file nguồn | P2 | script đóng gói kiểm completeness, `MANIFEST.sha256` | RESOLVED trong repo (11 file nguồn + 18 fixture đã commit); gói `NinjaVillage-C81-Runtime-Fixes-review.zip` tạo local, không commit (theo workflow không bắt buộc ZIP) |
+
+Chi tiết: `review/phase03-1-runtime-fixes/REPORT_VI.md`.

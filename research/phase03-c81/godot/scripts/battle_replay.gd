@@ -74,6 +74,10 @@ static func build_frames(result: Dictionary, scenario: Dictionary) -> Array:
 	var enemies := _seed_view(scenario.get("enemies", []), "enemies")
 	var frames: Array = []
 	var statuses := {}
+	# Seed statuses from the scenario so frames start in sync with the initial state.
+	for v in allies + enemies:
+		statuses[v["instanceId"]] = (v["statuses"] as Array).duplicate()
+	var frame_outcome = null
 	for ev in result.get("events", []):
 		var kind := str(ev.get("kind", ""))
 		if kind == "skill.experimental.action":
@@ -82,23 +86,29 @@ static func build_frames(result: Dictionary, scenario: Dictionary) -> Array:
 				view["power"] = float(ev.get("after", view["power"]))
 				if ev.get("aliveAfter") != null:
 					view["alive"] = ev.get("aliveAfter") == true and float(view["power"]) > 0.0
+				if float(view["power"]) <= 0.0:
+					view["alive"] = false
 				if ev.get("statusesAfter") is Dictionary:
 					statuses[view["instanceId"]] = (ev["statusesAfter"] as Dictionary).keys()
-		elif kind == "unit.next_turn_debt" and ev.get("applied") == true:
+		elif kind == "unit.next_turn_debt":
 			var view := _find(allies + enemies, ev.get("target"))
 			if not view.is_empty():
-				view["power"] = float(ev.get("after", view["power"]))
-				view["alive"] = float(view["power"]) > 0.0
+				if ev.get("applied") == true:
+					view["power"] = float(ev.get("after", view["power"]))
+				if float(view["power"]) <= 0.0:
+					view["alive"] = false
 		elif kind == "unit.death":
 			var view := _find(allies + enemies, ev.get("targetUnitId"))
 			if not view.is_empty():
 				view["alive"] = false
 				view["power"] = 0.0
 		elif kind == "unit.revive":
-			var view := _find(allies + enemies, ev.get("targetUnitId"))
+			var view := _find(allies + enemies, ev.get("targetUnitId") if ev.get("targetUnitId") != null else ev.get("target"))
 			if not view.is_empty():
 				view["alive"] = true
 				view["power"] = float(ev.get("power", view["power"]))
+				if float(view["power"]) <= 0.0:
+					view["alive"] = false
 		elif kind == "buff.apply":
 			var unit_id := str(ev.get("unit", ""))
 			var list: Array = statuses.get(unit_id, [])
@@ -110,14 +120,18 @@ static func build_frames(result: Dictionary, scenario: Dictionary) -> Array:
 			var list: Array = statuses.get(unit_id, [])
 			list.erase(ev.get("status"))
 			statuses[unit_id] = list
+		elif kind == "battle.end":
+			frame_outcome = ev.get("outcome")
 		for v in allies + enemies:
 			v["statuses"] = (statuses.get(v["instanceId"], []) as Array).duplicate()
 		frames.append({
 			"seq": ev.get("seq"), "kind": kind, "round": ev.get("round", 0),
 			"text": _text_for(ev), "event": ev,
 			"allies": allies.duplicate(true), "enemies": enemies.duplicate(true),
-			"outcome": result.get("outcome")
+			"outcome": frame_outcome
 		})
+	if not frames.is_empty() and frames[frames.size() - 1]["outcome"] == null:
+		frames[frames.size() - 1]["outcome"] = result.get("outcome")
 	return frames
 
 static func to_record(result: Dictionary, scenario: Dictionary, seed_value: int, mode: String, model: String) -> Dictionary:

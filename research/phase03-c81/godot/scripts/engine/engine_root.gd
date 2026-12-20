@@ -6,10 +6,12 @@ extends RefCounted
 const DB_PATH := "res://data/SKILL_DATABASE_C81.json"
 const PARAM_PATH := "res://data/SKILL_PARAMETER_MAPPING.json"
 const BOND_PATH := "res://data/BOND_DATA.json"
+const EQUIP_PATH := "res://data/EQUIPMENT_DATA.json"
 
 var db: Dictionary
 var param_map: Dictionary
 var bond_data: Dictionary = {}
+var equipment: Dictionary = {}
 var cards: CardDatabase
 var skills_db: SkillDatabase
 var rng: DeterministicRNG
@@ -32,6 +34,7 @@ static func create(mode: String = "STRICT", seed: int = 1, scripted = null, type
 	root.db = load_json(DB_PATH)
 	root.param_map = load_json(PARAM_PATH)
 	root.bond_data = load_json(BOND_PATH)
+	root.equipment = load_json(EQUIP_PATH)
 	root.cards = CardDatabase.new(root.db)
 	root.skills_db = SkillDatabase.new(root.db, root.param_map)
 	root.rng = DeterministicRNG.new(seed, scripted)

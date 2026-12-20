@@ -29,6 +29,7 @@ func _initialize() -> void:
 	_test_determinism()
 	_test_random_invariants(400)
 	_test_replay_and_save()
+	_test_default_3v3_diagnostic()
 	print("engine_tests: %d checks, %d failures" % [checks, failures.size()])
 	for f in failures.slice(0, 40):
 		print("  FAIL: " + f)
@@ -276,7 +277,27 @@ func _test_replay_and_save() -> void:
 			if view["instanceId"] == unit["instanceId"]:
 				found = true
 				check_eq(view["power"], unit["power"], "replay final power for " + str(unit["instanceId"]))
+				check_eq(view["alive"], unit.get("alive", false) == true and float(unit["power"]) > 0.0, "replay final alive for " + str(unit["instanceId"]))
+				var expected_statuses: Array = (unit.get("statuses", {}) as Dictionary).keys() if unit.get("statuses") is Dictionary else []
+				expected_statuses.sort()
+				var actual_statuses: Array = (view["statuses"] as Array).duplicate()
+				actual_statuses.sort()
+				check_eq(actual_statuses, expected_statuses, "replay final statuses for " + str(unit["instanceId"]))
 		check(found, "replay contains unit " + str(unit["instanceId"]))
+	check_eq(last.get("outcome"), result.get("outcome"), "replay final frame outcome matches result")
+	# Replay must preserve statuses that exist in the initial scenario.
+	engine_root.reset(34)
+	var seeded_scenario := {
+		"allies": [{"instanceId": "s1", "power": 900, "skills": [_skill_of_type(7)], "statuses": {"seal": {"sourceSkillId": null, "duration": 5.0}}}],
+		"enemies": [{"instanceId": "s2", "power": 700, "skills": [_skill_of_type(7)]}],
+		"maxRounds": 3
+	}
+	var seeded_result: Dictionary = engine_root.make_simulator(3, 4).run(seeded_scenario.duplicate(true))
+	var seeded_frames: Array = BattleReplay.build_frames(seeded_result, seeded_scenario)
+	check(not seeded_frames.is_empty(), "seeded replay has frames")
+	if not seeded_frames.is_empty():
+		var first_ally: Dictionary = seeded_frames[0]["allies"][0]
+		check((first_ally["statuses"] as Array).has("seal"), "replay first frame keeps initial scenario status")
 	var saved := BattleReplay.to_record(result, scenario, 33, "EXPERIMENTAL", "B")
 	var path := "user://formations_test.json"
 	var f := FileAccess.open(path, FileAccess.WRITE)
@@ -286,3 +307,34 @@ func _test_replay_and_save() -> void:
 	check_eq(loaded["formations"][0]["allies"][0]["instanceId"], "a1", "formation save and load")
 	DirAccess.remove_absolute(ProjectSettings.globalize_path(path))
 	check_eq(saved["seed"], 33, "replay record keeps the seed")
+
+func _test_default_3v3_diagnostic() -> void:
+	# Reproduction of review finding G1: the default 3v3 lineup (first six root cards)
+	# reaches max_rounds for all 100 seeds. The cause is the experimental policy, not a
+	# crash: skill damage uses % of CURRENT BP with chance rolls and the runtime has no
+	# verified ordinary/basic attack mechanic. No formula is invented here.
+	var cards: Array = engine_root.cards.root_forms()
+	cards.sort_custom(func(a, b): return int(a.get("heroId", 0)) < int(b.get("heroId", 0)))
+	var max_rounds_count := 0
+	for seed_value in range(1, 101):
+		var allies: Array = []
+		var enemies: Array = []
+		for i in 3:
+			allies.append(_default_unit(cards[i], i, "da"))
+			enemies.append(_default_unit(cards[(i + 1) % cards.size()], i, "de"))
+		engine_root.reset(seed_value)
+		var r: Dictionary = engine_root.make_simulator(10, 4).run({"allies": allies, "enemies": enemies, "maxRounds": 10})
+		if r.get("outcome") == "max_rounds":
+			max_rounds_count += 1
+	check_eq(max_rounds_count, 100, "default 3v3 reaches max_rounds on 100/100 seeds (G1 reproduction)")
+
+func _default_unit(form: Dictionary, index: int, prefix: String) -> Dictionary:
+	var hero_id := str(int(form.get("heroId", 0)))
+	var stats := StatCalculator.compute_stats(form, 10, 0, engine_root.db.get("config", {}))
+	var power := maxf(1.0, float(stats.get("atk", 100)))
+	var skills: Array = []
+	for key in ["skill1", "skill2"]:
+		var sid := int(form.get(key, 0))
+		if sid > 0 and engine_root.skills_db.skill(sid) != null:
+			skills.append(sid)
+	return {"instanceId": "%s%d" % [prefix, index], "heroId": hero_id, "rootId": hero_id, "id": "%s%d" % [prefix, index], "power": power, "initialPower": power, "skills": skills, "gearPower": 0.0, "level": 10}

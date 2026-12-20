@@ -15,14 +15,14 @@ Các mục dưới đây do reviewer GPT độc lập báo cáo. Chưa được 
 
 | # | Lỗi | Mô tả | Trạng thái |
 |---|---|---|---|
-| G1 | Tất cả 100 trận 3v3 mặc định đều chạm `max_rounds` | Trận 3v3 mặc định (cả hai bên thẻ mặc định) không kết thúc theo HP mà hết số vòng tối đa | OPEN — chưa tái hiện bằng test trong baseline |
-| G2 | Năm thẻ không có kỹ năng nhận fallback skill ngoài ý muốn | 5 thẻ không có skill trong dữ liệu vẫn được gán một kỹ năng dự phòng khi dựng trận | OPEN |
-| G3 | Kỹ năng phụ thuộc trang bị thiếu dữ liệu trang bị runtime | Engine không có dữ liệu equipment lúc chạy nên các skill cần trang bị không tính đúng | OPEN |
-| G4 | Thiếu tích hợp giới tính và điều kiện nhân vật | Chưa lọc áp dụng skill/bond theo gender và eligibility của nhân vật | OPEN |
-| G5 | Replay lệch đồng bộ trạng thái | Frame replay không đồng bộ đúng trạng thái (HP/status/power) với event log ở một số thời điểm | OPEN |
-| G6 | Hạn chế chọn giai đoạn tiến hoá (evolution stage) | Formation/chọn thẻ chưa hỗ trợ đầy đủ các stage tiến hoá | OPEN |
-| G7 | Hạn chế tải formation đã lưu | Load formation đã lưu không khôi phục đầy đủ thông tin (hero/skill/stage/level) | OPEN |
-| G8 | Archive review cũ thiếu test dependency của phase archived | ZIP review trước thiếu 11 file nguồn chỉ mục (work/evidence/ghidra scripts) | RESOLVED trong Git repo này — 11 file đã được đưa vào commit baseline |
+| G1 | Tất cả 100 trận 3v3 mặc định đều chạm `max_rounds` | Trận 3v3 mặc định (cả hai bên thẻ mặc định) không kết thúc theo HP mà hết số vòng tối đa | INVESTIGATED (Phase 03.1) — tái hiện 100/100; nguyên nhân: policy giảm % BP hiện tại + roll xác suất + 10 vòng + thiếu ordinary attack xác minh. Không bịa công thức/không ép winner |
+| G2 | Năm thẻ không có kỹ năng nhận fallback skill ngoài ý muốn | 5 thẻ không có skill trong dữ liệu vẫn được gán một kỹ năng dự phòng khi dựng trận | RESOLVED — bỏ fallback; 10171–10175 giữ `skills: []` |
+| G3 | Kỹ năng phụ thuộc trang bị thiếu dữ liệu trang bị runtime | Engine không có dữ liệu equipment lúc chạy nên các skill cần trang bị không tính đúng | RESOLVED — nạp `EQUIPMENT_DATA.json`, chọn trang bị, tính `gearPower` (INFERRED policy) |
+| G4 | Thiếu tích hợp giới tính và điều kiện nhân vật | Chưa lọc áp dụng skill/bond theo gender và eligibility của nhân vật | RESOLVED — gender/isNaruto/isCommemSusanooSasuke từ form (INFERRED), cho phép ghi đè |
+| G5 | Replay lệch đồng bộ trạng thái | Frame replay không đồng bộ đúng trạng thái (HP/status/power) với event log ở một số thời điểm | RESOLVED — seed status scenario, đồng bộ power/alive/status/outcome theo event |
+| G6 | Hạn chế chọn giai đoạn tiến hoá (evolution stage) | Formation/chọn thẻ chưa hỗ trợ đầy đủ các stage tiến hoá | RESOLVED — picker bậc tiến hóa trong formation UI |
+| G7 | Hạn chế tải formation đã lưu | Load formation đã lưu không khôi phục đầy đủ thông tin (hero/skill/stage/level) | RESOLVED — danh sách + nút tải; khôi phục root/stage/level/trang bị |
+| G8 | Archive review cũ thiếu test dependency của phase archived | ZIP review trước thiếu 11 file nguồn chỉ mục (work/evidence/ghidra scripts) | RESOLVED — gói mới kiểm completeness toàn bộ `research/phase03-c81/` + `MANIFEST.sha256` |
 
 ## 3. Giới hạn cốt lõi (không phải regression)
 

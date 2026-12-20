@@ -44,6 +44,32 @@ func evolution_chain(id) -> Array:
 func evolution_steps() -> Array:
 	return db.get("evolutionSteps", [])
 
+func root_of(id) -> String:
+	var cur = form(id)
+	if cur == null:
+		return _key(id)
+	var seen: Dictionary = {}
+	while cur != null:
+		var pid = cur.get("pid")
+		var parent_key := ""
+		if typeof(pid) in [TYPE_INT, TYPE_FLOAT]:
+			parent_key = str(int(pid))
+		elif pid != null:
+			var text := str(pid).strip_edges()
+			if text.is_valid_int():
+				parent_key = str(int(text))
+		if parent_key == "" or parent_key == "0" or seen.has(parent_key):
+			break
+		seen[parent_key] = true
+		var parent = form(parent_key)
+		if parent == null:
+			break
+		cur = parent
+	return _key(cur.get("heroId")) if cur != null else _key(id)
+
+func root_evolution_chain(id) -> Array:
+	return evolution_chain(root_of(id))
+
 func upgrade_candidates(form_id) -> Array:
 	var f = form(form_id)
 	if f == null:
