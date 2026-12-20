@@ -1,4 +1,4 @@
 Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
 
-storage_abort_test: wrote to /tmp/ninja-village-test-storage/45493-176549/ then terminating abruptly
-STORAGE_ABORT_CHECKPOINT_REACHED dir=/tmp/ninja-village-test-storage/45493-176549/ files=formations.json,history.json,settings.json
+storage_abort_test: wrote to /tmp/ninja-village-test-storage/58823-189656/ then terminating abruptly
+STORAGE_ABORT_CHECKPOINT_REACHED dir=/tmp/ninja-village-test-storage/58823-189656/ files=formations.json,history.json,settings.json

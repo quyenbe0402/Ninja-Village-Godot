@@ -5,6 +5,7 @@ ok: current is main_menu
 ok: collection shown
 ok: collection detail opens
 ok: formation shown
+ok: formation has combat model selector with both models
 ok: formation saved
 ok: saved formation restores root card
 ok: saved formation restores evolution stage (11100)
@@ -18,7 +19,7 @@ ok: skill-less Genin card has no fabricated fallback skill
 ok: equipment selection populates runtime gearPower
 ok: gearPower matches equipment table
 ok: battle shown
-ok: battle frames built (272)
+ok: battle frames built (282)
 ok: UI battle uses selected evolution stage
 ok: replay final frame matches battle finalState
 ok: battle record pending
@@ -27,7 +28,29 @@ ok: history shown
 ok: history has record
 ok: history detail opens
 ok: settings shown
+ok: settings has combat model selector
 ok: STRICT battle refused
+ok: formation selector sets SEQUENTIAL_BP_V1
+ok: combatModel saved in settings
+ok: combatModelVersion saved in settings
+ok: sequential battle shown
+ok: battle screen uses selected combat model
+ok: sequential battle result carries model and version
+ok: sequential frames built (81)
+ok: replay frames carry active pair, reserves, collision, death and replacement state
+ok: battle screen displays sequential state label
+ok: bp.collision is replayed
+ok: unit.replaced is replayed
+ok: sequential record pending
+ok: history record stores combatModel and version
+ok: saved history record stores combatModel and version
+ok: results screen shows sequential combat model
+ok: history detail shows sequential record
+ok: legacy history replay opens battle
+ok: legacy record without combatModel replays with LEGACY_SKILL_SIM
+ok: legacy history replay runs
+ok: legacy history replay uses legacy event stream
+ok: legacy replay record keeps combatModel and version
 ok: ui smoke runs on isolated test storage
 ok: ui smoke storage is not user://
 ui_smoke: PASSED

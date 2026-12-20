@@ -1,6 +1,6 @@
 {
   "schema": "ninja-village/phase03-2/save-data-isolation-check/v1",
-  "sentinelDir": "/tmp/ninja-village-sentinel-h6mfk4wt",
+  "sentinelDir": "/tmp/ninja-village-sentinel-u3namprr",
   "sentinelFiles": {
     "formations.json": "db4ed4122cf7698188fc52a1ed11ac23584211c510edd61b47bd7d321017e275",
     "history.json": "658575ef6b335a3f90a29531f20ab29528844649929646e7a96a8def7aebb281",
@@ -52,6 +52,28 @@
       "terminationReason": "expected clean exit 0",
       "ok": true,
       "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/app_state_tests.log"
+    },
+    {
+      "name": "sequential_battle_tests_godot",
+      "exitCode": 0,
+      "expectedZero": true,
+      "expectedSignal": null,
+      "checkpointMarker": null,
+      "checkpointReached": true,
+      "terminationReason": "expected clean exit 0",
+      "ok": true,
+      "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/sequential_battle_tests_godot.log"
+    },
+    {
+      "name": "sequential_collision_regression_godot",
+      "exitCode": 0,
+      "expectedZero": true,
+      "expectedSignal": null,
+      "checkpointMarker": null,
+      "checkpointReached": true,
+      "terminationReason": "expected clean exit 0",
+      "ok": true,
+      "log": "/home/hieu/D\u1ef1 \u00e1n/Ninja-Village-Godot/review/phase03-2-runtime-corrections/logs/sequential_collision_regression_godot.log"
     },
     {
       "name": "ui_smoke",

@@ -1,0 +1,130 @@
+{
+  "schema": "ninja-village/phase03-3/sequential-battle-test-results/v1",
+  "generatedAt": "2026-12-20T09:00:00.000Z",
+  "combatModel": "SEQUENTIAL_BP_V1",
+  "combatModelVersion": "1",
+  "status": "EXPERIMENTAL_ONLY",
+  "legacyUnchanged": "LEGACY_SKILL_SIM remains default and selectable; STRICT still refuses both experimental models",
+  "deterministicCases": [
+    "CASE 1: A=[1500], B=[1000] -> A survives with 500 BP",
+    "CASE 2: ordered confrontation and carry-over (1500v1000 -> 500v800 -> 900v300), survivor keeps 600 BP; remaining-BP invariant holds",
+    "CASE 3: equal BP tie eliminates both",
+    "CASE 4: duplicate heroes keep unique stable instance IDs",
+    "CASE 5: pre-contact skill eliminates enemy before collision; no dead-target collision",
+    "CASE 6: active ninja revives after collision",
+    "CASE 7: explicit team skill affects a reserve unit; reserve does not collide",
+    "CASE 8: skill-less Genin cards fight ordinary BP collision with no fabricated skill activation",
+    "Additional cases: tie with both/one/neither side having reserves, one unit and both units revive before winner determination, poison blocks revive, death skill kills survivor, deferred effect kills active before collision, safety_limit without forced winner, revive cap prevents infinite revival, reserve reactions skipped, invalid scenarios rejected before RNG/log mutation"
+  ],
+  "testResults": {
+    "jsSequentialUnitTests": {
+      "command": "node --test tests/sequential_battle.test.mjs",
+      "tests": 20,
+      "passed": 20,
+      "failed": 0
+    },
+    "jsFullSuite": {
+      "command": "node --test tests/*.test.mjs",
+      "tests": 108,
+      "passed": 108,
+      "failed": 0
+    },
+    "godotSequentialTests": {
+      "command": "godot --headless --path research/phase03-c81/godot --script tests/sequential_battle_tests.gd",
+      "checks": 72,
+      "failures": 0
+    },
+    "godotEngineTests": {
+      "command": "godot --headless --path research/phase03-c81/godot --script tests/engine_tests.gd",
+      "checks": 200,
+      "failures": 0
+    },
+    "godotAppStateTests": {
+      "command": "godot --headless --path research/phase03-c81/godot res://tests/app_state_tests.tscn",
+      "checks": 207,
+      "failures": 0,
+      "includes": "combat model selector, settings persistence of combatModel/combatModelVersion, STRICT refusal, EXPERIMENTAL sequential run, explicit LEGACY override"
+    },
+    "godotUiSmoke": {
+      "command": "godot --headless --path research/phase03-c81/godot res://tests/ui_smoke.tscn",
+      "checks": 53,
+      "result": "PASSED",
+      "includes": "formation/settings combat model selectors, sequential battle display of active/reserve/BP/collision/deaths/replacements/winner, replay new events, history record combatModel/combatModelVersion persistence, legacy record without combatModel replaying as LEGACY_SKILL_SIM"
+    },
+    "legacyDifferential": {
+      "fixtures": 1200,
+      "matched": 1200,
+      "mismatched": 0,
+      "typesMatched": 26,
+      "skillsMatched": 498,
+      "note": "Re-run after the Godot enemy_male condition type-safety fix; legacy behavior unchanged on all fixtures."
+    },
+    "sequentialDifferential": {
+      "fixtures": 1224,
+      "matched": 1224,
+      "mismatched": 0,
+      "metrics": ["outcome", "rounds", "finalState", "events", "rngLog", "summary", "actionCounters", "triggerLog"],
+      "coverage": {"directSkills": 498, "types": 26, "oneVOne": 620, "threeVThree": 148, "fiveVFive": 124, "asymmetric": 211, "duplicateHeroes": 627, "equipment": 1209, "deathRevival": 367, "statuses": 601}
+    },
+    "sequentialStress": {
+      "scenarios": 10000,
+      "compared": 10000,
+      "matched": 10000,
+      "mismatched": 0,
+      "seedRange": "900000-909999",
+      "mismatchesFoundAndFixed": [
+        "Godot _check_condition enemy_male compared String gender values against integer 1, causing a GDScript runtime error and missing skip event for female/missing-gender active enemies. Fixed with type-aware comparison; 10000/10000 then matched exactly between JavaScript and Godot."
+      ],
+      "aggregateMetrics": {
+        "activePairSelections": 70493,
+        "collisions": 23308,
+        "bpBeforeAfterMatched": 23308,
+        "skillActivationAttempts": 37722,
+        "skillActivationsApplied": 7092,
+        "rngDraws": 30545,
+        "deathEvents": 28340,
+        "revivalEvents": 178,
+        "replacements": 27218,
+        "safetyLimitOutcomes": 1846,
+        "remainingBpChecks": 50736
+      }
+    },
+    "collisionRegression": {
+      "videoPairs": 84,
+      "videoMatched": 84,
+      "sampleContacts": 14,
+      "sampleMatched": 14,
+      "javascript": "84/84 video + 14/14 sample",
+      "godot": "84/84 video + 14/14 sample",
+      "sampleStructureRounds": 14,
+      "roundsWithSingleClash": 14,
+      "orderingCarryOverChecks": 13,
+      "orderingCarryOverMatched": 13,
+      "fullBattleReplayReproductionClaimed": false,
+      "skillActivationReproductionClaimed": false,
+      "directC81Evidence": 0
+    },
+    "default3v3Comparison": {
+      "seeds": "1-100",
+      "legacyOutcomes": {"max_rounds": 100},
+      "sequentialOutcomes": {"allies_win": 98, "enemies_win": 2},
+      "sequentialRoundsAverage": 4.71,
+      "sequentialCollisions": 471,
+      "sequentialDeaths": 481,
+      "sequentialRevivals": 41,
+      "sequentialReplacements": 447,
+      "report": "DEFAULT_3V3_COMPARISON.md"
+    }
+  },
+  "deliverables": [
+    "SEQUENTIAL_BP_COMBAT_SPEC.md",
+    "COMBAT_EVIDENCE_PROVENANCE.md",
+    "COLLISION_REGRESSION_RESULTS.json",
+    "SEQUENTIAL_BATTLE_TEST_RESULTS.json",
+    "SEQUENTIAL_DIFFERENTIAL_RESULTS.json",
+    "SEQUENTIAL_STRESS_RESULTS.json",
+    "DEFAULT_3V3_COMPARISON.md",
+    "REPLAY_COMPATIBILITY_REPORT.md",
+    "UNKNOWN_COMBAT_MECHANICS.md"
+  ]
+}

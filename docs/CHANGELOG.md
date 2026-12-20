@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## 2026-12-20 — Phase 03.3 Stage B–J: SEQUENTIAL_BP_V1 experimental combat model
+
+- Thêm mô hình chiến đấu tuần tự `SEQUENTIAL_BP_V1` (version `1`, `EXPERIMENTAL_ONLY`) ở cả JS (`engine/sequential_combat.mjs`) và GDScript (`godot/scripts/engine/sequential_combat.gd`); giữ nguyên `LEGACY_SKILL_SIM`, `STRICT` vẫn từ chối mô phỏng.
+- Quy tắc: roster có thứ tự, chỉ cặp active (unit sống đầu tiên mỗi bên) va chạm; `damage = min(attackerBP, defenderBP)`, cập nhật đồng thời từ cùng trạng thái trước va chạm, không làm tròn/bịa công thức. Vòng đời: active pair, deferred effect, pre-contact skill, death/revival, collision, death/trigger, revival trước khi xác định thắng, replacement, hết status, kết thúc; safety limit `maxConfrontations` (mặc định 100) trả `safety_limit` không ép winner; `maxRevivesPerUnit` (mặc định 1) chặn hồi sinh vô hạn; poison chặn hồi sinh; reserve không phản ứng thường.
+- Sự kiện mới: `active_pair`, `bp.collision`, `unit.replaced`, `battle.safety_limit`; kết quả có `combatModel`/`combatModelVersion`; thêm test JS 20 test và Godot 72 check (CASE 1–8 + tie/revive/poison/death-skill/deferred/safety-limit/revive-cap/reserve/invalid).
+- Sửa lỗi GDScript phát hiện bởi stress: điều kiện `enemy_male` so sánh String với int 1 gây lỗi runtime khi enemy là nữ/không có gender; so sánh theo kiểu dữ liệu, sau đó 10.000/10.000 stress khớp tuyệt đối.
+- BattleLab: thêm selector mô hình chiến đấu ở Team Formation và Settings; lưu `combatModel`/`combatModelVersion` vào `settings.json` và history record; BattleReplay hiển thị active/reserve/BP/collision/deaths/replacements/winner cùng sự kiện mới; record cũ thiếu trường mô hình tự chạy lại bằng `LEGACY_SKILL_SIM`.
+- Kiểm thử: JS 108/108; Godot engine 200 check; sequential 72 check; AppState 207 check; UI smoke 53 check; legacy differential 1200/1200; sequential differential 1224/1224; stress 10.000/10.000; collision regression 84/84 video + 14/14 mẫu (JS + Godot); so sánh 3v3 mặc định seed 1–100 (legacy 100/100 `max_rounds`; sequential 98 allies_win, 2 enemies_win, trung bình 4,71 vòng).
+- Thêm tài liệu gốc: `SEQUENTIAL_BP_COMBAT_SPEC.md`, `SEQUENTIAL_BATTLE_TEST_RESULTS.json`, `SEQUENTIAL_DIFFERENTIAL_RESULTS.json`, `SEQUENTIAL_STRESS_RESULTS.json`, `COLLISION_REGRESSION_RESULTS.json`, `DEFAULT_3V3_COMPARISON.md`, `REPLAY_COMPATIBILITY_REPORT.md`, `UNKNOWN_COMBAT_MECHANICS.md`.
+
 ## 2026-12-20 — Phase 03.3 Stage A: Review Corrections G12–G13
 
 - G12: sửa định danh nguồn trận mẫu 14 vòng thành **APK A — Ninja Coming 1.0.6** (không phải C 8.1); tách riêng bằng chứng APK A / APK B / APK C 8.1 / video liên phiên bản; thêm `COMBAT_EVIDENCE_PROVENANCE.md`; cập nhật `ORIGINAL_COMBAT_INVESTIGATION.md`, `COMBAT_HYPOTHESES.json`, `VIDEO_BATTLE_OBSERVATIONS.json`, `README.md`.

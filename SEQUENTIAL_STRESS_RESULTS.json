@@ -1,0 +1,83 @@
+{
+  "schema": "ninja-village/phase03-3/sequential-stress-results/v1",
+  "generatedAt": "2026-12-20T08:15:10.556Z",
+  "combatModel": "SEQUENTIAL_BP_V1",
+  "reference": "research/phase03-c81/engine (JavaScript)",
+  "candidate": "research/phase03-c81/godot/scripts/engine (GDScript)",
+  "scenarios": 10000,
+  "compared": 10000,
+  "matched": 10000,
+  "mismatched": 0,
+  "fieldsCompared": [
+    "outcome",
+    "rounds",
+    "finalState",
+    "events",
+    "rngLog",
+    "summary",
+    "actionCounters",
+    "triggerLog"
+  ],
+  "metricsCompared": [
+    "active pair selection",
+    "BP before and after collision",
+    "skill activation",
+    "RNG sequence",
+    "death and revival events",
+    "unit replacement",
+    "final outcome",
+    "remaining BP",
+    "replay state (event log, rounds and final state)"
+  ],
+  "seedRange": {
+    "first": 900000,
+    "last": 909999
+  },
+  "deterministicGenerator": "LCG (1664525*x+1013904223) seeded per scenario",
+  "elapsedMs": 73539,
+  "outcomes": {
+    "allies_win": 3927,
+    "enemies_win": 4107,
+    "draw": 120,
+    "safety_limit": 1846
+  },
+  "aggregateMetrics": {
+    "activePairSelections": 70493,
+    "collisions": 23308,
+    "collisionsWithBeforeAfter": 23308,
+    "bpBeforeAfterMatched": 23308,
+    "skillActivationAttempts": 37722,
+    "skillActivationsApplied": 7092,
+    "rngDraws": 30545,
+    "deathEvents": 28340,
+    "revivalEvents": 178,
+    "replacements": 27218,
+    "safetyLimitOutcomes": 1846,
+    "remainingBpChecks": 50736
+  },
+  "coverage": {
+    "uniqueSkills": 498,
+    "uniqueTypes": 26,
+    "formationSizes": [
+      "1v1",
+      "1v2",
+      "1v3",
+      "1v5",
+      "2v1",
+      "2v2",
+      "2v3",
+      "3v1",
+      "3v2",
+      "3v3",
+      "3v5",
+      "5v2",
+      "5v5"
+    ],
+    "scenariosWithStatuses": 15276,
+    "scenariosWithDuplicates": 8935,
+    "scenariosWithEquipment": 50736,
+    "scenariosWithDeferredDebt": 7593
+  },
+  "mismatches": [],
+  "conclusion": "All 10000 deterministic stress scenarios match exactly between JavaScript and Godot on every compared field."
+}

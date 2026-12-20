@@ -26,3 +26,9 @@ Ngày: 2026-12-20 · Sửa định danh nguồn sai trong các báo cáo Phase 0
 - `VIDEO_BATTLE_OBSERVATIONS.json`: thêm `provenance` ghi rõ video là liên phiên bản, không phải bằng chứng C 8.1.
 - `README.md`: tách Ninja Coming 1.0.6 (APK A, JS/trận mẫu) khỏi APK C 8.1 (dữ liệu kỹ năng C 8.1).
 - `docs/REVIEW_HISTORY.md`, `docs/KNOWN_BUGS.md`: ghi nhận G12/G13.
+
+## 4. Phase 03.3 Stage B–J — SEQUENTIAL_BP_V1
+
+- `SEQUENTIAL_BP_V1` dùng quy tắc va chạm `min(BP, BP)` với nhãn `INFERRED_VALIDATED` **chỉ trong phạm vi mẫu APK A 14 vòng** (14/14) và video liên phiên bản (84/84 cặp, `OBSERVED_LOW`); **không có bằng chứng trận đấu C 8.1 trực tiếp** (0 contact).
+- `COLLISION_REGRESSION_RESULTS.json`: đầu vào va chạm được **tiêm từ giá trị BP trước va chạm đã ghi**; không tuyên bố phát lại toàn bộ trận mẫu hoặc tái tạo kích hoạt kỹ năng (`fullBattleReplayReproduction: false`, `skillActivationReproduction: false`).
+- Mọi quy tắc vòng đời tuần tự (thứ tự cặp active, pre-contact, revival, hòa, thay thế, safety limit) là `EXPERIMENTAL_ONLY`, không nâng lên `VERIFIED`; xem `UNKNOWN_COMBAT_MECHANICS.md`, `SEQUENTIAL_BP_COMBAT_SPEC.md`.

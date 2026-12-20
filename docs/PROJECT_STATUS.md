@@ -1,20 +1,20 @@
 # PROJECT_STATUS — Trạng thái dự án
 
-Cập nhật: 2026-12-20 (đã áp dụng Phase 03.1 Runtime Integration Rework và Phase 03.2 Runtime Corrections + Combat Research trên baseline `v0.3.0-audit-baseline`).
+Cập nhật: 2026-12-20 (đã áp dụng Phase 03.1 Runtime Integration Rework, Phase 03.2 Runtime Corrections + Combat Research và Phase 03.3 Stage A–J trên baseline `v0.3.0-audit-baseline`).
 
 ## 1. Runtime hiện tại
 
 | Hạng mục | Đường dẫn | Trạng thái |
 |---|---|---|
 | Godot BattleLab (Godot 4.8, 7 màn hình) | `research/phase03-c81/godot/` | ACTIVE |
-| GDScript engine (12 file) | `research/phase03-c81/godot/scripts/engine/` | ACTIVE |
-| JS reference engine (11 file ESM) | `research/phase03-c81/engine/` | ACTIVE — dùng cho differential |
+| GDScript engine (13 file) | `research/phase03-c81/godot/scripts/engine/` | ACTIVE — có `SequentialBattleSimulator` (`SEQUENTIAL_BP_V1`, EXPERIMENTAL_ONLY) |
+| JS reference engine (12 file ESM) | `research/phase03-c81/engine/` | ACTIVE — dùng cho differential, có `SequentialBattleSimulator` |
 | Dữ liệu runtime | `research/phase03-c81/godot/data/` | ACTIVE — gồm `EQUIPMENT_DATA.json` (94 item, lấy từ `03-godot/data/EquipmentInfo_En.json`) |
 | Fixtures (1.200 scenario) | `research/phase03-c81/godot/fixtures/` | ACTIVE |
 | AppState + lưu formations/history/settings | `research/phase03-c81/godot/scripts/app_state.gd` (`user://` khi chạy game; thư mục tạm cô lập khi chạy test) | ACTIVE — storage test cô lập (G9), validate formation (G11) |
 
 Bảy màn hình: main menu, card collection, team formation, battle, results, history, settings.
-Chế độ: `STRICT` (mặc định, từ chối 6.477/6.477 bản ghi) và `EXPERIMENTAL` (mô phỏng 498 kỹ năng trực tiếp).
+Chế độ: `STRICT` (mặc định, từ chối 6.477/6.477 bản ghi) và `EXPERIMENTAL` (mô phỏng 498 kỹ năng trực tiếp). Mô hình chiến đấu chọn tường minh: `LEGACY_SKILL_SIM` (mặc định, giữ nguyên) hoặc `SEQUENTIAL_BP_V1` (version `1`, `EXPERIMENTAL_ONLY`, va chạm tuần tự `min(BP,BP)`).
 
 ## 2. Phân loại mã nguồn
 
@@ -32,27 +32,32 @@ Chế độ: `STRICT` (mặc định, từ chối 6.477/6.477 bản ghi) và `EX
 
 | Bộ | Kết quả |
 |---|---|
-| `research/phase03-c81`: `node --test tests/*.test.mjs` | 88/88 PASS |
+| `research/phase03-c81`: `node --test tests/*.test.mjs` | 108/108 PASS (gồm 20 test `SEQUENTIAL_BP_V1`) |
 | `research/phase03-c81/godot`: `--script tests/engine_tests.gd` (sau `--import`) | 200 checks, 0 failures |
-| `research/phase03-c81/godot`: `res://tests/app_state_tests.tscn` | 194 checks, 0 failures (G9/G10/G11) |
-| `research/phase03-c81/godot`: `res://tests/ui_smoke.tscn` | PASSED (30 check, end-to-end formation UI, storage cô lập) |
+| `research/phase03-c81/godot`: `--script tests/sequential_battle_tests.gd` | 72 checks, 0 failures (CASE 1–8 + lifecycle) |
+| `research/phase03-c81/godot`: `res://tests/app_state_tests.tscn` | 207 checks, 0 failures (G9/G10/G11 + chọn/lưu mô hình chiến đấu) |
+| `research/phase03-c81/godot`: `res://tests/ui_smoke.tscn` | PASSED (53 check, end-to-end formation UI, sequential replay/history, legacy replay compatibility, storage cô lập) |
 | `research/phase03-c81/godot`: `res://tests/runtime_probe.tscn` | G2–G7, G9–G11 resolved; G1 tái hiện 100/100 `max_rounds` có giải thích |
 | `research/phase03-c81/godot`: `--script tests/equipment_effect_validation.gd` | 71/71 skill phản ứng trang bị (48 type 2, 23 type 22) |
 | Harness sentinel `scripts/run_runtime_tests.py` | Sentinels + 3 file người chơi thật giữ nguyên byte-for-byte; `storage_abort_test` exit -9 an toàn |
 | `research/skill-effect-recovery-02`: 86 test (archived) | 86/86 PASS (Phase 03.1) |
 | `research/phase03.1`: core/app/hardening (archived) | 42 + 4 + 273 = 319/319 PASS (Phase 03.1) |
-| Differential JS↔GDScript (chạy lại 2026-12-20, Phase 03.2) | 1.200/1.200 fixture khớp 6 trường, 26/26 type, 498/498 skill |
-| Stress (báo cáo lưu sẵn) | 10.000 seed (02.2), 12.000 seed mở rộng (Phase 03): 0 lỗi |
+| Differential JS↔GDScript legacy (chạy lại 2026-12-20, Phase 03.3) | 1.200/1.200 fixture khớp 6 trường, 26/26 type, 498/498 skill |
+| Differential JS↔GDScript `SEQUENTIAL_BP_V1` | 1.224/1.224 fixture khớp 8 trường (outcome, rounds, finalState, events, rngLog, summary, actionCounters, triggerLog); 498 skill, 26 type |
+| Stress `SEQUENTIAL_BP_V1` JS↔GDScript | 10.000 seed (900000–909999): 10.000/10.000 khớp tuyệt đối, 0 mismatch (sau khi sửa lỗi kiểu `enemy_male` ở Godot) |
+| Collision regression | 84/84 cặp video + 14/14 va chạm mẫu APK A (JS và Godot); cấu trúc 14/14 vòng một va chạm; carry-over 13/13; không tuyên bố phát lại toàn bộ trận |
+| So sánh 3v3 mặc định seed 1–100 | Legacy 100/100 `max_rounds`; sequential 98 `allies_win`, 2 `enemies_win`, trung bình 4,71 vòng |
+| Stress legacy (báo cáo lưu sẵn) | 10.000 seed (02.2), 12.000 seed mở rộng (Phase 03): 0 lỗi |
 
-Tổng test runtime chạy trực tiếp Phase 03.2: 88 + 200 + 194 + 30 + 71 = **583**, cộng archived 86 + 319 (đã chạy Phase 03.1).
+Tổng test runtime chạy trực tiếp Phase 03.3 (chưa kể harness/differential/stress/collision): 108 + 200 + 207 + 72 + 53 + 71 = **711**, cộng archived 86 + 319 (đã chạy Phase 03.1).
 
-Ghi chú Phase 03.1: đã sửa G2–G7, bổ sung `data/EQUIPMENT_DATA.json` (94 item gốc), chọn bậc tiến hóa/trang bị/tải formation trong UI, đồng bộ replay. Ghi chú Phase 03.2: sửa G9 (storage test cô lập + sentinel), G10 (override true/false, bỏ suy diễn Naruto từ type 42), G11 (validate formation lỗi có cấu trúc, không tạo unit giả, không đụng RNG/log); kiểm chứng 71 skill trang bị; điều tra combat gốc (14/14 log + 84/84 video cặp khớp `min`) và giữ nguyên engine G1. Xem `docs/REVIEW_HISTORY.md`, `review/phase03-2-runtime-corrections/` và các báo cáo ở thư mục gốc.
+Ghi chú Phase 03.1: đã sửa G2–G7, bổ sung `data/EQUIPMENT_DATA.json` (94 item gốc), chọn bậc tiến hóa/trang bị/tải formation trong UI, đồng bộ replay. Ghi chú Phase 03.2: sửa G9 (storage test cô lập + sentinel), G10 (override true/false, bỏ suy diễn Naruto từ type 42), G11 (validate formation lỗi có cấu trúc, không tạo unit giả, không đụng RNG/log); kiểm chứng 71 skill trang bị; điều tra combat gốc (14/14 log + 84/84 video cặp khớp `min`) và giữ nguyên engine G1. Ghi chú Phase 03.3: sửa G12 (nguồn trận mẫu là APK A, không phải C 8.1), G13 (abort test bắt buộc exit -9 + checkpoint), sửa lỗi kiểu `enemy_male` ở Godot (G14); thêm `SEQUENTIAL_BP_V1` thử nghiệm ở JS/GDScript, tích hợp BattleLab (selector, replay sự kiện mới, lưu `combatModel`/`combatModelVersion`, tương thích record cũ), 1224 differential + 10.000 stress + collision regression + so sánh 3v3 mặc định. Xem `docs/REVIEW_HISTORY.md`, `SEQUENTIAL_BP_COMBAT_SPEC.md`, `COMBAT_EVIDENCE_PROVENANCE.md`, `UNKNOWN_COMBAT_MECHANICS.md`, `REPLAY_COMPATIBILITY_REPORT.md` và các JSON kết quả ở thư mục gốc.
 
 ## 4. Giới hạn đã biết (tóm tắt)
 
 - 0/498 kỹ năng có công thức gốc xác minh; STRICT từ chối toàn bộ.
 - Chưa có save/load trận đang chạy; history chỉ lưu tóm tắt/frames.
-- Chưa tích hợp va chạm cơ bản/ordinary attack vào engine `EXPERIMENTAL`; quy tắc `min(BP,BP)` là `INFERRED_VALIDATED` từ log mẫu 14 vòng + 84 cặp video nhưng chưa được xác minh tuyệt đối; mặc định 3v3 10 vòng vẫn chạm `max_rounds` (G1).
+- `LEGACY_SKILL_SIM` vẫn không có va chạm cơ bản/ordinary attack; mặc định 3v3 10 vòng vẫn chạm `max_rounds` (G1). `SEQUENTIAL_BP_V1` (EXPERIMENTAL_ONLY) thêm va chạm `min(BP,BP)` và vòng đời tuần tự; quy tắc va chạm là `INFERRED_VALIDATED` từ mẫu APK A 14 vòng + 84 cặp video liên phiên bản, **không có bằng chứng trận C 8.1 trực tiếp**; revival/tie/replacement/safety limit là chính sách thử nghiệm. Xem `UNKNOWN_COMBAT_MECHANICS.md`.
 - Quyền sở hữu trang bị cho type 2/22 (attacker hay defender) chưa xác minh; runtime hiện dùng attacker gearPower (`INFERRED`).
 - Eligibility nhân vật Naruto/Sasuke commem chưa xác minh hoàn toàn; các form type 42 15343/15346/16343/16346 `UNRESOLVED`.
 - Chưa có tích hợp Android hoàn chỉnh cho BattleLab hiện tại.

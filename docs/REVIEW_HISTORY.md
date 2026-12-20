@@ -42,3 +42,18 @@ Nguồn phát hiện: review của GPT trên PR #1 (`09b558e`).
 | G13 | `run_runtime_tests.py` coi mọi exit khác 0 của abort test là đạt (`if expect_zero else True`) | P1 | `test_abort_validation.py` 7 test hồi quy âm; `storage_abort_test.gd` in checkpoint `STORAGE_ABORT_CHECKPOINT_REACHED`; `SAVE_DATA_ISOLATION_CHECK.json` ghi `expectedSignal: 9`, `checkpointReached: true` | RESOLVED — Linux bắt buộc exit `-9` + checkpoint; clean exit/crash/thiếu marker đều FAIL |
 
 Sau Stage A, nhánh `feature/sequential-bp-combat` được tạo từ nhánh sửa lỗi đã cập nhật để làm Stage B–J.
+
+## Phase 03.3 — Stage B–J: SEQUENTIAL_BP_V1 (2026-12-20)
+
+| Hạng mục | Kết quả | Bằng chứng |
+|---|---|---|
+| Mô hình tuần tự JS + GDScript | Hoàn tất, `EXPERIMENTAL_ONLY`, version `1`; `LEGACY_SKILL_SIM` không đổi; `STRICT` từ chối cả hai | `engine/sequential_combat.mjs`, `godot/scripts/engine/sequential_combat.gd`, `SEQUENTIAL_BP_COMBAT_SPEC.md` |
+| Test xác định CASE 1–8 + bất biến/lifecycle | JS 20/20; Godot 72 check 0 failures | `tests/sequential_battle.test.mjs`, `godot/tests/sequential_battle_tests.gd`, `SEQUENTIAL_BATTLE_TEST_RESULTS.json` |
+| Differential fixture tuần tự | 1224/1224 khớp (498 skill, 26 type, 1v1/3v3/5v5, bất đối xứng, trùng hero, trang bị, chết/hồi sinh, status) | `SEQUENTIAL_DIFFERENTIAL_RESULTS.json` |
+| Stress JS↔Godot | 10.000/10.000 khớp tuyệt đối sau khi sửa 1 mismatch thật ở Godot: `enemy_male` so sánh String với int 1 gây lỗi runtime; đã sửa so sánh theo kiểu | `SEQUENTIAL_STRESS_RESULTS.json`, `scripts/run_sequential_stress.mjs` |
+| Collision regression | Video 84/84 cặp + mẫu APK A 14/14 (JS và Godot); cấu trúc 14/14 vòng một va chạm, carry-over 13/13; đầu vào BP trước va chạm được tiêm từ bản ghi, không tuyên bố phát lại toàn bộ trận | `COLLISION_REGRESSION_RESULTS.json`, `COMBAT_EVIDENCE_PROVENANCE.md` |
+| BattleLab integration | Selector formation/settings; hiển thị active/reserve/BP/collision/deaths/replacements/winner; replay sự kiện mới; lưu `combatModel`/`combatModelVersion` trong settings + history; record cũ chạy lại legacy | AppState 207 check, UI smoke 53 check PASSED, `REPLAY_COMPATIBILITY_REPORT.md` |
+| So sánh 3v3 mặc định seed 1–100 | Legacy 100/100 `max_rounds` (giữ nguyên G1); sequential 98 `allies_win`, 2 `enemies_win`, 4,71 vòng trung bình, 471 va chạm | `DEFAULT_3V3_COMPARISON.md` |
+| Hồi quy legacy | Differential legacy 1200/1200 khớp lại sau khi sửa `enemy_male`; engine tests 200 check 0 failures | `research/phase03-c81/DIFFERENTIAL_TEST_RESULTS.json` |
+
+Không có mục nào được nâng lên `VERIFIED` cho C 8.1; va chạm `min(BP,BP)` vẫn chỉ `INFERRED_VALIDATED` trong phạm vi mẫu APK A + video liên phiên bản. Các điểm chưa rõ ghi tại `UNKNOWN_COMBAT_MECHANICS.md`.
