@@ -7,12 +7,16 @@ extends Control
 signal results_requested
 signal replay_requested
 
-const RESERVE_HEIGHT := 104.0
-const HEADER_HEIGHT := 22.0
+const RESERVE_HEIGHT := 124.0
+const HEADER_HEIGHT := 26.0
 
 var field: Control
 var effect_layer: Control
 var cards: Dictionary = {}
+# instance id -> reserve chip, so effects can reach a ninja that is not on the active pair.
+var reserve_nodes: Dictionary = {}
+var last_effect_unit := ""
+var last_effect_is_card := false
 var home: Dictionary = {}
 var shown: Dictionary = {"allies": "", "enemies": ""}
 var meta: Dictionary = {}
@@ -125,13 +129,13 @@ func _build() -> void:
 	banner.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	banner.z_index = 6
 	field.add_child(banner)
-	banner_label = UiKit.label("", 17, UiKit.ACCENT)
+	banner_label = UiKit.label("", 20, UiKit.ACCENT)
 	banner_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	banner_label.autowrap_mode = TextServer.AUTOWRAP_OFF
 	banner_label.clip_text = true
 	banner.add_child(banner_label)
 
-	round_banner = UiKit.label("", 26, UiKit.TEXT)
+	round_banner = UiKit.label("", 30, UiKit.TEXT)
 	round_banner.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	round_banner.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	round_banner.visible = false
@@ -147,7 +151,7 @@ func _build() -> void:
 	left_col.add_theme_constant_override("separation", 3)
 	left_col.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	reserve_box.add_child(left_col)
-	reserve_left_title = UiKit.label("DỰ BỊ PHE TA", 11, UiKit.ALLY)
+	reserve_left_title = UiKit.label("DỰ BỊ PHE TA", 13, UiKit.ALLY)
 	left_col.add_child(reserve_left_title)
 	reserve_left = HFlowContainer.new()
 	reserve_left.add_theme_constant_override("h_separation", 4)
@@ -158,7 +162,7 @@ func _build() -> void:
 	right_col.add_theme_constant_override("separation", 3)
 	right_col.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	reserve_box.add_child(right_col)
-	reserve_right_title = UiKit.label("DỰ BỊ PHE ĐỊCH", 11, UiKit.ENEMY)
+	reserve_right_title = UiKit.label("DỰ BỊ PHE ĐỊCH", 13, UiKit.ENEMY)
 	reserve_right_title.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	right_col.add_child(reserve_right_title)
 	reserve_right = HFlowContainer.new()
@@ -177,7 +181,7 @@ func _build() -> void:
 
 func _title(color: Color) -> Label:
 	var l := Label.new()
-	l.add_theme_font_size_override("font_size", 12)
+	l.add_theme_font_size_override("font_size", 14)
 	l.add_theme_color_override("font_color", color)
 	l.add_theme_constant_override("outline_size", 4)
 	l.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.6))
@@ -209,7 +213,7 @@ func _layout() -> void:
 	effect_layer.position = Vector2.ZERO
 	effect_layer.size = field.size
 
-	var card_w := clampf(w * 0.36, 150.0, 260.0)
+	var card_w := clampf(w * 0.42, 190.0, 310.0)
 	var card_h := card_w * 1.16
 	var center_y := field_h * 0.54 - card_h * 0.5
 	home = {
@@ -225,7 +229,7 @@ func _layout() -> void:
 			card.position = home[side]
 
 	var banner_width := clampf(banner.get_combined_minimum_size().x + 24.0, 180.0, w - 24.0)
-	banner.size = Vector2(banner_width, 34.0)
+	banner.size = Vector2(banner_width, 38.0)
 	banner.position = Vector2((w - banner_width) * 0.5, 4.0)
 	round_banner.position = Vector2(0, field_h * 0.5 - 40)
 	round_banner.size = Vector2(w, 44)
@@ -294,6 +298,12 @@ func _view_for(frame: Dictionary, side: String) -> Dictionary:
 	var active_id := str(combat.get(key, ""))
 	var view := BattlePresentation.card_of(frame, active_id)
 	if not view.is_empty():
+		# A frame that still names an eliminated ninja must not bring the old card back.
+		var previous_id := str(shown.get(side, ""))
+		if previous_id != "" and previous_id != active_id and view.get("alive", true) != true:
+			var previous := BattlePresentation.card_of(frame, previous_id)
+			if not previous.is_empty() and previous.get("alive", false) == true:
+				return previous
 		return view
 	var previous := BattlePresentation.card_of(frame, str(shown.get(side, "")))
 	if not previous.is_empty():
@@ -332,21 +342,31 @@ func _update_reserves(frame: Dictionary) -> void:
 
 func _fill_reserve(box: HFlowContainer, frame: Dictionary, side: String) -> void:
 	UiKit.clear_children(box)
-	var ids := BattlePresentation.reserve_ids(frame, side)
+	for id in reserve_nodes.keys():
+		if not is_instance_valid(reserve_nodes[id]):
+			reserve_nodes.erase(id)
+	# Filter first: the ninja on stage and dead ninjas are not reserve entries.
+	var ids: Array = []
+	for raw in BattlePresentation.reserve_ids(frame, side):
+		var id := str(raw)
+		if id == str(shown.get(side, "")) or ids.has(id):
+			continue
+		ids.append(id)
 	if ids.is_empty():
 		box.add_child(_chip("Không còn dự bị", UiKit.MUTED, false))
 		return
 	for index in ids.size():
 		var id := str(ids[index])
-		if id == str(shown.get(side, "")):
-			continue
 		var view := BattlePresentation.card_of(frame, id)
 		var name := str(view.get("name", id))
 		var pct := int(round(BattlePresentation.bp_percent(view)))
+		# Number and highlight the filtered list, so the next ninja is always entry 1.
 		var text := "%d. %s %d%%" % [index + 1, name, pct]
 		if index == 0:
 			text = "▶ " + text
-		box.add_child(_chip(text, UiKit.ACCENT if index == 0 else UiKit.TEXT, index == 0))
+		var chip := _chip(text, UiKit.ACCENT if index == 0 else UiKit.TEXT, index == 0)
+		box.add_child(chip)
+		reserve_nodes[id] = chip
 
 func _chip(text: String, color: Color, next: bool) -> PanelContainer:
 	var panel := PanelContainer.new()
@@ -362,7 +382,7 @@ func _chip(text: String, color: Color, next: bool) -> PanelContainer:
 		sb.border_width_bottom = 1
 		sb.border_color = UiKit.ACCENT
 	panel.add_theme_stylebox_override("panel", sb)
-	var label := UiKit.label(text, 10, color)
+	var label := UiKit.label(text, 13, color)
 	label.autowrap_mode = TextServer.AUTOWRAP_OFF
 	panel.add_child(label)
 	return panel
@@ -394,7 +414,8 @@ func _show_replacement(frame: Dictionary, animate: bool) -> void:
 	if view.is_empty():
 		return
 	var card: CombatCard = cards[side]
-	card.apply_view(view, meta.get(replacement_id, {}), false, animate, speed)
+	# The incoming ninja is on stage from this frame on, so its badge is active.
+	card.apply_view(view, meta.get(replacement_id, {}), BattlePresentation.is_active(frame, side, replacement_id), animate, speed)
 	shown[side] = replacement_id
 	if animate:
 		card.play_enter(speed)
@@ -441,7 +462,6 @@ func _show_round(frame: Dictionary) -> void:
 
 func _show_skill(frame: Dictionary, seconds: float) -> void:
 	var actor := BattlePresentation.actor_id(frame)
-	var side := BattlePresentation.side_of(frame, actor)
 	var label := BattlePresentation.skill_label(AppState.engine_root if AppState != null else null, BattlePresentation.skill_id(frame))
 	if label == "":
 		label = "Kỹ năng"
@@ -459,8 +479,64 @@ func _show_skill(frame: Dictionary, seconds: float) -> void:
 	tween.tween_interval(seconds * 0.45)
 	tween.tween_property(banner, "modulate:a", 0.0, seconds * 0.25)
 	tween.tween_callback(func(): banner.visible = false)
-	if side != "":
-		cards[side].play_skill(speed)
+	if actor != "":
+		_play_skill_effect(actor)
+
+# ---------- effect routing ----------
+# Every effect is tied to one instanceId. A ninja that is not on the active pair
+# flashes its reserve chip instead of touching the other fighter's card.
+
+func _unit_node(unit_id: String) -> Control:
+	if unit_id == "":
+		return null
+	for side in ["allies", "enemies"]:
+		if str(shown.get(side, "")) == unit_id:
+			return cards[side]
+	if reserve_nodes.has(unit_id):
+		var node = reserve_nodes[unit_id]
+		if is_instance_valid(node) and (node as Node).get_parent() != null:
+			return node
+	return null
+
+func _unit_center(unit_id: String) -> Vector2:
+	var node := _unit_node(unit_id)
+	if node == null:
+		return Vector2(field.size.x * 0.5, field.size.y * 0.5)
+	return node.get_global_rect().get_center() - effect_layer.get_global_rect().position
+
+func _note_effect(unit_id: String, node: Control) -> void:
+	last_effect_unit = unit_id
+	last_effect_is_card = node is CombatCard
+
+func _flash_unit(unit_id: String) -> void:
+	var node := _unit_node(unit_id)
+	_note_effect(unit_id, node)
+	if node == null:
+		return
+	if node is CombatCard:
+		(node as CombatCard).play_skill(speed)
+		return
+	var tween := create_tween()
+	tween.tween_property(node, "modulate", UiKit.ACCENT, 0.14 / float(speed))
+	tween.tween_property(node, "modulate", Color(1, 1, 1, 1), 0.36 / float(speed))
+	_burst(_unit_center(unit_id), UiKit.ACCENT)
+
+func _play_skill_effect(actor: String) -> void:
+	_flash_unit(actor)
+
+func _hurt_unit(unit_id: String, lethal: bool) -> void:
+	var node := _unit_node(unit_id)
+	_note_effect(unit_id, node)
+	if node == null:
+		return
+	if node is CombatCard:
+		(node as CombatCard).play_hit(lethal, speed)
+		return
+	var color := Color("ffd24a") if lethal else Color("ff6b5e")
+	var tween := create_tween()
+	tween.tween_property(node, "modulate", color, 0.12 / float(speed))
+	tween.tween_property(node, "modulate", Color(1, 1, 1, 1), 0.3 / float(speed))
+	_burst(_unit_center(unit_id), color)
 
 func _play_collision(frame: Dictionary, seconds: float) -> void:
 	var attacker := BattlePresentation.actor_id(frame)
@@ -469,10 +545,17 @@ func _play_collision(frame: Dictionary, seconds: float) -> void:
 	var def_side := BattlePresentation.side_of(frame, defender)
 	if atk_side == "" or def_side == "":
 		return
-	var atk_card: CombatCard = cards[atk_side]
-	var def_card: CombatCard = cards[def_side]
+	var atk_node := _unit_node(attacker)
+	var def_node := _unit_node(defender)
+	if atk_node == null or def_node == null:
+		return
+	if atk_node is not CombatCard:
+		# The attacker is not on stage right now: no travel animation, but the hit still lands.
+		_impact(frame, atk_node, def_node, attacker, defender)
+		return
+	var atk_card: CombatCard = atk_node
 	var start: Vector2 = home[atk_side]
-	var other: Vector2 = def_card.position
+	var other: Vector2 = def_node.position
 	var direction := signf(other.x - start.x)
 	var approach := Vector2(start.x + direction * absf(other.x - start.x) * 0.62, start.y)
 	if _move_tween != null and _move_tween.is_valid():
@@ -480,71 +563,85 @@ func _play_collision(frame: Dictionary, seconds: float) -> void:
 	_move_tween = create_tween()
 	_moving = true
 	_move_tween.tween_property(atk_card, "position", approach, seconds * 0.30).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
-	_move_tween.tween_callback(func(): _impact(frame, atk_card, def_card, attacker, defender))
+	_move_tween.tween_callback(func(): _impact(frame, atk_card, def_node, attacker, defender))
 	_move_tween.tween_property(atk_card, "position", start, seconds * 0.32).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
 	_move_tween.tween_callback(func():
 		_moving = false
 		atk_card.position = home.get(atk_side, start))
 
-func _impact(frame: Dictionary, atk_card: CombatCard, def_card: CombatCard, attacker: String, defender: String) -> void:
+func _impact(frame: Dictionary, atk_node: Control, def_node: Control, attacker: String, defender: String) -> void:
 	var numbers := BattlePresentation.damage_numbers(frame)
 	var lethal_defender := false
 	for number in numbers:
 		if str(number.get("unitId", "")) == defender and number.get("lethal") == true:
 			lethal_defender = true
-	var hit_point := Vector2(
-		(atk_card.position.x + atk_card.size.x * 0.5 + def_card.position.x + def_card.size.x * 0.5) * 0.5,
-		atk_card.position.y + atk_card.size.y * 0.42
-	)
+	# Freeze the anchor points now: the attacker retreats while the numbers rise.
+	var atk_center := _unit_center(attacker)
+	var def_center := _unit_center(defender)
+	var hit_point := Vector2((atk_center.x + def_center.x) * 0.5, minf(atk_center.y, def_center.y) - 20.0)
 	_burst(hit_point, UiKit.ACCENT)
 	_screen_flash(Color(1, 1, 1, 0.16))
-	atk_card.play_hit(false, speed)
-	def_card.play_hit(lethal_defender, speed)
+	_hurt_unit(attacker, false)
+	_hurt_unit(defender, lethal_defender)
 	for number in numbers:
 		var unit_id := str(number.get("unitId", ""))
-		var owner_card: CombatCard = atk_card if unit_id == attacker else def_card
-		_spawn_number(number, owner_card.position + Vector2(owner_card.size.x * 0.5, -14.0))
+		# Push the numbers apart so they stay readable when the two cards meet.
+		var at := (atk_center + Vector2(-38.0, -70.0)) if unit_id == attacker else (def_center + Vector2(38.0, -16.0))
+		_spawn_number(number, at)
 
-func _play_damage(frame: Dictionary, seconds: float) -> void:
+func _play_damage(frame: Dictionary, _seconds: float) -> void:
 	var numbers := BattlePresentation.damage_numbers(frame)
-	for number in numbers:
-		var side := BattlePresentation.side_of(frame, str(number.get("unitId", "")))
-		if side == "":
+	for index in numbers.size():
+		var number: Dictionary = numbers[index]
+		var unit_id := str(number.get("unitId", ""))
+		if BattlePresentation.side_of(frame, unit_id) == "":
 			continue
-		var card: CombatCard = cards[side]
-		_spawn_number(number, card.position + Vector2(card.size.x * 0.5, card.size.y * 0.28))
-		card.play_hit(number.get("lethal") == true, speed)
+		var at := _unit_center(unit_id)
+		_hurt_unit(unit_id, number.get("lethal") == true)
+		_spawn_number(number, at + Vector2(-18.0 if index == 0 else 18.0, -16.0 - index * 42.0))
 	if not numbers.is_empty():
-		var side := BattlePresentation.side_of(frame, str(numbers[0].get("unitId", "")))
-		if side != "":
-			_burst(cards[side].position + cards[side].size * Vector2(0.5, 0.35), BattlePresentation.damage_color(str(numbers[0].get("colorKey", "damage"))))
+		_burst(_unit_center(str(numbers[0].get("unitId", ""))), BattlePresentation.damage_color(str(numbers[0].get("colorKey", "damage"))))
 
-func _play_death(frame: Dictionary, seconds: float) -> void:
+func _play_death(frame: Dictionary, _seconds: float) -> void:
 	var target := BattlePresentation.target_id(frame)
-	var side := BattlePresentation.side_of(frame, target)
-	if side == "":
+	if target == "":
 		return
-	var card: CombatCard = cards[side]
-	card.play_death(speed)
-	_burst(card.position + card.size * Vector2(0.5, 0.5), UiKit.ENEMY)
+	var node := _unit_node(target)
+	_note_effect(target, node)
+	if node is CombatCard:
+		(node as CombatCard).play_death(speed)
+		_burst(_unit_center(target), UiKit.ENEMY)
+	elif node != null:
+		var tween := create_tween()
+		tween.tween_property(node, "modulate", Color(0.5, 0.5, 0.58, 0.75), 0.2 / float(speed))
+		_burst(_unit_center(target), UiKit.ENEMY)
 	_screen_flash(Color("ff4757", 0.22))
 
 func _play_replace(frame: Dictionary, _seconds: float) -> void:
-	var side := ""
 	var ev: Dictionary = frame.get("event", {}) if frame.get("event") is Dictionary else {}
-	side = str(ev.get("side", ""))
+	var side := str(ev.get("side", ""))
 	if side == "":
 		return
-	var card: CombatCard = cards[side]
-	card.play_enter(speed)
+	var replacement = ev.get("replacementInstanceId")
+	var incoming := "" if replacement == null else str(replacement)
+	var node := _unit_node(incoming) if incoming != "" else null
+	if node is CombatCard:
+		(node as CombatCard).play_enter(speed)
+	elif node != null:
+		_flash_unit(incoming)
 	_burst(home[side] + cards[side].size * Vector2(0.5, 0.5), UiKit.ACCENT)
 
 func _play_revive(frame: Dictionary, _seconds: float) -> void:
-	var side := BattlePresentation.side_of(frame, BattlePresentation.target_id(frame))
-	if side == "":
+	var target := BattlePresentation.target_id(frame)
+	if target == "":
 		return
-	cards[side].play_revive(speed)
-	_spawn_number({"unitId": BattlePresentation.target_id(frame), "text": "HỒI SINH", "colorKey": "heal", "color": BattlePresentation.damage_color("heal"), "size": 24}, cards[side].position + cards[side].size * 0.5)
+	var node := _unit_node(target)
+	_note_effect(target, node)
+	if node is CombatCard:
+		(node as CombatCard).play_revive(speed)
+	elif node != null:
+		_flash_unit(target)
+	_spawn_number({"unitId": target, "text": "HỒI SINH", "colorKey": "heal", "color": BattlePresentation.damage_color("heal"), "size": 28}, _unit_center(target))
 
 func _spawn_number(number: Dictionary, at: Vector2) -> void:
 	if number.is_empty():
@@ -668,6 +765,9 @@ func victory_visible() -> bool:
 func reset_stage() -> void:
 	hide_victory()
 	shown = {"allies": "", "enemies": ""}
+	reserve_nodes = {}
+	last_effect_unit = ""
+	last_effect_is_card = false
 	banner.visible = false
 	round_banner.visible = false
 	UiKit.clear_children(effect_layer)
