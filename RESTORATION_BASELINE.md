@@ -9,6 +9,6 @@ Nhánh `restoration/clean-baseline` chỉ chứa hạ tầng phục hồi và kh
 ## Ranh giới kỹ thuật
 
 - Chỉ mở `restoration/godot/project.godot` trong Godot 4.8. Dự án có cấu hình nhập, hiển thị, Android và thư viện đọc dữ liệu. Không có main scene, autoload, màn chơi, dữ liệu khởi tạo người chơi, hình minh họa hay bước tự ghi hồ sơ.
-- Thư mục gốc Godot tách khỏi `research/`, `03-godot/`, các bản xuất trong `build/` và tài nguyên riêng. Không có đường dẫn chạy hoặc liên kết tượng trưng vào các bản cũ. Preset Android không chạy tự động. Chưa tạo APK phục hồi.
+- Thư mục gốc Godot tách khỏi `research/`, `03-godot/`, báo cáo kiểm tra trong `build/` và tài nguyên riêng. Không có đường dẫn chạy hoặc liên kết tượng trưng vào các bản cũ. Preset Android không chạy tự động. Chưa tạo APK phục hồi.
 - Bộ đọc nhận bảng dữ liệu có nguồn do bên gọi chỉ định. Không tự trộn trang bị A và C. Không xác lập APK đích thay chủ dự án.
-- Các tài liệu và demo cũ nằm ngoài phạm vi triển khai. Kết quả trên mô hình thử nghiệm không chứng minh luật gốc. Điều chưa đủ bằng chứng giữ UNKNOWN. Không có bước phát triển tiếp theo được phê duyệt.
+- Các ứng dụng cũ đã bị xóa. Báo cáo lịch sử có thể nhắc đến tệp không còn trên nhánh. Kết quả trên mô hình thử nghiệm không chứng minh luật gốc. Điều chưa đủ bằng chứng giữ UNKNOWN. Không có bước phát triển tiếp theo được phê duyệt.

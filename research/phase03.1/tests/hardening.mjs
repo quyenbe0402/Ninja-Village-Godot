@@ -1,6 +1,5 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import vm from 'node:vm'
 import fs from 'node:fs'
 import {createHash} from 'node:crypto'
 import db from '../src/catalog.json' with {type:'json'}
@@ -14,12 +13,6 @@ const pick=(instance,template,power,skills=[],level=30)=>({instance,template,lev
 const duel=(a,d,extra={})=>({a:{members:[a]},d:{members:[d]},seed:42,...extra})
 const run=x=>{const r=new BattleSimulator(db,x).run();eq(BattleReplay.replay(r.events).result,r.result);return r}
 const events=(r,k)=>r.events.filter(e=>e.kind===k)
-const bundle=vm.createContext({})
-for(const file of ['core','data'])vm.runInContext(fs.readFileSync('app/'+file+'.js','utf8'),bundle)
-function web(input){
-    bundle.payload=JSON.stringify(input)
-    return vm.runInContext('JSON.stringify(new Battle.BattleSimulator(A,JSON.parse(payload)).run())',bundle)
-}
 test('all 211 templates, all slots, all 4 boundaries, API rejection, identical draws',()=>{
     let checks=0,skillTemplates=0,pairs=0
     for(const [key,n] of Object.entries(db.ninja)){
@@ -36,7 +29,6 @@ test('all 211 templates, all slots, all 4 boundaries, API rejection, identical d
             eq(f().skills,expected)
             const input=duel(u,pick(2,77,400,[50050,50051]))
             const auto=run(input)
-            eq(web(input),JSON.stringify(auto))
             u.skills=expected
             eq(run(input),auto)
             for(const id of ids){
@@ -110,7 +102,6 @@ for(const r of definitions)test('owner '+r.owner+'/'+r.id+' '+r.effect,()=>{
     if(r.effect==='immune'){d.template=77;d.skills=[50051]}
     const battle=run(x),e=battle.events.find(e=>e.id===r.id&&e.actor===1)
     assert(e,'missing proc')
-    eq(web(x),JSON.stringify(battle))
     if(r.effect==='revive'){eq(e.detail.restored,r.percent);eq(e.after.a[1].instance,3)}
     else if(r.effect==='immune'){eq(events(battle,'blocked').length,1);assert(e.after.a[0].immune)}
     else{
@@ -173,7 +164,7 @@ test('14v14, repeated IDs by template, 4 seeds and round limit',()=>{
     const side=k=>({members:Array.from({length:14},(_,i)=>({template:[108,127,129,101,90][i%5],instance:k+i,level:i%2?29:30}))})
     for(const seed of [0,42,106,4294967295]){
         const x={a:side(1),d:side(101),seed}
-        const r=run(x);eq(run(x),r);eq(web(x),JSON.stringify(r));eq(r.issues,[])
+        const r=run(x);eq(run(x),r);eq(r.issues,[])
         eq(run({...x,limit:1}).result.reason,'LIMIT')
     }
 })
@@ -184,11 +175,10 @@ test('power guard rejects unsafe arithmetic instead of silently rounding',()=>{
     x.d.members=Array.from({length:64},(_,i)=>pick(2+i,1,1))
     assert.throws(()=>run(x),/effect out of range/)
 })
-test('byte parity for seed 106, new seeds and old trace hash',()=>{
+test('replay for multiple seeds and old trace hash',()=>{
     const input=read('example.json')
     for(const seed of [0,1,29,30,42,60,106,107,4294967295]){
         const v={...input,seed},r=run(v)
-        eq(web(v),JSON.stringify(r))
         if(seed===106)eq(sha(JSON.stringify(r,null,2)+'\n'),'1add6c400faf726f88c834b878e35b35897e7e9275c0073517029dec54d18475')
     }
 })

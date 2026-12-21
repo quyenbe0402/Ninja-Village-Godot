@@ -1,5 +1,5 @@
 // Phase 04 adapter. The caller supplies a validated slot policy; no C level table.
-import {Formation} from '../phase03.1/src/stats.ts'
+import {Formation} from '../../../phase03.1/src/stats.ts'
 export function validateSquad(db,profile,order,limit){
  if(!Number.isSafeInteger(limit)||limit<1||!Array.isArray(order)||!order.length||order.length>limit)throw Error('formation limit')
  const gearIds=new Set()

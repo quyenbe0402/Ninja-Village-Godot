@@ -1,4 +1,8 @@
-# Báo cáo dọn dẹp và khôi phục · 21/12/2026
+# Dọn trực tiếp · 21/12/2026
+
+Đã xóa bản chơi thử và ứng dụng cũ trên đĩa. [Danh mục xóa](REMOVED_IMPLEMENTATIONS.md). Bản bổ sung ở ~/Ninja-backups/cleanup-20261221/ chứa bundle các đầu nhánh trước xóa và phần thay đổi mới. Đã kiểm tra nhập Godot, năm script và các bảng nguồn.
+
+## Báo cáo lần đầu tại d5f6e4d, trước khi xóa trực tiếp
 
 Đã dừng phát triển. Nhánh đích là `restoration/clean-baseline`, dựa trên `586e863`. Không hợp nhất. Xem [phạm vi](RESTORATION_BASELINE.md), [triển khai bị loại](REMOVED_IMPLEMENTATIONS.md), [thành phần dùng lại](REUSABLE_COMPONENTS.md), [nghiên cứu](PRESERVED_RESEARCH.md) và [kiểm kê](ORIGINAL_DATA_INVENTORY.md).
 

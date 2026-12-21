@@ -15,7 +15,7 @@ Tất cả tệp dưới đây nằm trong `restoration/godot/`. Không có đ�
 
 ## Phần bảo toàn ngoài runtime
 
-- Trong `research/phase03-c81/godot/scripts/`, giữ bộ kiểm tra đầu vào và hồ sơ của AppState, battle_replay.gd, save_store.gd đầy đủ và engine/rng.gd. Thuật toán RNG chỉ nhằm tái lập thí nghiệm.
+- Trong `research/phase03-c81/godot/scripts/`, giữ battle_replay.gd, save_store.gd đầy đủ và engine/rng.gd. Đã tách hàm kiểm tra ID từ AppState vào data_loader.gd trước khi xóa AppState. Thuật toán RNG chỉ nhằm tái lập thí nghiệm.
 - Trong `research/phase03-c81/`, giữ engine JS, engine GDScript, fixture, kiểm tra đối chiếu, kết quả đo và kiểm thử trong tests và godot/tests. LEGACY_SKILL_SIM, SEQUENTIAL_BP_V1 và SEQUENTIAL_BP_V2 đều EXPERIMENTAL.
 - Giữ mã chuyển đổi và kiểm tra toàn vẹn gốc. Tệp cục bộ đã rà soát `research/phase03-c81/scripts/export_c81_lab_data.py` được đưa vào Git. Chế độ `--check` so khớp hai bảng riêng trên máy. Không commit bảng xuất riêng.
 - Kiểm tra kho và giao dịch trên nhánh 06–08 gắn với chính sách trò chơi bị bác bỏ. Giữ nguồn trong lịch sử và bản sao riêng. Không tái sử dụng điều kiện giá, sở hữu, đội hình, tăng chỉ số hay thưởng.

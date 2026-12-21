@@ -1,6 +1,6 @@
 # Những gì đã loại khỏi bản phục hồi
 
-Đối chiếu từng thay đổi từ `586e863` tới `ac420e1` cho thấy 29 đường dẫn khác nhau. Loại các triển khai sau bằng cách chọn tổ tiên phù hợp và tách thư mục Godot. Mã và kiểm thử cũ còn tra được trên nhánh gốc. Không xóa nhánh hoặc viết lại lịch sử.
+Đối chiếu từng thay đổi từ `586e863` tới `ac420e1` cho thấy 29 đường dẫn khác nhau. Loại các triển khai sau bằng cách chọn tổ tiên phù hợp và tách thư mục Godot. Các mốc trong bảng là mốc lịch sử, có thể tra lại bằng bundle ngoài repo.
 
 | Nguồn GitHub | Phần bị loại khỏi runtime |
 |---|---|
@@ -12,9 +12,8 @@
 | feature/08-summon · ac420e1 | summon.gd, giá, chọn ngẫu nhiên không trùng, đếm lượt trả phí và điều kiện sở hữu. |
 | Kiểm thử hành trình | journey.gd, summon.gd và cảnh kiểm thử đi kèm chỉ nằm trong lịch sử nhánh tính năng. Không áp dụng các kỳ vọng đó cho bản gốc. |
 
-## Bản thử nghiệm trước Phase 04
+## Xóa trực tiếp
 
-- Bản cũ 03-godot, scene và AppState của BattleLab, các đội mẫu, kết quả mẫu, mô hình chiến đấu, hình thay thế và các bản dựng từ ảnh đều ở ngoài runtime. Không tạo kết quả thay thế.
-- Các demo HTML trong `research/phase02/prototypes/web`, `research/phase03/app` và `research/phase03.1/app` chỉ lưu trong nghiên cứu để giữ liên kết với kiểm thử lịch sử. Các trang tra cứu ở collection và gameplay-reference cùng sổ tay trong 00-nguon là tài liệu tham chiếu.
-- `research/phase04/profile.mjs` là thử nghiệm riêng của nghiên cứu cũ. Không áp dụng chính sách đội hình hoặc kinh nghiệm của nó.
-- Không xóa APK, video, tài liệu khảo sát, tệp lưu cá nhân hay bản cài trên điện thoại. Những bản cài cũ không thuộc baseline này.
+Đã xóa mã chạy, màn hình, nhân vật thay thế, bản Android, trình xem HTML, bài kiểm thử UI và trình đóng gói demo. Thư mục 03-godot giữ tài nguyên và hàm đọc. Các thư mục app và prototypes còn lại chỉ giữ ảnh, âm thanh và bảng ánh xạ. Chỉ có restoration/godot/project.godot là dự án Godot.
+
+Các trang collection và gameplay-reference là sổ tra cứu. Giữ công cụ trích xuất, báo cáo đo lường, các bảng gốc và mô phỏng chiến đấu độc lập. Các bản cài trên điện thoại và tệp lưu cá nhân không thuộc phạm vi dọn kho.

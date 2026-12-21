@@ -1,6 +1,0 @@
-[gd_scene load_steps=2 format=3 uid="uid://c81phase031probe1"]
-
-[ext_resource type="Script" path="res://tests/runtime_probe.gd" id="1"]
-
-[node name="RuntimeProbe" type="Node"]
-script = ExtResource("1")

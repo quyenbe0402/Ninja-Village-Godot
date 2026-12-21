@@ -1,7 +1,6 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
-import vm from 'node:vm'
 import db from '../src/catalog.json' with {type:'json'}
 import {Formation,ElementSystem,StatCalculator} from '../src/stats.ts'
 import {definitions,RandomProvider,SkillRegistry,SkillExecutor,BeastSystem} from '../src/rules.ts'
@@ -195,11 +194,4 @@ test('seeded stress, no negative or duplicated survivor, contact invariant',()=>
         const r=run(input);eq(BattleReplay.replay(r.events).result,r.result)
         for(const e of get(r,'contact'))eq(e.detail.damage,Math.min(e.before.a[0].power,e.before.d[0].power))
     }
-})
-test('Node and web bundle identical events and draws',()=>{
-    const c=vm.createContext({})
-    for(const f of ['data','core','stage','adapter'])vm.runInContext(fs.readFileSync('app/'+f+'.js','utf8'),c)
-    c.input=example
-    const js=vm.runInContext('new Battle.BattleSimulator(A,input).run()',c)
-    eq(JSON.stringify(js),JSON.stringify(run(example)))
 })

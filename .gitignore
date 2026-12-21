@@ -178,10 +178,6 @@ research/phase02/evidence/*
 inspection.private.json
 hwMagicConfig.json
 
-# --- Battle previews (evidence, committed on purpose) ---
-!docs/visual-battle/*.png
-!docs/visual-battle/*.mp4
-
 # Local Phase 03 review artifacts and debug exports
 /build/phase03/
 

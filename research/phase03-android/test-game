@@ -1,6 +1,0 @@
-#!/usr/bin/env bash
-# Chạy kiểm thử qua kết nối ADB hiện có của scrcpy.
-set -eu
-cd "$(dirname "$(readlink -f "$0")")"
-export PATH="/usr/bin:$PATH"
-exec python3 run.py --serial "${ANDROID_SERIAL:-10.53.27.8:5555}" --model 2211133G "$@"

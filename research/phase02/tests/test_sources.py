@@ -1,5 +1,4 @@
 from test_phase02 import ROOT,read,unittest,hashlib
-from zipfile import ZipFile
 class Inputs(unittest.TestCase):
     def test_phase01_hashes(self):
         expected=read('evidence/inputs.json')
@@ -22,10 +21,3 @@ class Inputs(unittest.TestCase):
         p=read('evidence/pixel.json')
         self.assertEqual(sum(d['ticks'] for k,d in p.items() if k!='probe'),178)
         self.assertLessEqual(max(d['peak'] for k,d in p.items() if k!='probe'),1)
-    def test_apk_bundle(self):
-        with ZipFile(ROOT/'BattleLab-debug.apk') as z:
-            self.assertIn('classes.dex',z.namelist())
-            for folder in ['web','assets']:
-                for p in (ROOT/'prototypes'/folder).iterdir():
-                    if p.suffix not in {'.html','.js','.png','.mp3'}:continue
-                    self.assertEqual(z.read('assets/'+folder+'/'+p.name),p.read_bytes())

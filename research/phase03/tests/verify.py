@@ -1,5 +1,5 @@
 """Review checks that work offline from the unpacked archive."""
-import json,hashlib,zipfile,unittest
+import json,unittest
 from pathlib import Path
 from PIL import Image
 from jsonschema import Draft202012Validator
@@ -24,18 +24,6 @@ class Verify(unittest.TestCase):
                     count+=im.width//m['w']*(im.height//m['h'])
                     im.verify()
             self.assertGreaterEqual(count,m['count'])
-    def test_apk(self):
-        path=root/'BattleLab-Phase03-debug.apk'
-        self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),(root/(path.name+'.sha256')).read_text().split()[0])
-        with zipfile.ZipFile(path) as apk:
-            self.assertIn('classes.dex',apk.namelist())
-            for key in apk.namelist():
-                self.assertFalse(key.endswith(('.p12','.jks','.keystore')))
-                self.assertNotIn('battlesample',key.lower())
-                self.assertNotIn('generated.json',key)
-            for f in (root/'app').rglob('*'):
-                if f.is_file():self.assertEqual(apk.read('assets/'+str(f.relative_to(root/'app'))),f.read_bytes())
-        self.assertNotIn('android.permission.INTERNET',(root/'android/AndroidManifest.xml').read_text())
     def test_provenance(self):
         catalog=read('src/catalog.json')
         tables=read('evidence/provenance.json')['tables']

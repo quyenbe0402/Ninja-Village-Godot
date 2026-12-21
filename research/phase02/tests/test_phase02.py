@@ -100,14 +100,6 @@ class Animation(unittest.TestCase):
                 self.assertEqual(im.getchannel('A').getextrema()[0],0)
                 self.assertEqual(len(d['pivot']),2)
                 self.assertAlmostEqual(d['count']/d['fps'],d['duration'])
-    def test_bake(self):
-        for n,expected in enumerate([39,4]):
-            with (ROOT/f'prototypes/movie{n}.jsonl').open() as f:
-                ticks=int(f.readline())
-                ids=[json.loads(line)['id'] for line in f]
-            self.assertEqual(len(ids),ticks+1)
-            self.assertEqual(sorted(set(ids)),list(range(expected)))
-            self.assertEqual(ids,sorted(ids))
     def test_media(self):
         cues=read('evidence/audio_frames.json')
         self.assertEqual(len(cues),18);self.assertEqual(cues,sorted(set(cues)))

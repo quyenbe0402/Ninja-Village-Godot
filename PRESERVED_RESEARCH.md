@@ -12,8 +12,8 @@ Giữ nguyên đường dẫn tham chiếu nếu có thể. Tài nguyên riêng 
 | Nhân vật, trang bị, duyên | `CHARACTER_VALIDATION_REPORT.md`, `EQUIPMENT_EFFECT_VALIDATION.md`, `research/collection/recovery02/`, `research/skill-effect-recovery-02/` gồm UNIT_IDENTITY_REPORT, BOND_SYSTEM_REPORT và RESOURCE_INVENTORY |
 | Hoạt ảnh, bố cục và ảnh đối chiếu | `research/phase01/ANIMATION_FEASIBILITY.md`, `research/phase02/ANIMATION_PIPELINE.md`, `research/gameplay-reference/`, `research/collection/images/` |
 | Công cụ và lịch sử | `tools/`, `research/tools/`, các thư mục scripts, `review/`, `docs/`, hai lần skill-effect-recovery, các gói ZIP và manifest riêng |
-| Đo lường thử nghiệm | `research/phase03-c81/`, các báo cáo SEQUENTIAL, fixture, replay và log của các lần kiểm tra trước. Ảnh trong docs/visual-battle thuộc bản thử nghiệm. |
+| Đo lường thử nghiệm | `research/phase03-c81/`, các báo cáo SEQUENTIAL, fixture, replay và log của các lần kiểm tra trước. Đã xóa ảnh dựng riêng cho giao diện thử nghiệm. |
 
 Hồ sơ phân tích giữ nguyên nhãn tin cậy tại thời điểm thu thập. Tách dữ liệu nguồn khỏi diễn giải theo [AGENTS.md](AGENTS.md). Mẫu 14 vòng của APK A và video khác phiên bản không đủ để xác minh thuật toán của C. Báo cáo tự kiểm thử chỉ mô tả mã thử nghiệm.
 
-Thư mục riêng `research/phase03-c81/local-pre-reset/` lưu các phiên bản khác nền theo đường dẫn cũ, gồm cả số liệu, fixture, cấu hình, script và tài liệu. Để khảo sát đúng tổ hợp đang chỉnh sửa ban đầu, dùng bản khôi phục đầy đủ ở ngoài repo. Không đưa bản riêng vào Git.
+Các số liệu, fixture và phiên bản thuật toán khác biệt vẫn ở local-pre-reset. Bản sao đầy đủ trước khi xóa nằm ngoài repo.
