@@ -1,3 +1,9 @@
+## Giới hạn hiện tại
+
+Chưa xác minh đầy đủ luật chiến đấu, kinh tế hay tiến trình. Không có cảnh chơi để kiểm thử.
+
+> **Tài liệu lịch sử.** Các chỉ dẫn và trạng thái bên dưới thuộc bản cũ. Xem [phạm vi phục hồi hiện hành](../RESTORATION_BASELINE.md).
+
 # KNOWN_BUGS — Lỗi đã biết
 
 ## 2026-12-21 — Lỗi đọc và ghi hồ sơ cục bộ

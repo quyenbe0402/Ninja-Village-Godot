@@ -1,3 +1,5 @@
+> **Tài liệu lịch sử.** Các chỉ dẫn và trạng thái bên dưới thuộc bản cũ. Xem [phạm vi phục hồi hiện hành](../RESTORATION_BASELINE.md).
+
 # ARCHITECTURE — Kiến trúc dự án
 
 ## 1. Tầng chính

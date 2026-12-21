@@ -1,3 +1,5 @@
+> **Tài liệu lịch sử.** Các chỉ dẫn và trạng thái bên dưới thuộc bản cũ. Xem [phạm vi phục hồi hiện hành](../RESTORATION_BASELINE.md).
+
 # DEVELOPMENT_HISTORY — Lịch sử phát triển
 
 Dự án chưa có Git history trước baseline này; lịch sử dựng lại từ báo cáo/nhật ký từng phase (16–20/12/2026).

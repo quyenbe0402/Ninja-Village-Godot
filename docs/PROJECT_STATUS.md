@@ -1,3 +1,9 @@
+# Trạng thái phục hồi · 21/12/2026
+
+Chỉ mở `restoration/godot/` để kiểm tra hạ tầng. Chưa có gameplay hay bản cài phục hồi. Đã dừng lộ trình 04–10.
+
+> **Tài liệu lịch sử.** Các chỉ dẫn và trạng thái bên dưới thuộc bản cũ. Xem [phạm vi phục hồi hiện hành](../RESTORATION_BASELINE.md).
+
 # PROJECT_STATUS — Trạng thái dự án
 
 ## 2026-12-21 — Nhánh phục hồi file lưu

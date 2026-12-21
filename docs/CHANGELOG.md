@@ -1,3 +1,7 @@
+## 21/12/2026 · Tách dự án phục hồi khỏi BattleLab, giữ bằng chứng và mã nghiên cứu
+
+> **Tài liệu lịch sử.** Các chỉ dẫn và trạng thái bên dưới thuộc bản cũ. Xem [phạm vi phục hồi hiện hành](../RESTORATION_BASELINE.md).
+
 # CHANGELOG
 
 ## 2026-12-21 — Phục hồi file lưu BattleLab

@@ -1,3 +1,5 @@
+> **Tài liệu lịch sử.** Các chỉ dẫn và trạng thái bên dưới thuộc bản cũ. Xem [phạm vi phục hồi hiện hành](../RESTORATION_BASELINE.md).
+
 # BUILD — Môi trường và cách chạy
 
 ## 1. Yêu cầu môi trường

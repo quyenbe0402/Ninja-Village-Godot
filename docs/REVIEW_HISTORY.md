@@ -1,3 +1,9 @@
+## 21/12/2026 · Chủ dự án bác bỏ lộ trình tự dựng
+
+Đã kiểm tra dữ liệu và khôi phục bản sao. Nhánh phục hồi chưa được đánh giá độc lập hay hợp nhất.
+
+> **Tài liệu lịch sử.** Các chỉ dẫn và trạng thái bên dưới thuộc bản cũ. Xem [phạm vi phục hồi hiện hành](../RESTORATION_BASELINE.md).
+
 # REVIEW_HISTORY — Lịch sử review và xử lý
 
 ## 2026-12-21 — Kiểm tra cục bộ hồ sơ bị hỏng

@@ -1,35 +1,14 @@
-# Pull Request
+# Phạm vi phục hồi
 
-## Objective
-<!-- Mục tiêu của thay đổi này là gì? -->
+Nêu yêu cầu của chủ dự án, các thay đổi và phần còn thiếu.
 
-## Changes
-<!-- Tóm tắt thay đổi theo từng mục. -->
+## Chứng cứ cho từng quy tắc
 
-## Files modified
-<!-- Danh sách file chính đã sửa/thêm/xoá. -->
+| Quy tắc | APK, phiên bản, bản vá | Nguồn và vị trí | Phân loại | Giới hạn |
+|---|---|---|---|---|
 
-## Tests executed
-<!-- Lệnh test đã chạy và kết quả thực tế. Ví dụ:
-- [ ] `cd research/phase03-c81 && node --test tests/*.test.mjs` → 88/88 PASS
-- [ ] `godot --headless --path research/phase03-c81/godot --script tests/engine_tests.gd` → 192 checks, 0 failures
-- [ ] `godot --headless --path research/phase03-c81/godot res://tests/ui_smoke.tscn` → PASSED
--->
+Dùng VERIFIED, OBSERVED, INFERRED, EXPERIMENTAL, UNKNOWN hoặc REJECTED theo AGENTS.md.
 
-## Regression risks
-<!-- Rủi ro ảnh hưởng engine, dữ liệu, replay, formation, history... -->
+## Kiểm tra
 
-## Known limitations
-<!-- Giới hạn còn lại hoặc việc chưa làm. -->
-
-## Evidence classification
-<!-- Chọn mức bằng chứng cho hành vi mới/sửa đổi:
-- [ ] VERIFIED_DATA — đọc trực tiếp từ dữ liệu gốc đã giải mã
-- [ ] VERIFIED_CODE — đối chiếu code gốc (ARM64/pseudo-C)
-- [ ] VERIFIED_GAMEPLAY — quan sát gameplay
-- [ ] INFERRED — suy luận từ mô tả/dữ liệu
-- [ ] UNKNOWN — chưa có bằng chứng, chỉ mô phỏng EXPERIMENTAL_ONLY
--->
-
-## Questions for GPT reviewer
-<!-- Câu hỏi cụ thể cần reviewer kiểm tra. -->
+Ghi các kiểm tra đã chạy, kết quả, ảnh hưởng tới dữ liệu và phần cần đánh giá độc lập. Xác nhận không đưa vào runtime cơ chế suy đoán hay tài nguyên chưa được duyệt.

@@ -181,3 +181,11 @@ hwMagicConfig.json
 # --- Battle previews (evidence, committed on purpose) ---
 !docs/visual-battle/*.png
 !docs/visual-battle/*.mp4
+
+# Local Phase 03 review artifacts and debug exports
+/build/phase03/
+
+# Private pre-reset research snapshot and recovered local tables
+/research/phase03-c81/local-pre-reset/
+/research/phase03-c81/godot/data/EQUIPMENT_C81.json
+/research/phase03-c81/godot/data/LABELS_VI_C81.json

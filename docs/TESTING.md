@@ -1,3 +1,5 @@
+> **Tài liệu lịch sử.** Các chỉ dẫn và trạng thái bên dưới thuộc bản cũ. Xem [phạm vi phục hồi hiện hành](../RESTORATION_BASELINE.md).
+
 # TESTING — Hướng dẫn kiểm thử
 
 ## 1. Bộ test runtime hiện tại (bắt buộc sau mỗi thay đổi engine/dữ liệu/UI)

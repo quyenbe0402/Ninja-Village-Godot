@@ -1,79 +1,42 @@
-# AGENTS.md — Quy ước làm việc cho mọi agent / reviewer
+# Quy tắc thường trực cho Ninja Village
 
-Repository: `quyenbe0402/Ninja-Village-Godot` (PRIVATE).
-Runtime hiện tại: `research/phase03-c81/godot/`. Reference engine: `research/phase03-c81/engine/`.
+Phạm vi áp dụng là toàn bộ kho. Bản phục hồi duy nhất nằm ở `restoration/godot/`. Chỉ tiếp tục khi có chỉ dẫn phục hồi của chủ dự án. Các lộ trình cũ, hướng dẫn chạy BattleLab và đề xuất tự động trong hồ sơ nghiên cứu đã hết hiệu lực.
 
-## 0. Permanent GitHub workflow (bắt buộc — cập nhật 2026-12-20)
+## Mục tiêu và giới hạn
 
-GitHub integration with the independent GPT reviewer is established. Follow this workflow for every task:
+1. Ưu tiên độ trung thực với tư liệu gốc do chủ dự án cung cấp.
+2. Không tự đặt công thức gameplay.
+3. Không tự đặt chỉ số nhân vật.
+4. Không tự đặt điều kiện tiến trình, huấn luyện hay tiến hóa.
+5. Không tự đặt giá, tiền tệ, phần thưởng hoặc tỉ lệ rơi.
+6. Không tự tạo chiến dịch, ải hay nội dung cốt truyện.
+7. Chỉ thay hình ảnh thiếu bằng hình khác khi chủ dự án cho phép rõ ràng.
+8. Không gán cơ chế chưa xác minh cho game gốc.
+9. Mỗi quy tắc gameplay phải dẫn nguồn cụ thể, phiên bản, vị trí bằng chứng, phạm vi kết luận và phân loại.
+10. Thông tin còn thiếu giữ nguyên UNKNOWN đến khi đủ bằng chứng. Không lấp chỗ trống bằng mặc định.
+11. Tách từng phiên bản, APK và bản cập nhật. Không ghép ngầm quy tắc giữa chúng.
+12. Bản offline phải giữ hành vi quan sát được trong giới hạn của bằng chứng.
+13. Không tạo bài tập lập trình hoặc thử nghiệm tự động hóa ngoài dự án.
+14. Phải có sự đồng ý của chủ dự án trước khi thay engine hay nền tảng phát triển.
+15. Godot là engine phát triển chính.
 
-1. **Develop on `develop` or a dedicated branch** (`feature/*`, `fix/*`, `research/*`).
-2. **Do not modify `main` directly.** `main` is the reviewed, stable baseline.
-3. **Complete implementation and relevant tests** before committing.
-4. **Review `git status` and `git diff`** before every commit.
-5. **Preserve unrelated user changes.** Never discard, reset or overwrite work that is not part of the task.
-6. **Commit completed work** with focused, descriptive messages.
-7. **Push completed work** to the private repository `quyenbe0402/Ninja-Village-Godot`.
-8. **Update these docs after each task**:
-   - `docs/PROJECT_STATUS.md`
-   - `docs/CHANGELOG.md`
-   - `docs/REVIEW_HISTORY.md`
-   - `docs/KNOWN_BUGS.md`
-9. **End-of-task report must include**: branch name, commit SHA, GitHub commit URL, files changed, tests passed/failed, remaining issues, items requiring GPT review.
-10. **Do not merge into `main` without review approval.**
-11. **Never force push. Never expose private credentials.**
-12. **ZIP source archives are not required** for routine code reviews unless the user explicitly requests one.
+## Phân loại chứng cứ
 
-## 1. Quy tắc bắt buộc
-
-- **Preserve verified original data.** Không sửa dữ liệu gốc đã giải mã (`research/skill-effect-recovery-02/data/decoded_*`, `SKILL_DATABASE_C81.json`, …).
-- **Never fabricate original mechanics.** Không thêm công thức/trạng thái chưa có bằng chứng; mọi suy luận ghi nhãn `INFERRED` / `EXPERIMENTAL_ONLY`.
-- **Maintain STRICT and EXPERIMENTAL separation.** `STRICT` không được mô phỏng luật chưa xác minh. `EXPERIMENTAL` phải ghi rõ là mô phỏng.
-- **Run relevant regression tests after every change.** Tối thiểu: JS tests `research/phase03-c81` và GDScript engine tests; sửa dữ liệu/port thì thêm differential + UI smoke.
-- **Update project status after completing a phase.** Cập nhật `docs/PROJECT_STATUS.md` và `docs/CHANGELOG.md`.
-- **Record GPT review findings and their resolution.** Ghi vào `docs/REVIEW_HISTORY.md` (bằng chứng, mức độ, trạng thái).
-- **Keep commits focused and descriptive.** Một commit = một mục đích; message nêu lý do.
-- **Do not commit secrets or private captures.** Không commit `.env`, token, key, keystore, `inspection.private.json`, network capture, log thiết bị cá nhân.
-- **Preserve existing user work.** Không xoá/sửa implementation cũ; không reset/rewrite history; không force push.
-- **Distinguish experimental behavior from verified behavior.** Nhãn bằng chứng: `VERIFIED_DATA`, `VERIFIED_CODE`, `VERIFIED_GAMEPLAY`, `INFERRED`, `UNKNOWN`.
-
-## 2. Cấm sửa ngoài phạm vi
-
-- Không sửa gameplay/engine trong lúc chỉ làm tài liệu, kiểm toán hoặc hạ tầng repo.
-- Không tạo repo public, không push lên remote khác khi chưa được chủ dự án yêu cầu.
-- Không commit APK/asset bên thứ ba, video nặng, cache build (`.godot/`, `__pycache__/`, `node_modules/`).
-
-## 3. Nhánh Git
-
-| Nhánh | Mục đích |
+| Nhãn | Cách dùng |
 |---|---|
-| `main` | Baseline đã review, ổn định |
-| `develop` | Phát triển/tích hợp hằng ngày |
-| `feature/*` | Tính năng mới |
-| `fix/*` | Sửa lỗi |
-| `research/*` | Thử nghiệm nghiên cứu |
+| VERIFIED | Đã đối chiếu được từ nguồn gốc xác định. Nêu rõ điều đã kiểm chứng. |
+| OBSERVED | Ghi nhận ở một ảnh, đoạn video hoặc phiên chạy xác định. Giới hạn kết luận trong mẫu đó. |
+| INFERRED | Suy luận có cơ sở, cần đối chiếu thêm. |
+| EXPERIMENTAL | Mô hình thử nghiệm độc lập, chỉ dùng cho nghiên cứu. |
+| UNKNOWN | Chưa đủ bằng chứng hoặc nguồn mâu thuẫn. |
+| REJECTED | Đã bác bỏ hoặc bị loại khỏi phạm vi phục hồi. |
 
-Quy trình: tạo nhánh từ `develop` → commit nhỏ → PR vào `develop` (mẫu: `.github/PULL_REQUEST_TEMPLATE.md`) → review → merge vào `develop` → chỉ merge vào `main` khi có review approval. Không bật auto-merge.
-Tag baseline đầu tiên: `v0.3.0-audit-baseline`.
+Ghi lại mã APK, tên gói, phiên bản, bản vá nếu biết và dấu vết đủ để kiểm tra lại như đường dẫn, bảng, trường, mã bản ghi hoặc mốc video. Giữ nhãn lịch sử trong hồ sơ gốc. Một trường dữ liệu VERIFIED không xác minh công thức sử dụng nó. Không đưa giả thuyết, mã thử nghiệm hay luật bị loại vào runtime.
 
-Không commit trực tiếp lên `main`. Không force push. Không đưa ZIP source archive vào commit trừ khi được yêu cầu rõ ràng.
+## Bảo toàn và quy trình Git
 
-## 4. Kiểm tra nhanh trước khi commit
-
-```bash
-cd research/phase03-c81 && node --test tests/*.test.mjs
-GODOT=/home/hieu/tools/Godot_v4.8-stable_linux.x86_64
-$GODOT --headless --path research/phase03-c81/godot --import
-$GODOT --headless --path research/phase03-c81/godot --script tests/engine_tests.gd
-$GODOT --headless --path research/phase03-c81/godot res://tests/ui_smoke.tscn
-```
-
-Xem `docs/TESTING.md` cho các bộ test archived và `docs/BUILD.md` cho yêu cầu môi trường.
-
-## 5. Tài liệu tham chiếu
-
-- `docs/PROJECT_STATUS.md` — trạng thái và giới hạn đã biết.
-- `docs/ARCHITECTURE.md` — kiến trúc runtime/engine/dữ liệu.
-- `docs/KNOWN_BUGS.md` — lỗi đã biết, gồm phát hiện của GPT review độc lập.
-- `docs/REVIEW_HISTORY.md` — lịch sử review và kết quả xử lý.
-- `review/full-project-audit/` — 17 tài liệu kiểm toán toàn dự án (nguồn tham chiếu chi tiết).
+- Giữ nguyên nguồn, bảng giải mã, chứng cứ, công cụ trích xuất, lịch sử và thay đổi riêng. Không sửa tệp lưu cá nhân. Dùng thư mục tạm cho kiểm thử ghi dữ liệu.
+- Không commit APK, tài nguyên độc quyền, capture, khóa, thông tin đăng nhập, dữ liệu người chơi hoặc bản sao lưu riêng. Không công khai kho.
+- Làm trên nhánh riêng. Kiểm tra trạng thái, diff, dữ liệu và các kiểm thử liên quan trực tiếp trước khi commit. Cập nhật tài liệu, báo cáo nguồn, giới hạn và kết quả thực tế.
+- Gửi thay đổi lên kho riêng theo chỉ dẫn. Không force push, viết lại lịch sử, xóa nhánh từ xa, tự merge hoặc sửa trực tiếp main. Chờ đánh giá độc lập trước khi tích hợp.
+- Bảo toàn kiểm thử liên quan đến game trong khu nghiên cứu. Không dùng kết quả mô phỏng, ảnh dựng hay kiểm thử tự khớp làm chứng cứ cho cơ chế gốc.
