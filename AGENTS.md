@@ -2,6 +2,16 @@
 
 Phạm vi áp dụng là toàn bộ kho. Bản phục hồi duy nhất nằm ở `restoration/godot/`. Chỉ tiếp tục khi có chỉ dẫn phục hồi của chủ dự án. Các lộ trình cũ, hướng dẫn chạy BattleLab và đề xuất tự động trong hồ sơ nghiên cứu đã hết hiệu lực.
 
+## Kế hoạch do chủ dự án phê duyệt
+
+Đọc toàn bộ `Ninja-Village-Restoration.md`, tệp này và `RESTORATION_BASELINE.md` trước khi triển khai. Kế hoạch của chủ dự án là nguồn có thẩm quyền về phạm vi, thứ tự và quy trình phục hồi. Nếu thiếu bản gốc, yêu cầu chủ dự án cung cấp. Không tự định nghĩa mã, biểu mẫu, tiêu chí nghiệm thu hay phạm vi còn thiếu.
+
+- Ưu tiên tuyệt đối tính trung thực với tư liệu đã cung cấp. Không thiết kế lại game, vẽ bù hoặc khởi động lại Phase 04–08.
+- Theo Section A, bắt đầu R00 và chỉ làm các phần R01 có chứng cứ độc lập. Ưu tiên B00, B01, B02, B03 theo đúng định nghĩa trong kế hoạch.
+- Mỗi khoảng trống cần một phiếu theo Section B. Theo Section C, viết prompt tiếng Anh độc lập, đầy đủ để chủ dự án tự chuyển cho mô hình khác. Không gửi tư liệu riêng ra ngoài.
+- Theo Section D, đối chiếu độc lập kết quả trả về với tư liệu đúng phiên bản trước khi tích hợp. Câu trả lời của mô hình không tự trở thành chứng cứ.
+- Báo cáo tiến độ bằng tiếng Việt. Phân biệt kết quả đã kiểm tra, việc đã triển khai và câu hỏi còn mở. Chỉ kiểm thử liên quan trực tiếp. Không dựng thêm hệ thống tự động hóa ngoài phạm vi.
+
 ## Mục tiêu và giới hạn
 
 1. Ưu tiên độ trung thực với tư liệu gốc do chủ dự án cung cấp.
